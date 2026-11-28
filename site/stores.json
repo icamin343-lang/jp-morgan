@@ -1,0 +1,568 @@
+{
+ "checkedAt": "2026-11-18",
+ "note": "브랜드 직영·공식 매장. 출처: 브랜드 공식 발표, WWD Japan, FASHIONSNAP, Houyhnhnm, Time Out 등 · 편집샵 취급점: HINOYA·SUN HOUSE 공식 매장 안내, COVERCHORD 공식 페이지 · 리얼맥코이 도쿄: Time Out Tokyo · KAMIYA: HYPEBEAST Japan·FASHIONSNAP, beautiful people: FASHION PRESS, DESCENTE TOKYO: 데상트 올테레인 공식 · DIVERSE CITY: 매장 공식 사이트, orSlow 취급점: FASHION PRESS·LOFTMAN, MOONSTAR: FASHIONSNAP · 시계·안경: 카시오·그랜드세이코·포나인즈 공식 매장 안내",
+ "alias": {
+  "SOUTH2 WEST8": "NEEDLES",
+  "BLURHMS": "_DIVERSE",
+  "BLURHMS ROOTSTOCK": "_DIVERSE",
+  "IS-NESS": "_DIVERSE",
+  "YOKO SAKAMOTO": "_DIVERSE",
+  "REFOMED": "_DIVERSE",
+  "DIGAWEL": "_DIVERSE",
+  "MFPEN": "_DIVERSE",
+  "CIOTA": "_DIVERSE",
+  "CCU": "_DIVERSE",
+  "URU": "_DIVERSE",
+  "OUTIL": "_DIVERSE",
+  "SEIKO": "GRAND SEIKO"
+ },
+ "stores": {
+  "AURALEE": [
+   {
+    "city": "도쿄",
+    "name": "AURALEE TOKYO (직영점)",
+    "area": "미나미아오야마",
+    "address": "東京都港区南青山6-3-2 QCcube南青山63ビル 1F",
+    "hours": "12:00–20:00"
+   },
+   {
+    "city": "도쿄",
+    "name": "AURALEE ISETAN SHINJUKU MEN'S (직영점)",
+    "area": "신주쿠 이세탄 멘즈관 6층",
+    "address": "東京都新宿区新宿3-14-1 伊勢丹新宿店 メンズ館6F",
+    "hours": "10:00–20:00"
+   }
+  ],
+  "GRAPHPAPER": [
+   {
+    "city": "도쿄",
+    "name": "Graphpaper Aoyama",
+    "area": "진구마에",
+    "address": "東京都渋谷区神宮前5-36-6 KARI MANSION 1A/2D",
+    "hours": "12:00–19:00 · 월요일 휴무"
+   },
+   {
+    "city": "도쿄",
+    "name": "Graphpaper Tokyo",
+    "area": "요요기 (니시산도)",
+    "address": "東京都渋谷区代々木3-38-10 西参道マンション 2F",
+    "hours": "12:00–19:00 · 수요일 휴무"
+   },
+   {
+    "city": "오사카",
+    "name": "Graphpaper Osaka",
+    "area": "기타호리에",
+    "address": "大阪府大阪市西区北堀江3-6-19",
+    "hours": "12:00–19:00 · 화요일 휴무"
+   },
+   {
+    "city": "교토",
+    "name": "Graphpaper Kyoto",
+    "area": "롯카쿠 도미노코지",
+    "address": "京都府京都市中京区六角通富小路東入大黒町88-1",
+    "hours": "12:00–19:00 · 수요일 휴무"
+   },
+   {
+    "city": "나고야",
+    "name": "Graphpaper Nagoya",
+    "area": "오스",
+    "address": "愛知県名古屋市中区大須2-6-15",
+    "hours": "12:00–20:00 · 수요일 휴무"
+   }
+  ],
+  "FRESH SERVICE": [
+   {
+    "city": "도쿄",
+    "name": "FreshService Headquarters (직영점)",
+    "area": "진구마에",
+    "address": "東京都渋谷区神宮前2-6-7 神宮前ファッションビル 1F",
+    "hours": "매장 확인"
+   }
+  ],
+  "NANAMICA": [
+   {
+    "city": "도쿄",
+    "name": "nanamica DAIKANYAMA (직영점)",
+    "area": "다이칸야마",
+    "address": "東京都渋谷区猿楽町26-13",
+    "hours": "11:00–20:00"
+   },
+   {
+    "city": "교토",
+    "name": "nanamica KYOTO (직영점)",
+    "area": "시조 가라스마",
+    "address": "京都府京都市中京区手洗水町647",
+    "hours": "11:00–19:00"
+   }
+  ],
+  "VISVIM": [
+   {
+    "city": "도쿄",
+    "name": "F.I.L. TOKYO (직영점)",
+    "area": "진구마에",
+    "address": "東京都渋谷区神宮前5-9-17 B1",
+    "hours": "매장 확인"
+   },
+   {
+    "city": "도쿄",
+    "name": "F.I.L. GINZA (직영점)",
+    "area": "긴자",
+    "address": "東京都中央区銀座1-20-17",
+    "hours": "매장 확인"
+   },
+   {
+    "city": "후쿠오카",
+    "name": "F.I.L. FUKUOKA (직영점)",
+    "area": "아카사카 케야키도리",
+    "address": "福岡県福岡市中央区 赤坂けやき通り",
+    "hours": "매장 확인"
+   }
+  ],
+  "NEEDLES": [
+   {
+    "city": "도쿄",
+    "name": "NEPENTHES WOMAN TOKYO (네펜데스 직영)",
+    "area": "진구마에 · 본점 NEPENTHES TOKYO 도보 1분",
+    "address": "東京都渋谷区神宮前5-42-5 村田ビル 1F",
+    "hours": "11:00–20:00"
+   },
+   {
+    "city": "오사카",
+    "name": "NEPENTHES OSAKA (네펜데스 직영)",
+    "area": "교마치보리 (우츠보 공원 앞)",
+    "address": "大阪府大阪市西区京町堀1-13-16",
+    "hours": "매장 확인"
+   },
+   {
+    "city": "오사카",
+    "name": "NEPENTHES WOMAN OSAKA (네펜데스 직영)",
+    "area": "교마치보리",
+    "address": "大阪府大阪市西区京町堀1-15-9",
+    "hours": "11:30–20:00"
+   },
+   {
+    "city": "후쿠오카",
+    "name": "NEPENTHES HAKATA (네펜데스 직영)",
+    "area": "하카타 덴야마치 (고후쿠마치역 도보 2분)",
+    "address": "福岡県福岡市博多区店屋町",
+    "hours": "11:30–20:00"
+   }
+  ],
+  "PORTER": [
+   {
+    "city": "도쿄",
+    "name": "PORTER 表参道 (요시다 직영)",
+    "area": "오모테산도",
+    "address": "東京都渋谷区神宮前 PORTER表参道",
+    "hours": "매장 확인"
+   },
+   {
+    "city": "오사카",
+    "name": "PORTER 大阪 (요시다 직영)",
+    "area": "그랜드 프런트 오사카 남관 3층",
+    "address": "大阪府大阪市北区大深町4-20 グランフロント大阪 南館3F",
+    "hours": "11:00–21:00"
+   }
+  ],
+  "WAREHOUSE": [
+   {
+    "city": "도쿄",
+    "name": "WAREHOUSE 恵比寿 (직영점)",
+    "area": "에비스역 도보 5분",
+    "address": "東京都渋谷区恵比寿 ウエアハウス 恵比寿店",
+    "hours": "매장 확인"
+   },
+   {
+    "city": "오사카",
+    "name": "Warehouse & Co. Osaka (직영점)",
+    "area": "혼마치역 25번 출구",
+    "address": "大阪府大阪市中央区瓦町4-6-11",
+    "hours": "12:00–19:00"
+   },
+   {
+    "city": "도쿄",
+    "name": "HINOYA ONE (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-16",
+    "hours": "10:30–20:10"
+   },
+   {
+    "city": "도쿄",
+    "name": "HINOYA MART (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-22",
+    "hours": "10:30–20:10"
+   },
+   {
+    "city": "오사카",
+    "name": "HINOYA 난바파크스 (편집샵 · 취급점)",
+    "area": "난바파크스 4층",
+    "address": "大阪府大阪市浪速区難波中2-10-70 なんばパークス4F",
+    "hours": "11:00–21:00"
+   }
+  ],
+  "FULLCOUNT": [
+   {
+    "city": "오사카",
+    "name": "FULLCOUNT 大阪 (직영점)",
+    "area": "규타로마치 (다니마치 6초메역)",
+    "address": "大阪府大阪市中央区久太郎町1-1-1",
+    "hours": "11:00–18:00 · 토·일·공휴일 휴무"
+   }
+  ],
+  "HENDER SCHEME": [
+   {
+    "city": "도쿄",
+    "name": "スキマ 恵比寿 (직영점)",
+    "area": "에비스",
+    "address": "東京都渋谷区恵比寿 スキマ恵比寿",
+    "hours": "매장 확인"
+   },
+   {
+    "city": "도쿄",
+    "name": "スキマ 合羽橋 (직영점)",
+    "area": "모토아사쿠사 (다와라마치역 도보 3분)",
+    "address": "東京都台東区元浅草 スキマ合羽橋",
+    "hours": "매장 확인"
+   },
+   {
+    "city": "오사카",
+    "name": "スキマ 大阪 (직영점)",
+    "area": "우메다 도요사키",
+    "address": "大阪府大阪市北区豊崎 スキマ大阪",
+    "hours": "매장 확인"
+   }
+  ],
+  "TEATORA": [
+   {
+    "city": "도쿄",
+    "name": "TEATORA (직영점)",
+    "area": "진구마에 (센다가야역 인근)",
+    "address": "東京都渋谷区神宮前2-13-4",
+    "hours": "12:00–20:00 · 수요일 휴무"
+   }
+  ],
+  "BUZZ RICKSON'S": [
+   {
+    "city": "도쿄",
+    "name": "HINOYA 본점 (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-14",
+    "hours": "10:30–20:10"
+   },
+   {
+    "city": "도쿄",
+    "name": "HINOYA MART (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-22",
+    "hours": "10:30–20:10"
+   },
+   {
+    "city": "오사카",
+    "name": "HINOYA 난바파크스 (편집샵 · 취급점)",
+    "area": "난바파크스 4층",
+    "address": "大阪府大阪市浪速区難波中2-10-70 なんばパークス4F",
+    "hours": "11:00–21:00"
+   }
+  ],
+  "SUGAR CANE": [
+   {
+    "city": "도쿄",
+    "name": "HINOYA 본점 (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-14",
+    "hours": "10:30–20:10"
+   },
+   {
+    "city": "도쿄",
+    "name": "HINOYA MART (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-22",
+    "hours": "10:30–20:10"
+   },
+   {
+    "city": "오사카",
+    "name": "HINOYA 난바파크스 (편집샵 · 취급점)",
+    "area": "난바파크스 4층",
+    "address": "大阪府大阪市浪速区難波中2-10-70 なんばパークス4F",
+    "hours": "11:00–21:00"
+   }
+  ],
+  "SUN SURF": [
+   {
+    "city": "도쿄",
+    "name": "HINOYA 본점 (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-14",
+    "hours": "10:30–20:10"
+   },
+   {
+    "city": "도쿄",
+    "name": "SUN HOUSE 진난 (편집샵 · 취급점)",
+    "area": "시부야 진난",
+    "address": "東京都渋谷区神南1-16-3 ブールバールビル1F",
+    "hours": "11:00–20:30"
+   },
+   {
+    "city": "오사카",
+    "name": "HINOYA 난바파크스 (편집샵 · 취급점)",
+    "area": "난바파크스 4층",
+    "address": "大阪府大阪市浪速区難波中2-10-70 なんばパークス4F",
+    "hours": "11:00–21:00"
+   }
+  ],
+  "TAILOR TOYO": [
+   {
+    "city": "도쿄",
+    "name": "HINOYA 본점 (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-14",
+    "hours": "10:30–20:10"
+   },
+   {
+    "city": "도쿄",
+    "name": "SUN HOUSE 진난 (편집샵 · 취급점)",
+    "area": "시부야 진난",
+    "address": "東京都渋谷区神南1-16-3 ブールバールビル1F",
+    "hours": "11:00–20:30"
+   },
+   {
+    "city": "오사카",
+    "name": "HINOYA 난바파크스 (편집샵 · 취급점)",
+    "area": "난바파크스 4층",
+    "address": "大阪府大阪市浪速区難波中2-10-70 なんばパークス4F",
+    "hours": "11:00–21:00"
+   }
+  ],
+  "MOMOTARO JEANS": [
+   {
+    "city": "교토",
+    "name": "MOMOTARO JEANS KYOTO (직영점)",
+    "area": "히가시야마 신몬젠도리",
+    "address": "京都府京都市東山区新門前通大和大路東入3丁目梅本町256-2",
+    "hours": "11:00–19:00"
+   },
+   {
+    "city": "후쿠오카",
+    "name": "MOMOTARO JEANS FUKUOKA (직영점)",
+    "area": "다이묘 (국체도로)",
+    "address": "福岡県福岡市中央区大名1-5-2",
+    "hours": "11:00–19:00"
+   },
+   {
+    "city": "도쿄",
+    "name": "HINOYA 본점 (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-14",
+    "hours": "10:30–20:10"
+   }
+  ],
+  "PURE BLUE JAPAN": [
+   {
+    "city": "도쿄",
+    "name": "Pure Blue Japan 도쿄 (직영점)",
+    "area": "진구마에 (하라주쿠 골목)",
+    "address": "東京都渋谷区神宮前3-31-20 #102",
+    "hours": "매장 확인"
+   },
+   {
+    "city": "도쿄",
+    "name": "HINOYA 본점 (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-14",
+    "hours": "10:30–20:10"
+   }
+  ],
+  "IRON HEART": [
+   {
+    "city": "오사카",
+    "name": "HINOYA 난바파크스 (편집샵 · 취급점)",
+    "area": "난바파크스 4층",
+    "address": "大阪府大阪市浪速区難波中2-10-70 なんばパークス4F",
+    "hours": "11:00–21:00"
+   }
+  ],
+  "OLD JOE": [
+   {
+    "city": "도쿄",
+    "name": "HINOYA ONE (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-16",
+    "hours": "10:30–20:10"
+   }
+  ],
+  "REMI RELIEF": [
+   {
+    "city": "도쿄",
+    "name": "HINOYA ONE (편집샵 · 취급점)",
+    "area": "우에노 아메요코",
+    "address": "東京都台東区上野6-10-16",
+    "hours": "10:30–20:10"
+   }
+  ],
+  "KAPTAIN SUNSHINE": [
+   {
+    "city": "도쿄",
+    "name": "SUN HOUSE 진난 (편집샵 · 취급점)",
+    "area": "시부야 진난",
+    "address": "東京都渋谷区神南1-16-3 ブールバールビル1F",
+    "hours": "11:00–20:30"
+   },
+   {
+    "city": "후쿠오카",
+    "name": "COVERCHORD 후쿠오카 (편집샵 · 취급점)",
+    "area": "게고",
+    "address": "福岡県福岡市中央区警固2-17-23 1F",
+    "hours": "매장 확인"
+   }
+  ],
+  "UNLIKELY": [
+   {
+    "city": "후쿠오카",
+    "name": "COVERCHORD 후쿠오카 (편집샵 · 취급점)",
+    "area": "게고",
+    "address": "福岡県福岡市中央区警固2-17-23 1F",
+    "hours": "매장 확인"
+   }
+  ],
+  "THE REAL McCOY'S": [
+   {
+    "city": "도쿄",
+    "name": "THE REAL McCOY'S TOKYO (직영점)",
+    "area": "하라주쿠·메이지진구마에",
+    "address": "東京都渋谷区神宮前6-25-8 B1F",
+    "hours": "12:00–20:00"
+   }
+  ],
+  "KAMIYA": [
+   {
+    "city": "도쿄",
+    "name": "KAMIYA TOKYO (직영 플래그십)",
+    "area": "오모테산도·진구마에 (수요일 휴무)",
+    "address": "東京都渋谷区神宮前3-30-12 VORT 神宮前三丁目 B1F-B",
+    "hours": "12:00–20:00"
+   }
+  ],
+  "BEAUTIFUL PEOPLE": [
+   {
+    "city": "도쿄",
+    "name": "beautiful people 아오야마 (직영점)",
+    "area": "오모테산도·미나미아오야마",
+    "address": "東京都港区南青山3-16-6",
+    "hours": "방문 전 공식 사이트에서 확인"
+   }
+  ],
+  "DESCENTE ALLTERRAIN": [
+   {
+    "city": "도쿄",
+    "name": "DESCENTE TOKYO (데상트 플래그십)",
+    "area": "하라주쿠·메이지도리",
+    "address": "東京都渋谷区神宮前6-19-21",
+    "hours": "11:00–20:00"
+   }
+  ],
+  "_DIVERSE": [
+   {
+    "city": "사이타마",
+    "name": "DIVERSE CITY (편집샵)",
+    "area": "오미야역 근처 · 이 사이트 일본 가격 출처 매장",
+    "address": "埼玉県さいたま市大宮区大門町2-23",
+    "hours": "방문 전 확인 (TEL 048-657-7900)"
+   }
+  ],
+  "orSlow": [
+   {
+    "city": "도쿄",
+    "name": "BEAMS PLUS 하라주쿠 (취급 편집샵)",
+    "area": "하라주쿠·메이지진구마에",
+    "address": "東京都渋谷区神宮前3-25-12 1F",
+    "hours": "11:00–20:00"
+   },
+   {
+    "city": "교토",
+    "name": "LOFTMAN COOP KYOTO (취급 편집샵)",
+    "area": "데라마치·시조 근처",
+    "address": "京都府京都市中京区寺町通蛸薬師下ル円福寺前町280",
+    "hours": "방문 전 확인"
+   },
+   {
+    "city": "오사카",
+    "name": "LOFTMAN COOP UMEDA (취급 편집샵)",
+    "area": "우메다·차야마치",
+    "address": "大阪府大阪市北区茶屋町15-22 アーバンテラス茶屋町C-2",
+    "hours": "방문 전 확인"
+   }
+  ],
+  "MOONSTAR": [
+   {
+    "city": "도쿄",
+    "name": "MOONSTAR Jiyugaoka (직영 플래그십)",
+    "area": "지유가오카",
+    "address": "東京都目黒区自由が丘2-16-27 1F",
+    "hours": "11:00–20:00 (부정기 휴무)"
+   }
+  ],
+  "G-SHOCK": [
+   {
+    "city": "도쿄",
+    "name": "G-SHOCK STORE SHIBUYA",
+    "area": "시부야 미야시타파크",
+    "address": "東京都渋谷区神宮前6丁目20番10号 RAYARD MIYASHITA PARK South 2階",
+    "hours": "11:00–21:00"
+   },
+   {
+    "city": "도쿄",
+    "name": "G-SHOCK STORE MARUNOUCHI",
+    "area": "도쿄역 KITTE",
+    "address": "東京都千代田区丸の内2-7-2 KITTE丸の内 3階",
+    "hours": "11:00–20:00"
+   },
+   {
+    "city": "오사카",
+    "name": "G-SHOCK STORE OSAKA",
+    "area": "우메다 그랜드프론트",
+    "address": "大阪府大阪市北区大深町3-1 グランフロント大阪 北館 1F",
+    "hours": "매장 확인"
+   }
+  ],
+  "GRAND SEIKO": [
+   {
+    "city": "도쿄",
+    "name": "그랜드세이코 플래그십 부티크 긴자 나미키도리",
+    "area": "긴자",
+    "address": "東京都中央区銀座6-6-5",
+    "hours": "11:00–19:00"
+   },
+   {
+    "city": "도쿄",
+    "name": "와코 본점 (WAKO)",
+    "area": "긴자 4초메",
+    "address": "東京都中央区銀座4-5-11 和光本店 1・2階",
+    "hours": "11:00–19:00"
+   }
+  ],
+  "999.9": [
+   {
+    "city": "도쿄",
+    "name": "Four Nines 신마루빌딩점",
+    "area": "도쿄역 마루노우치",
+    "address": "東京都千代田区丸の内1-5-1 新丸の内ビルディング 1F",
+    "hours": "평일·토 11:00–21:00 / 일·공휴일 11:00–20:00"
+   },
+   {
+    "city": "교토",
+    "name": "Four Nines KYOTO GION",
+    "area": "기온",
+    "address": "京都府京都市東山区祇園町南側570-122",
+    "hours": "11:00–19:00 (수요일 휴무)"
+   },
+   {
+    "city": "오사카",
+    "name": "Four Nines GRAND GREEN OSAKA",
+    "area": "우메다",
+    "address": "大阪府大阪市北区大深町5-54 グラングリーン大阪 南館 2F",
+    "hours": "11:00–21:00"
+   }
+  ]
+ }
+}
