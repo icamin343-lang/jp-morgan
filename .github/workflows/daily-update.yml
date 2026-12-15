@@ -1,0 +1,49 @@
+name: Daily FX Update & Keep-Alive
+
+on:
+  schedule:
+    # 매일 한국시간 오전 11:30 (UTC 02:30) — 수출입은행 영업일 11시 고시 직후
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-fx:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Keep Seoul Supabase project awake (prevent 7-day free-tier pause)
+        continue-on-error: true
+        run: |
+          curl -fsS --max-time 15 \
+            -H "apikey: sb_publishable_yW76WyxHSH4a_JAVd1Q7Jg_7Y7JwcHo" \
+            "https://oulpjwjubcbcgsvwxodr.supabase.co/rest/v1/reviews?select=id&limit=1" > /dev/null \
+            && echo "Supabase keep-alive OK" \
+            || echo "Supabase unreachable (may be paused — restore in Supabase dashboard)"
+
+      - name: Fetch latest FX rates and rebuild site
+        env:
+          EXIM_API_KEY: ${{ secrets.EXIM_API_KEY }}
+        run: python3 scripts/update_fx.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet data/fx.json site/fx.json site/index.html; then
+            echo "환율 변경 사항 없음"
+            exit 0
+          fi
+          RATE=$(python3 -c "import json; d=json.load(open('data/fx.json')); print(f\"{d['rate']}원 ({d['date']})\")")
+          git add data/fx.json site/fx.json site/index.html
+          git commit -m "chore: 환율 자동 갱신 — 100엔 = ${RATE}"
+          git push

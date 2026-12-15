@@ -957,6 +957,21 @@ nav.menu a .fc{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px
   .fab{bottom:calc(76px + env(safe-area-inset-bottom)) !important}
   .toast{bottom:calc(80px + env(safe-area-inset-bottom)) !important}
 }
+/* v32 — 홈 전체 누적 절약 배너 & 서버 안내 */
+.savebar{margin-top:20px;background:#111;color:#fff;border-radius:18px;padding:18px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px}
+.savebar .sb-l{display:flex;flex-direction:column;gap:4px;min-width:0}
+.savebar .sb-k{font-family:'Inter',sans-serif;font-size:11px;font-weight:800;letter-spacing:.14em;color:#E50914}
+.savebar .sb-t{font-size:clamp(17px,2.2vw,21px);font-weight:800;line-height:1.35;word-break:keep-all}
+.savebar .sb-t em{font-style:normal;color:#FF4D55}
+.savebar .sb-s{font-size:13px;color:rgba(255,255,255,.7);word-break:keep-all}
+.savebar .sb-a{flex:none;display:inline-flex;align-items:center;gap:6px;background:#fff;color:#111;font-size:14px;font-weight:800;padding:10px 18px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.savebar .sb-a:hover{background:#E50914;color:#fff}
+.rv-retry{margin-top:10px;border:1px solid #111;background:#fff;color:#111;border-radius:999px;padding:7px 16px;font:700 13px 'Inter','Noto Sans KR',sans-serif;cursor:pointer}
+.rv-retry:hover{background:#111;color:#fff}
+@media (max-width:760px){
+  .savebar{padding:16px 18px;border-radius:16px}
+  .savebar .sb-a{width:100%;justify-content:center}
+}
 </style>
 </head>
 <body>
@@ -1193,7 +1208,7 @@ function home(scrollTo){
     {k:'TAX FREE', t:'소비세 10%까지<br><em>빼고 계산</em>', s:'엔화 정가 × 오늘 환율 ÷ 1.1 — 면세 환급 후 실제로 내는 금액입니다.', b:'<a class="hbtn" href="#/guide">계산 방법 보기</a>'},
     {k:'TOGETHER WE SAVED', t:'JP 사용자들이 지금까지<br><em><span class="totSave">' + fmt(totalSaved().sum) + '</span>원</em> 아꼈습니다', s:'<span class="totN">' + totalSaved().n + '</span>개의 실구매 후기가 모였습니다. 후기를 남기면 내가 아낀 금액도 함께 저장됩니다.', b:'<a class="hbtn" href="#/me">내 절약 금액 보기</a>'}
   ];
-  if (totalSaved().n < 3) SL = SL.filter(function(x){ return x.k !== 'TOGETHER WE SAVED'; });
+  if (totalSaved().n < 1) SL = SL.filter(function(x){ return x.k !== 'TOGETHER WE SAVED'; });
   var cur = (S.slide || 0) % SL.length;
   h += '<section class="hero hc" aria-roledescription="carousel"><div class="arc"></div><div class="rack"><div class="rail"></div><div class="hangers">' + rackHtml(panelKeys) + '</div></div><div class="wrap">' +
     SL.map(function(s, i){ return '<div class="slide' + (i === cur ? ' on' : '') + '" data-sl="' + i + '"><span class="kick">' + s.k + '</span><' + (i === 0 ? 'h1' : 'h2') + ' class="disp">' + s.t + '</' + (i === 0 ? 'h1' : 'h2') + '><p>' + s.s + '</p>' + s.b + '</div>'; }).join('') +
@@ -1201,7 +1216,7 @@ function home(scrollTo){
     '<button type="button" class="arr l" data-dot="prev" aria-label="이전 배너">‹</button><button type="button" class="arr r" data-dot="next" aria-label="다음 배너">›</button></section>';
   h += '<div class="wrap"><div class="searchbox"><label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (matchMedia('(max-width:760px)').matches ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label>';
   h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','버즈릭슨 A-2','웨어하우스 세컨드 핸드','오라리 셔츠','슈가케인 1947','테일러 토요 스카잔'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div><div id="res">' + resultsHtml() + '</div></div></div>';
-  h += '<div class="wrap"><div class="stories" aria-label="브랜드 바로가기">' + PJ.brands.map(function(b){ var c = tileColor(b.key), f = tileFg(b.key), ini = b.key.replace(/[^A-Za-z0-9.]/g,'').slice(0,2) || b.ko.slice(0,1); var hot = ALL.some(function(d){ return d.brand === b.key && d.both && d.pct >= 50; }); return '<button type="button" class="story' + (hot ? ' hot' : '') + '" data-q="' + esc(b.ko) + '"><span class="ring">' + (logoOf(b.key) ? '<span class="av avl"><img src="' + logoOf(b.key) + '" alt="' + esc(b.key) + ' 로고" loading="lazy"></span>' : '<span class="av" style="background:' + c + ';color:' + f + '">' + esc(ini) + '</span>') + '</span><span class="sn">' + esc(b.ko) + '</span></button>'; }).join('') + '</div></div>';
+  h += '<div class="wrap"><div class="stories" aria-label="브랜드 바로가기">' + PJ.brands.map(function(b){ var c = tileColor(b.key), f = tileFg(b.key), ini = b.key.replace(/[^A-Za-z0-9.]/g,'').slice(0,2) || b.ko.slice(0,1); var hot = ALL.some(function(d){ return d.brand === b.key && d.both && d.pct >= 50; }); return '<button type="button" class="story' + (hot ? ' hot' : '') + '" data-q="' + esc(b.ko) + '"><span class="ring">' + (logoOf(b.key) ? '<span class="av avl"><img src="' + logoOf(b.key) + '" alt="' + esc(b.key) + ' 로고" loading="lazy"></span>' : '<span class="av" style="background:' + c + ';color:' + f + '">' + esc(ini) + '</span>') + '</span><span class="sn">' + esc(b.ko) + '</span></button>'; }).join('') + '</div><div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   // ranking
   h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><p class="lead">한국 판매가 대비 일본에서 면세 환급까지 받았을 때 아끼는 비율입니다.</p>';
   h += '<div class="toolbar"><div class="seg"><button type="button" data-view="item" class="' + (S.view==='item'?'on':'') + '">상품별 순위</button><button type="button" data-view="brand" class="' + (S.view==='brand'?'on':'') + '">브랜드별 순위</button></div><button type="button" class="toggle' + (S.gap?' on':'') + '" data-act="gap" aria-pressed="' + S.gap + '">' + (S.gap ? '✓ ' : '') + '국내 공식 판매처 없는 브랜드만</button><span class="sep"></span>' + (S.view === 'brand' ? '<div class="seg"><button type="button" data-sort="pct" class="' + (S.sort!=='amt'?'on':'') + '">절약률순</button><button type="button" data-sort="amt" class="' + (S.sort==='amt'?'on':'') + '">절약 금액순</button></div>' : sortSeg()) + '</div>';
@@ -1599,6 +1614,7 @@ function rvDate(r){ if (r.at) { var d = new Date(r.at); return d.getFullYear() +
 function reviewsHtml(s){
   var k = ckey(s);
   if (!RV.ready) return '<div class="rv-off">' + (RV.err || '후기를 불러오는 중입니다…') + '</div>';
+  if (RV.offline) return '<div class="rv-off">' + esc(RV.err || '후기 서버에 연결하지 못했습니다.') + '<br><button type="button" class="rv-retry" data-retry="1">다시 연결하기</button></div>';
   var L = rvList(k), mine = RV.uid && RV.all[RV.uid] && RV.all[RV.uid][k], n = L.length;
   var avg = n ? L.reduce(function(a, r){ return a + (r.rating || 0); }, 0) / n : 0;
   var h = '<div class="kr-sum"><div class="ks-score"><b>' + avg.toFixed(1) + '</b>' + starBar(avg) + '<small>후기 ' + n + '개</small></div><div class="ks-dist">' +
@@ -1730,7 +1746,7 @@ function toast(html){
 function mePage(){
   var h = '<div class="wrap me"><a class="back" href="#/">← 처음으로</a>';
   if (!RV.ready) { app.innerHTML = h + '<p class="rv-off">불러오는 중입니다…</p></div>'; return; }
-  if (!RV.db || !RV.uid) { app.innerHTML = h + '<div class="me-hero"><span class="kick">MY SAVINGS</span><h1>내 절약 금액</h1>' + (BE && BE.mode === 'sb' ? '<p>카카오로 로그인하고 후기를 남기면 아낀 금액이 계속 쌓입니다.</p>' + loginCta('카카오로 시작하기') : '<p>내 절약 금액은 로그인한 뒤에 쓸 수 있어요. 후기를 남기면 아낀 금액이 계속 쌓입니다.</p>') + '</div></div>'; return; }
+  if (!RV.db || !RV.uid) { app.innerHTML = h + '<div class="me-hero"><span class="kick">MY SAVINGS</span><h1>내 절약 금액</h1>' + (RV.offline ? '<p>' + esc(RV.err || '로그인 서버에 연결하지 못했습니다.') + '</p><button type="button" class="rv-retry" data-retry="1">다시 연결하기</button>' : (BE && BE.mode === 'sb' ? '<p>카카오로 로그인하고 후기를 남기면 아낀 금액이 계속 쌓입니다.</p>' + loginCta('카카오로 시작하기') : '<p>내 절약 금액은 로그인한 뒤에 쓸 수 있어요. 후기를 남기면 아낀 금액이 계속 쌓입니다.</p>')) + '</div></div>'; return; }
   var st = userStats(RV.uid), lv = levelOf(st.total), pct = lv.next ? Math.min(100, (st.total - lv.at) / (lv.next[0] - lv.at) * 100) : 100;
   h += '<div class="me-hero"><span class="kick">MY SAVINGS · ' + esc(st.nick || '익명') + '</span><h1>지금까지 <em>' + fmt(st.total) + '원</em> 아꼈어요</h1>' +
     '<div class="lv"><span class="lvb">' + lv.name + '</span>' + (lv.next ? '<span>' + lv.next[1] + '까지 ' + fmt(lv.next[0] - st.total) + '원</span>' : '<span>최고 등급이에요</span>') + '</div><div class="lvbar"><i style="width:' + pct + '%"></i></div>' +
@@ -1744,7 +1760,20 @@ function mePage(){
 }
 app.addEventListener('input', function(e){ if (e.target.id === 'rvYen') { var sec = app.querySelector('.rvw'), s = sec && ALL.filter(function(d){ return ckey(d) === sec.dataset.rv; })[0]; if (s) document.getElementById('rvPrev').innerHTML = previewHtml(s, e.target.value); } });
 function totalSaved(){ var sum = 0, n = 0; Object.keys(RV.all || {}).forEach(function(uid){ var m = RV.all[uid] || {}; Object.keys(m).forEach(function(k){ if (k.charAt(0) === '_') return; n++; sum += Math.max(0, m[k].save || 0); }); }); return {sum: Math.round(sum), n: n}; }
-function drawTotal(){ var ts = totalSaved(); app.querySelectorAll('.totSave').forEach(function(el){ var from = Number(el.dataset.v || 0), to = ts.sum; el.dataset.v = to; if (RM || from === to) { el.textContent = fmt(to); return; } var t0 = null; (function step(now){ if (!t0) t0 = now; var k = Math.min(1, (now - t0) / 1200), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(from + (to - from) * e); if (k < 1) requestAnimationFrame(step); })(performance.now()); }); app.querySelectorAll('.totN').forEach(function(el){ el.textContent = ts.n; }); }
+function saveBarInner(){
+  var ts = totalSaved();
+  if (ts.n > 0 && ts.sum > 0) {
+    return '<div class="sb-l"><span class="sb-k">TOGETHER WE SAVED</span><div class="sb-t">JP 사용자들이 지금까지 <em><span class="totSave" data-v="' + ts.sum + '">' + fmt(ts.sum) + '</span>원</em> 아꼈어요</div><div class="sb-s">실구매 후기 <span class="totN">' + ts.n + '</span>건에 기록된 절약 금액 합계입니다.</div></div><a class="sb-a" href="#/me">내 절약 금액 보기 →</a>';
+  }
+  return '<div class="sb-l"><span class="sb-k">MY SAVINGS</span><div class="sb-t">일본에서 산 상품, <em>얼마나 아꼈는지</em> 기록해 보세요</div><div class="sb-s">카카오 로그인 후 후기를 남기면 개인·전체 누적 절약 금액이 자동으로 쌓입니다.</div></div><a class="sb-a" href="#/me">내 절약 기록 시작하기 →</a>';
+}
+function drawTotal(){
+  var sb = document.getElementById('saveBar'), prevEl = sb && sb.querySelector('.totSave'), prevV = prevEl ? Number(prevEl.dataset.v || 0) : 0;
+  if (sb) { sb.innerHTML = saveBarInner(); var ne = sb.querySelector('.totSave'); if (ne) ne.dataset.v = prevV; }
+  var ts = totalSaved();
+  app.querySelectorAll('.totSave').forEach(function(el){ var from = Number(el.dataset.v || 0), to = ts.sum; el.dataset.v = to; if (RM || from === to) { el.textContent = fmt(to); return; } var t0 = null; (function step(now){ if (!t0) t0 = now; var k = Math.min(1, (now - t0) / 1200), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(from + (to - from) * e); if (k < 1) requestAnimationFrame(step); })(performance.now()); });
+  app.querySelectorAll('.totN').forEach(function(el){ el.textContent = ts.n; });
+}
 function rvRefresh(){
   drawTotal();
   drawMyBtn(); if (/^#\/me/.test(location.hash)) { mePage(); return; }
@@ -1803,7 +1832,7 @@ app.addEventListener('submit', function(e){
   RV.busy = true; f.querySelector('.rv-submit').disabled = true; msg.textContent = files.length ? '사진을 올리는 중입니다…' : '저장하는 중입니다…';
   var k = f.dataset.k;
   Promise.all(files.map(function(x){ return shrink(x).then(function(b){ return BE.upload(b); }); })).then(function(ups){
-    var r = {rating: Number((f.querySelector('input[name=rating]:checked') || {}).value || 5), size: f.size.value.trim(), fit: f.fit.value, store: f.store.value.trim(), yen: Math.max(0, Math.round(Number(f.yen.value) || 0)), month: f.month.value, nick: f.nick.value.trim(), text: f.text.value.trim(), receipt: f.receipt.checked, photos: (RV.keep || []).concat(ups.map(function(u){ return {id: u.id, url: u.url}; })), at: Date.now()};
+    var r = {rating: Number(f.rating.value) || 5, size: f.size.value.trim(), fit: f.fit.value, store: f.store.value.trim(), yen: Math.max(0, Math.round(Number(f.yen.value) || 0)), month: f.month.value, nick: f.nick.value.trim(), text: f.text.value.trim(), receipt: f.receipt.checked, photos: (RV.keep || []).concat(ups.map(function(u){ return {id: u.id, url: u.url}; })), at: Date.now()};
     var d0 = ALL.filter(function(d){ return ckey(d) === k; })[0];
     if (r.yen && d0) { r.paidWon = Math.round(paidWon(r.yen)); r.save = d0.kr ? Math.round(d0.kr - r.paidWon) : 0; r.krAt = d0.kr || 0; }
     var before = userStats(RV.uid).total;
@@ -1869,9 +1898,10 @@ function sbInit(){
     },
     del:function(uid, k){ return sb.from('reviews').delete().eq('user_id', uid).eq('item_key', k).then(function(x){ if (x.error) throw x.error; return load(); }); },
     login:function(){
-      if (!web) { alert('카카오 로그인은 인터넷 주소(http/https)로 사이트를 열었을 때만 됩니다. VS Code의 Live Server나 천안 서버 주소로 열어 주세요.'); return; }
+      if (!web) { alert('카카오 로그인은 인터넷 주소(http/https)로 사이트를 열었을 때만 됩니다.'); return; }
+      if (RV.offline) { toast('<b>서버에 연결할 수 없습니다</b><span>잠시 후 다시 시도하거나, 운영자에게 서버 상태를 알려 주세요.</span>'); return; }
       try { sessionStorage.setItem('jp_after', location.hash || '#/'); } catch (e) {}
-      sb.auth.signInWithOAuth({provider:'kakao', options:{redirectTo:location.origin + location.pathname}}).then(function(r){ if (r && r.error) alert('카카오 로그인을 시작하지 못했습니다: ' + r.error.message); });
+      sb.auth.signInWithOAuth({provider:'kakao', options:{redirectTo:location.origin + location.pathname}}).then(function(r){ if (r && r.error) toast('<b>카카오 로그인 실패</b><span>' + esc(r.error.message) + '</span>'); });
     },
     withdraw:function(){
       var uid = RV.uid; if (!uid) return;
@@ -1888,10 +1918,16 @@ function sbInit(){
     logout:function(){ sb.auth.signOut().then(function(){ setUser(null); rvRefresh(); toast('<b>로그아웃했어요</b><span>다음에 또 만나요.</span>'); }); }
   };
   var q = new URLSearchParams(location.search), herr = q.get('error_description') || new URLSearchParams(location.hash.replace(/^#/, '')).get('error_description');
-  if (herr) { setTimeout(function(){ toast('<b>카카오 로그인 실패</b><span>' + esc(herr) + '</span>'); }, 600); try { history.replaceState(null, '', location.pathname); } catch (e) {} }
+  if (herr) {
+    var hmsg = /email|KOE205/i.test(herr) ? '카카오 동의항목(이메일/프로필) 설정 확인이 필요합니다. (' + herr + ')' : /redirect|KOE006/i.test(herr) ? '카카오 로그인 리다이렉트 주소 설정을 확인해 주세요. (' + herr + ')' : herr;
+    setTimeout(function(){ toast('<b>카카오 로그인 실패</b><span>' + esc(hmsg) + '</span>'); }, 600);
+    try { history.replaceState(null, '', location.pathname + (location.hash && /^#\//.test(location.hash) ? location.hash : '')); } catch (e) {}
+  }
   var timeout = new Promise(function(res){ setTimeout(function(){ res('T'); }, window.claude ? 2500 : 7000); });
   return Promise.race([sb.auth.getSession().then(function(s){ setUser(s.data && s.data.session); return load(); }), timeout]).then(function(v){
     if (v === 'T') throw {network:true};
+    RV.offline = false;
+    if (q.get('code')) { try { history.replaceState(null, '', location.pathname + (location.hash || '#/')); } catch (e) {} }
     sb.auth.onAuthStateChange(function(ev, sess){
       if (ev === 'SIGNED_IN' || ev === 'SIGNED_OUT' || ev === 'USER_UPDATED') {
         var was = RV.uid; setUser(sess); rvRefresh();
@@ -1908,12 +1944,16 @@ function sbInit(){
     rvRefresh();
   }, function(err){
     var msg = String((err && (err.message || err.code)) || '');
-    if ((err && err.network) || /fetch|network|Load failed|NetworkError/i.test(msg)) throw err;
-    RV.ready = true; RV.err = /reviews|relation|PGRST205|42P01|schema cache/i.test(msg) ? '후기 저장소를 준비하고 있습니다. (Supabase SQL 4단계 실행 필요)' : '후기를 불러오지 못했습니다.'; rvRefresh();
+    if ((err && err.network) || /fetch|network|Load failed|NetworkError/i.test(msg)) {
+      if (window.claude && window.claude.use) throw err;
+      RV.ready = true; RV.offline = true; RV.err = '로그인·후기 서버(Supabase)에 연결하지 못했습니다. 서버가 일시 중지 상태일 수 있습니다.'; rvRefresh(); return;
+    }
+    RV.ready = true; RV.offline = false; RV.err = /reviews|relation|PGRST205|42P01|schema cache/i.test(msg) ? '후기 저장소를 준비하고 있습니다. (Supabase SQL 4단계 실행 필요)' : '후기를 불러오지 못했습니다.'; rvRefresh();
   });
 }
 var BE = null;
 document.addEventListener('click', function(e){
+  if (e.target.closest('[data-retry]')) { e.preventDefault(); RV.ready = false; RV.offline = false; RV.err = ''; rvRefresh(); sbInit().catch(function(){}); return; }
   if (e.target.closest('[data-login]')) { e.preventDefault(); if (BE && BE.login) BE.login(); return; }
   if (e.target.closest('[data-logout]')) { e.preventDefault(); if (BE && BE.logout) BE.logout(); return; }
   var wd = e.target.closest('[data-withdraw]');
@@ -1922,7 +1962,7 @@ document.addEventListener('click', function(e){
     wd.disabled = true; wd.textContent = '탈퇴 처리 중…'; BE.withdraw();
   }
 });
-sbInit().catch(function(){ BE = null; RV.db = null; RV.uid = null; RV.ready = false; claudeInit(); });
+sbInit().catch(function(){ if (window.claude && window.claude.use) { BE = null; RV.db = null; RV.uid = null; RV.ready = false; claudeInit(); } else { RV.ready = true; RV.offline = true; RV.err = '로그인·후기 서버에 연결하지 못했습니다.'; rvRefresh(); } });
 if (window.JP_HOOK) window.JP_HOOK({RV: RV, ALL: ALL, refresh: function(){ rvRefresh(); }, setBE: function(b){ BE = b; }});
 
 var mqBrands = PJ.brands.map(function(b){ return b.key; });
