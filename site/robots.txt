@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://incandescent-madeleine-d91604.netlify.app/sitemap.xml

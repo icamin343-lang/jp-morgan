@@ -103,6 +103,26 @@ def build() -> None:
     for name in ("products.json", "stores.json", "fx.json"):
         shutil.copyfile(DATA_DIR / name, SITE_DIR / name)
 
+    # SEO 파일 자동 생성 (Google Search Console / 네이버 서치어드바이저용)
+    site_url = "https://incandescent-madeleine-d91604.netlify.app"
+    lastmod = str(fx.get("date") or pj.get("updatedAt") or "2026-12-16")
+    (SITE_DIR / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nSitemap: {site_url}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+    (SITE_DIR / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        "  <url>\n"
+        f"    <loc>{site_url}/</loc>\n"
+        f"    <lastmod>{lastmod}</lastmod>\n"
+        "    <changefreq>daily</changefreq>\n"
+        "    <priority>1.0</priority>\n"
+        "  </url>\n"
+        "</urlset>\n",
+        encoding="utf-8",
+    )
+
     print(
         f"[build.py] 완료: site/index.html ({len(out):,} bytes) | "
         f"상품 {len(pj.get('items', []))}개 · 매장 {sum(len(v) for v in sj.get('stores', {}).values())}곳 · "
