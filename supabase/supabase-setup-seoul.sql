@@ -25,7 +25,10 @@ alter table public.admins enable row level security;
 create policy "admins read self" on public.admins for select to authenticated using (user_id = auth.uid());
 create policy "reviews read" on public.reviews for select using (true);
 create policy "reviews insert own" on public.reviews for insert to authenticated with check (auth.uid() = user_id);
-create policy "reviews update own" on public.reviews for update to authenticated using (auth.uid() = user_id);
+create policy "reviews update own" on public.reviews for update to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
+create index if not exists idx_reviews_created_at on public.reviews (created_at desc);
 create policy "reviews delete own or admin" on public.reviews for delete to authenticated
   using (auth.uid() = user_id or exists (select 1 from public.admins a where a.user_id = auth.uid()));
 
