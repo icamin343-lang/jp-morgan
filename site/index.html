@@ -1664,7 +1664,7 @@ var SJ = {
   ]
  }
 };
-var FX = {"rate": 828.51, "date": "2026-12-15", "source": "하나은행 고시 매매기준율 (12월 15일 기준)", "updatedAt": "2026-12-15T22:56:46+09:00", "usd": 1342.6, "usdDate": "2026-12-15", "usdSource": "하나은행 고시 매매기준율"};
+var FX = {"rate": 827.56, "date": "2026-12-16", "source": "하나은행 고시 매매기준율 (12월 16일 기준)", "updatedAt": "2026-12-16T00:10:29+09:00", "usd": 1340.4, "usdDate": "2026-12-16", "usdSource": "하나은행 고시 매매기준율"};
 function bootJP(){
 var RATE = FX.rate, app = document.getElementById('app');
 var fmt = function(n){ return Math.round(n).toLocaleString('ko-KR'); };
@@ -2621,11 +2621,32 @@ route();
 }
 (function(){
   function get(u){ return fetch(u, {cache:'no-store'}).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
+  function getLiveFx(){
+    if (window.JP_TEST) return Promise.resolve(null);
+    return fetch('https://oulpjwjubcbcgsvwxodr.supabase.co/rest/v1/fx_rates?id=eq.latest&select=rate,date,source,updated_at,usd,usd_date,usd_source', {
+      cache:'no-store',
+      headers:{'apikey':'sb_publishable_yW76WyxHSH4a_JAVd1Q7Jg_7Y7JwcHo'}
+    }).then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(arr){
+      var x = arr && arr[0];
+      if (!x || !(Number(x.rate) >= 500 && Number(x.rate) <= 1500)) return null;
+      return {rate:Number(x.rate), date:x.date, source:x.source, updatedAt:x.updated_at, usd:Number(x.usd) || 1340, usdDate:x.usd_date || x.date, usdSource:x.usd_source || x.source};
+    }).catch(function(){ return null; });
+  }
   var done = false, go = function(){ if (!done) { done = true; bootJP(); } };
   setTimeout(go, 2500);
   try {
-    Promise.all([get('./products.json').catch(function(){ return null; }), get('./stores.json').catch(function(){ return null; }), get('./fx.json').catch(function(){ return null; })])
-      .then(function(r){ if (r[0] && r[0].items) PJ = r[0]; if (r[1] && r[1].stores) SJ = r[1]; if (r[2] && r[2].rate) FX = r[2]; go(); }, go);
+    Promise.all([
+      get('./products.json').catch(function(){ return null; }),
+      get('./stores.json').catch(function(){ return null; }),
+      get('./fx.json').catch(function(){ return null; }),
+      getLiveFx()
+    ]).then(function(r){
+      if (r[0] && r[0].items) PJ = r[0];
+      if (r[1] && r[1].stores) SJ = r[1];
+      if (r[2] && r[2].rate) FX = r[2];
+      if (r[3] && r[3].rate && (!FX || !FX.date || String(r[3].date) >= String(FX.date))) FX = r[3];
+      go();
+    }, go);
   } catch (e) { go(); }
 })();
 </script>
