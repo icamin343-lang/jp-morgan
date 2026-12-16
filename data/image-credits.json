@@ -1,0 +1,63 @@
+{
+  "updatedAt": "2026-12-16",
+  "contactEmail": "icamin343@gmail.com",
+  "note": "배너에 사용한 판매처 상품 사진 목록입니다. 이미지 교체나 삭제 요청 시 이 파일에서 파일 이름·판매처·상품 페이지 주소를 바로 찾아 수정하거나 항목을 비울 수 있습니다.",
+  "images": [
+    {
+      "bannerId": "main",
+      "file": "site/img/banner/banner-main.webp",
+      "src": "img/banner/banner-main.webp",
+      "brand": "FULLCOUNT",
+      "brandKo": "풀카운트",
+      "itemName": "1341 다트포드 스트레이트 데님 (1101)",
+      "shop": "FULLCOUNT 공식몰",
+      "productUrl": "https://fullcount-online.com/products/1341-1101",
+      "sourceImageUrl": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/1341-1101.jpg",
+      "width": 800,
+      "height": 800,
+      "addedAt": "2026-12-16"
+    },
+    {
+      "bannerId": "spotlight",
+      "file": "site/img/banner/banner-spotlight.webp",
+      "src": "img/banner/banner-spotlight.webp",
+      "brand": "Hender Scheme",
+      "brandKo": "엔더스키마",
+      "itemName": "자크 백 (OL-RB-ZAC)",
+      "shop": "아마노자쿠 (Amanojak.)",
+      "productUrl": "https://www.amanojak.jp/products/2160-hender-scheme-4",
+      "sourceImageUrl": "https://cdn.shopify.com/s/files/1/0558/2956/1453/files/98905C85-E40B-45C4-9EFF-9391C8630BCD.png?v=1749716653",
+      "width": 800,
+      "height": 1000,
+      "addedAt": "2026-12-16"
+    },
+    {
+      "bannerId": "jponly",
+      "file": "site/img/banner/banner-jponly.webp",
+      "src": "img/banner/banner-jponly.webp",
+      "brand": "SUN SURF",
+      "brandKo": "선서프",
+      "itemName": "스페셜 에디션 가쓰시카 호쿠사이 알로하 셔츠",
+      "shop": "HINOYA",
+      "productUrl": "https://hinoya.shop/products/ss39655",
+      "sourceImageUrl": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ss39655-2.jpg",
+      "width": 800,
+      "height": 800,
+      "addedAt": "2026-12-16"
+    },
+    {
+      "bannerId": "taxfree",
+      "file": "site/img/banner/banner-taxfree.webp",
+      "src": "img/banner/banner-taxfree.webp",
+      "brand": "TEATORA",
+      "brandKo": "테아토라",
+      "itemName": "카트리지 캡 아쿠아키네시스",
+      "shop": "DIVERSE CITY",
+      "productUrl": "https://www.diverse-web.com/products/cartridge-cap-aquakinesis-2",
+      "sourceImageUrl": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/TT-CAP-001_AQ_01.jpg",
+      "width": 800,
+      "height": 800,
+      "addedAt": "2026-12-16"
+    }
+  ]
+}

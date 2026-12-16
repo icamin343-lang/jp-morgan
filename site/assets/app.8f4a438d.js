@@ -354,6 +354,16 @@ function bannerVisualHtml(id, fbDef){
   var svg = GARMENT(fb.kind, fb.c1, fb.c2, fb.line, esc(fb.tag));
   var label = (b && b.brandKo) ? (b.brandKo + ' 대표 실루엣') : '대표 상품 실루엣';
   var fbHtml = '<div class="hb-fb">' + svg + '<span class="hb-fb-lbl">' + esc(label) + '</span></div>';
+  if (b && b.photo && b.photo.src && b.photo.productUrl) {
+    var ph = b.photo;
+    var altText = ((ph.brandKo || ph.brand || '') + ' ' + (ph.itemName || '상품 사진')).trim();
+    var shopName = ph.shop || ph.brand || '판매처';
+    return '<div class="sl-vis"><div class="hb-card hb-photo">' +
+      '<img class="hb-img" src="' + esc(ph.src) + '" alt="' + esc(altText) + '" width="' + (ph.width || 800) + '" height="' + (ph.height || 800) + '" loading="lazy" decoding="async" onerror="this.parentNode.classList.add(\'fb-on\')">' +
+      '<span class="hb-shade" aria-hidden="true"></span>' +
+      '<a class="hb-src-link" href="' + esc(ph.productUrl) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(altText + ' — ' + shopName + ' 상품 페이지 열기') + '">사진 출처: ' + esc(shopName) + ' ↗</a>' +
+      fbHtml + '</div></div>';
+  }
   if (b && b.rakuten && b.rakuten.img && b.rakuten.itemUrl) {
     var rk = b.rakuten;
     return '<div class="sl-vis"><a class="hb-card hb-rk" href="' + esc(rk.itemUrl) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(rk.itemName || (b.brand + ' 상품')) + ' — 楽天市場 상품 페이지 열기">' +

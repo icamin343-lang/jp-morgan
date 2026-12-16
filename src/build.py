@@ -185,7 +185,7 @@ def seo_shell(
         f'<main class="w">{body_html}</main>\n'
         '<footer><div class="w">'
         '<div style="margin-bottom:6px"><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 편집샵 브랜드 한국가 vs 일본 면세가 비교</div>'
-        '<div style="margin-bottom:8px;font-size:12px;color:#B8C4D4">운영자: 이찬민 · 문의·개인정보 보호책임자: icamin343@gmail.com</div>'
+        '<div style="margin-bottom:8px;font-size:12px;color:#B8C4D4">운영자: 이찬민 · 문의·개인정보 보호책임자: icamin343@gmail.com · 이미지 관련 문의·삭제 요청: <a href="mailto:icamin343@gmail.com" style="color:#E5E5E5;margin-right:0;text-decoration:underline">icamin343@gmail.com</a></div>'
         '<div><a href="/">홈</a><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a></div>'
         "</div></footer>\n"
         "</body>\n"
@@ -475,6 +475,34 @@ def build(skip_seo: bool = False) -> None:
         if banners_path.is_file()
         else {"banners": []}
     )
+    credits_path = DATA_DIR / "image-credits.json"
+    credits_obj = (
+        json.loads(credits_path.read_text(encoding="utf-8"))
+        if credits_path.is_file()
+        else {"images": []}
+    )
+    credits_by_banner = {
+        c["bannerId"]: c
+        for c in credits_obj.get("images", [])
+        if c.get("bannerId") and c.get("src") and (SITE_DIR / c["src"]).is_file()
+    }
+    merged_banners = []
+    for b in banners_obj.get("banners", []):
+        entry = dict(b)
+        c = credits_by_banner.get(b.get("id"))
+        if c:
+            entry["photo"] = {
+                "src": c["src"],
+                "brand": c.get("brand") or b.get("brand", ""),
+                "brandKo": c.get("brandKo") or b.get("brandKo", ""),
+                "itemName": c.get("itemName", ""),
+                "shop": c.get("shop", ""),
+                "productUrl": c.get("productUrl", ""),
+                "width": c.get("width", 800),
+                "height": c.get("height", 800),
+                "addedAt": c.get("addedAt", ""),
+            }
+        merged_banners.append(entry)
 
     # JSON 유효성 검증
     pj = json.loads(products_raw)
@@ -504,7 +532,7 @@ def build(skip_seo: bool = False) -> None:
             "legal": legal,
             "logos": logos,
             "catimg": catimg,
-            "banners": banners_obj.get("banners", []),
+            "banners": merged_banners,
         },
         ensure_ascii=False,
         separators=(",", ":"),

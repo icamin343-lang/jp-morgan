@@ -1,62 +1,54 @@
 {
-  "updatedAt": null,
-  "note": "라쿠텐 상품 검색 API(Ichiba Item Search)에서 가져온 이미지 주소(mediumImageUrls)와 상품 링크(itemUrl)만 보관합니다. 이미지 파일은 저장하거나 편집하지 않습니다.",
+  "updatedAt": "2026-12-16",
+  "note": "배너 4개의 기본 설정입니다. 실제 판매처 사진과 출처 정보는 data/image-credits.json에서 불러와 연결합니다.",
   "banners": [
     {
       "id": "main",
-      "brand": "orSlow",
-      "brandKo": "오어슬로우",
-      "keyword": "orSlow 105",
+      "brand": "FULLCOUNT",
+      "brandKo": "풀카운트",
       "fallback": {
         "kind": "denim",
         "c1": "#2E4466",
         "c2": "#1B2A42",
         "line": "#7C93B4",
-        "tag": "ORSLOW"
-      },
-      "rakuten": null
+        "tag": "FULLCOUNT"
+      }
     },
     {
       "id": "spotlight",
       "brand": "Hender Scheme",
       "brandKo": "엔더스키마",
-      "keyword": "Hender Scheme zacc",
       "fallback": {
         "kind": "jacket",
         "c1": "#E50914",
         "c2": "#8A050C",
         "line": "#5E0308",
         "tag": "HENDER SCHEME"
-      },
-      "rakuten": null
+      }
     },
     {
       "id": "jponly",
       "brand": "SUN SURF",
       "brandKo": "선서프",
-      "keyword": "SUN SURF アロハシャツ",
       "fallback": {
         "kind": "shirt",
         "c1": "#EDE9E1",
         "c2": "#CFC8BB",
         "line": "#B5AC9C",
         "tag": "SUN SURF"
-      },
-      "rakuten": null
+      }
     },
     {
       "id": "taxfree",
-      "brand": "PORTER",
-      "brandKo": "포터",
-      "keyword": "PORTER TANKER",
+      "brand": "TEATORA",
+      "brandKo": "테아토라",
       "fallback": {
         "kind": "coat",
         "c1": "#242424",
         "c2": "#101010",
         "line": "#444444",
-        "tag": "PORTER"
-      },
-      "rakuten": null
+        "tag": "TEATORA"
+      }
     }
   ]
 }
