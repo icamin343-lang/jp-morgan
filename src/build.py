@@ -176,7 +176,7 @@ def seo_shell(
         "</head>\n"
         "<body>\n"
         '<header class="hd"><div class="w">'
-        '<a class="logo" href="/"><b>✦</b><span>KIRAKIRA</span></a>'
+        '<a class="logo" href="/"><span>KIRA<i style="font-style:normal;color:#E50914">KIRA</i></span></a>'
         '<nav class="nav"><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/guide">면세 안내</a><a href="/#/report">상품 제보</a></nav>'
         "</div></header>\n"
         f'<main class="w">{body_html}</main>\n'
