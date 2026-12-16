@@ -530,17 +530,17 @@ def build(skip_seo: bool = False) -> None:
 
     (SITE_DIR / "index.html").write_text(out, encoding="utf-8")
 
-    # Netlify _headers (장기 캐시 + 보안 헤더)
+    # Netlify _headers (먼저 선언된 일반 규칙을 /assets/*가 덮어써 불변 장기 캐시 유지)
     (SITE_DIR / "_headers").write_text(
-        "/assets/*\n"
-        "  Cache-Control: public, max-age=31536000, immutable\n\n"
-        "/img/*\n"
-        "  Cache-Control: public, max-age=31536000, immutable\n\n"
-        "/*.json\n"
-        "  Cache-Control: public, max-age=0, must-revalidate\n\n"
         "/*\n"
         "  X-Content-Type-Options: nosniff\n"
-        "  Referrer-Policy: strict-origin-when-cross-origin\n",
+        "  Referrer-Policy: strict-origin-when-cross-origin\n\n"
+        "/*.json\n"
+        "  Cache-Control: public, max-age=0, must-revalidate\n\n"
+        "/img/*\n"
+        "  Cache-Control: public, max-age=31536000, immutable\n\n"
+        "/assets/*\n"
+        "  Cache-Control: public, max-age=31536000, immutable\n",
         encoding="utf-8",
     )
 

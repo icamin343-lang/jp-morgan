@@ -1,13 +1,14 @@
 [build]
   publish = "site"
 
-# 콘텐츠 해시가 붙은 앱 JS·데이터 번들은 1년 불변 장기 캐시
+# 기본 보안 헤더
 [[headers]]
-  for = "/assets/*"
+  for = "/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
 
-# 라이브 데이터 JSON은 매번 최신 환율·상품가가 바로 반영되도록 재검증
+# 루트 라이브 데이터 JSON은 매번 최신 환율·상품가가 바로 반영되도록 재검증
 [[headers]]
   for = "/*.json"
   [headers.values]
@@ -19,9 +20,8 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# 기본 보안 헤더
+# 콘텐츠 해시가 붙은 앱 JS·데이터 번들은 1년 불변 장기 캐시 (/*.json보다 뒤에 배치)
 [[headers]]
-  for = "/*"
+  for = "/assets/*"
   [headers.values]
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
+    Cache-Control = "public, max-age=31536000, immutable"
