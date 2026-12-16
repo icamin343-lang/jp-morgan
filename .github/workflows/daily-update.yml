@@ -39,11 +39,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet data/fx.json site/fx.json site/index.html; then
+          if git diff --quiet data/fx.json site/fx.json site/index.html site/assets; then
             echo "환율 변경 사항 없음"
             exit 0
           fi
           RATE=$(python3 -c "import json; d=json.load(open('data/fx.json')); print(f\"{d['rate']}원 ({d['date']})\")")
-          git add data/fx.json site/fx.json site/index.html
+          git add data/fx.json site/fx.json site/index.html site/assets
           git commit -m "chore: 환율 자동 갱신 — 100엔 = ${RATE}"
           git push

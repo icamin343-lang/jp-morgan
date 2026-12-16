@@ -9,6 +9,7 @@ robots.txt, sitemap.xml을 생성합니다.
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -160,6 +161,8 @@ def seo_shell(
         f'<meta name="description" content="{esc(desc)}">\n'
         f'<meta name="google-site-verification" content="{GOOGLE_VERIFY}" />\n'
         '<meta name="theme-color" content="#111111">\n'
+        '<link rel="manifest" href="/manifest.json">\n'
+        '<link rel="apple-touch-icon" href="/icon-192.png">\n'
         '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Ccircle cx=\'32\' cy=\'32\' r=\'32\' fill=\'%23111\'/%3E%3Cpath d=\'M32 10 L37.5 26.5 L54 32 L37.5 37.5 L32 54 L26.5 37.5 L10 32 L26.5 26.5 Z\' fill=\'%23E50914\'/%3E%3C/svg%3E">\n'
         '<meta property="og:type" content="website">\n'
         '<meta property="og:site_name" content="키라키라 · KIRAKIRA">\n'
@@ -181,7 +184,8 @@ def seo_shell(
         "</div></header>\n"
         f'<main class="w">{body_html}</main>\n'
         '<footer><div class="w">'
-        '<div style="margin-bottom:8px"><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 편집샵 브랜드 한국가 vs 일본 면세가 비교</div>'
+        '<div style="margin-bottom:6px"><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 편집샵 브랜드 한국가 vs 일본 면세가 비교</div>'
+        '<div style="margin-bottom:8px;font-size:12px;color:#B8C4D4">운영자: TODO(운영자명) · 문의: TODO(문의 이메일) · 개인정보 보호책임자: TODO(이름 / 연락처)</div>'
         '<div><a href="/">홈</a><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a></div>'
         "</div></footer>\n"
         "</body>\n"
@@ -450,6 +454,14 @@ def generate_seo_pages(
     return sitemap_urls
 
 
+def write_hashed(assets_dir: Path, prefix: str, ext: str, content: str) -> str:
+    data = content.encode("utf-8")
+    h = hashlib.sha256(data).hexdigest()[:8]
+    fname = f"{prefix}.{h}.{ext}"
+    (assets_dir / fname).write_bytes(data)
+    return f"/assets/{fname}"
+
+
 def build(skip_seo: bool = False) -> None:
     tpl = (SRC_DIR / "template.html").read_text(encoding="utf-8")
     sb_js = (SRC_DIR / "vendor" / "supabase.umd.js").read_text(encoding="utf-8")
@@ -467,39 +479,126 @@ def build(skip_seo: bool = False) -> None:
     logos = collect_logos()
     catimg = collect_catimg()
 
-    out = tpl
-    out = out.replace("/*__SUPABASE__*/", sb_js, 1)
-    out = out.replace("/*__PRODUCTS__*/null", safe_inline(products_raw), 1)
-    out = out.replace("/*__STORES__*/null", safe_inline(stores_raw), 1)
-    out = out.replace("/*__FX__*/null", safe_inline(fx_raw), 1)
-    out = out.replace(
-        "/*__LEGAL__*/null",
-        safe_inline(json.dumps(legal, ensure_ascii=False)),
-        1,
-    )
-    out = out.replace("/*__LOGOS__*/{}", json.dumps(logos, ensure_ascii=False), 1)
-    out = out.replace("/*__CATIMG__*/{}", json.dumps(catimg, ensure_ascii=False), 1)
+    # 1) <script id="jpApp">...</script> 추출 → 해시된 외부 에셋(/assets/*)으로 분리
+    m_app = re.search(r'<script id="jpApp">\s*(.*?)\s*</script>', tpl, flags=re.S)
+    if not m_app:
+        raise RuntimeError('src/template.html에서 <script id="jpApp"> 블록을 찾을 수 없습니다.')
+    app_js = m_app.group(1)
 
-    leftover = re.findall(r"/\*__[A-Z_]+__\*/", out)
+    SITE_DIR.mkdir(parents=True, exist_ok=True)
+    assets_dir = SITE_DIR / "assets"
+    if assets_dir.exists():
+        shutil.rmtree(assets_dir)
+    assets_dir.mkdir(parents=True, exist_ok=True)
+
+    bundle_json = json.dumps(
+        {
+            "products": pj,
+            "stores": sj,
+            "legal": legal,
+            "logos": logos,
+            "catimg": catimg,
+        },
+        ensure_ascii=False,
+        separators=(",", ":"),
+    )
+
+    sb_url = write_hashed(assets_dir, "supabase", "js", sb_js)
+    data_url = write_hashed(assets_dir, "data", "json", bundle_json)
+    app_url = write_hashed(assets_dir, "app", "js", app_js)
+
+    preloads = (
+        f'<link rel="preload" href="{data_url}" as="fetch" crossorigin>\n'
+        f'<link rel="preload" href="{app_url}" as="script">'
+    )
+    boot_obj = safe_inline(
+        json.dumps({"fx": fx, "dataUrl": data_url}, ensure_ascii=False, separators=(",", ":"))
+    )
+    boot_tags = (
+        f"<script>window.__JP_BOOT__={boot_obj};</script>\n"
+        f'<script defer src="{sb_url}"></script>\n'
+        f'<script defer src="{app_url}"></script>'
+    )
+
+    out = tpl[: m_app.start()] + tpl[m_app.end() :]
+    out = out.replace("<!--__PRELOADS__-->", preloads, 1)
+    out = out.replace("<!--__BOOT__-->", boot_tags, 1)
+
+    leftover = re.findall(r"(?:/\*__[A-Z_]+__\*/|<!--__[A-Z_]+__-->)", out)
     if leftover:
         raise RuntimeError(f"치환되지 않은 플레이스홀더가 남아 있습니다: {leftover}")
 
-    SITE_DIR.mkdir(parents=True, exist_ok=True)
     (SITE_DIR / "index.html").write_text(out, encoding="utf-8")
+
+    # Netlify _headers (장기 캐시 + 보안 헤더)
+    (SITE_DIR / "_headers").write_text(
+        "/assets/*\n"
+        "  Cache-Control: public, max-age=31536000, immutable\n\n"
+        "/img/*\n"
+        "  Cache-Control: public, max-age=31536000, immutable\n\n"
+        "/*.json\n"
+        "  Cache-Control: public, max-age=0, must-revalidate\n\n"
+        "/*\n"
+        "  X-Content-Type-Options: nosniff\n"
+        "  Referrer-Policy: strict-origin-when-cross-origin\n",
+        encoding="utf-8",
+    )
+
+    # PWA manifest.json
+    manifest = {
+        "name": "키라키라 (KIRAKIRA) — 일본 편집샵 브랜드 가격 비교",
+        "short_name": "키라키라",
+        "description": "일본 편집샵 브랜드 47곳, 532개 상품의 한국 판매가와 일본 면세 환급가를 비교합니다.",
+        "start_url": "/",
+        "display": "standalone",
+        "background_color": "#111111",
+        "theme_color": "#111111",
+        "lang": "ko",
+        "icons": [
+            {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+            {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+        ],
+    }
+    (SITE_DIR / "manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
 
     # 페이지 로드 시 재조회하는 라이브 JSON 파일 동기화
     for name in ("products.json", "stores.json", "fx.json"):
         shutil.copyfile(DATA_DIR / name, SITE_DIR / name)
 
-    # robots.txt + 정적 SEO 페이지(532 상품 + 47 브랜드) + sitemap.xml
+    # robots.txt + 한국어 404.html + 정적 SEO 페이지(532 상품 + 47 브랜드) + sitemap.xml
     (SITE_DIR / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n",
         encoding="utf-8",
     )
 
+    ga_id = extract_ga_id(tpl)
+    body_404 = (
+        '<section class="card" style="text-align:center;margin:48px auto;max-width:560px;padding:40px 24px">'
+        '<div style="font-size:56px;font-weight:900;color:#E50914;line-height:1">404</div>'
+        '<h1 style="margin:14px 0 10px">페이지를 찾을 수 없어요</h1>'
+        '<p style="color:#555;margin:0 0 24px">입력하신 주소가 잘못되었거나 삭제된 페이지입니다. 홈이나 절약률 순위에서 다시 찾아 보세요.</p>'
+        '<div class="cta-row" style="justify-content:center">'
+        '<a class="btn pri" href="/">홈으로 가기</a>'
+        '<a class="btn sec" href="/#/ranking">절약률 순위</a>'
+        '<a class="btn out" href="/#/stores">일본 매장 지도</a>'
+        "</div></section>"
+    )
+    (SITE_DIR / "404.html").write_text(
+        seo_shell(
+            "페이지를 찾을 수 없어요 — 키라키라 (KIRAKIRA)",
+            "요청하신 페이지를 찾을 수 없습니다. 키라키라 홈으로 이동해 주세요.",
+            f"{SITE_URL}/404.html",
+            [],
+            body_404,
+            ga_id,
+        ),
+        encoding="utf-8",
+    )
+
     seo_count = 0
     if not skip_seo:
-        ga_id = extract_ga_id(tpl)
         urls = generate_seo_pages(pj, sj, fx, logos, ga_id)
         seo_count = len(urls)
         url_xml = "\n".join(
