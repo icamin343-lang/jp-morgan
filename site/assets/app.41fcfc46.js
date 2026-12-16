@@ -298,6 +298,7 @@ function normEnTitle(s){
       if (!tok || /^\s+$/.test(tok)) return tok;
       var up = tok.toUpperCase();
       if (KEEP_UPPER[up]) return up;
+      if (/^\(?([A-Za-z]\.){2,}\)?$/.test(tok)) return up;
       if (/^\d+(?:\.\d+)?(l|ml|p)$/i.test(tok) || /^l\d+l$/i.test(tok)) return up;
       if (/^[A-Za-z0-9]+-[A-Za-z0-9]+$/.test(tok)) {
         if (KEEP_UPPER[up]) return up;
@@ -419,7 +420,7 @@ function home(scrollTo){
   var panelKeys = PJ.brands.map(function(b){ return b.key; }).filter(function(k){ return k.length <= 12; });
   var SL = [
     {id:'main', k:'✦ KIRAKIRA · 키라키라', t:'일본에서 사면<br><em>얼마나 아낄까?</em>', s:'일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 전체 ' + ct.total + '개 상품(가격 비교 ' + ct.compared + '개 · 일본 전용 ' + ct.jpOnly + '개)을 비교합니다.', b:'<a class="hbtn" href="#/ranking">절약률 순위 보기</a>', fb:{kind:'denim',c1:'#2E4466',c2:'#1B2A42',line:'#7C93B4',tag:'ORSLOW'}},
-    {id:'spotlight', k:'BRAND SPOTLIGHT', t:esc(spot.ko) + '<br><em>최대 ' + Math.round(spot.pct) + '% 절약</em>', s:esc(spot.name) + ' · 한국 ' + fmt(spot.kr) + '원 → 일본 ' + fmt(spot.jp) + '원', b:'<button type="button" class="hbtn" data-q="' + esc(spot.ko) + '">' + esc(spot.ko) + ' 전체 비교</button>', fb:{kind:'jacket',c1:'#E50914',c2:'#8A050C',line:'#5E0308',tag:spot.brand.toUpperCase()}},
+    {id:'spotlight', k:'BRAND SPOTLIGHT', t:esc(spot.ko) + ' ' + esc(itemTitle(spot)) + '<br><em>' + Math.round(spot.pct) + '% 절약</em>', s:'한국 ' + fmt(spot.kr) + '원 → 일본 ' + fmt(spot.jp) + '원 (소비세 환급 후)', b:'<button type="button" class="hbtn" data-q="' + esc(spot.ko) + '">' + esc(spot.ko) + ' 전체 비교</button>', fb:{kind:'jacket',c1:'#E50914',c2:'#8A050C',line:'#5E0308',tag:spot.brand.toUpperCase()}},
     {id:'jponly', k:'JAPAN ONLY', t:'한국엔 없는<br><em>' + jpCount + '개 상품</em>', s:'국내 판매처가 없는 브랜드는 일본 매장에서만 새 상품을 살 수 있습니다.', b:'<a class="hbtn" href="#/jponly">일본에서만 보기</a>', fb:{kind:'shirt',c1:'#EDE9E1',c2:'#CFC8BB',line:'#B5AC9C',tag:'SUN SURF'}},
     {id:'taxfree', k:'TAX FREE', t:'소비세 10%까지<br><em>빼고 계산</em>', s:'엔화 정가 × 오늘 환율 ÷ 1.1 — 면세 환급 후 실제로 내는 금액입니다.', b:'<a class="hbtn" href="#/guide">계산 방법 보기</a>', fb:{kind:'coat',c1:'#242424',c2:'#101010',line:'#444444',tag:'PORTER'}},
     {id:'saved', k:'TOGETHER WE SAVED', t:'키라키라 사용자들이 지금까지<br><em><span class="totSave">' + fmt(totalSaved().sum) + '</span>원</em> 아꼈습니다', s:'<span class="totN">' + totalSaved().n + '</span>개의 실구매 후기가 모였습니다. 후기를 남기면 내가 아낀 금액도 함께 저장됩니다.', b:'<a class="hbtn" href="#/me">내 절약 금액 보기</a>', fb:{kind:'tee',c1:'#F4F1EA',c2:'#D8D2C6',line:'#BDB5A6',tag:'KIRAKIRA'}}
@@ -433,7 +434,8 @@ function home(scrollTo){
     '<button type="button" class="arr l" data-dot="prev" aria-label="이전 배너">‹</button><button type="button" class="arr r" data-dot="next" aria-label="다음 배너">›</button></section>';
   var bothAll = ALL.filter(function(d){ return d.both && d.save > 0; });
   var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
-  h += '<div class="wrap"><div class="searchbox"><label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (matchMedia('(max-width:760px)').matches ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label>';
+  var isMobW = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
+  h += '<div class="wrap"><div class="searchbox"><label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (isMobW ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label>';
   h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','버즈릭슨 A-2','웨어하우스 세컨드 핸드','오라리 셔츠','슈가케인 1947','테일러 토요 스카잔'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
   h += '<div class="trust-strip" aria-label="서비스 데이터 요약"><span>전체 <b>' + ct.total + '개</b> (비교 ' + ct.compared + ' · 일본 전용 ' + ct.jpOnly + (ct.krChecking ? ' · 확인 중 ' + ct.krChecking : '') + ')</span><span>평균 <b>' + avgAll + '% 절약</b></span><span class="live">환율 <b>' + dt(FX.date) + ' 고시 기준</b></span><span>일본 현지 매장 <b>' + allStores().length + '곳</b></span><span>구매대행가 <b>제외</b> · 출처 표기</span></div>';
   h += '<div id="res">' + resultsHtml() + '</div></div>';
@@ -698,7 +700,8 @@ function storesPage(){
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button>';
   h += '<div class="st-top"><div><span class="no" style="display:block;font-family:Inter,sans-serif;font-size:13px;font-weight:700;letter-spacing:.16em;color:#595959">STORE MAP · GOOGLE MAPS</span><h1 class="disp">일본 편집샵 · 직영점 지도</h1></div></div>';
   h += '<p class="lead">도쿄·오사카·교토·후쿠오카 등 ' + all.length + '곳의 일본 매장을 도시와 브랜드로 찾아보고 구글 지도로 바로 길찾기할 수 있습니다.</p>';
-  h += '<div class="st-tools"><label class="st-q"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><input id="stQ" type="search" autocomplete="off" placeholder="도시·지역·브랜드·매장명 검색 (예: 시부야, 오사카, 오라리)" value="' + esc(S.stQ) + '"></label></div>';
+  var isMobSt = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
+  h += '<div class="st-tools"><label class="st-q"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><input id="stQ" type="search" autocomplete="off" placeholder="' + (isMobSt ? '도시·브랜드·매장명 검색' : '도시·지역·브랜드·매장명 검색 (예: 시부야, 오사카, 오라리)') + '" value="' + esc(S.stQ) + '"></label></div>';
   h += '<div class="chips" style="margin-top:12px" role="group" aria-label="일본 도시 선택">' + cities.map(function(c){ return '<button type="button" class="chip' + (S.stCity === c ? ' on' : '') + '" data-scity="' + esc(c) + '">' + esc(c) + ' ' + (c === '전체' ? all.length : cnt[c]) + '</button>'; }).join('') + '</div>';
   h += '<div id="stMapWrap">' + storesMapInner(list, cur) + '</div>';
   h += '<p class="note">매장 정보 ' + SJ.checkedAt + ' 확인 · 방문 전 구글 지도에서 최신 영업시간과 휴무일을 확인해 주세요.</p></div>';
@@ -1719,7 +1722,15 @@ function slideTo(n){
   if (hs) { var prev = Number(hs.style.getPropertyValue('--shift') || 0); hs.style.setProperty('--shift', c); if (prev !== c) { var dir = c > prev || (prev === L - 1 && c === 0) ? 1 : -1; hs.querySelectorAll('.hg').forEach(function(h, i){ rackSwing(h, 7 * dir, i * 55); }); } }
   clearInterval(slTimer); slTimer = setInterval(function(){ if (document.visibilityState === 'visible') slideTo('next'); }, 5500);
 }
-new MutationObserver(function(){ if (app.querySelector('.hero .slide')) slideTo(S.slide || 0); else clearInterval(slTimer); }).observe(app, {childList:true});
+function syncPlaceholders(){
+  var mob = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
+  var q = document.getElementById('q');
+  if (q) q.placeholder = mob ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)';
+  var stQ = document.getElementById('stQ');
+  if (stQ) stQ.placeholder = mob ? '도시·브랜드·매장명 검색' : '도시·지역·브랜드·매장명 검색 (예: 시부야, 오사카, 오라리)';
+}
+new MutationObserver(function(){ syncPlaceholders(); if (app.querySelector('.hero .slide')) slideTo(S.slide || 0); else clearInterval(slTimer); }).observe(app, {childList:true});
+window.addEventListener('resize', syncPlaceholders, {passive:true});
 (function(){
   if (RM) return;
   var root = document.documentElement, lastY = window.scrollY, lastT = performance.now(), cur = 1, tgt = 1, dir = 1, raf = null;
