@@ -772,7 +772,8 @@ function setSeo(title, desc){
 }
 function shareItem(id){
   var s = ALL[id]; if (!s) return;
-  var url = 'https://japan-morgan.netlify.app/p/' + s.id + '/';
+  var base = /^https?:$/.test(location.protocol) ? location.origin : 'https://incandescent-madeleine-d91604.netlify.app';
+  var url = base + '/p/' + s.id + '/';
   var ttl = s.ko + ' ' + s.name + (s.both && s.save > 0 ? ' — 일본에서 ' + Math.round(s.pct) + '% 절약' : ' — 일본 면세가 비교');
   var txt = s.both && s.save > 0 ? '한국 ' + fmt(s.kr) + '원 → 일본 환급 후 ' + fmt(s.jp) + '원 (' + fmt(s.save) + '원 절약)' : '키라키라(KIRAKIRA)에서 일본 면세 환급가 확인하기';
   track('share_item', {item_id: ckey(s), brand: s.brand});

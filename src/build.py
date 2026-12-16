@@ -23,7 +23,7 @@ SRC_DIR = ROOT / "src"
 DATA_DIR = ROOT / "data"
 SITE_DIR = ROOT / "site"
 
-SITE_URL = "https://japan-morgan.netlify.app"
+SITE_URL = "https://incandescent-madeleine-d91604.netlify.app"
 GOOGLE_VERIFY = "cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc"
 IMG_EXTS = {"svg", "png", "webp", "jpg", "jpeg"}
 

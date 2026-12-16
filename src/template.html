@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="키라키라 · KIRAKIRA">
 <meta property="og:title" content="일본에서 사면 얼마나 아낄까? — 키라키라 (KIRAKIRA)">
 <meta property="og:description" content="일본 편집샵 브랜드 47곳, 532개 상품의 한국 가격과 일본 면세 환급가 비교 · 일본 매장 77곳 구글 지도">
-<meta property="og:url" content="https://japan-morgan.netlify.app/">
-<meta property="og:image" content="https://japan-morgan.netlify.app/og.png?v=2">
+<meta property="og:url" content="https://incandescent-madeleine-d91604.netlify.app/">
+<meta property="og:image" content="https://incandescent-madeleine-d91604.netlify.app/og.png?v=2">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://japan-morgan.netlify.app/">
+<link rel="canonical" href="https://incandescent-madeleine-d91604.netlify.app/">
 <title>키라키라 (KIRAKIRA) — 일본 편집샵 브랜드 가격 비교</title>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"키라키라 · KIRAKIRA","alternateName":["키라키라","KIRAKIRA","キラキラ"],"url":"https://japan-morgan.netlify.app/","description":"일본 편집샵 브랜드 47곳, 532개 상품의 한국 판매가와 일본 면세 환급가를 비교하고 일본 현지 매장 지도를 제공합니다.","inLanguage":"ko"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"일본 면세 환급 후 가격은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"일본 공식몰·정식 취급점의 소비세 포함 정가를 1.1로 나눈 뒤 당일 고시 매매기준율 환율을 곱해 계산합니다."}},{"@type":"Question","name":"2026년 11월 1일 바뀐 일본 면세 제도(리펀드 방식)는 어떻게 이용하나요?","acceptedAnswer":{"@type":"Answer","text":"매장에서는 소비세 포함 금액을 그대로 결제하고 여권으로 면세 구매 기록을 남긴 뒤, 90일 이내 출국 시 공항 세관 확인을 거쳐 소비세를 환급받습니다."}},{"@type":"Question","name":"일본 쇼핑 후 한국 입국 시 면세 한도는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"1인당 입국 면세 한도는 미화 800달러이며, 초과 금액에 대해 자진신고 시 산출세액의 30%(최대 20만 원)가 감면됩니다."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"키라키라 · KIRAKIRA","alternateName":["키라키라","KIRAKIRA","キラキラ"],"url":"https://incandescent-madeleine-d91604.netlify.app/","description":"일본 편집샵 브랜드 47곳, 532개 상품의 한국 판매가와 일본 면세 환급가를 비교하고 일본 현지 매장 지도를 제공합니다.","inLanguage":"ko"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"일본 면세 환급 후 가격은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"일본 공식몰·정식 취급점의 소비세 포함 정가를 1.1로 나눈 뒤 당일 고시 매매기준율 환율을 곱해 계산합니다."}},{"@type":"Question","name":"2026년 11월 1일 바뀐 일본 면세 제도(리펀드 방식)는 어떻게 이용하나요?","acceptedAnswer":{"@type":"Answer","text":"매장에서는 소비세 포함 금액을 그대로 결제하고 여권으로 면세 구매 기록을 남긴 뒤, 90일 이내 출국 시 공항 세관 확인을 거쳐 소비세를 환급받습니다."}},{"@type":"Question","name":"일본 쇼핑 후 한국 입국 시 면세 한도는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"1인당 입국 면세 한도는 미화 800달러이며, 초과 금액에 대해 자진신고 시 산출세액의 30%(최대 20만 원)가 감면됩니다."}}]}]</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Han+Sans&family=Inter:wght@500;700;900&family=Noto+Sans+KR:wght@400;700;900&display=swap">
@@ -1994,7 +1994,8 @@ function setSeo(title, desc){
 }
 function shareItem(id){
   var s = ALL[id]; if (!s) return;
-  var url = 'https://japan-morgan.netlify.app/p/' + s.id + '/';
+  var base = /^https?:$/.test(location.protocol) ? location.origin : 'https://incandescent-madeleine-d91604.netlify.app';
+  var url = base + '/p/' + s.id + '/';
   var ttl = s.ko + ' ' + s.name + (s.both && s.save > 0 ? ' — 일본에서 ' + Math.round(s.pct) + '% 절약' : ' — 일본 면세가 비교');
   var txt = s.both && s.save > 0 ? '한국 ' + fmt(s.kr) + '원 → 일본 환급 후 ' + fmt(s.jp) + '원 (' + fmt(s.save) + '원 절약)' : '키라키라(KIRAKIRA)에서 일본 면세 환급가 확인하기';
   track('share_item', {item_id: ckey(s), brand: s.brand});
