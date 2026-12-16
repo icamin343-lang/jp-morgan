@@ -10,13 +10,13 @@
 <meta property="og:site_name" content="JP · Japan Morgan">
 <meta property="og:title" content="일본에서 사면 얼마나 아낄까? — JP · Japan Morgan">
 <meta property="og:description" content="일본 편집샵 브랜드 532개 상품의 한국 가격과 일본 면세 환급가 비교">
-<meta property="og:url" content="https://incandescent-madeleine-d91604.netlify.app/">
-<meta property="og:image" content="https://incandescent-madeleine-d91604.netlify.app/og.png">
+<meta property="og:url" content="https://japan-morgan.netlify.app/">
+<meta property="og:image" content="https://japan-morgan.netlify.app/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://incandescent-madeleine-d91604.netlify.app/">
+<link rel="canonical" href="https://japan-morgan.netlify.app/">
 <title>JP · Japan Morgan — 일본 편집샵 브랜드 가격 비교</title>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"JP · Japan Morgan","alternateName":"재팬 모건","url":"https://incandescent-madeleine-d91604.netlify.app/","description":"일본 편집샵 브랜드 47곳, 532개 상품의 한국 판매가와 일본 면세 환급가를 비교하고 일본 현지 매장 지도를 제공합니다.","inLanguage":"ko"}</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"JP · Japan Morgan","alternateName":"재팬 모건","url":"https://japan-morgan.netlify.app/","description":"일본 편집샵 브랜드 47곳, 532개 상품의 한국 판매가와 일본 면세 환급가를 비교하고 일본 현지 매장 지도를 제공합니다.","inLanguage":"ko"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"일본 면세 환급 후 가격은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"일본 공식몰·정식 취급점의 소비세 포함 정가를 1.1로 나눈 뒤 당일 고시 매매기준율 환율을 곱해 계산합니다."}},{"@type":"Question","name":"2026년 11월 1일 바뀐 일본 면세 제도(리펀드 방식)는 어떻게 이용하나요?","acceptedAnswer":{"@type":"Answer","text":"매장에서는 소비세 포함 금액을 그대로 결제하고 여권으로 면세 구매 기록을 남긴 뒤, 90일 이내 출국 시 공항 세관 확인을 거쳐 소비세를 환급받습니다."}},{"@type":"Question","name":"일본 쇼핑 후 한국 입국 시 면세 한도는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"1인당 입국 면세 한도는 미화 800달러이며, 초과 금액에 대해 자진신고 시 산출세액의 30%(최대 20만 원)가 감면됩니다."}}]}]</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@500;600;700;800;900&family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 <style>
@@ -1474,7 +1474,7 @@ function mapSection(keys){
   h += '<div class="mapwrap"><div class="slist">' + st.map(function(x, i){ return '<button type="button" class="sbtn' + (x === cur ? ' on' : '') + '" data-ms="' + i + '"><span class="c">' + esc(x.city) + '</span><span class="n">' + esc(x.name) + '</span><span class="a">' + esc(x.area) + '</span><span class="a">' + esc(x.hours) + '</span></button>'; }).join('') + '</div>';
   h += '<div class="mapbox">' + (MAP_OK ? '<iframe id="gmap" title="' + esc(cur.name) + ' 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + mapUrl(cur) + '"></iframe>' : '<div class="nomap">' + ART.suitcase() + '<strong>지도는 실제 사이트에서 표시됩니다</strong><span>미리보기 화면에서는 외부 지도를 불러올 수 없습니다. 아래 버튼으로 구글 지도에서 확인해 주세요.</span></div>') + '<div class="mf"><span id="gaddr">' + esc(cur.address) + '</span><div class="mf-btns"><button type="button" class="copybtn" id="gcopy" data-copyaddr="' + esc(cur.address) + '">주소 복사</button><a id="glink" target="_blank" rel="noopener" href="' + gUrl(cur) + '">구글 지도에서 길찾기 ↗</a></div></div></div></div>';
   if (miss.length) h += '<p class="note">' + miss.map(function(k){ return esc(B[k] ? B[k].ko : k); }).join(', ') + '은(는) 매장 정보를 정리하고 있습니다.</p>';
-  h += '<p class="note">매장 정보 ' + SJ.checkedAt + ' 확인 · 방문 전 영업시간과 재고를 확인해 주세요. <a href="#/stores">전체 일본 매장 69곳 지도로 보기 →</a></p>';
+  h += '<p class="note">매장 정보 ' + SJ.checkedAt + ' 확인 · 방문 전 영업시간과 재고를 확인해 주세요. <a href="#/stores">전체 일본 매장 ' + allStores().length + '곳 지도로 보기 →</a></p>';
   return h;
 }
 function pickStore(i){
@@ -1523,7 +1523,10 @@ function legalPage(k){
   app.innerHTML = '<div class="wrap legal"><a class="back" href="#/">← 처음으로</a><div class="ltabs"><a href="#/privacy" class="' + (k === 'privacy' ? 'on' : '') + '">개인정보처리방침</a><a href="#/terms" class="' + (k === 'terms' ? 'on' : '') + '">이용약관</a></div>' + (L[k] || '<p>준비 중입니다.</p>') + '</div>';
   window.scrollTo(0, 0);
 }
-/* ---- 상품 사진 (Yahoo!ショッピング, Supabase Edge Function 경유) ---- */
+/* ---- 상품 사진 (실운영 저작권 보호: 무허가 판매처 핫링크 차단, 공식 API·사용자 실구매 사진만 허용) ---- */
+var ALLOW_SHOP_PHOTO = false;
+var ALLOWED_PHOTO_SHOPS = {};
+var RK_API_ON = false;
 var RKC = {}, RKQ = [], RKbusy = false, RKoff = false;
 function RKon(){ return !RKoff && !!(BE && BE.mode === 'sb' && BE.sb); }
 function rkGet(k){ var c = RKC[k]; if (!c) return null; return c; }
@@ -1535,7 +1538,7 @@ function rkLoadAll(){
     paintPhotos();
   }, function(){});
 }
-function rkWant(k, front){ if (!RKon() || RKC[k] || RKQ.indexOf(k) >= 0) return; if (front) RKQ.unshift(k); else RKQ.push(k); rkPump(); }
+function rkWant(k, front){ if (!RK_API_ON || !RKon() || RKC[k] || RKQ.indexOf(k) >= 0) return; if (front) RKQ.unshift(k); else RKQ.push(k); rkPump(); }
 function rkPump(){
   if (RKbusy || !RKQ.length || !RKon()) return; RKbusy = true;
   var k = RKQ.shift(), d = ALL.filter(function(x){ return ckey(x) === k; })[0];
@@ -1564,18 +1567,29 @@ function tabState(){
   document.body.classList.toggle('pg-home', k === 'home' || (h.match(/^#\/(ranking|jponly|brands|guide)/) && !/^#\/(item|search|saved|me)/.test(h)) || h === '');
   var t = document.querySelector('#favTab .fc'); if (t) { t.hidden = !FAV.length; t.textContent = FAV.length; }
 }
+function setSeo(title, desc){
+  document.title = title ? title + ' — JP · Japan Morgan' : 'JP · Japan Morgan — 일본 편집샵 브랜드 가격 비교';
+  var md = document.querySelector('meta[name="description"]');
+  if (md && desc) md.setAttribute('content', desc);
+}
 function route(){
   if (S.curHash !== location.hash) { S.prevHash = S.curHash; S.curHash = location.hash; }
   tabState();
-  if (/^#\/me/.test(location.hash)) return mePage();
-  if (/^#\/stores/.test(location.hash)) return storesPage();
-  if (/^#\/saved/.test(location.hash)) { if (!toggleFav.busy) { S.cat = '전체'; S.pb = '전체'; } return savedPage(); }
-  var lg = location.hash.match(/^#\/(privacy|terms)/); if (lg) return legalPage(lg[1]);
+  if (/^#\/me/.test(location.hash)) { setSeo('내 절약 금액', '카카오 로그인 후 후기를 남기면 내가 아낀 일본 쇼핑 금액이 쌓입니다.'); return mePage(); }
+  if (/^#\/stores/.test(location.hash)) { setSeo('일본 편집샵·직영점 지도', '도쿄·오사카·교토·후쿠오카 일본 편집샵과 직영점 매장을 구글 지도로 찾아보세요.'); return storesPage(); }
+  if (/^#\/saved/.test(location.hash)) { setSeo('관심 상품', '저장해 둔 일본 쇼핑 관심 상품 목록과 총 절약 예상액입니다.'); if (!toggleFav.busy) { S.cat = '전체'; S.pb = '전체'; } return savedPage(); }
+  var lg = location.hash.match(/^#\/(privacy|terms)/); if (lg) { setSeo(lg[1] === 'privacy' ? '개인정보처리방침' : '이용약관'); return legalPage(lg[1]); }
   var m = location.hash.match(/^#\/item\/(\d+)/);
-  if (m) return detail(Number(m[1]));
+  if (m) {
+    var it = ALL[Number(m[1])];
+    if (it) setSeo(it.ko + ' ' + it.name + ' 일본 가격 비교', it.ko + ' ' + it.name + ' (' + it.code + ')의 한국 판매가와 일본 면세 환급가를 비교합니다.');
+    return detail(Number(m[1]));
+  }
   var sq = location.hash.match(/^#\/search\/(.+)$/);
-  if (sq) { S.cat = '전체'; S.pb = '전체'; S.srN = 12; S.mapB = null; S.mapI = 0; var qq; try { qq = decodeURIComponent(sq[1]); } catch(e) { qq = sq[1]; } return searchPage(qq); }
+  if (sq) { S.cat = '전체'; S.pb = '전체'; S.srN = 12; S.mapB = null; S.mapI = 0; var qq; try { qq = decodeURIComponent(sq[1]); } catch(e) { qq = sq[1]; } setSeo('‘' + qq + '’ 가격 비교', qq + ' 상품의 한국 판매가와 일본 면세 환급가 비교 및 일본 매장 지도.'); return searchPage(qq); }
   var sec = (location.hash.match(/^#\/(ranking|jponly|brands|guide)/) || [])[1];
+  var secTitles = {ranking:'절약률 순위', jponly:'일본에서만 구할 수 있는 상품', brands:'등록된 일본 브랜드', guide:'2026 일본 면세 환급 안내'};
+  setSeo(sec ? secTitles[sec] : '', '일본 편집샵 브랜드 ' + PJ.brands.length + '곳, ' + ALL.length + '개 상품의 한국 가격과 일본 면세 환급가를 비교합니다.');
   home(sec);
 }
 app.addEventListener('click', function(e){
@@ -1877,6 +1891,7 @@ var KMAP = null;
 function itemByKey(k){ if (!KMAP) { KMAP = {}; ALL.forEach(function(d){ KMAP[ckey(d)] = d; }); } return KMAP[k]; }
 function shopPhoto(el){
   var d = itemByKey(el.dataset.rk); if (!d || !d.ph) return false;
+  if (!ALLOW_SHOP_PHOTO && !(d.phs && ALLOWED_PHOTO_SHOPS[d.phs])) return false;
   var L = rvList(el.dataset.rk); if (L.some(function(r){ return r.photos && r.photos.length; })) return false;
   el.classList.remove('exph'); el.classList.add('hasph', 'shopph');
   el.style.backgroundImage = 'url("' + String(d.ph).replace(/["\\)]/g, '') + (el.classList.contains('dimg') ? '?width=900' : '?width=500') + '")';
@@ -1884,7 +1899,7 @@ function shopPhoto(el){
   return true;
 }
 function paintPhotos(){
-  var rkc = document.getElementById('rkCredit'); if (rkc) rkc.hidden = !RKon();
+  var rkc = document.getElementById('rkCredit'); if (rkc) rkc.hidden = !(RK_API_ON && RKon());
   app.querySelectorAll('[data-rk]').forEach(function(el){
     if (shopPhoto(el)) return;
     var rk = rkGet(el.dataset.rk);

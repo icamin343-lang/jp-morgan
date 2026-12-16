@@ -104,7 +104,7 @@ def build() -> None:
         shutil.copyfile(DATA_DIR / name, SITE_DIR / name)
 
     # SEO 파일 자동 생성 (Google Search Console / 네이버 서치어드바이저용)
-    site_url = "https://incandescent-madeleine-d91604.netlify.app"
+    site_url = "https://japan-morgan.netlify.app"
     lastmod = str(fx.get("date") or pj.get("updatedAt") or "2026-12-16")
     (SITE_DIR / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {site_url}/sitemap.xml\n",
