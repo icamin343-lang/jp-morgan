@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#111111">
 <link rel="manifest" href="/manifest.json">
 <link rel="apple-touch-icon" href="/icon-192.png">
-<link rel="preload" href="/assets/data.d40854ce.json" as="fetch" crossorigin>
-<link rel="preload" href="/assets/app.7c701ab6.js" as="script">
+<link rel="preload" href="/assets/data.4fbe050f.json" as="fetch" crossorigin>
+<link rel="preload" href="/assets/app.23229292.js" as="script">
 <meta name="google-site-verification" content="cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23111'/%3E%3Cpath d='M32 10 L37.5 26.5 L54 32 L37.5 37.5 L32 54 L26.5 37.5 L10 32 L26.5 26.5 Z' fill='%23E50914'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -1048,7 +1048,16 @@ nav.menu a .fc{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px
 .logo span{font-size:22px;font-weight:900 !important;letter-spacing:-.04em;color:#111}
 .logo span i{font-style:normal;color:var(--red)}
 .logo .lko{font-family:'Noto Sans KR',sans-serif !important;font-size:12px !important;font-weight:800 !important;color:var(--muted);letter-spacing:-.02em}
-.card .thumb{box-shadow:inset 0 -40px 60px -30px rgba(0,0,0,.18)}
+.card .thumb{box-shadow:none}
+.thumb.hasph,.dimg.hasph{background:#FFFFFF !important;box-shadow:inset 0 0 0 1px #EFEFEF !important}
+.thumb.shopph>.pimg,.thumb.rkph>.pimg,.dimg.shopph>.pimg,.dimg.rkph>.pimg{object-fit:contain !important;background:#FFFFFF;padding:10px}
+.pct-sym{font-family:'Inter','Noto Sans KR',sans-serif !important;font-weight:900 !important;font-size:.56em;margin-left:1px}
+.cbadges{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 2px}
+.cbadge{display:inline-flex;align-items:center;font-size:var(--fs-12);font-weight:800;padding:2px 8px;border-radius:999px;line-height:1.4;white-space:nowrap}
+.cbadge.tax{background:#FFF3E0;color:#6E3B00}
+.cbadge.krm{background:#E8F1FF;color:#0E4194}
+.cbadge.min{background:#F1F1F1;color:#333333}
+.rank-note{margin:6px 0 0;font-size:var(--fs-12);color:#595959;line-height:1.55;word-break:keep-all}
 .card .cb .pct{letter-spacing:-.03em}
 .savebar{background:linear-gradient(135deg,#111 0%,#1E1415 100%);border:1px solid rgba(229,9,20,.25)}
 @media (max-width:760px){
@@ -1138,7 +1147,8 @@ small{font-size:var(--fs-12)}
 /* WCAG AA 4.5:1 명도 대비 보정 */
 .trust-strip span{color:#333;background:#F4F4F4}
 .trust-strip span.live b{color:var(--red-txt);font-weight:900}
-.qsum b,.prev b,.k-lbl,.k-err,.rv-msg,.fsum button,.st .c,.sbtn .c,.mybtn b,.hl em,.cb .row .red-t{color:var(--red-txt) !important}
+.qsum b,.prev b,.k-lbl,.k-err,.rv-msg,.fsum button,.st .c,.sbtn .c,.mybtn b,.hl em,.cb .row .red-t,.cr .pc .p,.cr .pc .p small,.lb .vv .p,.lb .vv .p small{color:var(--red-txt) !important}
+.sr-sum span.r{background:#D10812 !important;color:#FFFFFF !important}
 .badge[style*="#E50914"]{background:#D10812 !important;color:#fff !important}
 .banner[style*="var(--red)"]{background:#D10812 !important}
 .cus .row span:first-child{color:#CCCCCC !important}
@@ -1163,10 +1173,10 @@ footer .flinks a{color:#D6E0EC}
 }
 /* 가로 스크롤 화살표 위치 보정 */
 .hs-btn.l{left:6px}.hs-btn.r{right:6px}
-/* 브랜드 로고 통일 (20번) */
-.bt .blogo{width:100%;height:48px;padding:8px 12px;border-radius:10px;background:#fff;border:1px solid #EAEAEA;display:flex;align-items:center;justify-content:center;margin-bottom:6px;box-shadow:none}
-.bt .blogo img{width:100%;height:100%;max-height:32px;object-fit:contain;display:block}
-.story .av.avl{background:#fff !important;padding:10px !important;overflow:hidden;display:flex;align-items:center;justify-content:center}
+/* 브랜드 로고 통일 (20번 + 여백 제거 후 균형 크기) */
+.bt .blogo{width:100%;height:54px;padding:7px 12px;border-radius:10px;background:#fff;border:1px solid #EAEAEA;display:flex;align-items:center;justify-content:center;margin-bottom:6px;box-shadow:none}
+.bt .blogo img{width:auto;height:auto;max-width:148px;max-height:40px;object-fit:contain;display:block}
+.story .av.avl{background:#fff !important;padding:9px !important;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .story .av.avl img{width:100%;height:100%;object-fit:contain;display:block;border-radius:0 !important}
 /* 순위 숫자: 사진 바깥 아래쪽(.cb 상단)으로 이동 (22번) */
 .rank-row{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px}
@@ -1206,12 +1216,11 @@ a.bt,a.lb,a.story{text-decoration:none;color:inherit}
 <footer><div class="wrap"><div class="big">KIRAKIRA</div>
 <span><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 여행 쇼핑 가격 비교</span>
 <span id="footNote"></span>
-<span class="f-op">운영자: TODO(운영자명) · 문의: TODO(문의 이메일) · 개인정보 보호책임자: TODO(이름 / 연락처)</span>
+<span class="f-op">운영자: 이찬민 · 문의·개인정보 보호책임자: icamin343@gmail.com</span>
 <span class="flinks"><a href="#/report">상품·가격 제보</a><a href="#/stores">일본 매장 지도</a><a href="#/privacy">개인정보처리방침</a><a href="#/terms">이용약관</a><a href="mailto:icamin343@gmail.com">문의·신고</a><a id="rkCredit" href="https://developer.yahoo.co.jp/sitemap/" target="_blank" rel="noopener" hidden>Webサービス by Yahoo! JAPAN</a><a id="rakCredit" href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener" hidden>Supported by Rakuten Developers</a></span>
 </div></footer>
-<script>window.__JP_BOOT__={"fx":{"rate":833.07,"date":"2026-12-16","source":"하나은행 고시 매매기준율 (12월 16일 기준)","updatedAt":"2026-12-16T15:45:25+09:00","usd":1349.9,"usdDate":"2026-12-16","usdSource":"하나은행 고시 매매기준율"},"dataUrl":"/assets/data.d40854ce.json"};</script>
-<script defer src="/assets/supabase.8816af04.js"></script>
-<script defer src="/assets/app.7c701ab6.js"></script>
+<script>window.__JP_BOOT__={"fx":{"rate":833.07,"date":"2026-12-16","source":"하나은행 고시 매매기준율 (12월 16일 기준)","updatedAt":"2026-12-16T15:45:25+09:00","usd":1349.9,"usdDate":"2026-12-16","usdSource":"하나은행 고시 매매기준율"},"dataUrl":"/assets/data.4fbe050f.json","sbUrl":"/assets/supabase.8816af04.js"};</script>
+<script defer src="/assets/app.23229292.js"></script>
 
 <button type="button" id="cartFab" class="fab" hidden></button>
 <aside id="cartDrawer" class="drawer" aria-label="내 쇼핑 리스트"><div id="cartBody"></div></aside>

@@ -185,7 +185,7 @@ def seo_shell(
         f'<main class="w">{body_html}</main>\n'
         '<footer><div class="w">'
         '<div style="margin-bottom:6px"><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 편집샵 브랜드 한국가 vs 일본 면세가 비교</div>'
-        '<div style="margin-bottom:8px;font-size:12px;color:#B8C4D4">운영자: TODO(운영자명) · 문의: TODO(문의 이메일) · 개인정보 보호책임자: TODO(이름 / 연락처)</div>'
+        '<div style="margin-bottom:8px;font-size:12px;color:#B8C4D4">운영자: 이찬민 · 문의·개인정보 보호책임자: icamin343@gmail.com</div>'
         '<div><a href="/">홈</a><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a></div>'
         "</div></footer>\n"
         "</body>\n"
@@ -512,11 +512,14 @@ def build(skip_seo: bool = False) -> None:
         f'<link rel="preload" href="{app_url}" as="script">'
     )
     boot_obj = safe_inline(
-        json.dumps({"fx": fx, "dataUrl": data_url}, ensure_ascii=False, separators=(",", ":"))
+        json.dumps(
+            {"fx": fx, "dataUrl": data_url, "sbUrl": sb_url},
+            ensure_ascii=False,
+            separators=(",", ":"),
+        )
     )
     boot_tags = (
         f"<script>window.__JP_BOOT__={boot_obj};</script>\n"
-        f'<script defer src="{sb_url}"></script>\n'
         f'<script defer src="{app_url}"></script>'
     )
 
