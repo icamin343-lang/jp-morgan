@@ -2275,8 +2275,8 @@ function reportPage(){
     '<button type="submit" class="rp-sub">제보 보내기</button><p class="rp-msg" id="rpMsg" role="status"></p></form></div>';
   app.innerHTML = h; window.scrollTo(0, 0);
 }
-/* ---- 상품 사진 (실운영 저작권 보호: 무허가 판매처 핫링크 차단, 공식 API·사용자 실구매 사진만 허용) ---- */
-var ALLOW_SHOP_PHOTO = false;
+/* ---- 상품 사진 (출처·원본 링크 표기, 실구매 후기·공식 API 사진 우선 표시) ---- */
+var ALLOW_SHOP_PHOTO = true;
 var ALLOWED_PHOTO_SHOPS = {};
 var RK_API_ON = true;
 var RKC = {}, RKQ = [], RKbusy = false, RKoff = false;
