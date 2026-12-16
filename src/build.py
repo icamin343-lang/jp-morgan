@@ -12,6 +12,7 @@ from __future__ import annotations
 import hashlib
 import html
 import json
+import math
 import re
 import shutil
 import sys
@@ -23,54 +24,98 @@ SRC_DIR = ROOT / "src"
 DATA_DIR = ROOT / "data"
 SITE_DIR = ROOT / "site"
 
-SITE_URL = "https://incandescent-madeleine-d91604.netlify.app"
+SITE_URL = "https://kirakira-3f0c2.web.app"
 GOOGLE_VERIFY = "cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc"
 IMG_EXTS = {"svg", "png", "webp", "jpg", "jpeg"}
 
 SEO_CSS = """
-:root{--red:#E50914;--red2:#B20710;--ink:#111;--sub:#555;--muted:#777;--bg:#F6F6F6;--card:#fff;--line:#E8E8E8}
+:root{--red:#E50914;--red2:#B20710;--red-txt:#C40812;--ink:#111111;--sub:#444444;--muted:#595959;--bg:#F4F4F4;--card:#FFFFFF;--line:#EAEAEA}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;word-break:keep-all}
+html,body{overflow-x:clip}
+body{margin:0;font-family:'Inter','Noto Sans KR',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;word-break:keep-all;overflow-wrap:break-word}
 a{color:var(--red)}
-.hd{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
-.hd .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
-.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:900;font-size:18px}
-.logo b{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#111;color:#fff;font-size:14px}
-.nav{display:flex;gap:14px;font-size:14px;font-weight:700}
-.nav a{color:var(--ink);text-decoration:none}
-.nav a:hover{color:var(--red)}
-.w{max-width:960px;margin:0 auto;padding:0 20px}
-.bc{font-size:13px;color:var(--muted);margin:18px 0 10px}
+h1,h2,h3{text-wrap:balance;word-break:keep-all}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #ECECEC}
+header.top .w{display:flex;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
+.logo{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--ink);flex:none}
+.logo span{font-family:'Inter',sans-serif;font-size:22px;font-weight:900;letter-spacing:-.04em;color:#111}
+.logo span i{font-style:normal;color:var(--red)}
+.logo .lko{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:-.02em}
+nav.menu{display:flex;align-items:center;gap:18px;flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+nav.menu::-webkit-scrollbar{display:none}
+nav.menu a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:700;padding:4px 0;white-space:nowrap}
+nav.menu a:hover{color:var(--red)}
+.fx{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;background:#111;color:#fff;font-size:12px;font-weight:700;flex:none;white-space:nowrap}
+.fx i{width:7px;height:7px;border-radius:50%;background:var(--red);display:inline-block}
+.fx strong{color:#fff;font-weight:800}
+.bc{font-size:13px;color:var(--muted);margin:18px 0 12px}
 .bc a{color:var(--sub);text-decoration:none}
-.card{background:var(--card);border-radius:20px;padding:24px;box-shadow:0 6px 24px -16px rgba(0,0,0,.18);margin-bottom:18px}
-.brand-row{display:flex;align-items:center;gap:12px;margin-bottom:10px}
-.brand-row img{height:28px;max-width:120px;object-fit:contain}
-.pill{display:inline-block;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:#F4F4F4;color:#111}
-h1{margin:6px 0 6px;font-size:clamp(24px,4vw,36px);line-height:1.2;letter-spacing:-.03em}
-.meta{font-size:14px;color:var(--muted)}
-.ban{margin:16px 0;padding:16px 18px;border-radius:16px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.ban.win{background:var(--red)}.ban.lose{background:#111}.ban.jp{background:#222}
-.ban b{font-size:clamp(18px,3vw,24px)}.ban span{background:#fff;color:#111;font-weight:900;padding:5px 14px;border-radius:999px;font-size:16px}
-.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
-.box{background:#F6F6F6;border-radius:14px;padding:16px}
-.box .lb{font-size:13px;color:var(--sub);font-weight:700}
-.box .vl{font-size:28px;font-weight:900;margin:4px 0;letter-spacing:-.02em}
-.box .src{font-size:12px;color:var(--muted)}
-.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:13px 20px;border-radius:12px;font-size:15px;font-weight:800;text-decoration:none}
-.btn.pri{background:var(--red);color:#fff}.btn.pri:hover{background:var(--red2)}
-.btn.sec{background:#111;color:#fff}.btn.out{background:#fff;color:#111;border:1.5px solid #DDD}
+.bc a:hover{text-decoration:underline}
+.card{background:var(--card);border-radius:22px;padding:24px;border:1px solid #ECECEC;box-shadow:0 8px 28px -20px rgba(0,0,0,.18);margin-bottom:18px}
+.dtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;align-items:start}
+.pframe{position:relative;height:360px;border-radius:16px;border:1px solid var(--line);background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;text-align:center}
+.pframe img.pimg{width:100%;height:100%;object-fit:contain;display:block;padding:12px;background:#FFFFFF}
+.pframe .pfb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;width:100%;height:100%;background:#FFFFFF;color:#111}
+.pframe.hasph .pfb{display:none}
+.pframe.hasph.fb-on img.pimg,.pframe.hasph.fb-on .rkcap{display:none}
+.pframe.hasph.fb-on .pfb{display:flex}
+.pframe .pfb img{max-width:160px;max-height:54px;object-fit:contain}
+.pframe .pfb b{font-family:'Anton',sans-serif;font-size:28px;letter-spacing:.03em;color:#111}
+.pframe .pfb span{font-size:13px;font-weight:700;color:var(--muted)}
+.rkcap{position:absolute;right:10px;bottom:10px;z-index:3;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border-radius:999px;background:rgba(17,17,17,.86);color:#fff;font-size:12px;font-weight:700;text-decoration:none;border:1px solid rgba(255,255,255,.18)}
+.rkcap:hover{background:var(--red);border-color:var(--red)}
+.brand-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0 6px}
+.brand-row img{height:24px;max-width:110px;object-fit:contain}
+.pill{display:inline-flex;align-items:center;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:#F4F4F4;color:#111}
+h1{margin:6px 0 6px;font-size:clamp(24px,3.2vw,32px);font-weight:900;line-height:1.25;letter-spacing:-.02em}
+.meta{font-size:14px;color:var(--muted);line-height:1.5}
+.ban{margin:0 0 14px;padding:16px 18px;border-radius:16px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.ban.win{background:#D10812}.ban.lose{background:#111}.ban.jp{background:#1F1F1F}
+.ban b{font-family:'Black Han Sans','Noto Sans KR',sans-serif;font-weight:400;font-size:clamp(20px,2.6vw,26px);letter-spacing:-.01em}
+.ban span{background:#fff;color:#111;font-weight:900;padding:5px 14px;border-radius:999px;font-size:15px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.box{background:#F6F6F6;border:1px solid #EAEAEA;border-radius:14px;padding:16px}
+.box.jp-box{border-color:#F3B6BF}
+.box .lb{font-size:13px;color:var(--muted);font-weight:700}
+.box .vl{font-family:'Anton','Noto Sans KR',sans-serif;font-weight:400;font-size:30px;margin:4px 0;letter-spacing:.01em;color:var(--ink)}
+.box.jp-box .vl{color:var(--red-txt)}
+.box .src{font-size:12px;color:var(--muted);line-height:1.45}
+.pchk{margin-top:12px;padding:10px 14px;border-radius:12px;background:#F6F6F6;font-size:13px;color:#333;line-height:1.5}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 18px;border-radius:999px;font-size:14px;font-weight:800;text-decoration:none}
+.btn.pri{background:#D10812;color:#fff}.btn.pri:hover{background:var(--red2)}
+.btn.sec{background:#111;color:#fff}.btn.sec:hover{background:#333}
+.btn.out{background:#fff;color:#111;border:1.5px solid #D8D8D8}.btn.out:hover{border-color:#111}
 .list{display:grid;gap:10px;margin-top:12px}
 .it{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:14px;background:#F8F8F8;text-decoration:none;color:var(--ink)}
 .it:hover{background:#EFEFEF}
-.it strong{display:block;font-size:15px}.it small{display:block;font-size:12px;color:var(--muted)}
-.it em{font-style:normal;font-weight:900;color:var(--red);white-space:nowrap}
+.it strong{display:block;font-size:15px}.it small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.it em{font-style:normal;font-weight:900;color:var(--red-txt);white-space:nowrap}
 .st{padding:12px 14px;border-radius:12px;background:#F8F8F8}
 .st b{display:block;font-size:15px}.st span{display:block;font-size:13px;color:var(--sub)}
-.note{font-size:13px;color:var(--muted);margin-top:14px}
-footer{margin-top:40px;background:#111;color:#aaa;padding:28px 0;font-size:13px}
-footer a{color:#ddd;margin-right:12px;text-decoration:none}
-@media (max-width:640px){.cmp{grid-template-columns:1fr}.cta-row .btn{width:100%}.nav{gap:10px;font-size:13px}}
+.note{font-size:13px;color:var(--sub);margin-top:14px;line-height:1.6}
+footer{margin-top:48px;background:#111;color:#D0D9E4;padding:40px 0 44px;font-size:13px;line-height:1.65}
+footer .big{font-family:'Anton',sans-serif;font-size:clamp(34px,6vw,54px);letter-spacing:.04em;color:#fff;line-height:1;margin-bottom:10px}
+footer .f-line{display:block;margin-top:4px}
+footer .f-op{display:block;font-size:12px;color:#B8C4D4;margin-top:4px}
+footer .f-op a{color:#E5E5E5;text-decoration:underline;text-underline-offset:3px}
+footer .flinks{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:14px}
+footer .flinks a{color:#D6E0EC;text-decoration:none;font-weight:700}
+footer .flinks a:hover{color:#fff;text-decoration:underline}
+@media (max-width:760px){
+  header.top .w{gap:10px;padding-top:10px;padding-bottom:10px}
+  .logo span{font-size:18px}
+  .logo .lko{display:none}
+  nav.menu{display:none}
+  .fx{margin-left:auto;padding:6px 10px;font-size:12px}
+  .fx .fxd{display:none}
+  .dtop{grid-template-columns:1fr;gap:16px}
+  .pframe{height:300px}
+  .cmp{grid-template-columns:1fr}
+  .cta-row .btn{width:100%}
+  .card{padding:18px;border-radius:18px}
+}
 """.strip()
 
 
@@ -83,8 +128,42 @@ def slugify(text: str) -> str:
     return re.sub(r"[^0-9a-z]+", "-", text.lower()).strip("-")
 
 
+def js_round(n: float | int) -> int:
+    """JavaScript Math.round()와 정확히 동일하게 반올림합니다."""
+    return int(math.floor(float(n) + 0.5))
+
+
 def fmt_won(n: float | int) -> str:
-    return f"{round(n):,}"
+    return f"{js_round(n):,}"
+
+
+def fmt_date_kr(d: str) -> str:
+    parts = str(d or "").split("-")
+    if len(parts) == 3 and parts[1].isdigit() and parts[2].isdigit():
+        return f"{int(parts[1])}월 {int(parts[2])}일"
+    return str(d or "")
+
+
+def kr_short_label(it: dict) -> str:
+    ks = str(it.get("ks") or "")
+    if re.search(r"시세|희망가", ks):
+        return "한국 시세 (KREAM)"
+    if "슬로우스테디" in ks:
+        return "편집샵가 (슬로우스테디)"
+    if "스컬프" in ks:
+        return "편집샵가 (스컬프)"
+    if "아이엠샵" in ks:
+        return "편집샵가 (아이엠샵)"
+    if "편집샵" in ks:
+        return "한국 편집샵가"
+    return "한국 공식가"
+
+
+def shopify_sized(url: str, width: int = 900) -> str:
+    s = str(url or "")
+    if width and re.search(r"cdn\.shopify\.com|/cdn/shop/", s, re.I) and "width=" not in s:
+        return s + ("&" if "?" in s else "?") + f"width={width}"
+    return s
 
 
 def esc(s: object) -> str:
@@ -150,8 +229,19 @@ def seo_shell(
     ld_json: list[dict],
     body_html: str,
     ga_id: str,
+    fx: dict | None = None,
+    pj: dict | None = None,
 ) -> str:
     ld_str = safe_inline(json.dumps(ld_json, ensure_ascii=False))
+    fx_obj = fx or {}
+    pj_obj = pj or {}
+    rate = float(fx_obj.get("rate") or 833.07)
+    fx_date = str(fx_obj.get("date") or "2026-12-16")
+    fx_src = str(fx_obj.get("source") or "고시 매매기준율")
+    rate_str = f"{rate:,.2f}".rstrip("0").rstrip(".")
+    chk_from = pj_obj.get("checkedFrom")
+    chk_to = pj_obj.get("updatedAt") or fx_date
+    chk_span = f"{chk_from} ~ {chk_to}" if chk_from else str(chk_to)
     return (
         "<!DOCTYPE html>\n"
         '<html lang="ko">\n'
@@ -170,23 +260,34 @@ def seo_shell(
         f'<meta property="og:description" content="{esc(desc)}">\n'
         f'<meta property="og:url" content="{esc(canonical)}">\n'
         f'<meta property="og:image" content="{SITE_URL}/og.png?v=2">\n'
+        '<meta property="og:image:width" content="1200">\n'
+        '<meta property="og:image:height" content="630">\n'
         '<meta name="twitter:card" content="summary_large_image">\n'
+        f'<meta name="twitter:title" content="{esc(title)}">\n'
+        f'<meta name="twitter:description" content="{esc(desc)}">\n'
+        f'<meta name="twitter:image" content="{SITE_URL}/og.png?v=2">\n'
         f'<link rel="canonical" href="{esc(canonical)}">\n'
         f"<title>{esc(title)}</title>\n"
         f'<script type="application/ld+json">{ld_str}</script>\n'
         f"{ga_snippet(ga_id)}\n"
+        '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+        '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Han+Sans&family=Inter:wght@500;700;900&family=Noto+Sans+KR:wght@400;700;900&display=swap">\n'
         f"<style>{SEO_CSS}</style>\n"
         "</head>\n"
         "<body>\n"
-        '<header class="hd"><div class="w">'
-        '<a class="logo" href="/"><span>KIRA<i style="font-style:normal;color:#E50914">KIRA</i></span></a>'
-        '<nav class="nav"><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/guide">면세 안내</a><a href="/#/report">상품 제보</a></nav>'
+        '<header class="top"><div class="w">'
+        '<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><span>KIRA<i>KIRA</i></span><em class="lko" style="font-style:normal">키라키라</em></a>'
+        '<nav class="menu" aria-label="주요 메뉴"><a href="/#/ranking">절약률 순위</a><a href="/#/jponly">일본에서만</a><a href="/#/stores">일본 매장 지도</a><a href="/#/brands">브랜드</a><a href="/#/guide">면세 환급 안내</a><a href="/#/saved">관심 상품</a></nav>'
+        f'<div class="fx"><i></i><span>100엔 = <strong>{rate_str}원</strong><span class="fxd"> · {esc(fmt_date_kr(fx_date))} 기준</span></span></div>'
         "</div></header>\n"
         f'<main class="w">{body_html}</main>\n'
-        '<footer><div class="w">'
-        '<div style="margin-bottom:6px"><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 편집샵 브랜드 한국가 vs 일본 면세가 비교</div>'
-        '<div style="margin-bottom:8px;font-size:12px;color:#B8C4D4">운영자: 이찬민 · 문의·개인정보 보호책임자: icamin343@gmail.com · 이미지 관련 문의·삭제 요청: <a href="mailto:icamin343@gmail.com" style="color:#E5E5E5;margin-right:0;text-decoration:underline">icamin343@gmail.com</a></div>'
-        '<div><a href="/">홈</a><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a></div>'
+        '<footer><div class="w"><div class="big">KIRAKIRA</div>'
+        '<span class="f-line"><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 여행 쇼핑 가격 비교</span>'
+        f'<span class="f-line">가격 확인 {esc(chk_span)} · 환율 {esc(fx_src)} · 매장과 시점에 따라 가격이 달라질 수 있습니다.</span>'
+        '<span class="f-op">운영자: 이찬민 · 문의·개인정보 보호책임자: <a href="mailto:icamin343@gmail.com">icamin343@gmail.com</a></span>'
+        '<span class="f-op">이미지 관련 문의·삭제 요청: <a href="mailto:icamin343@gmail.com?subject=%5BKIRAKIRA%5D%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EA%B4%80%EB%A0%A8%20%EB%AC%B8%EC%9D%98%C2%B7%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">icamin343@gmail.com</a></span>'
+        '<div class="flinks"><a href="/">홈</a><a href="/#/report">상품·가격 제보</a><a href="/#/stores">일본 매장 지도</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a><a href="mailto:icamin343@gmail.com">문의·신고</a></div>'
         "</div></footer>\n"
         "</body>\n"
         "</html>\n"
@@ -239,7 +340,7 @@ def generate_seo_pages(
         both_list.sort(key=lambda x: (x[3] is None, -(x[3] or -999)))
 
         valid_pcts = [x[3] for x in both_list if x[3] is not None]
-        avg_pct = round(sum(valid_pcts) / len(valid_pcts)) if valid_pcts else None
+        avg_pct = js_round(sum(valid_pcts) / len(valid_pcts)) if valid_pcts else None
         logo_path = logos.get(bslug)
         b_stores = brand_stores(bkey)
 
@@ -262,9 +363,9 @@ def generate_seo_pages(
                 else (f"일본 환급 후 {fmt_won(jp)}원" if jp else f"한국 {fmt_won(it.get('kr', 0))}원")
             )
             badge = (
-                f"<em>{round(pct)}% 절약</em>"
+                f"<em>{js_round(pct)}% 절약</em>"
                 if (pct is not None and pct > 0)
-                else (f'<em style="color:#111">한국이 {abs(round(pct))}% 저렴</em>' if pct is not None else '<em style="color:#555">일본가 확인</em>')
+                else (f'<em style="color:#111">한국이 {abs(js_round(pct))}% 저렴</em>' if pct is not None else '<em style="color:#595959">일본가 확인</em>')
             )
             rows_html.append(
                 f'<a class="it" href="/p/{idx}/"><div><strong>{esc(it["name"])}</strong>'
@@ -321,7 +422,7 @@ def generate_seo_pages(
         out_dir = SITE_DIR / "b" / bslug
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "index.html").write_text(
-            seo_shell(title, desc, burl, ld, body, ga_id), encoding="utf-8"
+            seo_shell(title, desc, burl, ld, body, ga_id, fx=fx, pj=pj), encoding="utf-8"
         )
         sitemap_urls.append((burl, fx_date, "0.8"))
 
@@ -342,9 +443,9 @@ def generate_seo_pages(
 
         if both and save is not None and pct is not None:
             if save > 0:
-                title = f"{bko} {it['name']} 일본 면세가 {fmt_won(jp)}원 ({round(pct)}% 절약) — 키라키라"
-                desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(kr)}원 vs 일본 면세 환급가 {fmt_won(jp)}원(¥{yen:,} ÷ 1.1). 일본에서 사면 {fmt_won(save)}원({round(pct)}%) 절약."
-                ban = f'<div class="ban win"><b>일본에서 사면 {fmt_won(save)}원 절약</b><span>{round(pct)}% 절약</span></div>'
+                title = f"{bko} {it['name']} 일본 면세가 {fmt_won(jp)}원 ({js_round(pct)}% 절약) — 키라키라"
+                desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(kr)}원 vs 일본 면세 환급가 {fmt_won(jp)}원(¥{yen:,} ÷ 1.1). 일본에서 사면 {fmt_won(save)}원({js_round(pct)}%) 절약."
+                ban = f'<div class="ban win"><b>일본에서 사면 {fmt_won(save)}원 절약</b><span>{js_round(pct)}% 절약</span></div>'
             else:
                 title = f"{bko} {it['name']} 한국·일본 가격 비교 — 키라키라"
                 desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(kr)}원 vs 일본 면세 환급가 {fmt_won(jp)}원. 한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다."
@@ -358,20 +459,52 @@ def generate_seo_pages(
             desc = f"{bko} {it['name']} ({it.get('code','')}) 한국 판매가 {fmt_won(kr or 0)}원 및 일본 매장 정보."
             ban = '<div class="ban jp"><b>일본 가격 확인 중</b><span>정보 안내</span></div>'
 
+        kr_lbl = kr_short_label(it)
         kr_box = (
-            f'<div class="box"><div class="lb">한국 판매가</div><div class="vl">{fmt_won(kr)}원</div>'
+            f'<div class="box"><div class="lb">{esc(kr_lbl)}</div><div class="vl">{fmt_won(kr)}원</div>'
             f'<div class="src">{esc(it.get("ks") or "국내 판매처 기준")}</div></div>'
             if kr
-            else '<div class="box"><div class="lb">한국 판매가</div><div class="vl" style="color:#777">판매처 없음</div>'
-            '<div class="src">국내 공식 판매처 없음 · 일본 현지 구매</div></div>'
+            else '<div class="box"><div class="lb">한국 가격</div><div class="vl" style="color:#595959">판매처 없음</div>'
+            '<div class="src">국내 공식 매장·편집샵에서 새 상품을 팔지 않습니다</div></div>'
         )
         jp_box = (
-            f'<div class="box"><div class="lb">일본 실구매가 (소비세 환급 후)</div><div class="vl" style="color:var(--red)">{fmt_won(jp)}원</div>'
+            f'<div class="box jp-box"><div class="lb">일본 실구매가 (환급 후)</div><div class="vl">{fmt_won(jp)}원</div>'
             f'<div class="src">세금 포함 ¥{yen:,} ÷ 1.1 · {esc(it.get("js") or "일본 공식 출처")}</div></div>'
             if jp
-            else '<div class="box"><div class="lb">일본 실구매가</div><div class="vl" style="color:#777">확인 중</div>'
-            '<div class="src">일본 정가 확인 중</div></div>'
+            else '<div class="box"><div class="lb">일본 실구매가 (환급 후)</div><div class="vl" style="color:#595959">확인 중</div>'
+            '<div class="src">일본 가격을 확인하고 있습니다</div></div>'
         )
+
+        # 상품별 실제 저장된 가격 확인일 (SPA와 동일 기준)
+        kr_chk = str(it.get("checkedAt") or updated)
+        jp_chk = str(it.get("jpCheckedAt") or kr_chk)
+        if jp_chk != kr_chk:
+            chk_html = f"<strong>일본가 확인:</strong> {esc(jp_chk)} · <strong>한국가 확인:</strong> {esc(kr_chk)}"
+        else:
+            chk_html = f"<strong>가격 확인일:</strong> {esc(kr_chk)}"
+
+        # 상품 사진 + 사진 출처 (SPA와 동일 출처·스타일)
+        fb_inner = (
+            f'<div class="pfb">'
+            + (f'<img src="/{esc(logo_path)}" alt="{esc(bkey)} 로고">' if logo_path else f"<b>{esc(bkey)}</b>")
+            + f"<span>{esc(bko)}</span></div>"
+        )
+        ph_url = it.get("ph")
+        if ph_url:
+            src_shop = str(it.get("phs") or it.get("urlShop") or "판매처")
+            src_href = str(it.get("url") or "")
+            cap_html = (
+                f'<a class="rkcap" href="{esc(src_href)}" target="_blank" rel="noopener noreferrer">사진 출처: {esc(src_shop)} ↗</a>'
+                if src_href
+                else f'<span class="rkcap">사진 출처: {esc(src_shop)}</span>'
+            )
+            photo_html = (
+                '<div class="pframe hasph">'
+                f'<img class="pimg" src="{esc(shopify_sized(ph_url, 900))}" alt="{esc(bko)} {esc(it["name"])}" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'fb-on\')">'
+                f"{cap_html}{fb_inner}</div>"
+            )
+        else:
+            photo_html = f'<div class="pframe">{fb_inner}</div>'
 
         siblings = [x for x in by_brand.get(bkey, []) if x[0] != idx][:4]
         sib_html = ""
@@ -383,33 +516,37 @@ def generate_seo_pages(
                 sib_rows.append(
                     f'<a class="it" href="/p/{sidx}/"><div><strong>{esc(sit["name"])}</strong>'
                     f'<small>품번 {esc(sit.get("code",""))}</small></div>'
-                    + (f"<em>{round(spct)}% 절약</em>" if (spct and spct > 0) else '<em style="color:#555">비교 보기</em>')
+                    + (f"<em>{js_round(spct)}% 절약</em>" if (spct and spct > 0) else '<em style="color:#595959">비교 보기</em>')
                     + "</a>"
                 )
             sib_html = f'<section class="card"><h2 style="margin:0 0 10px">같은 브랜드 다른 상품</h2><div class="list">{"".join(sib_rows)}</div></section>'
 
         ext_btn = (
-            f'<a class="btn out" href="{esc(it["url"])}" target="_blank" rel="noopener">판매처에서 실제 사진 보기 ↗</a>'
+            f'<a class="btn out" href="{esc(it["url"])}" target="_blank" rel="noopener noreferrer">판매처 상품 페이지 보기 ↗</a>'
             if it.get("url")
             else ""
         )
 
         body = (
             f'<div class="bc"><a href="/">홈</a> › <a href="/b/{esc(bslug)}/">{esc(bko)}</a> › {esc(it["name"])}</div>'
-            '<article class="card">'
+            '<article class="dtop">'
+            '<div class="card">'
+            f"{photo_html}"
             + (f'<div class="brand-row"><img src="/{esc(logo_path)}" alt="{esc(bkey)} 로고"><span class="pill">{esc(it.get("cat",""))}</span></div>' if logo_path else f'<div class="brand-row"><span class="pill">{esc(bko)} · {esc(it.get("cat",""))}</span></div>')
             + f'<h1>{esc(it["name"])}</h1>'
             f'<div class="meta">{esc(bko)} · {esc(bkey)} · 품번 {esc(it.get("code",""))}'
             + (f' · 소재 {esc(it["mat"])}' if it.get("mat") else "")
-            + "</div>"
+            + "</div></div>"
+            '<div class="card">'
             f"{ban}"
             f'<div class="cmp">{kr_box}{jp_box}</div>'
+            f'<div class="pchk">{chk_html} · 환율 {esc(fx_date)} 기준 (100엔 = {rate:,.2f}원)</div>'
             f'<div class="cta-row">'
             f'<a class="btn pri" href="/#/item/{idx}">실구매가 계산기 · KREAM 시세 · 후기 열기 →</a>'
             f'<a class="btn sec" href="/b/{esc(bslug)}/">{esc(bko)} 전체 비교</a>'
             f"{ext_btn}</div>"
-            f'<p class="note">가격 확인 {esc(updated)} · 환율 100엔 = {rate:,.2f}원 ({esc(fx_date)} 기준). 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다.</p>'
-            "</article>"
+            f'<p class="note">2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
+            "</div></article>"
             + sib_html
         )
 
@@ -427,7 +564,7 @@ def generate_seo_pages(
             product_ld["offers"] = {
                 "@type": "Offer",
                 "priceCurrency": "KRW",
-                "price": str(round(jp)),
+                "price": str(js_round(jp)),
                 "availability": "https://schema.org/InStock",
                 "url": purl,
             }
@@ -447,7 +584,7 @@ def generate_seo_pages(
         out_dir = SITE_DIR / "p" / str(idx)
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "index.html").write_text(
-            seo_shell(title, desc, purl, ld, body, ga_id), encoding="utf-8"
+            seo_shell(title, desc, purl, ld, body, ga_id, fx=fx, pj=pj), encoding="utf-8"
         )
         sitemap_urls.append((purl, fx_date, "0.7"))
 
@@ -631,6 +768,8 @@ def build(skip_seo: bool = False) -> None:
             [],
             body_404,
             ga_id,
+            fx=fx,
+            pj=pj,
         ),
         encoding="utf-8",
     )
