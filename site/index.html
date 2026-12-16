@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#111111">
 <link rel="manifest" href="/manifest.json">
 <link rel="apple-touch-icon" href="/icon-192.png">
-<link rel="preload" href="/assets/data.492a25d4.json" as="fetch" crossorigin>
-<link rel="preload" href="/assets/app.36d33664.js" as="script">
+<link rel="preload" href="/assets/data.7b438c6f.json" as="fetch" crossorigin>
+<link rel="preload" href="/assets/app.8a146d1d.js" as="script">
 <meta name="google-site-verification" content="cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23111'/%3E%3Cpath d='M32 10 L37.5 26.5 L54 32 L37.5 37.5 L32 54 L26.5 37.5 L10 32 L26.5 26.5 Z' fill='%23E50914'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -1181,10 +1181,9 @@ footer .flinks a{color:#D6E0EC}
 .bt .blogo img{width:auto;height:auto;max-width:148px;max-height:40px;object-fit:contain;display:block}
 .story .av.avl{background:#fff !important;padding:9px !important;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .story .av.avl img{width:100%;height:100%;object-fit:contain;display:block;border-radius:0 !important}
-/* 순위 숫자: 사진 바깥 아래쪽(.cb 상단)으로 이동 (22번) */
+/* 순위 숫자: 1위만 강조색, 나머지는 같은 색 통일 */
 .rank-row{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px}
 .rank-pill{display:inline-flex;align-items:center;justify-content:center;font-family:'Inter','Noto Sans KR',sans-serif;font-size:var(--fs-12);font-weight:900;padding:2px 9px;border-radius:999px;background:#EFEFEF;color:#111;line-height:1.4}
-.rank-pill.top3{background:#111;color:#fff}
 .rank-pill.top1{background:#D10812;color:#fff}
 .rank-br{font-size:var(--fs-12);font-weight:700;color:#595959;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .savebar{background-color:#111;background-image:linear-gradient(135deg,#111 0%,#1E1415 100%);border:1px solid rgba(229,9,20,.25)}
@@ -1255,6 +1254,38 @@ a.bt,a.lb,a.story{text-decoration:none;color:inherit}
   .hints{flex-wrap:nowrap !important;overflow-x:auto !important;-webkit-overflow-scrolling:touch;padding-bottom:2px}
   .hints span,.hints .chip{flex:none;white-space:nowrap}
 }
+/* v43 — 브랜드 로고 원 통일 · 사진 배경 조화 · 500px 이하 모바일 첫 화면 최적화 */
+.story .ring,.story.hot .ring,.story:not(.hot) .ring{background:#E2E2E2 !important;padding:2px !important;animation:none !important}
+.story:hover .ring,.story.hot:hover .ring{background:#111111 !important;transform:scale(1.05);animation:none !important}
+.story .av{border:2px solid #FFFFFF !important}
+.story .av.avl{padding:5px !important}
+.story .av.av-stack{background:#FFFFFF !important;color:#111111 !important;padding:6px 4px !important;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.12;letter-spacing:.03em}
+.story .av.av-stack b{display:block;font-size:10px;font-weight:900;word-break:keep-all}
+.story .av.av-stack.st-serif b{font-family:Georgia,'Times New Roman',serif;font-size:9.5px;letter-spacing:.04em}
+.story .av.av-stack.st-sans b{font-family:'Inter',sans-serif;font-size:11.5px;font-weight:800;letter-spacing:-.02em}
+/* 사진 영역 카드 배경색: 회색 배경 사진도 튀지 않게 자연스러운 스튜디오 톤 통일 (사진 파일 미수정) */
+.thumb.hasph,.band .thumb.hasph,.dimg.hasph,.dgal-slide,.hb-card.hb-photo{background:#F4F4F4 !important;border-color:#E6E6E6 !important}
+.thumb.hasph:not(.bg-gray)>.pimg,.dimg.hasph:not(.bg-gray)>.pimg,.hb-card.hb-photo:not(.bg-gray) .hb-img{mix-blend-mode:multiply;background:transparent !important}
+.thumb.hasph.bg-gray,.band .thumb.hasph.bg-gray,.dimg.hasph.bg-gray,.hb-card.hb-photo.bg-gray{background:#EAEAEA !important}
+.thumb.hasph.bg-gray>.pimg,.dimg.hasph.bg-gray>.pimg,.hb-card.hb-photo.bg-gray .hb-img{mix-blend-mode:normal !important;background:transparent !important;padding:0 !important}
+.thumb.hasph.bg-soft,.band .thumb.hasph.bg-soft,.dimg.hasph.bg-soft{background:#F2F2F2 !important}
+.thumb.hasph.bg-soft>.pimg,.dimg.hasph.bg-soft>.pimg{mix-blend-mode:normal !important;background:transparent !important;padding:4px !important}
+/* 500px 이하 휴대폰 첫 화면: 브랜드 띠·히어로 높이 축소 → 검색창 첫 화면 노출 + 청바지 사진 확대 */
+@media (max-width:500px){
+  .marq .mq-t{padding:4px 0 !important;font-size:12px !important;gap:16px !important}
+  .hero.hc{min-height:0 !important}
+  .hero.hc .wrap{padding-top:16px !important;padding-bottom:46px !important}
+  .hero.hc .kick{font-size:12px !important}
+  .hero.hc h1,.hero.hc h2{font-size:34px !important;margin-top:6px !important;line-height:1.08 !important}
+  .hero.hc p{margin-top:8px !important;font-size:13px !important;line-height:1.45 !important}
+  .hbtn{margin-top:10px !important;padding:10px 18px !important;font-size:13px !important}
+  .sl-grid{gap:12px !important}
+  .hb-card{height:210px !important}
+  .hb-card.hb-photo .hb-img{padding:4px 4px 26px !important;transform:scale(1.22);transform-origin:center 48%}
+  .hb-card.hb-photo.bg-gray .hb-img{padding:0 !important;transform:scale(1.06);transform-origin:center 50%}
+  .dots{margin-top:10px !important}
+  .searchbox{margin-top:-28px !important;padding:14px !important}
+}
 </style>
 </head>
 <body>
@@ -1273,8 +1304,8 @@ a.bt,a.lb,a.story{text-decoration:none;color:inherit}
 <span class="f-op">이미지 관련 문의·삭제 요청: <a href="mailto:icamin343@gmail.com?subject=%5BKIRAKIRA%5D%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EA%B4%80%EB%A0%A8%20%EB%AC%B8%EC%9D%98%C2%B7%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">icamin343@gmail.com</a></span>
 <span class="flinks"><a href="#/report">상품·가격 제보</a><a href="#/stores">일본 매장 지도</a><a href="#/privacy">개인정보처리방침</a><a href="#/terms">이용약관</a><a href="mailto:icamin343@gmail.com">문의·신고</a><a id="rkCredit" href="https://developer.yahoo.co.jp/sitemap/" target="_blank" rel="noopener" hidden>Webサービス by Yahoo! JAPAN</a><a id="rakCredit" href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener" hidden>Supported by Rakuten Developers</a></span>
 </div></footer>
-<script>window.__JP_BOOT__={"fx":{"rate":833.07,"date":"2026-12-16","source":"하나은행 고시 매매기준율 (12월 16일 기준)","updatedAt":"2026-12-16T15:45:25+09:00","usd":1349.9,"usdDate":"2026-12-16","usdSource":"하나은행 고시 매매기준율"},"dataUrl":"/assets/data.492a25d4.json","sbUrl":"/assets/supabase.8816af04.js"};</script>
-<script defer src="/assets/app.36d33664.js"></script>
+<script>window.__JP_BOOT__={"fx":{"rate":833.07,"date":"2026-12-16","source":"하나은행 고시 매매기준율 (12월 16일 기준)","updatedAt":"2026-12-16T15:45:25+09:00","usd":1349.9,"usdDate":"2026-12-16","usdSource":"하나은행 고시 매매기준율"},"dataUrl":"/assets/data.7b438c6f.json","sbUrl":"/assets/supabase.8816af04.js"};</script>
+<script defer src="/assets/app.8a146d1d.js"></script>
 
 <button type="button" id="cartFab" class="fab" hidden></button>
 <aside id="cartDrawer" class="drawer" aria-label="내 쇼핑 리스트"><div id="cartBody"></div></aside>

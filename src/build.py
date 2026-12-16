@@ -54,8 +54,12 @@ nav.menu a:hover{color:var(--red)}
 .bc a:hover{text-decoration:underline}
 .card{background:var(--card);border-radius:22px;padding:24px;border:1px solid #ECECEC;box-shadow:0 8px 28px -20px rgba(0,0,0,.18);margin-bottom:18px}
 .dtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;align-items:start}
-.pframe{position:relative;height:360px;border-radius:16px;border:1px solid var(--line);background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;text-align:center}
-.pframe img.pimg{width:100%;height:100%;object-fit:contain;display:block;padding:12px;background:#FFFFFF}
+.pframe{position:relative;height:360px;border-radius:16px;border:1px solid #E6E6E6;background:#F4F4F4;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;text-align:center}
+.pframe img.pimg{width:100%;height:100%;object-fit:contain;display:block;padding:12px;background:transparent;mix-blend-mode:multiply}
+.pframe.bg-gray{background:#EAEAEA}
+.pframe.bg-gray img.pimg{padding:0;mix-blend-mode:normal}
+.pframe.bg-soft{background:#F2F2F2}
+.pframe.bg-soft img.pimg{padding:4px;mix-blend-mode:normal}
 .pframe .pfb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;width:100%;height:100%;background:#FFFFFF;color:#111}
 .pframe.hasph .pfb{display:none}
 .pframe.hasph.fb-on img.pimg,.pframe.hasph.fb-on .rkcap{display:none}
@@ -166,6 +170,20 @@ def shopify_sized(url: str, width: int = 900) -> str:
     return s
 
 
+def data_date_span(pj: dict | None, fallback: str = "") -> str:
+    pj_obj = pj or {}
+    min_d = str(pj_obj.get("checkedFrom") or pj_obj.get("updatedAt") or fallback)
+    max_d = str(pj_obj.get("updatedAt") or fallback)
+    for it in pj_obj.get("items") or []:
+        for k in ("checkedAt", "jpCheckedAt"):
+            v = it.get(k)
+            if v and (not max_d or str(v) > max_d):
+                max_d = str(v)
+    if min_d and max_d and min_d != max_d:
+        return f"{min_d} ~ {max_d}"
+    return max_d or min_d
+
+
 def esc(s: object) -> str:
     return html.escape("" if s is None else str(s), quote=True)
 
@@ -239,9 +257,7 @@ def seo_shell(
     fx_date = str(fx_obj.get("date") or "2026-12-16")
     fx_src = str(fx_obj.get("source") or "고시 매매기준율")
     rate_str = f"{rate:,.2f}".rstrip("0").rstrip(".")
-    chk_from = pj_obj.get("checkedFrom")
-    chk_to = pj_obj.get("updatedAt") or fx_date
-    chk_span = f"{chk_from} ~ {chk_to}" if chk_from else str(chk_to)
+    chk_span = data_date_span(pj_obj, fx_date)
     return (
         "<!DOCTYPE html>\n"
         '<html lang="ko">\n'
@@ -480,8 +496,10 @@ def generate_seo_pages(
         jp_chk = str(it.get("jpCheckedAt") or kr_chk)
         if jp_chk != kr_chk:
             chk_html = f"<strong>일본가 확인:</strong> {esc(jp_chk)} · <strong>한국가 확인:</strong> {esc(kr_chk)}"
+            chk_note = f"일본가 확인 {esc(jp_chk)} · 한국가 확인 {esc(kr_chk)}"
         else:
             chk_html = f"<strong>가격 확인일:</strong> {esc(kr_chk)}"
+            chk_note = f"가격 확인 {esc(kr_chk)}"
 
         # 상품 사진 + 사진 출처 (SPA와 동일 출처·스타일)
         fb_inner = (
@@ -493,13 +511,18 @@ def generate_seo_pages(
         if ph_url:
             src_shop = str(it.get("phs") or it.get("urlShop") or "판매처")
             src_href = str(it.get("url") or "")
+            bg_cls = (
+                " bg-gray"
+                if re.search(r"아마노자쿠|amanojak", src_shop, re.I)
+                else (" bg-soft" if re.search(r"coverchord", src_shop, re.I) else "")
+            )
             cap_html = (
                 f'<a class="rkcap" href="{esc(src_href)}" target="_blank" rel="noopener noreferrer">사진 출처: {esc(src_shop)} ↗</a>'
                 if src_href
                 else f'<span class="rkcap">사진 출처: {esc(src_shop)}</span>'
             )
             photo_html = (
-                '<div class="pframe hasph">'
+                f'<div class="pframe hasph{bg_cls}">'
                 f'<img class="pimg" src="{esc(shopify_sized(ph_url, 900))}" alt="{esc(bko)} {esc(it["name"])}" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'fb-on\')">'
                 f"{cap_html}{fb_inner}</div>"
             )
@@ -534,7 +557,7 @@ def generate_seo_pages(
             f"{photo_html}"
             + (f'<div class="brand-row"><img src="/{esc(logo_path)}" alt="{esc(bkey)} 로고"><span class="pill">{esc(it.get("cat",""))}</span></div>' if logo_path else f'<div class="brand-row"><span class="pill">{esc(bko)} · {esc(it.get("cat",""))}</span></div>')
             + f'<h1>{esc(it["name"])}</h1>'
-            f'<div class="meta">{esc(bko)} · {esc(bkey)} · 품번 {esc(it.get("code",""))}'
+            f'<div class="meta">{esc(bko)} · {esc(bkey)} · 품번 {esc(str(it.get("code","")).upper())}'
             + (f' · 소재 {esc(it["mat"])}' if it.get("mat") else "")
             + "</div></div>"
             '<div class="card">'
@@ -545,7 +568,7 @@ def generate_seo_pages(
             f'<a class="btn pri" href="/#/item/{idx}">실구매가 계산기 · KREAM 시세 · 후기 열기 →</a>'
             f'<a class="btn sec" href="/b/{esc(bslug)}/">{esc(bko)} 전체 비교</a>'
             f"{ext_btn}</div>"
-            f'<p class="note">2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
+            f'<p class="note">{chk_note} · 환율 {esc(fmt_date_kr(fx_date))} 기준. 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
             "</div></article>"
             + sib_html
         )
