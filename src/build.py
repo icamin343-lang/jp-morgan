@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""JP · Japan Morgan 정적 사이트 빌더.
+"""키라키라 (KIRAKIRA) 정적 사이트 빌더.
 
 저장소 루트 기준으로 src/template.html + data/*.json + src/vendor/supabase.umd.js
 + site/img/* 에셋을 합쳐 site/index.html, site/*.json, SEO 정적 페이지(site/p/, site/b/),
@@ -160,13 +160,13 @@ def seo_shell(
         f'<meta name="description" content="{esc(desc)}">\n'
         f'<meta name="google-site-verification" content="{GOOGLE_VERIFY}" />\n'
         '<meta name="theme-color" content="#111111">\n'
-        '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Ccircle cx=\'32\' cy=\'32\' r=\'32\' fill=\'%23111\'/%3E%3Ctext x=\'32\' y=\'42\' font-family=\'Arial\' font-weight=\'900\' font-size=\'26\' text-anchor=\'middle\' fill=\'%23fff\'%3EJP%3C/text%3E%3C/svg%3E">\n'
+        '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Ccircle cx=\'32\' cy=\'32\' r=\'32\' fill=\'%23111\'/%3E%3Cpath d=\'M32 10 L37.5 26.5 L54 32 L37.5 37.5 L32 54 L26.5 37.5 L10 32 L26.5 26.5 Z\' fill=\'%23E50914\'/%3E%3C/svg%3E">\n'
         '<meta property="og:type" content="website">\n'
-        '<meta property="og:site_name" content="JP · Japan Morgan">\n'
+        '<meta property="og:site_name" content="키라키라 · KIRAKIRA">\n'
         f'<meta property="og:title" content="{esc(title)}">\n'
         f'<meta property="og:description" content="{esc(desc)}">\n'
         f'<meta property="og:url" content="{esc(canonical)}">\n'
-        f'<meta property="og:image" content="{SITE_URL}/og.png">\n'
+        f'<meta property="og:image" content="{SITE_URL}/og.png?v=2">\n'
         '<meta name="twitter:card" content="summary_large_image">\n'
         f'<link rel="canonical" href="{esc(canonical)}">\n'
         f"<title>{esc(title)}</title>\n"
@@ -176,12 +176,12 @@ def seo_shell(
         "</head>\n"
         "<body>\n"
         '<header class="hd"><div class="w">'
-        '<a class="logo" href="/"><b>JP</b><span>Japan Morgan</span></a>'
+        '<a class="logo" href="/"><b>✦</b><span>KIRAKIRA</span></a>'
         '<nav class="nav"><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/guide">면세 안내</a><a href="/#/report">상품 제보</a></nav>'
         "</div></header>\n"
         f'<main class="w">{body_html}</main>\n'
         '<footer><div class="w">'
-        '<div style="margin-bottom:8px"><strong style="color:#fff">JP · Japan Morgan</strong> — 일본 편집샵 브랜드 한국가 vs 일본 면세가 비교</div>'
+        '<div style="margin-bottom:8px"><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 편집샵 브랜드 한국가 vs 일본 면세가 비교</div>'
         '<div><a href="/">홈</a><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a></div>'
         "</div></footer>\n"
         "</body>\n"
@@ -240,9 +240,9 @@ def generate_seo_pages(
         b_stores = brand_stores(bkey)
 
         title = (
-            f"{bko} ({bkey}) 일본 면세가 비교 · 평균 {avg_pct}% 절약 — JP · Japan Morgan"
+            f"{bko} ({bkey}) 일본 면세가 비교 · 평균 {avg_pct}% 절약 — 키라키라"
             if avg_pct is not None and avg_pct > 0
-            else f"{bko} ({bkey}) 일본 면세 환급가 및 매장 안내 — JP · Japan Morgan"
+            else f"{bko} ({bkey}) 일본 면세 환급가 및 매장 안내 — 키라키라"
         )
         desc = (
             f"{bko}({bkey}) 상품 {len(b_items)}개의 한국 판매가와 일본 면세 환급가 비교. "
@@ -338,19 +338,19 @@ def generate_seo_pages(
 
         if both and save is not None and pct is not None:
             if save > 0:
-                title = f"{bko} {it['name']} 일본 면세가 {fmt_won(jp)}원 ({round(pct)}% 절약) — JP"
+                title = f"{bko} {it['name']} 일본 면세가 {fmt_won(jp)}원 ({round(pct)}% 절약) — 키라키라"
                 desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(kr)}원 vs 일본 면세 환급가 {fmt_won(jp)}원(¥{yen:,} ÷ 1.1). 일본에서 사면 {fmt_won(save)}원({round(pct)}%) 절약."
                 ban = f'<div class="ban win"><b>일본에서 사면 {fmt_won(save)}원 절약</b><span>{round(pct)}% 절약</span></div>'
             else:
-                title = f"{bko} {it['name']} 한국·일본 가격 비교 — JP · Japan Morgan"
+                title = f"{bko} {it['name']} 한국·일본 가격 비교 — 키라키라"
                 desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(kr)}원 vs 일본 면세 환급가 {fmt_won(jp)}원. 한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다."
                 ban = f'<div class="ban lose"><b>한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다</b><span>한국 저렴</span></div>'
         elif jp:
-            title = f"{bko} {it['name']} 일본 면세 환급가 {fmt_won(jp)}원 — JP · Japan Morgan"
+            title = f"{bko} {it['name']} 일본 면세 환급가 {fmt_won(jp)}원 — 키라키라"
             desc = f"{bko} {it['name']} ({it.get('code','')}) 일본 정가 ¥{yen:,}, 면세 환급 후 {fmt_won(jp)}원. 국내 판매처 및 일본 매장 안내."
             ban = f'<div class="ban jp"><b>일본 면세 환급 후 {fmt_won(jp)}원</b><span>일본가 안내</span></div>'
         else:
-            title = f"{bko} {it['name']} 가격 비교 — JP · Japan Morgan"
+            title = f"{bko} {it['name']} 가격 비교 — 키라키라"
             desc = f"{bko} {it['name']} ({it.get('code','')}) 한국 판매가 {fmt_won(kr or 0)}원 및 일본 매장 정보."
             ban = '<div class="ban jp"><b>일본 가격 확인 중</b><span>정보 안내</span></div>'
 
