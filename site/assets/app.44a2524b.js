@@ -100,6 +100,7 @@ var PJ = null;
 var SJ = null;
 var FX = null;
 var LEGAL = null;
+var BANNERS = [];
 /* Google Analytics 4 측정 ID (G-XXXXXXXXXX 입력 시 메인 + 579개 정적 SEO 페이지에 자동 적용) */
 var GA_ID = 'G-29FQRFHKSS';
 (function(){
@@ -340,6 +341,29 @@ function priceCheckMeta(s){
   var jpDays = isNaN(jpTs) ? 0 : Math.floor((Date.now() - jpTs) / 864e5);
   return {date: krD, days: days, jpDate: jpD, jpDays: jpDays, split: jpD && krD && jpD !== krD, stale: days >= 30};
 }
+function bannerById(id){
+  for (var i = 0; i < (BANNERS || []).length; i++) if (BANNERS[i].id === id) return BANNERS[i];
+  return null;
+}
+function hasBannerRakuten(){
+  return (BANNERS || []).some(function(b){ return b && b.rakuten && b.rakuten.img && b.rakuten.itemUrl; });
+}
+function bannerVisualHtml(id, fbDef){
+  var b = bannerById(id);
+  var fb = (b && b.fallback) || fbDef || {kind:'jacket', c1:'#242424', c2:'#101010', line:'#444', tag:'KIRAKIRA'};
+  var svg = GARMENT(fb.kind, fb.c1, fb.c2, fb.line, esc(fb.tag));
+  var label = (b && b.brandKo) ? (b.brandKo + ' 대표 실루엣') : '대표 상품 실루엣';
+  var fbHtml = '<div class="hb-fb">' + svg + '<span class="hb-fb-lbl">' + esc(label) + '</span></div>';
+  if (b && b.rakuten && b.rakuten.img && b.rakuten.itemUrl) {
+    var rk = b.rakuten;
+    return '<div class="sl-vis"><a class="hb-card hb-rk" href="' + esc(rk.itemUrl) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(rk.itemName || (b.brand + ' 상품')) + ' — 楽天市場 상품 페이지 열기">' +
+      '<img class="hb-img" src="' + esc(rk.img) + '" alt="' + esc(rk.itemName || (b.brand + ' 상품 이미지')) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'fb-on\')">' +
+      '<span class="hb-shade" aria-hidden="true"></span>' +
+      '<span class="hb-cap"><b>' + esc(b.brandKo || b.brand) + '</b><span>楽天市場 상품 보기 ↗</span></span>' +
+      fbHtml + '</a></div>';
+  }
+  return '<div class="sl-vis"><div class="hb-card" aria-hidden="true">' + fbHtml + '</div></div>';
+}
 function home(scrollTo){
   var ct = dataCounts();
   var rankBase = ALL.filter(function(d){ return d.both && d.save > 0 && (S.brand === '전체' || d.brand === S.brand) && (!S.gap || d.official === 'no'); });
@@ -354,17 +378,18 @@ function home(scrollTo){
   var jpCount = ct.jpOnly;
   var panelKeys = PJ.brands.map(function(b){ return b.key; }).filter(function(k){ return k.length <= 12; });
   var SL = [
-    {k:'✦ KIRAKIRA · 키라키라', t:'일본에서 사면<br><em>얼마나 아낄까?</em>', s:'일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 전체 ' + ct.total + '개 상품(가격 비교 ' + ct.compared + '개 · 일본 전용 ' + ct.jpOnly + '개)을 비교합니다.', b:'<a class="hbtn" href="#/ranking">절약률 순위 보기</a>'},
-    {k:'BRAND SPOTLIGHT', t:esc(spot.ko) + '<br><em>최대 ' + Math.round(spot.pct) + '% 절약</em>', s:esc(spot.name) + ' · 한국 ' + fmt(spot.kr) + '원 → 일본 ' + fmt(spot.jp) + '원', b:'<button type="button" class="hbtn" data-q="' + esc(spot.ko) + '">' + esc(spot.ko) + ' 전체 비교</button>'},
-    {k:'JAPAN ONLY', t:'한국엔 없는<br><em>' + jpCount + '개 상품</em>', s:'국내 판매처가 없는 브랜드는 일본 매장에서만 새 상품을 살 수 있습니다.', b:'<a class="hbtn" href="#/jponly">일본에서만 보기</a>'},
-    {k:'TAX FREE', t:'소비세 10%까지<br><em>빼고 계산</em>', s:'엔화 정가 × 오늘 환율 ÷ 1.1 — 면세 환급 후 실제로 내는 금액입니다.', b:'<a class="hbtn" href="#/guide">계산 방법 보기</a>'},
-    {k:'TOGETHER WE SAVED', t:'키라키라 사용자들이 지금까지<br><em><span class="totSave">' + fmt(totalSaved().sum) + '</span>원</em> 아꼈습니다', s:'<span class="totN">' + totalSaved().n + '</span>개의 실구매 후기가 모였습니다. 후기를 남기면 내가 아낀 금액도 함께 저장됩니다.', b:'<a class="hbtn" href="#/me">내 절약 금액 보기</a>'}
+    {id:'main', k:'✦ KIRAKIRA · 키라키라', t:'일본에서 사면<br><em>얼마나 아낄까?</em>', s:'일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 전체 ' + ct.total + '개 상품(가격 비교 ' + ct.compared + '개 · 일본 전용 ' + ct.jpOnly + '개)을 비교합니다.', b:'<a class="hbtn" href="#/ranking">절약률 순위 보기</a>', fb:{kind:'denim',c1:'#2E4466',c2:'#1B2A42',line:'#7C93B4',tag:'ORSLOW'}},
+    {id:'spotlight', k:'BRAND SPOTLIGHT', t:esc(spot.ko) + '<br><em>최대 ' + Math.round(spot.pct) + '% 절약</em>', s:esc(spot.name) + ' · 한국 ' + fmt(spot.kr) + '원 → 일본 ' + fmt(spot.jp) + '원', b:'<button type="button" class="hbtn" data-q="' + esc(spot.ko) + '">' + esc(spot.ko) + ' 전체 비교</button>', fb:{kind:'jacket',c1:'#E50914',c2:'#8A050C',line:'#5E0308',tag:spot.brand.toUpperCase()}},
+    {id:'jponly', k:'JAPAN ONLY', t:'한국엔 없는<br><em>' + jpCount + '개 상품</em>', s:'국내 판매처가 없는 브랜드는 일본 매장에서만 새 상품을 살 수 있습니다.', b:'<a class="hbtn" href="#/jponly">일본에서만 보기</a>', fb:{kind:'shirt',c1:'#EDE9E1',c2:'#CFC8BB',line:'#B5AC9C',tag:'SUN SURF'}},
+    {id:'taxfree', k:'TAX FREE', t:'소비세 10%까지<br><em>빼고 계산</em>', s:'엔화 정가 × 오늘 환율 ÷ 1.1 — 면세 환급 후 실제로 내는 금액입니다.', b:'<a class="hbtn" href="#/guide">계산 방법 보기</a>', fb:{kind:'coat',c1:'#242424',c2:'#101010',line:'#444444',tag:'PORTER'}},
+    {id:'saved', k:'TOGETHER WE SAVED', t:'키라키라 사용자들이 지금까지<br><em><span class="totSave">' + fmt(totalSaved().sum) + '</span>원</em> 아꼈습니다', s:'<span class="totN">' + totalSaved().n + '</span>개의 실구매 후기가 모였습니다. 후기를 남기면 내가 아낀 금액도 함께 저장됩니다.', b:'<a class="hbtn" href="#/me">내 절약 금액 보기</a>', fb:{kind:'tee',c1:'#F4F1EA',c2:'#D8D2C6',line:'#BDB5A6',tag:'KIRAKIRA'}}
   ];
   if (totalSaved().n < 1) SL = SL.filter(function(x){ return x.k !== 'TOGETHER WE SAVED'; });
   var cur = (S.slide || 0) % SL.length;
+  var rkFoot = hasBannerRakuten() ? '<div class="hero-rk-credit"><a href="https://developers.rakuten.com/" target="_blank" rel="noopener noreferrer">Supported by Rakuten Developers</a></div>' : '';
   h += '<section class="hero hc" aria-roledescription="carousel"><div class="arc"></div><div class="rack"><div class="rail"></div><div class="hangers">' + rackHtml(panelKeys) + '</div></div><div class="wrap">' +
-    SL.map(function(s, i){ return '<div class="slide' + (i === cur ? ' on' : '') + '" data-sl="' + i + '"><span class="kick">' + s.k + '</span><' + (i === 0 ? 'h1' : 'h2') + ' class="disp">' + s.t + '</' + (i === 0 ? 'h1' : 'h2') + '><p>' + s.s + '</p>' + s.b + '</div>'; }).join('') +
-    '<div class="dots">' + SL.map(function(s, i){ return '<button type="button" class="dot' + (i === cur ? ' on' : '') + '" data-dot="' + i + '" aria-label="' + (i+1) + '번 배너"></button>'; }).join('') + '</div></div>' +
+    SL.map(function(s, i){ return '<div class="slide' + (i === cur ? ' on' : '') + '" data-sl="' + i + '"><div class="sl-grid"><div class="sl-copy"><span class="kick">' + s.k + '</span><' + (i === 0 ? 'h1' : 'h2') + ' class="disp">' + s.t + '</' + (i === 0 ? 'h1' : 'h2') + '><p>' + s.s + '</p>' + s.b + '</div>' + bannerVisualHtml(s.id, s.fb) + '</div></div>'; }).join('') +
+    '<div class="dots">' + SL.map(function(s, i){ return '<button type="button" class="dot' + (i === cur ? ' on' : '') + '" data-dot="' + i + '" aria-label="' + (i+1) + '번 배너"></button>'; }).join('') + '</div>' + rkFoot + '</div>' +
     '<button type="button" class="arr l" data-dot="prev" aria-label="이전 배너">‹</button><button type="button" class="arr r" data-dot="next" aria-label="다음 배너">›</button></section>';
   var bothAll = ALL.filter(function(d){ return d.both && d.save > 0; });
   var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
@@ -1252,7 +1277,7 @@ function shopPhoto(el){
   return true;
 }
 function paintPhotos(){
-  var hasY = false, hasR = false;
+  var hasY = false, hasR = hasBannerRakuten();
   Object.keys(RKC).forEach(function(k){ var v = RKC[k]; if (v && v.img) { if (v.source === 'rakuten') hasR = true; else hasY = true; } });
   var rkc = document.getElementById('rkCredit'); if (rkc) rkc.hidden = !hasY;
   var rakc = document.getElementById('rakCredit'); if (rakc) rakc.hidden = !hasR;
@@ -1655,6 +1680,7 @@ window.__jpApplyFx = function(newFx){
       LEGAL = bundle.legal || LEGAL;
       LOGOS = bundle.logos || LOGOS;
       CATIMG = bundle.catimg || CATIMG;
+      BANNERS = Array.isArray(bundle.banners) ? bundle.banners : BANNERS;
       if (!FX && bundle.fx) FX = bundle.fx;
     }
     bootJP();

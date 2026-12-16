@@ -469,6 +469,12 @@ def build(skip_seo: bool = False) -> None:
     products_raw = (DATA_DIR / "products.json").read_text(encoding="utf-8").strip()
     stores_raw = (DATA_DIR / "stores.json").read_text(encoding="utf-8").strip()
     fx_raw = (DATA_DIR / "fx.json").read_text(encoding="utf-8").strip()
+    banners_path = DATA_DIR / "banners.json"
+    banners_obj = (
+        json.loads(banners_path.read_text(encoding="utf-8"))
+        if banners_path.is_file()
+        else {"banners": []}
+    )
 
     # JSON 유효성 검증
     pj = json.loads(products_raw)
@@ -498,6 +504,7 @@ def build(skip_seo: bool = False) -> None:
             "legal": legal,
             "logos": logos,
             "catimg": catimg,
+            "banners": banners_obj.get("banners", []),
         },
         ensure_ascii=False,
         separators=(",", ":"),

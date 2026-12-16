@@ -52,9 +52,8 @@ async function searchRakuten(appId: string, brand: string, code: string): Promis
   });
   if (!hit) return null;
   const rawImg = String(hit.mediumImageUrls[0] || "");
-  const hiImg = rawImg.includes("_ex=") ? rawImg.replace(/_ex=\d+x\d+/, "_ex=600x600") : rawImg;
   return {
-    img: hiImg,
+    img: rawImg,
     url: String(hit.affiliateUrl || hit.itemUrl || ""),
     shop: String(hit.shopName || ""),
     price: Number(hit.itemPrice) || null,
