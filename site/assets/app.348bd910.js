@@ -332,10 +332,13 @@ function dataCounts(){
   return {total: total, compared: compared, jpOnly: jpOnly, krChecking: krChecking};
 }
 function priceCheckMeta(s){
-  var d = (s && s.checkedAt) || PJ.updatedAt || '';
-  var ts = d ? Date.parse(d + 'T00:00:00+09:00') : NaN;
+  var krD = (s && s.checkedAt) || PJ.updatedAt || '';
+  var jpD = (s && s.jpCheckedAt) || krD;
+  var ts = krD ? Date.parse(krD + 'T00:00:00+09:00') : NaN;
   var days = isNaN(ts) ? 0 : Math.floor((Date.now() - ts) / 864e5);
-  return {date: d, days: days, stale: days >= 30};
+  var jpTs = jpD ? Date.parse(jpD + 'T00:00:00+09:00') : NaN;
+  var jpDays = isNaN(jpTs) ? 0 : Math.floor((Date.now() - jpTs) / 864e5);
+  return {date: krD, days: days, jpDate: jpD, jpDays: jpDays, split: jpD && krD && jpD !== krD, stale: days >= 30};
 }
 function home(scrollTo){
   var ct = dataCounts();
@@ -521,7 +524,10 @@ function detail(id){
   h += '<div class="cmp"><div class="box"><div class="klb" id="dKl">' + (s.kr ? krLabel(s) : '한국 가격') + '</div><div class="vl" id="dKr" style="color:' + (s.kr ? 'var(--ink)' : (jpOnly ? 'var(--blue)' : '#595959')) + '">' + (s.kr ? fmt(krOf(s)) + '원' : (jpOnly ? '판매처 없음' : '확인 중')) + '</div><div class="src" id="dKrS">' + (s.kr ? krSub(s) : esc(jpOnly ? '국내 공식 매장·편집샵에서 새 상품을 팔지 않습니다' : '국내 판매가를 확인하고 있습니다')) + '</div></div>';
   h += '<div class="box" style="border-color:' + (s.yen ? '#F3B6BF' : 'var(--line)') + '"><div class="klb">일본 실구매가 (환급 후)</div><div class="vl" style="color:' + (s.yen ? 'var(--red-txt)' : '#595959') + '">' + (s.yen ? fmt(s.jp) + '원' : '확인 중') + '</div><div class="src">' + esc(s.yen ? s.js : '일본 가격을 확인하고 있습니다') + '</div></div></div>';
   var pm = priceCheckMeta(s);
-  h += '<div class="pchk' + (pm.stale ? ' stale' : '') + '"><span><strong>가격 확인일:</strong> ' + esc(pm.date) + (pm.days > 0 ? ' (' + pm.days + '일 전)' : ' (오늘)') + ' · 환율 ' + esc(FX.date) + ' 자동 반영</span>' + (pm.stale ? '<a class="pbadge" href="#/report" data-reportitem="' + s.id + '">가격 확인 필요 · 수정 제보</a>' : '') + '</div>';
+  var pmTxt = pm.split
+    ? '<strong>일본가 확인:</strong> ' + esc(pm.jpDate) + (pm.jpDays > 0 ? ' (' + pm.jpDays + '일 전)' : ' (오늘)') + ' · <strong>한국가 확인:</strong> ' + esc(pm.date) + (pm.days > 0 ? ' (' + pm.days + '일 전)' : ' (오늘)')
+    : '<strong>가격 확인일:</strong> ' + esc(pm.date) + (pm.days > 0 ? ' (' + pm.days + '일 전)' : ' (오늘)');
+  h += '<div class="pchk' + (pm.stale ? ' stale' : '') + '"><span>' + pmTxt + ' · 환율 ' + esc(FX.date) + ' 자동 반영</span>' + (pm.stale ? '<a class="pbadge" href="#/report" data-reportitem="' + s.id + '">가격 확인 필요 · 수정 제보</a>' : '') + '</div>';
   if (s.yen && s.yen < 5500) h += '<div class="pchk stale"><span><strong>단독 면세 불가 (세전 5,000엔 미만):</strong> 이 상품은 ¥' + s.yen.toLocaleString('ja-JP') + '으로 단독 구매 시 면세가 적용되지 않습니다. 같은 매장·같은 날 다른 상품과 합산해 세전 5,000엔 이상 구매해야 환급받을 수 있습니다.</span></div>';
   if (s.jp && s.km && s.km.p && s.km.p < s.jp) h += '<div class="pchk" style="background:#E8F1FF;color:#0E4194"><span><strong>KREAM이 일본 환급가보다 ' + fmt(s.jp - s.km.p) + '원 더 저렴해요</strong> (KREAM 최저가 ' + fmt(s.km.p) + '원) · 아래에서 「KREAM 가격으로」를 눌러 비교해 보세요.</span></div>';
   h += kCheck(s, jpOnly);
