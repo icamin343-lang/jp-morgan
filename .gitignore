@@ -3,5 +3,7 @@
 node_modules/
 .env
 .netlify/
+.firebase/
+firebase-debug*.log
 __pycache__/
 *.pyc
