@@ -2,15 +2,19 @@
 """JP · Japan Morgan 정적 사이트 빌더.
 
 저장소 루트 기준으로 src/template.html + data/*.json + src/vendor/supabase.umd.js
-+ site/img/* 에셋을 합쳐 site/index.html과 site/*.json을 생성합니다.
++ site/img/* 에셋을 합쳐 site/index.html, site/*.json, SEO 정적 페이지(site/p/, site/b/),
+robots.txt, sitemap.xml을 생성합니다.
 외부 파이썬 패키지 없이 표준 라이브러리만으로 동작합니다.
 """
 
 from __future__ import annotations
 
+import html
 import json
 import re
 import shutil
+import sys
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,12 +22,72 @@ SRC_DIR = ROOT / "src"
 DATA_DIR = ROOT / "data"
 SITE_DIR = ROOT / "site"
 
+SITE_URL = "https://japan-morgan.netlify.app"
+GOOGLE_VERIFY = "cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc"
 IMG_EXTS = {"svg", "png", "webp", "jpg", "jpeg"}
+
+SEO_CSS = """
+:root{--red:#E50914;--red2:#B20710;--ink:#111;--sub:#555;--muted:#777;--bg:#F6F6F6;--card:#fff;--line:#E8E8E8}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;word-break:keep-all}
+a{color:var(--red)}
+.hd{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.hd .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:900;font-size:18px}
+.logo b{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#111;color:#fff;font-size:14px}
+.nav{display:flex;gap:14px;font-size:14px;font-weight:700}
+.nav a{color:var(--ink);text-decoration:none}
+.nav a:hover{color:var(--red)}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+.bc{font-size:13px;color:var(--muted);margin:18px 0 10px}
+.bc a{color:var(--sub);text-decoration:none}
+.card{background:var(--card);border-radius:20px;padding:24px;box-shadow:0 6px 24px -16px rgba(0,0,0,.18);margin-bottom:18px}
+.brand-row{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.brand-row img{height:28px;max-width:120px;object-fit:contain}
+.pill{display:inline-block;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:#F4F4F4;color:#111}
+h1{margin:6px 0 6px;font-size:clamp(24px,4vw,36px);line-height:1.2;letter-spacing:-.03em}
+.meta{font-size:14px;color:var(--muted)}
+.ban{margin:16px 0;padding:16px 18px;border-radius:16px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.ban.win{background:var(--red)}.ban.lose{background:#111}.ban.jp{background:#222}
+.ban b{font-size:clamp(18px,3vw,24px)}.ban span{background:#fff;color:#111;font-weight:900;padding:5px 14px;border-radius:999px;font-size:16px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.box{background:#F6F6F6;border-radius:14px;padding:16px}
+.box .lb{font-size:13px;color:var(--sub);font-weight:700}
+.box .vl{font-size:28px;font-weight:900;margin:4px 0;letter-spacing:-.02em}
+.box .src{font-size:12px;color:var(--muted)}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:13px 20px;border-radius:12px;font-size:15px;font-weight:800;text-decoration:none}
+.btn.pri{background:var(--red);color:#fff}.btn.pri:hover{background:var(--red2)}
+.btn.sec{background:#111;color:#fff}.btn.out{background:#fff;color:#111;border:1.5px solid #DDD}
+.list{display:grid;gap:10px;margin-top:12px}
+.it{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:14px;background:#F8F8F8;text-decoration:none;color:var(--ink)}
+.it:hover{background:#EFEFEF}
+.it strong{display:block;font-size:15px}.it small{display:block;font-size:12px;color:var(--muted)}
+.it em{font-style:normal;font-weight:900;color:var(--red);white-space:nowrap}
+.st{padding:12px 14px;border-radius:12px;background:#F8F8F8}
+.st b{display:block;font-size:15px}.st span{display:block;font-size:13px;color:var(--sub)}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+footer{margin-top:40px;background:#111;color:#aaa;padding:28px 0;font-size:13px}
+footer a{color:#ddd;margin-right:12px;text-decoration:none}
+@media (max-width:640px){.cmp{grid-template-columns:1fr}.cta-row .btn{width:100%}.nav{gap:10px;font-size:13px}}
+""".strip()
 
 
 def safe_inline(raw_json: str) -> str:
     """<script> 태그 안에 안전하게 넣기 위해 </ 시퀀스를 이스케이프합니다."""
     return raw_json.replace("</", "<\\/")
+
+
+def slugify(text: str) -> str:
+    return re.sub(r"[^0-9a-z]+", "-", text.lower()).strip("-")
+
+
+def fmt_won(n: float | int) -> str:
+    return f"{round(n):,}"
+
+
+def esc(s: object) -> str:
+    return html.escape("" if s is None else str(s), quote=True)
 
 
 def load_legal() -> dict[str, str]:
@@ -43,7 +107,7 @@ def collect_logos() -> dict[str, str]:
             ext = f.suffix.lstrip(".").lower()
             stem = f.stem
             if ext in IMG_EXTS and stem:
-                key = re.sub(r"[^0-9a-z]+", "-", stem.lower()).strip("-")
+                key = slugify(stem)
                 logos[key] = f"img/logo/{f.name}"
     return logos
 
@@ -62,7 +126,331 @@ def collect_catimg() -> dict[str, str]:
     return catimg
 
 
-def build() -> None:
+def extract_ga_id(tpl: str) -> str:
+    m = re.search(r"var\s+GA_ID\s*=\s*'([^']*)'", tpl)
+    return m.group(1).strip() if m else ""
+
+
+def ga_snippet(ga_id: str) -> str:
+    if not ga_id:
+        return ""
+    gid = esc(ga_id)
+    return (
+        f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>'
+        f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
+        f"gtag('js',new Date());gtag('config','{gid}');</script>"
+    )
+
+
+def seo_shell(
+    title: str,
+    desc: str,
+    canonical: str,
+    ld_json: list[dict],
+    body_html: str,
+    ga_id: str,
+) -> str:
+    ld_str = safe_inline(json.dumps(ld_json, ensure_ascii=False))
+    return (
+        "<!DOCTYPE html>\n"
+        '<html lang="ko">\n'
+        "<head>\n"
+        '<meta charset="utf-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        f'<meta name="description" content="{esc(desc)}">\n'
+        f'<meta name="google-site-verification" content="{GOOGLE_VERIFY}" />\n'
+        '<meta name="theme-color" content="#111111">\n'
+        '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Ccircle cx=\'32\' cy=\'32\' r=\'32\' fill=\'%23111\'/%3E%3Ctext x=\'32\' y=\'42\' font-family=\'Arial\' font-weight=\'900\' font-size=\'26\' text-anchor=\'middle\' fill=\'%23fff\'%3EJP%3C/text%3E%3C/svg%3E">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta property="og:site_name" content="JP · Japan Morgan">\n'
+        f'<meta property="og:title" content="{esc(title)}">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        f'<meta property="og:image" content="{SITE_URL}/og.png">\n'
+        '<meta name="twitter:card" content="summary_large_image">\n'
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        f"<title>{esc(title)}</title>\n"
+        f'<script type="application/ld+json">{ld_str}</script>\n'
+        f"{ga_snippet(ga_id)}\n"
+        f"<style>{SEO_CSS}</style>\n"
+        "</head>\n"
+        "<body>\n"
+        '<header class="hd"><div class="w">'
+        '<a class="logo" href="/"><b>JP</b><span>Japan Morgan</span></a>'
+        '<nav class="nav"><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/guide">면세 안내</a><a href="/#/report">상품 제보</a></nav>'
+        "</div></header>\n"
+        f'<main class="w">{body_html}</main>\n'
+        '<footer><div class="w">'
+        '<div style="margin-bottom:8px"><strong style="color:#fff">JP · Japan Morgan</strong> — 일본 편집샵 브랜드 한국가 vs 일본 면세가 비교</div>'
+        '<div><a href="/">홈</a><a href="/#/ranking">절약률 순위</a><a href="/#/stores">일본 매장 지도</a><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a></div>'
+        "</div></footer>\n"
+        "</body>\n"
+        "</html>\n"
+    )
+
+
+def generate_seo_pages(
+    pj: dict, sj: dict, fx: dict, logos: dict[str, str], ga_id: str
+) -> list[tuple[str, str, str]]:
+    """532개 상품(/p/{id}/) + 47개 브랜드(/b/{slug}/) 정적 SEO 페이지를 생성하고 sitemap 항목을 반환합니다."""
+    rate = float(fx.get("rate") or 833.0)
+    fx_date = str(fx.get("date") or pj.get("updatedAt") or "2026-12-16")
+    updated = str(pj.get("updatedAt") or fx_date)
+    brands_map = {b["key"]: b for b in pj.get("brands", [])}
+    stores_dict = sj.get("stores") or {}
+    alias_dict = sj.get("alias") or {}
+
+    def brand_stores(bkey: str) -> list[dict]:
+        rk = alias_dict.get(bkey, bkey)
+        return stores_dict.get(rk, [])
+
+    # 기존 p/, b/ 정리 후 재생성
+    for sub in ("p", "b"):
+        target = SITE_DIR / sub
+        if target.exists():
+            shutil.rmtree(target)
+        target.mkdir(parents=True, exist_ok=True)
+
+    sitemap_urls: list[tuple[str, str, str]] = [(f"{SITE_URL}/", fx_date, "1.0")]
+
+    items = pj.get("items", [])
+    by_brand: dict[str, list[tuple[int, dict]]] = {}
+    for idx, item in enumerate(items):
+        by_brand.setdefault(item["brand"], []).append((idx, item))
+
+    # 1) 47개 브랜드 페이지 (/b/{slug}/)
+    for b in pj.get("brands", []):
+        bkey = b["key"]
+        bko = b.get("ko") or bkey
+        bslug = slugify(bkey)
+        burl = f"{SITE_URL}/b/{bslug}/"
+        b_items = by_brand.get(bkey, [])
+        both_list = []
+        for idx, it in b_items:
+            yen = it.get("yen")
+            kr = it.get("kr")
+            jp = yen * rate / 100 / 1.1 if yen else None
+            pct = ((kr - jp) / kr * 100) if (jp and kr) else None
+            both_list.append((idx, it, jp, pct))
+        both_list.sort(key=lambda x: (x[3] is None, -(x[3] or -999)))
+
+        valid_pcts = [x[3] for x in both_list if x[3] is not None]
+        avg_pct = round(sum(valid_pcts) / len(valid_pcts)) if valid_pcts else None
+        logo_path = logos.get(bslug)
+        b_stores = brand_stores(bkey)
+
+        title = (
+            f"{bko} ({bkey}) 일본 면세가 비교 · 평균 {avg_pct}% 절약 — JP · Japan Morgan"
+            if avg_pct is not None and avg_pct > 0
+            else f"{bko} ({bkey}) 일본 면세 환급가 및 매장 안내 — JP · Japan Morgan"
+        )
+        desc = (
+            f"{bko}({bkey}) 상품 {len(b_items)}개의 한국 판매가와 일본 면세 환급가 비교. "
+            + (f"평균 {avg_pct}% 절약. " if avg_pct is not None and avg_pct > 0 else "")
+            + f"일본 매장 {len(b_stores)}곳 위치와 영업시간 안내."
+        )
+
+        rows_html = []
+        for idx, it, jp, pct in both_list:
+            sub_txt = (
+                f"한국 {fmt_won(it['kr'])}원 → 일본 환급 후 {fmt_won(jp)}원"
+                if (jp and it.get("kr"))
+                else (f"일본 환급 후 {fmt_won(jp)}원" if jp else f"한국 {fmt_won(it.get('kr', 0))}원")
+            )
+            badge = (
+                f"<em>{round(pct)}% 절약</em>"
+                if (pct is not None and pct > 0)
+                else (f'<em style="color:#111">한국이 {abs(round(pct))}% 저렴</em>' if pct is not None else '<em style="color:#555">일본가 확인</em>')
+            )
+            rows_html.append(
+                f'<a class="it" href="/p/{idx}/"><div><strong>{esc(it["name"])}</strong>'
+                f'<small>품번 {esc(it.get("code", ""))} · {esc(sub_txt)}</small></div>{badge}</a>'
+            )
+
+        stores_html = ""
+        if b_stores:
+            st_cards = "".join(
+                f'<div class="st"><b>[{esc(st.get("city", ""))}] {esc(st.get("name", ""))}</b>'
+                f'<span>{esc(st.get("area", ""))} · {esc(st.get("hours", ""))}</span>'
+                f'<span>{esc(st.get("address", ""))}</span></div>'
+                for st in b_stores
+            )
+            stores_html = f'<section class="card"><h2 style="margin:0 0 10px">일본 매장 ({len(b_stores)}곳)</h2><div class="list">{st_cards}</div></section>'
+
+        body = (
+            f'<div class="bc"><a href="/">홈</a> › <a href="/#/brands">브랜드</a> › {esc(bko)}</div>'
+            '<section class="card">'
+            + (f'<div class="brand-row"><img src="/{esc(logo_path)}" alt="{esc(bkey)} 로고"></div>' if logo_path else "")
+            + f"<h1>{esc(bko)} ({esc(bkey)}) 일본 가격 비교</h1>"
+            f'<div class="meta">등록 상품 {len(b_items)}개 · 환율 100엔 = {rate:,.2f}원 ({esc(fx_date)} 기준) · 가격 확인 {esc(updated)}</div>'
+            + (
+                f'<div class="ban win"><b>일본 면세 환급 시 평균 {avg_pct}% 절약</b><span>{len(valid_pcts)}개 비교</span></div>'
+                if avg_pct is not None and avg_pct > 0
+                else ""
+            )
+            + f'<div class="cta-row"><a class="btn pri" href="/#/search/{urllib.parse.quote(bko)}">실구매가 비교 · 필터로 보기 →</a>'
+            f'<a class="btn sec" href="/#/stores">일본 매장 구글 지도</a></div>'
+            "</section>"
+            f'<section class="card"><h2 style="margin:0 0 10px">등록 상품 목록 ({len(b_items)}개)</h2><div class="list">{"".join(rows_html)}</div></section>'
+            + stores_html
+        )
+
+        ld = [
+            {
+                "@context": "https://schema.org",
+                "@type": "CollectionPage",
+                "name": f"{bko} ({bkey}) 일본 가격 비교",
+                "url": burl,
+                "description": desc,
+                "inLanguage": "ko",
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "홈", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": bko, "item": burl},
+                ],
+            },
+        ]
+
+        out_dir = SITE_DIR / "b" / bslug
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "index.html").write_text(
+            seo_shell(title, desc, burl, ld, body, ga_id), encoding="utf-8"
+        )
+        sitemap_urls.append((burl, fx_date, "0.8"))
+
+    # 2) 532개 상품 페이지 (/p/{id}/)
+    for idx, it in enumerate(items):
+        bkey = it["brand"]
+        b = brands_map.get(bkey) or {"ko": bkey, "official": "no"}
+        bko = b.get("ko") or bkey
+        bslug = slugify(bkey)
+        purl = f"{SITE_URL}/p/{idx}/"
+        yen = it.get("yen")
+        kr = it.get("kr")
+        jp = yen * rate / 100 / 1.1 if yen else None
+        both = bool(jp and kr)
+        save = (kr - jp) if both else None
+        pct = (save / kr * 100) if (both and kr) else None
+        logo_path = logos.get(bslug)
+
+        if both and save is not None and pct is not None:
+            if save > 0:
+                title = f"{bko} {it['name']} 일본 면세가 {fmt_won(jp)}원 ({round(pct)}% 절약) — JP"
+                desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(kr)}원 vs 일본 면세 환급가 {fmt_won(jp)}원(¥{yen:,} ÷ 1.1). 일본에서 사면 {fmt_won(save)}원({round(pct)}%) 절약."
+                ban = f'<div class="ban win"><b>일본에서 사면 {fmt_won(save)}원 절약</b><span>{round(pct)}% 절약</span></div>'
+            else:
+                title = f"{bko} {it['name']} 한국·일본 가격 비교 — JP · Japan Morgan"
+                desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(kr)}원 vs 일본 면세 환급가 {fmt_won(jp)}원. 한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다."
+                ban = f'<div class="ban lose"><b>한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다</b><span>한국 저렴</span></div>'
+        elif jp:
+            title = f"{bko} {it['name']} 일본 면세 환급가 {fmt_won(jp)}원 — JP · Japan Morgan"
+            desc = f"{bko} {it['name']} ({it.get('code','')}) 일본 정가 ¥{yen:,}, 면세 환급 후 {fmt_won(jp)}원. 국내 판매처 및 일본 매장 안내."
+            ban = f'<div class="ban jp"><b>일본 면세 환급 후 {fmt_won(jp)}원</b><span>일본가 안내</span></div>'
+        else:
+            title = f"{bko} {it['name']} 가격 비교 — JP · Japan Morgan"
+            desc = f"{bko} {it['name']} ({it.get('code','')}) 한국 판매가 {fmt_won(kr or 0)}원 및 일본 매장 정보."
+            ban = '<div class="ban jp"><b>일본 가격 확인 중</b><span>정보 안내</span></div>'
+
+        kr_box = (
+            f'<div class="box"><div class="lb">한국 판매가</div><div class="vl">{fmt_won(kr)}원</div>'
+            f'<div class="src">{esc(it.get("ks") or "국내 판매처 기준")}</div></div>'
+            if kr
+            else '<div class="box"><div class="lb">한국 판매가</div><div class="vl" style="color:#777">판매처 없음</div>'
+            '<div class="src">국내 공식 판매처 없음 · 일본 현지 구매</div></div>'
+        )
+        jp_box = (
+            f'<div class="box"><div class="lb">일본 실구매가 (소비세 환급 후)</div><div class="vl" style="color:var(--red)">{fmt_won(jp)}원</div>'
+            f'<div class="src">세금 포함 ¥{yen:,} ÷ 1.1 · {esc(it.get("js") or "일본 공식 출처")}</div></div>'
+            if jp
+            else '<div class="box"><div class="lb">일본 실구매가</div><div class="vl" style="color:#777">확인 중</div>'
+            '<div class="src">일본 정가 확인 중</div></div>'
+        )
+
+        siblings = [x for x in by_brand.get(bkey, []) if x[0] != idx][:4]
+        sib_html = ""
+        if siblings:
+            sib_rows = []
+            for sidx, sit in siblings:
+                sjp = sit["yen"] * rate / 100 / 1.1 if sit.get("yen") else None
+                spct = ((sit["kr"] - sjp) / sit["kr"] * 100) if (sjp and sit.get("kr")) else None
+                sib_rows.append(
+                    f'<a class="it" href="/p/{sidx}/"><div><strong>{esc(sit["name"])}</strong>'
+                    f'<small>품번 {esc(sit.get("code",""))}</small></div>'
+                    + (f"<em>{round(spct)}% 절약</em>" if (spct and spct > 0) else '<em style="color:#555">비교 보기</em>')
+                    + "</a>"
+                )
+            sib_html = f'<section class="card"><h2 style="margin:0 0 10px">같은 브랜드 다른 상품</h2><div class="list">{"".join(sib_rows)}</div></section>'
+
+        ext_btn = (
+            f'<a class="btn out" href="{esc(it["url"])}" target="_blank" rel="noopener">판매처에서 실제 사진 보기 ↗</a>'
+            if it.get("url")
+            else ""
+        )
+
+        body = (
+            f'<div class="bc"><a href="/">홈</a> › <a href="/b/{esc(bslug)}/">{esc(bko)}</a> › {esc(it["name"])}</div>'
+            '<article class="card">'
+            + (f'<div class="brand-row"><img src="/{esc(logo_path)}" alt="{esc(bkey)} 로고"><span class="pill">{esc(it.get("cat",""))}</span></div>' if logo_path else f'<div class="brand-row"><span class="pill">{esc(bko)} · {esc(it.get("cat",""))}</span></div>')
+            + f'<h1>{esc(it["name"])}</h1>'
+            f'<div class="meta">{esc(bko)} · {esc(bkey)} · 품번 {esc(it.get("code",""))}'
+            + (f' · 소재 {esc(it["mat"])}' if it.get("mat") else "")
+            + "</div>"
+            f"{ban}"
+            f'<div class="cmp">{kr_box}{jp_box}</div>'
+            f'<div class="cta-row">'
+            f'<a class="btn pri" href="/#/item/{idx}">실구매가 계산기 · KREAM 시세 · 후기 열기 →</a>'
+            f'<a class="btn sec" href="/b/{esc(bslug)}/">{esc(bko)} 전체 비교</a>'
+            f"{ext_btn}</div>"
+            f'<p class="note">가격 확인 {esc(updated)} · 환율 100엔 = {rate:,.2f}원 ({esc(fx_date)} 기준). 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다.</p>'
+            "</article>"
+            + sib_html
+        )
+
+        product_ld: dict = {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": f"{bko} {it['name']}",
+            "sku": it.get("code") or "",
+            "brand": {"@type": "Brand", "name": bkey},
+            "category": it.get("cat") or "의류",
+            "url": purl,
+            "description": desc,
+        }
+        if jp:
+            product_ld["offers"] = {
+                "@type": "Offer",
+                "priceCurrency": "KRW",
+                "price": str(round(jp)),
+                "availability": "https://schema.org/InStock",
+                "url": purl,
+            }
+        ld = [
+            product_ld,
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "홈", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": bko, "item": f"{SITE_URL}/b/{bslug}/"},
+                    {"@type": "ListItem", "position": 3, "name": it["name"], "item": purl},
+                ],
+            },
+        ]
+
+        out_dir = SITE_DIR / "p" / str(idx)
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "index.html").write_text(
+            seo_shell(title, desc, purl, ld, body, ga_id), encoding="utf-8"
+        )
+        sitemap_urls.append((purl, fx_date, "0.7"))
+
+    return sitemap_urls
+
+
+def build(skip_seo: bool = False) -> None:
     tpl = (SRC_DIR / "template.html").read_text(encoding="utf-8")
     sb_js = (SRC_DIR / "vendor" / "supabase.umd.js").read_text(encoding="utf-8")
 
@@ -103,33 +491,38 @@ def build() -> None:
     for name in ("products.json", "stores.json", "fx.json"):
         shutil.copyfile(DATA_DIR / name, SITE_DIR / name)
 
-    # SEO 파일 자동 생성 (Google Search Console / 네이버 서치어드바이저용)
-    site_url = "https://japan-morgan.netlify.app"
-    lastmod = str(fx.get("date") or pj.get("updatedAt") or "2026-12-16")
+    # robots.txt + 정적 SEO 페이지(532 상품 + 47 브랜드) + sitemap.xml
     (SITE_DIR / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\nSitemap: {site_url}/sitemap.xml\n",
+        f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n",
         encoding="utf-8",
     )
-    (SITE_DIR / "sitemap.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        "  <url>\n"
-        f"    <loc>{site_url}/</loc>\n"
-        f"    <lastmod>{lastmod}</lastmod>\n"
-        "    <changefreq>daily</changefreq>\n"
-        "    <priority>1.0</priority>\n"
-        "  </url>\n"
-        "</urlset>\n",
-        encoding="utf-8",
-    )
+
+    seo_count = 0
+    if not skip_seo:
+        ga_id = extract_ga_id(tpl)
+        urls = generate_seo_pages(pj, sj, fx, logos, ga_id)
+        seo_count = len(urls)
+        url_xml = "\n".join(
+            f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{esc(d)}</lastmod>\n"
+            f"    <changefreq>{'daily' if pr == '1.0' else 'weekly'}</changefreq>\n"
+            f"    <priority>{pr}</priority>\n  </url>"
+            for u, d, pr in urls
+        )
+        (SITE_DIR / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f"{url_xml}\n"
+            "</urlset>\n",
+            encoding="utf-8",
+        )
 
     print(
         f"[build.py] 완료: site/index.html ({len(out):,} bytes) | "
         f"상품 {len(pj.get('items', []))}개 · 매장 {sum(len(v) for v in sj.get('stores', {}).values())}곳 · "
-        f"로고 {len(logos)}개 · 카테고리 {len(catimg)}개 · "
+        f"SEO 페이지 {seo_count}개 · "
         f"환율 100엔={fx.get('rate')}원 ({fx.get('date')})"
     )
 
 
 if __name__ == "__main__":
-    build()
+    build(skip_seo="--no-seo" in sys.argv)

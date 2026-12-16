@@ -189,7 +189,7 @@ def main() -> int:
         sys.path.insert(0, str(ROOT / "src"))
         import build as site_build  # type: ignore
 
-        site_build.build()
+        site_build.build(skip_seo="--with-seo" not in sys.argv)
 
     return 0
 

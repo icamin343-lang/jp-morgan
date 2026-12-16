@@ -1015,6 +1015,29 @@ nav.menu a .fc{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px
 .rp-link:hover{border-color:#111;background:#111;color:#fff}
 .hp-fld{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 @media (max-width:760px){.rp-box{padding:18px}.rp-box .g2{grid-template-columns:1fr}}
+/* v35 — 소비자 전환 UX: 신뢰 스탯 · 퀵 액션 · 상품 공유 */
+.qnav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.qn{display:flex;flex-direction:column;gap:3px;padding:14px 16px;border-radius:16px;background:#fff;border:1px solid #EAEAEA;text-decoration:none;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
+.qn:hover{transform:translateY(-2px);border-color:#111;box-shadow:0 12px 24px -18px rgba(0,0,0,.35)}
+.qn b{font-size:15px;font-weight:800;display:flex;align-items:center;gap:6px}
+.qn b i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}
+.qn span{font-size:12px;color:var(--muted);line-height:1.4;word-break:keep-all}
+.trust-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid #EFEFEF}
+.trust-strip span{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:#444;background:#F6F6F6;padding:5px 11px;border-radius:999px}
+.trust-strip span b{color:#111;font-weight:900}
+.trust-strip span.live b{color:var(--red)}
+.dact{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.dact .favbtn{margin-top:0}
+.sharebtn{display:inline-flex;align-items:center;gap:6px;font:700 14px 'Inter','Noto Sans KR',sans-serif;padding:9px 16px;border-radius:999px;border:1px solid #111;background:#111;color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.sharebtn:hover{background:var(--red);border-color:var(--red)}
+.sharebtn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:760px){
+  .qnav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .qn{padding:12px 13px;border-radius:14px}
+  .qn b{font-size:14px}
+  .trust-strip{gap:6px}
+  .trust-strip span{font-size:11px;padding:4px 9px}
+}
 </style>
 </head>
 <body>
@@ -1131,6 +1154,19 @@ suitcase: function () {
 var PJ = /*__PRODUCTS__*/null;
 var SJ = /*__STORES__*/null;
 var FX = /*__FX__*/null;
+/* Google Analytics 4 측정 ID (G-XXXXXXXXXX 입력 시 메인 + 579개 정적 SEO 페이지에 자동 적용) */
+var GA_ID = '';
+(function(){
+  if (!GA_ID) return;
+  var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID); document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', GA_ID, {send_page_view:false});
+})();
+function track(ev, params){
+  try { if (GA_ID && typeof window.gtag === 'function') window.gtag('event', ev, params || {}); } catch (e) {}
+}
 function bootJP(){
 var RATE = FX.rate, app = document.getElementById('app');
 var fmt = function(n){ return Math.round(n).toLocaleString('ko-KR'); };
@@ -1263,8 +1299,13 @@ function home(scrollTo){
     SL.map(function(s, i){ return '<div class="slide' + (i === cur ? ' on' : '') + '" data-sl="' + i + '"><span class="kick">' + s.k + '</span><' + (i === 0 ? 'h1' : 'h2') + ' class="disp">' + s.t + '</' + (i === 0 ? 'h1' : 'h2') + '><p>' + s.s + '</p>' + s.b + '</div>'; }).join('') +
     '<div class="dots">' + SL.map(function(s, i){ return '<button type="button" class="dot' + (i === cur ? ' on' : '') + '" data-dot="' + i + '" aria-label="' + (i+1) + '번 배너"></button>'; }).join('') + '</div></div>' +
     '<button type="button" class="arr l" data-dot="prev" aria-label="이전 배너">‹</button><button type="button" class="arr r" data-dot="next" aria-label="다음 배너">›</button></section>';
+  var bothAll = ALL.filter(function(d){ return d.both && d.save > 0; });
+  var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
   h += '<div class="wrap"><div class="searchbox"><label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (matchMedia('(max-width:760px)').matches ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label>';
-  h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','버즈릭슨 A-2','웨어하우스 세컨드 핸드','오라리 셔츠','슈가케인 1947','테일러 토요 스카잔'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div><div id="res">' + resultsHtml() + '</div></div></div>';
+  h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','버즈릭슨 A-2','웨어하우스 세컨드 핸드','오라리 셔츠','슈가케인 1947','테일러 토요 스카잔'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
+  h += '<div class="trust-strip" aria-label="서비스 데이터 요약"><span>브랜드 <b>' + PJ.brands.length + '곳</b> · 상품 <b>' + ALL.length + '개</b></span><span>평균 <b>' + avgAll + '% 절약</b></span><span class="live">환율 <b>매일 자동 반영</b></span><span>일본 현지 매장 <b>' + allStores().length + '곳</b></span><span>구매대행가 <b>제외</b> · 출처 표기</span></div>';
+  h += '<div id="res">' + resultsHtml() + '</div></div>';
+  h += '<div class="qnav" aria-label="빠른 탐색"><a class="qn" href="#/ranking"><b><i></i>절약률 순위</b><span>최대 ' + Math.round(spot.pct) + '% 아끼는 인기템</span></a><a class="qn" href="#/stores"><b><i></i>일본 매장 지도</b><span>도쿄·오사카 등 ' + allStores().length + '곳 길찾기</span></a><a class="qn" href="#/guide"><b><i></i>면세 환급 안내</b><span>2026 리펀드 방식 3단계</span></a><a class="qn" href="#/report"><b><i></i>상품·가격 제보</b><span>없는 브랜드 10초 요청</span></a></div></div>';
   h += '<div class="wrap"><div class="stories" aria-label="브랜드 바로가기">' + PJ.brands.map(function(b){ var c = tileColor(b.key), f = tileFg(b.key), ini = b.key.replace(/[^A-Za-z0-9.]/g,'').slice(0,2) || b.ko.slice(0,1); var hot = ALL.some(function(d){ return d.brand === b.key && d.both && d.pct >= 50; }); return '<button type="button" class="story' + (hot ? ' hot' : '') + '" data-q="' + esc(b.ko) + '"><span class="ring">' + (logoOf(b.key) ? '<span class="av avl"><img src="' + logoOf(b.key) + '" alt="' + esc(b.key) + ' 로고" loading="lazy"></span>' : '<span class="av" style="background:' + c + ';color:' + f + '">' + esc(ini) + '</span>') + '</span><span class="sn">' + esc(b.ko) + '</span></button>'; }).join('') + '</div><div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   // ranking
   h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><p class="lead">한국 판매가 대비 일본에서 면세 환급까지 받았을 때 아끼는 비율입니다.</p>';
@@ -1387,7 +1428,7 @@ function detail(id){
   var h = '<div class="wrap"><a class="back" href="' + esc(bk) + '">' + bl + '</a><div class="dtop"><div class="panel"><div class="dimg" data-rk="' + esc(ckey(s)) + '" data-cat="' + esc(s.it || '') + '" style="background:' + tileColor(s.brand) + ';color:' + tileFg(s.brand) + '">' + brandMark(s.brand, Math.round(tileSize(s.brand) * 1.5)) + '<span class="bk">' + esc(s.ko) + '</span><span class="ci">' + iconSvg(s.cat, 26) + '</span></div>';
   h += '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px"><span class="meta" style="font-weight:700">' + esc(s.brandLine) + '</span><span class="pill" style="background:' + o.bg + ';color:' + o.fg + '">' + o.t + '</span></div>';
   var nSt = storesOf(s.brand).length;
-  h += '<h1 class="dname">' + esc(s.name) + '</h1><div class="meta">품번 ' + esc(s.code) + ' · ' + esc(s.cat) + '</div>' + qsumHtml(s, jpOnly) + '<button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button>';
+  h += '<h1 class="dname">' + esc(s.name) + '</h1><div class="meta">품번 ' + esc(s.code) + ' · ' + esc(s.cat) + '</div>' + qsumHtml(s, jpOnly) + '<div class="dact"><button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button><button type="button" class="sharebtn" data-shareitem="' + s.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>공유하기</button></div>';
   h += '<div class="jump">' + (nSt ? '<a href="#buy" data-jump="buy">일본 매장 ' + nSt + '곳 · 지도</a>' : '') + '<a href="#reviews" data-jump="reviews">구매 후기</a>' + (simOf(s).length ? '<a href="#sim" data-jump="sim">비슷한 상품 비교</a>' : '') + '</div>' + specHtml(s) + realLink(s) + '</div>';
   h += '<div class="panel">';
   if (s.both) {
@@ -1537,9 +1578,11 @@ function searchPage(q){
   h += '<div class="sr-top"><h1>‘<em>' + esc(q) + '</em>’ 가격 비교</h1></div>';
   if (r0.length && !r.length) { h += '<div class="toolbar">' + sortSeg() + '</div>' + filterBar(r0) + '<div class="empty" style="margin-top:14px">필터에 맞는 상품이 없습니다. <button type="button" class="chip" data-act="freset">필터 지우기</button></div></div>'; app.innerHTML = h; return; }
   if (!r.length) {
+    track('zero_result_search', {search_term: q});
     h += '<div class="empty" style="margin-top:18px"><strong>‘' + esc(q) + '’ 검색 결과가 없습니다</strong><span>찾는 일본 브랜드나 모델명이 아직 등록되지 않았다면 10초 만에 제보해 주세요. 출처 확인 후 반영해 드립니다.</span><button type="button" class="st-cta" style="border:0;cursor:pointer" data-reportq="' + esc(q) + '">‘' + esc(q) + '’ 상품 추가 제보하기 →</button><div class="hints" style="justify-content:center">' + ['오어슬로우','포터 탱커','풀카운트','비즈빔'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div></div></div>';
     app.innerHTML = h; window.scrollTo(0,0); return;
   }
+  track('search', {search_term: q, result_count: r.length});
   h += '<div class="sr-sum"><span>상품 ' + r.length + '개</span><span>한국·일본 가격 비교 ' + both.length + '개</span>' + (both.length ? '<span class="r">' + win.length + '개는 일본이 저렴 · 평균 ' + Math.round(avg) + '% 절약</span>' : '') + '</div>';
   h += '<div class="toolbar" style="margin-bottom:4px">' + sortSeg() + '</div>' + filterBar(r0);
   h += '<div class="cl">' + r.slice(0, S.srN).map(function(d){ return cmpRow(d, max); }).join('') + '</div>' + (r.length > S.srN ? '<button type="button" class="more" data-act="srMore">' + (r.length - S.srN) + '개 더 보기</button>' : '');
@@ -1632,6 +1675,23 @@ function setSeo(title, desc){
   document.title = title ? title + ' — JP · Japan Morgan' : 'JP · Japan Morgan — 일본 편집샵 브랜드 가격 비교';
   var md = document.querySelector('meta[name="description"]');
   if (md && desc) md.setAttribute('content', desc);
+  track('page_view', {page_title: document.title, page_path: location.pathname + (location.hash || '#/')});
+}
+function shareItem(id){
+  var s = ALL[id]; if (!s) return;
+  var url = 'https://japan-morgan.netlify.app/p/' + s.id + '/';
+  var ttl = s.ko + ' ' + s.name + (s.both && s.save > 0 ? ' — 일본에서 ' + Math.round(s.pct) + '% 절약' : ' — 일본 면세가 비교');
+  var txt = s.both && s.save > 0 ? '한국 ' + fmt(s.kr) + '원 → 일본 환급 후 ' + fmt(s.jp) + '원 (' + fmt(s.save) + '원 절약)' : 'JP · Japan Morgan에서 일본 면세 환급가 확인하기';
+  track('share_item', {item_id: ckey(s), brand: s.brand});
+  if (navigator.share) {
+    navigator.share({title: ttl, text: txt, url: url}).catch(function(){});
+    return;
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(function(){ toast('<b>공유 링크를 복사했어요</b><span>카톡에 붙여넣으면 상품 절약률 카드가 떠요.</span>'); }, function(){ toast('<b>링크 복사</b><span>' + esc(url) + '</span>'); });
+  } else {
+    copyAddr(url);
+  }
 }
 function route(){
   if (S.curHash !== location.hash) { S.prevHash = S.curHash; S.curHash = location.hash; }
@@ -1659,6 +1719,7 @@ app.addEventListener('click', function(e){
   if (rpi) { e.preventDefault(); var it0 = ALL[Number(rpi.dataset.reportitem)]; if (it0) openReport({kind:'price_fix', brand:it0.brand, item_name:it0.name, code:it0.code, item_key:ckey(it0)}); return; }
   var t = e.target.closest('button'); if (!t) return;
   var d = t.dataset;
+  if (d.shareitem != null) return shareItem(Number(d.shareitem));
   if (d.reportq != null) { var pts = String(d.reportq).trim().split(/\s+/); return openReport({kind:'missing_item', brand:pts[0] || '', item_name:pts.slice(1).join(' ') || String(d.reportq).trim()}); }
   if (d.rpnew) { RP.done = false; return openReport(); }
   if (d.cart != null) return toggleCart(Number(d.cart));
@@ -2027,6 +2088,7 @@ app.addEventListener('submit', function(e){
       if (res.error) throw res.error;
       try { localStorage.setItem('jp_rp_ts', String(Date.now())); } catch (x) {}
       RP.done = true; reportPage();
+      track('submit_report', {kind: kind, brand: row.brand});
       toast('<b>제보가 접수되었습니다</b><span>확인 후 공식 출처와 함께 반영할게요.</span>');
     }, function(err){
       RP.busy = false; f2.querySelector('.rp-sub').disabled = false;
@@ -2116,6 +2178,7 @@ function sbInit(){
       if (!web) { alert('카카오 로그인은 인터넷 주소(http/https)로 사이트를 열었을 때만 됩니다.'); return; }
       if (RV.offline) { toast('<b>서버에 연결할 수 없습니다</b><span>잠시 후 다시 시도하거나, 운영자에게 서버 상태를 알려 주세요.</span>'); return; }
       try { sessionStorage.setItem('jp_after', location.hash || '#/'); } catch (e) {}
+      track('kakao_login_click', {});
       sb.auth.signInWithOAuth({provider:'kakao', options:{redirectTo:location.origin + location.pathname}}).then(function(r){ if (r && r.error) toast('<b>카카오 로그인 실패</b><span>' + esc(r.error.message) + '</span>'); });
     },
     withdraw:function(){
