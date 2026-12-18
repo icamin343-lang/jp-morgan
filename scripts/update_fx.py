@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import ssl
 import sys
 import urllib.parse
@@ -41,9 +42,12 @@ def parse_num(val: str | float | int) -> float:
     return float(str(val).replace(",", "").strip())
 
 
-def format_ko_date(iso_date: str) -> str:
-    _, m, d = iso_date.split("-")
-    return f"{int(m)}월 {int(d)}일"
+def require_iso_date(val: object, label: str = "고시 날짜") -> str:
+    s = str(val or "").strip()[:10]
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s):
+        raise ValueError(f"{label}를 확인할 수 없습니다: {val!r}")
+    datetime.strptime(s, "%Y-%m-%d")
+    return s
 
 
 def validate_rates(jpy100: float, usd: float) -> None:
@@ -77,10 +81,11 @@ def try_koreaexim(api_key: str, now_kst: datetime) -> dict | None:
             jpy100 *= 100.0
         usd = parse_num(usd_row["deal_bas_r"])
         validate_rates(jpy100, usd)
+        iso = require_iso_date(iso, "한국수출입은행 고시일")
         return {
             "rate": round(jpy100, 2),
             "date": iso,
-            "source": f"한국수출입은행 매매기준율 ({format_ko_date(iso)} 기준)",
+            "source": "한국수출입은행 매매기준율",
             "updatedAt": now_kst.isoformat(timespec="seconds"),
             "usd": round(usd, 2),
             "usdDate": iso,
@@ -90,32 +95,33 @@ def try_koreaexim(api_key: str, now_kst: datetime) -> dict | None:
 
 
 def try_hana_naver(now_kst: datetime) -> dict | None:
-    """2순위: 하나은행 고시 매매기준율 (네이버 금융 환율 계산기)."""
-    base = (
-        "https://m.search.naver.com/p/csearch/content/qapirender.nhn"
-        "?key=calculator&pkid=141&q=%ED%99%98%EC%9C%A8&where=m&u1=keb"
-        "&u6=standardUnit&u7=0&u4=KRW&u8=down"
-    )
-    jpy_data = fetch_json(base + "&u3=JPY&u2=100", timeout=15)
-    usd_data = fetch_json(base + "&u3=USD&u2=1", timeout=15)
+    """2순위: 하나은행 고시 매매기준율 (네이버 금융 일별 시세 — 실제 은행 고시일 포함)."""
+    jpy_url = "https://m.stock.naver.com/front-api/marketIndex/prices?category=exchange&reutersCode=FX_JPYKRW&page=1"
+    usd_url = "https://m.stock.naver.com/front-api/marketIndex/prices?category=exchange&reutersCode=FX_USDKRW&page=1"
+    jpy_data = fetch_json(jpy_url, timeout=15)
+    usd_data = fetch_json(usd_url, timeout=15)
 
-    jpy_list = jpy_data.get("country") or []
-    usd_list = usd_data.get("country") or []
-    if len(jpy_list) < 2 or len(usd_list) < 2:
-        raise ValueError("네이버 환율 응답 형식이 예상과 다릅니다.")
+    jpy_rows = jpy_data.get("result") or []
+    usd_rows = usd_data.get("result") or []
+    if not jpy_rows or not usd_rows:
+        raise ValueError("네이버 금융 환율 일별 시세 응답이 비어 있습니다.")
 
-    jpy100 = parse_num(jpy_list[1]["value"])
-    usd = parse_num(usd_list[1]["value"])
+    jpy_row = jpy_rows[0]
+    usd_row = usd_rows[0]
+    jpy_iso = require_iso_date(jpy_row.get("localTradedAt"), "하나은행 JPY 고시일")
+    usd_iso = require_iso_date(usd_row.get("localTradedAt"), "하나은행 USD 고시일")
+
+    jpy100 = parse_num(jpy_row["closePrice"])
+    usd = parse_num(usd_row["closePrice"])
     validate_rates(jpy100, usd)
 
-    iso = now_kst.strftime("%Y-%m-%d")
     return {
         "rate": round(jpy100, 2),
-        "date": iso,
-        "source": f"하나은행 고시 매매기준율 ({format_ko_date(iso)} 기준)",
+        "date": jpy_iso,
+        "source": "하나은행 고시 매매기준율",
         "updatedAt": now_kst.isoformat(timespec="seconds"),
         "usd": round(usd, 2),
-        "usdDate": iso,
+        "usdDate": usd_iso,
         "usdSource": "하나은행 고시 매매기준율",
     }
 
@@ -130,11 +136,11 @@ def try_frankfurter(now_kst: datetime) -> dict | None:
     usd = krw_per_jpy / usd_per_jpy
     validate_rates(jpy100, usd)
 
-    iso = str(data.get("date") or now_kst.strftime("%Y-%m-%d"))
+    iso = require_iso_date(data.get("date"), "ECB 고시일")
     return {
         "rate": round(jpy100, 2),
         "date": iso,
-        "source": f"유럽중앙은행(ECB) 기준 환율 ({format_ko_date(iso)} 기준)",
+        "source": "유럽중앙은행(ECB) 기준 환율",
         "updatedAt": now_kst.isoformat(timespec="seconds"),
         "usd": round(usd, 2),
         "usdDate": iso,
@@ -185,6 +191,7 @@ def main() -> int:
         and old.get("rate") == result["rate"]
         and old.get("date") == result["date"]
         and old.get("usd") == result["usd"]
+        and old.get("source") == result["source"]
     ):
         print(
             f"[fx] 환율 변동 없음: 100엔={result['rate']}원, 1달러={result['usd']}원 ({result['date']}) — 기존 값을 유지합니다."

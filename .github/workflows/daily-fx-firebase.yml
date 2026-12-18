@@ -37,9 +37,9 @@ jobs:
         env:
           EXIM_API_KEY: ${{ secrets.EXIM_API_KEY }}
         run: |
-          BEFORE=$(python3 -c "import json; d=json.load(open('data/fx.json')); print(d.get('rate'), d.get('date'), d.get('usd'))")
+          BEFORE=$(python3 -c "import json; d=json.load(open('data/fx.json')); print(d.get('rate'), d.get('date'), d.get('usd'), d.get('source'))")
           python3 scripts/update_fx.py --with-seo --skip-unchanged
-          AFTER=$(python3 -c "import json; d=json.load(open('data/fx.json')); print(d.get('rate'), d.get('date'), d.get('usd'))")
+          AFTER=$(python3 -c "import json; d=json.load(open('data/fx.json')); print(d.get('rate'), d.get('date'), d.get('usd'), d.get('source'))")
           RATE=$(python3 -c "import json; print(json.load(open('data/fx.json'))['rate'])")
           USD=$(python3 -c "import json; print(json.load(open('data/fx.json'))['usd'])")
           DATE=$(python3 -c "import json; print(json.load(open('data/fx.json'))['date'])")
