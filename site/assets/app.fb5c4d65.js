@@ -135,22 +135,24 @@ function josa(word, pair){
 }
 var norm = function(s){ return String(s).toLowerCase().replace(/[\s'’\-]/g, ''); };
 var dt = function(s){ var p = s.split('-'); return Number(p[1]) + '월 ' + Number(p[2]) + '일'; };
+var dotDate = function(s){ return String(s || '').replace(/-/g, '.'); };
 function dataDateSpan(){
   var minD = (PJ && (PJ.checkedFrom || PJ.updatedAt)) || '';
   var maxD = (PJ && PJ.updatedAt) || '';
   if (PJ && PJ.items) {
     PJ.items.forEach(function(it){
+      if (it.priceCheckedAt && (!maxD || String(it.priceCheckedAt) > maxD)) maxD = String(it.priceCheckedAt);
       if (it.checkedAt && (!maxD || String(it.checkedAt) > maxD)) maxD = String(it.checkedAt);
       if (it.jpCheckedAt && (!maxD || String(it.jpCheckedAt) > maxD)) maxD = String(it.jpCheckedAt);
     });
   }
-  if (minD && maxD && minD !== maxD) return minD + ' ~ ' + maxD;
-  return maxD || minD || '';
+  if (minD && maxD && minD !== maxD) return dotDate(minD) + ' ~ ' + dotDate(maxD);
+  return dotDate(maxD || minD || '');
 }
 function paintFxChrome(){
   document.getElementById('fxText').innerHTML = '100엔 = <strong>' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원</strong><span class="fxd"> · ' + dt(FX.date) + ' 기준</span>';
   var span = dataDateSpan();
-  document.getElementById('footNote').textContent = '가격 확인 ' + span + ' · 환율 ' + FX.source + ' · 매장과 시점에 따라 가격이 달라질 수 있습니다.';
+  document.getElementById('footNote').textContent = '가격 확인 ' + span + ' · 환율 기준 ' + dotDate(FX.date) + ' (' + FX.source + ')';
 }
 paintFxChrome();
 var B = {}; PJ.brands.forEach(function(b){ B[b.key] = b; });
@@ -363,8 +365,8 @@ function dataCounts(){
   return {total: total, compared: compared, jpOnly: jpOnly, krChecking: krChecking};
 }
 function priceCheckMeta(s){
-  var krD = (s && s.checkedAt) || (PJ && PJ.updatedAt) || '';
-  var jpD = (s && s.jpCheckedAt) || krD;
+  var krD = (s && (s.priceCheckedAt || s.checkedAt)) || (PJ && PJ.updatedAt) || '';
+  var jpD = (s && (s.jpCheckedAt || s.priceCheckedAt)) || krD;
   var ts = krD ? Date.parse(krD + 'T00:00:00+09:00') : NaN;
   var days = isNaN(ts) ? null : Math.floor((Date.now() - ts) / 864e5);
   var jpTs = jpD ? Date.parse(jpD + 'T00:00:00+09:00') : NaN;
@@ -453,7 +455,7 @@ function home(scrollTo){
   }
   h += '<div class="wrap">' + hwrap('<div class="stories" aria-label="브랜드 바로가기">' + PJ.brands.map(function(b){ return '<a class="story" href="' + brandHref(b.key) + '" data-brandlink="' + esc(b.key) + '"><span class="ring">' + storyAvatar(b) + '</span><span class="sn">' + esc(b.ko) + '</span></a>'; }).join('') + '</div>') + '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   // ranking
-  h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><p class="lead">한국·일본 가격을 모두 확인한 <strong>' + ct.compared + '개 상품</strong> 중 일본 면세 환급 시 절약 비율입니다.</p><p class="rank-note">※ 소비세 전액 환급(÷1.1)·트래블카드(수수료 0%) 기준입니다. 일반 카드 수수료(약 1.35%)·환급 대행 수수료·$800 초과 입국 관세는 상품 상세에서 합산해 볼 수 있습니다.</p>';
+  h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><p class="lead">한국·일본 가격을 모두 확인한 <strong>' + ct.compared + '개 상품</strong> 중 일본 면세 환급 시 절약 비율입니다.</p><p class="rank-fx">환율 기준 ' + esc(dotDate(FX.date)) + ' · 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원</p><p class="rank-note">※ 소비세 전액 환급(÷1.1)·트래블카드(수수료 0%) 기준입니다. 일반 카드 수수료(약 1.35%)·환급 대행 수수료·$800 초과 입국 관세는 상품 상세에서 합산해 볼 수 있습니다.</p>';
   h += '<div class="toolbar"><div class="seg"><button type="button" data-view="item" class="' + (S.view==='item'?'on':'') + '">상품별 순위</button><button type="button" data-view="brand" class="' + (S.view==='brand'?'on':'') + '">브랜드별 순위</button></div><button type="button" class="toggle' + (S.gap?' on':'') + '" data-act="gap" aria-pressed="' + S.gap + '">' + (S.gap ? '✓ ' : '') + '국내 공식 판매처 없는 브랜드만</button><span class="sep"></span>' + (S.view === 'brand' ? '<div class="seg"><button type="button" data-sort="pct" class="' + (S.sort!=='amt'?'on':'') + '">절약률순</button><button type="button" data-sort="amt" class="' + (S.sort==='amt'?'on':'') + '">절약 금액순</button></div>' : sortSeg()) + '</div>';
   if (S.view === 'brand') {
     var bs = brandStats(), mx = bs.reduce(function(m,r){ return Math.max(m, S.sort === 'pct' ? r.pct : r.save); }, 1);
@@ -615,11 +617,11 @@ function detail(id){
   h += '<div class="cmp"><div class="box"><div class="klb" id="dKl">' + (s.kr ? krLabel(s) : '한국 가격') + '</div><div class="vl" id="dKr" style="color:' + (s.kr ? 'var(--ink)' : (jpOnly ? 'var(--blue)' : '#595959')) + '">' + (s.kr ? fmt(krOf(s)) + '원' : (jpOnly ? '판매처 없음' : '확인 중')) + '</div><div class="src" id="dKrS">' + (s.kr ? krSub(s) : esc(jpOnly ? '국내 공식 매장·편집샵에서 새 상품을 팔지 않습니다' : '국내 판매가를 확인하고 있습니다')) + '</div></div>';
   h += '<div class="box" style="border-color:' + (s.yen ? '#F3B6BF' : 'var(--line)') + '"><div class="klb">일본 실구매가 (환급 후)</div><div class="vl" style="color:' + (s.yen ? 'var(--red-txt)' : '#595959') + '">' + (s.yen ? fmt(s.jp) + '원' : '확인 중') + '</div><div class="src">' + esc(s.yen ? s.js : '일본 가격을 확인하고 있습니다') + '</div></div></div>';
   var pm = priceCheckMeta(s);
-  var fmtChk = function(d, days){ return d ? esc(d) + (days !== null && days >= 1 ? ' (' + days + '일 전)' : '') : '확인일 미기록'; };
+  var fmtChk = function(d){ return d ? esc(dotDate(d)) : '확인일 미기록'; };
   var pmTxt = pm.split
-    ? '<strong>일본가 확인:</strong> ' + fmtChk(pm.jpDate, pm.jpDays) + ' · <strong>한국가 확인:</strong> ' + fmtChk(pm.date, pm.days)
-    : '<strong>가격 확인일:</strong> ' + fmtChk(pm.date, pm.days);
-  h += '<div class="pchk' + (pm.stale ? ' stale' : '') + '"><span>' + pmTxt + ' · 환율 ' + esc(FX.date) + ' 기준</span>' + (pm.stale ? '<a class="pbadge" href="#/report" data-reportitem="' + s.id + '">가격 확인 필요 · 수정 제보</a>' : '') + '</div>';
+    ? '가격 확인일 ' + fmtChk(pm.date) + ' · 일본가 ' + fmtChk(pm.jpDate)
+    : '가격 확인일 ' + fmtChk(pm.date);
+  h += '<div class="pchk' + (pm.stale ? ' stale' : '') + '"><span>' + pmTxt + ' · 환율 기준 ' + esc(dotDate(FX.date)) + '</span>' + (pm.stale ? '<a class="pbadge" href="#/report" data-reportitem="' + s.id + '">가격 확인 필요 · 수정 제보</a>' : '') + '</div>';
   if (s.yen && s.yen < 5500) h += '<div class="pchk stale"><span><strong>단독 면세 불가 (세전 5,000엔 미만):</strong> 이 상품은 ¥' + s.yen.toLocaleString('ja-JP') + '으로 단독 구매 시 면세가 적용되지 않습니다. 같은 매장·같은 날 다른 상품과 합산해 세전 5,000엔 이상 구매해야 환급받을 수 있습니다.</span></div>';
   if (s.jp && s.km && s.km.p && s.km.p < s.jp) h += '<div class="pchk" style="background:#E8F1FF;color:#0E4194"><span><strong>KREAM이 일본 환급가보다 ' + fmt(s.jp - s.km.p) + '원 더 저렴해요</strong> (KREAM 최저가 ' + fmt(s.km.p) + '원) · 아래에서 「KREAM 가격으로」를 눌러 비교해 보세요.</span></div>';
   h += kCheck(s, jpOnly);
@@ -637,9 +639,9 @@ function detail(id){
     }
   }
   var pmNote = pm.split
-    ? '일본가 확인 ' + esc(pm.jpDate) + ' · 한국가 확인 ' + esc(pm.date)
-    : '가격 확인 ' + esc(pm.date || dataDateSpan());
-  h += '<p class="note">' + pmNote + ' · 환율 ' + dt(FX.date) + ' 기준. 2026년 11월 1일부터 일본 면세는 「매장에서 세금 포함 결제 → 출국 때 세관 확인 → 소비세 환급」 순서입니다. 같은 매장에서 하루 5,000엔 이상(세금 제외) 사고, 산 날부터 90일 안에 직접 가지고 출국해야 합니다. 매장에 따라 환급 수수료를 뗄 수 있습니다. <a href="#/guide">면세 환급 안내 보기</a></p><a class="rp-link" href="#/report" data-reportitem="' + s.id + '">가격·정보가 달라졌나요? 수정 제보하기 →</a></div></div>';
+    ? '가격 확인일 ' + esc(dotDate(pm.date)) + ' (일본가 ' + esc(dotDate(pm.jpDate)) + ')'
+    : '가격 확인일 ' + esc(dotDate(pm.date) || dataDateSpan());
+  h += '<p class="note">' + pmNote + ' · 환율 기준 ' + esc(dotDate(FX.date)) + '. 2026년 11월 1일부터 일본 면세는 「매장에서 세금 포함 결제 → 출국 때 세관 확인 → 소비세 환급」 순서입니다. 같은 매장에서 하루 5,000엔 이상(세금 제외) 사고, 산 날부터 90일 안에 직접 가지고 출국해야 합니다. 매장에 따라 환급 수수료를 뗄 수 있습니다. <a href="#/guide">면세 환급 안내 보기</a></p><a class="rp-link" href="#/report" data-reportitem="' + s.id + '">가격·정보가 달라졌나요? 수정 제보하기 →</a></div></div>';
   h += '<section class="blk rvw" id="reviews" data-rv="' + esc(ckey(s)) + '"><div class="sh"><span class="no">REVIEWS · 실구매 후기</span><h2>구매 후기</h2></div><div id="rvBody">' + reviewsHtml(s) + '</div></section>';
   // stores
   S.mapKeys = [s.brand]; if (S.mapB !== s.brand) { S.mapB = s.brand; S.mapI = 0; }

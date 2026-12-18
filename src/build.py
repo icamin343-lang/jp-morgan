@@ -85,7 +85,7 @@ h1{margin:6px 0 6px;font-size:clamp(24px,3.2vw,32px);font-weight:900;line-height
 .box .vl{font-family:'Anton','Noto Sans KR',sans-serif;font-weight:400;font-size:30px;margin:4px 0;letter-spacing:.01em;color:var(--ink)}
 .box.jp-box .vl{color:var(--red-txt)}
 .box .src{font-size:12px;color:var(--muted);line-height:1.45}
-.pchk{margin-top:12px;padding:10px 14px;border-radius:12px;background:#F6F6F6;font-size:13px;color:#333;line-height:1.5}
+.pchk{margin-top:12px;padding:10px 14px;border-radius:12px;background:#F6F6F6;font-size:12px;color:#595959;line-height:1.5;word-break:keep-all}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 18px;border-radius:999px;font-size:14px;font-weight:800;text-decoration:none}
 .btn.pri{background:#D10812;color:#fff}.btn.pri:hover{background:var(--red2)}
@@ -170,18 +170,22 @@ def shopify_sized(url: str, width: int = 900) -> str:
     return s
 
 
+def dot_date(d: str) -> str:
+    return str(d or "").replace("-", ".")
+
+
 def data_date_span(pj: dict | None, fallback: str = "") -> str:
     pj_obj = pj or {}
     min_d = str(pj_obj.get("checkedFrom") or pj_obj.get("updatedAt") or fallback)
     max_d = str(pj_obj.get("updatedAt") or fallback)
     for it in pj_obj.get("items") or []:
-        for k in ("checkedAt", "jpCheckedAt"):
+        for k in ("priceCheckedAt", "checkedAt", "jpCheckedAt"):
             v = it.get(k)
             if v and (not max_d or str(v) > max_d):
                 max_d = str(v)
     if min_d and max_d and min_d != max_d:
-        return f"{min_d} ~ {max_d}"
-    return max_d or min_d
+        return f"{dot_date(min_d)} ~ {dot_date(max_d)}"
+    return dot_date(max_d or min_d)
 
 
 def esc(s: object) -> str:
@@ -300,7 +304,8 @@ def seo_shell(
         f'<main class="w">{body_html}</main>\n'
         '<footer><div class="w"><div class="big">KIRAKIRA</div>'
         '<span class="f-line"><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 여행 쇼핑 가격 비교</span>'
-        f'<span class="f-line">가격 확인 {esc(chk_span)} · 환율 {esc(fx_src)} · 매장과 시점에 따라 가격이 달라질 수 있습니다.</span>'
+        f'<span class="f-line">가격 확인 {esc(chk_span)} · 환율 기준 {esc(dot_date(fx_date))} ({esc(fx_src)})</span>'
+        '<span class="f-op">가격은 확인일 기준이며 매장 사정에 따라 달라질 수 있습니다.</span>'
         '<span class="f-op">운영자: 이찬민 · 문의·개인정보 보호책임자: <a href="mailto:icamin343@gmail.com">icamin343@gmail.com</a></span>'
         '<span class="f-op">이미지 관련 문의·삭제 요청: <a href="mailto:icamin343@gmail.com?subject=%5BKIRAKIRA%5D%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EA%B4%80%EB%A0%A8%20%EB%AC%B8%EC%9D%98%C2%B7%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">icamin343@gmail.com</a></span>'
         '<div class="flinks"><a href="/">홈</a><a href="/#/report">상품·가격 제보</a><a href="/#/stores">일본 매장 지도</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a><a href="mailto:icamin343@gmail.com">문의·신고</a></div>'
@@ -492,14 +497,14 @@ def generate_seo_pages(
         )
 
         # 상품별 실제 저장된 가격 확인일 (SPA와 동일 기준)
-        kr_chk = str(it.get("checkedAt") or updated)
-        jp_chk = str(it.get("jpCheckedAt") or kr_chk)
+        kr_chk = str(it.get("priceCheckedAt") or it.get("checkedAt") or updated)
+        jp_chk = str(it.get("jpCheckedAt") or it.get("priceCheckedAt") or kr_chk)
         if jp_chk != kr_chk:
-            chk_html = f"<strong>일본가 확인:</strong> {esc(jp_chk)} · <strong>한국가 확인:</strong> {esc(kr_chk)}"
-            chk_note = f"일본가 확인 {esc(jp_chk)} · 한국가 확인 {esc(kr_chk)}"
+            chk_html = f"가격 확인일 {esc(dot_date(kr_chk))} · 일본가 {esc(dot_date(jp_chk))}"
+            chk_note = f"가격 확인일 {esc(dot_date(kr_chk))} (일본가 {esc(dot_date(jp_chk))})"
         else:
-            chk_html = f"<strong>가격 확인일:</strong> {esc(kr_chk)}"
-            chk_note = f"가격 확인 {esc(kr_chk)}"
+            chk_html = f"가격 확인일 {esc(dot_date(kr_chk))}"
+            chk_note = f"가격 확인일 {esc(dot_date(kr_chk))}"
 
         # 상품 사진 + 사진 출처 (SPA와 동일 출처·스타일)
         fb_inner = (
@@ -563,12 +568,12 @@ def generate_seo_pages(
             '<div class="card">'
             f"{ban}"
             f'<div class="cmp">{kr_box}{jp_box}</div>'
-            f'<div class="pchk">{chk_html} · 환율 {esc(fx_date)} 기준 (100엔 = {rate:,.2f}원)</div>'
+            f'<div class="pchk">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</div>'
             f'<div class="cta-row">'
             f'<a class="btn pri" href="/#/item/{idx}">실구매가 계산기 · KREAM 시세 · 후기 열기 →</a>'
             f'<a class="btn sec" href="/b/{esc(bslug)}/">{esc(bko)} 전체 비교</a>'
             f"{ext_btn}</div>"
-            f'<p class="note">{chk_note} · 환율 {esc(fmt_date_kr(fx_date))} 기준. 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
+            f'<p class="note">{chk_note} · 환율 기준 {esc(dot_date(fx_date))}. 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
             "</div></article>"
             + sib_html
         )
