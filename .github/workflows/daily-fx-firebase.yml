@@ -1,0 +1,91 @@
+name: Daily FX Update & Firebase Deploy
+
+on:
+  schedule:
+    # 매일 한국시간 오전 11:30 (UTC 02:30) — 은행 고시 매매기준율 확정 직후
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+    inputs:
+      force_deploy:
+        description: '환율 변동이 없어도 Firebase 배포를 실행할까요? (테스트용)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-fx-firebase
+  cancel-in-progress: false
+
+jobs:
+  update-fx-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout dev branch
+        uses: actions/checkout@v4
+        with:
+          ref: dev
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest FX rate and rebuild site
+        id: fx
+        env:
+          EXIM_API_KEY: ${{ secrets.EXIM_API_KEY }}
+        run: |
+          BEFORE=$(python3 -c "import json; d=json.load(open('data/fx.json')); print(d.get('rate'), d.get('date'), d.get('usd'))")
+          python3 scripts/update_fx.py --with-seo --skip-unchanged
+          AFTER=$(python3 -c "import json; d=json.load(open('data/fx.json')); print(d.get('rate'), d.get('date'), d.get('usd'))")
+          RATE=$(python3 -c "import json; print(json.load(open('data/fx.json'))['rate'])")
+          USD=$(python3 -c "import json; print(json.load(open('data/fx.json'))['usd'])")
+          DATE=$(python3 -c "import json; print(json.load(open('data/fx.json'))['date'])")
+          echo "rate=${RATE}" >> "$GITHUB_OUTPUT"
+          echo "usd=${USD}" >> "$GITHUB_OUTPUT"
+          echo "date=${DATE}" >> "$GITHUB_OUTPUT"
+          if [ "$BEFORE" != "$AFTER" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push updated FX to dev
+        if: steps.fx.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/fx.json site/
+          if git diff --cached --quiet; then
+            echo "변경된 파일 없음"
+            exit 0
+          fi
+          git commit -m "chore: 환율 자동 갱신 — 100엔 = ${{ steps.fx.outputs.rate }}원 (${{ steps.fx.outputs.date }})"
+          git push origin dev
+
+      - name: Deploy to Firebase Hosting (kirakira-3f0c2)
+        id: deploy
+        if: steps.fx.outputs.changed == 'true' || inputs.force_deploy == true
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: '${{ secrets.GITHUB_TOKEN }}'
+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_KIRAKIRA_3F0C2 }}'
+          channelId: live
+          projectId: kirakira-3f0c2
+
+      - name: Summary
+        run: |
+          {
+            echo "### 환율 자동 업데이트 결과"
+            echo "- 기준일: ${{ steps.fx.outputs.date }}"
+            echo "- 엔화(100엔): ${{ steps.fx.outputs.rate }}원"
+            echo "- 달러(1달러): ${{ steps.fx.outputs.usd }}원"
+            echo "- 환율 변동 여부: ${{ steps.fx.outputs.changed }}"
+            if [ "${{ steps.fx.outputs.changed }}" = "true" ] || [ "${{ inputs.force_deploy }}" = "true" ]; then
+              echo "- Firebase 배포: 완료 (https://kirakira-3f0c2.web.app)"
+            else
+              echo "- Firebase 배포: 변동 없어 건너뜀"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"

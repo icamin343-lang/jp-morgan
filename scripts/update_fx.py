@@ -179,6 +179,18 @@ def main() -> int:
         except Exception:
             old = {}
 
+    if (
+        "--skip-unchanged" in sys.argv
+        and old
+        and old.get("rate") == result["rate"]
+        and old.get("date") == result["date"]
+        and old.get("usd") == result["usd"]
+    ):
+        print(
+            f"[fx] 환율 변동 없음: 100엔={result['rate']}원, 1달러={result['usd']}원 ({result['date']}) — 기존 값을 유지합니다."
+        )
+        return 0
+
     DATA_FX.write_text(json.dumps(result, ensure_ascii=False) + "\n", encoding="utf-8")
     print(
         f"[fx] 갱신 완료: 100엔={result['rate']}원 (이전 {old.get('rate')}), "
