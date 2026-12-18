@@ -174,6 +174,11 @@ def dot_date(d: str) -> str:
     return str(d or "").replace("-", ".")
 
 
+def clean_fx_source(src: str) -> str:
+    cleaned = re.sub(r"\s*\([^)]*기준\)\s*", "", str(src or "")).strip()
+    return cleaned or "고시 매매기준율"
+
+
 def data_date_span(pj: dict | None, fallback: str = "") -> str:
     pj_obj = pj or {}
     min_d = str(pj_obj.get("checkedFrom") or pj_obj.get("updatedAt") or fallback)
@@ -259,9 +264,14 @@ def seo_shell(
     pj_obj = pj or {}
     rate = float(fx_obj.get("rate") or 833.07)
     fx_date = str(fx_obj.get("date") or "2026-12-16")
-    fx_src = str(fx_obj.get("source") or "고시 매매기준율")
+    fx_src = clean_fx_source(fx_obj.get("source") or "고시 매매기준율")
     rate_str = f"{rate:,.2f}".rstrip("0").rstrip(".")
-    chk_span = data_date_span(pj_obj, fx_date)
+    chk_span = data_date_span(pj_obj, "")
+    foot_meta = (
+        f"가격 확인 {esc(chk_span)} · 환율 기준 {esc(dot_date(fx_date))} · {esc(fx_src)}"
+        if chk_span
+        else f"환율 기준 {esc(dot_date(fx_date))} · {esc(fx_src)}"
+    )
     return (
         "<!DOCTYPE html>\n"
         '<html lang="ko">\n'
@@ -304,7 +314,7 @@ def seo_shell(
         f'<main class="w">{body_html}</main>\n'
         '<footer><div class="w"><div class="big">KIRAKIRA</div>'
         '<span class="f-line"><strong style="color:#fff">키라키라 · KIRAKIRA</strong> — 일본 여행 쇼핑 가격 비교</span>'
-        f'<span class="f-line">가격 확인 {esc(chk_span)} · 환율 기준 {esc(dot_date(fx_date))} ({esc(fx_src)})</span>'
+        f'<span class="f-line">{foot_meta}</span>'
         '<span class="f-op">가격은 확인일 기준이며 매장 사정에 따라 달라질 수 있습니다.</span>'
         '<span class="f-op">운영자: 이찬민 · 문의·개인정보 보호책임자: <a href="mailto:icamin343@gmail.com">icamin343@gmail.com</a></span>'
         '<span class="f-op">이미지 관련 문의·삭제 요청: <a href="mailto:icamin343@gmail.com?subject=%5BKIRAKIRA%5D%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EA%B4%80%EB%A0%A8%20%EB%AC%B8%EC%9D%98%C2%B7%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">icamin343@gmail.com</a></span>'
@@ -321,7 +331,7 @@ def generate_seo_pages(
     """532개 상품(/p/{id}/) + 47개 브랜드(/b/{slug}/) 정적 SEO 페이지를 생성하고 sitemap 항목을 반환합니다."""
     rate = float(fx.get("rate") or 833.0)
     fx_date = str(fx.get("date") or pj.get("updatedAt") or "2026-12-16")
-    updated = str(pj.get("updatedAt") or fx_date)
+    updated = str(pj.get("updatedAt") or "")
     brands_map = {b["key"]: b for b in pj.get("brands", [])}
     stores_dict = sj.get("stores") or {}
     alias_dict = sj.get("alias") or {}
@@ -403,12 +413,19 @@ def generate_seo_pages(
             )
             stores_html = f'<section class="card"><h2 style="margin:0 0 10px">일본 매장 ({len(b_stores)}곳)</h2><div class="list">{st_cards}</div></section>'
 
+        b_max = updated
+        for _, bit in b_items:
+            for k in ("priceCheckedAt", "checkedAt", "jpCheckedAt"):
+                v = bit.get(k)
+                if v and (not b_max or str(v) > b_max):
+                    b_max = str(v)
+        b_chk_meta = f" · 가격 확인 {esc(dot_date(b_max))}" if b_max else ""
         body = (
             f'<div class="bc"><a href="/">홈</a> › <a href="/#/brands">브랜드</a> › {esc(bko)}</div>'
             '<section class="card">'
             + (f'<div class="brand-row"><img src="/{esc(logo_path)}" alt="{esc(bkey)} 로고"></div>' if logo_path else "")
             + f"<h1>{esc(bko)} ({esc(bkey)}) 일본 가격 비교</h1>"
-            f'<div class="meta">등록 상품 {len(b_items)}개 · 환율 100엔 = {rate:,.2f}원 ({esc(fx_date)} 기준) · 가격 확인 {esc(updated)}</div>'
+            f'<div class="meta">등록 상품 {len(b_items)}개 · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</div>'
             + (
                 f'<div class="ban win"><b>일본 면세 환급 시 평균 {avg_pct}% 절약</b><span>{len(valid_pcts)}개 비교</span></div>'
                 if avg_pct is not None and avg_pct > 0
@@ -496,15 +513,19 @@ def generate_seo_pages(
             '<div class="src">일본 가격을 확인하고 있습니다</div></div>'
         )
 
-        # 상품별 실제 저장된 가격 확인일 (SPA와 동일 기준)
+        # 상품별 실제 저장된 가격 확인일 (SPA와 동일 기준 · updatedAt 없을 때 환율 날짜 대체 금지)
         kr_chk = str(it.get("priceCheckedAt") or it.get("checkedAt") or updated)
         jp_chk = str(it.get("jpCheckedAt") or it.get("priceCheckedAt") or kr_chk)
-        if jp_chk != kr_chk:
-            chk_html = f"가격 확인일 {esc(dot_date(kr_chk))} · 일본가 {esc(dot_date(jp_chk))}"
-            chk_note = f"가격 확인일 {esc(dot_date(kr_chk))} (일본가 {esc(dot_date(jp_chk))})"
+        one_chk = kr_chk or jp_chk
+        if kr_chk and jp_chk and jp_chk != kr_chk:
+            chk_html = f"가격 확인일 한국가 {esc(dot_date(kr_chk))} · 일본가 {esc(dot_date(jp_chk))}"
+            chk_note_prefix = f"가격 확인일 한국가 {esc(dot_date(kr_chk))} · 일본가 {esc(dot_date(jp_chk))} · "
+        elif one_chk:
+            chk_html = f"가격 확인일 {esc(dot_date(one_chk))}"
+            chk_note_prefix = f"가격 확인일 {esc(dot_date(one_chk))} · "
         else:
-            chk_html = f"가격 확인일 {esc(dot_date(kr_chk))}"
-            chk_note = f"가격 확인일 {esc(dot_date(kr_chk))}"
+            chk_html = "가격 확인일 미기록"
+            chk_note_prefix = ""
 
         # 상품 사진 + 사진 출처 (SPA와 동일 출처·스타일)
         fb_inner = (
@@ -573,7 +594,7 @@ def generate_seo_pages(
             f'<a class="btn pri" href="/#/item/{idx}">실구매가 계산기 · KREAM 시세 · 후기 열기 →</a>'
             f'<a class="btn sec" href="/b/{esc(bslug)}/">{esc(bko)} 전체 비교</a>'
             f"{ext_btn}</div>"
-            f'<p class="note">{chk_note} · 환율 기준 {esc(dot_date(fx_date))}. 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
+            f'<p class="note">{chk_note_prefix}환율 기준 {esc(dot_date(fx_date))}. 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
             "</div></article>"
             + sib_html
         )
