@@ -589,11 +589,14 @@ function sizeHelp(s){
 }
 var NO_SZ_CATS = {'시계':1,'가방':1,'지갑':1,'안경':1,'주얼리':1,'액세서리':1,'모자':1};
 function sizeGuideHtml(s){
-  var z = (s.sz || []).map(function(x){ return String(x).trim(); }).filter(Boolean);
   var cat = String(s.cat || '');
-  if (NO_SZ_CATS[cat] && !z.length) return '';
+  if (NO_SZ_CATS[cat]) return '';
+  var z = (s.sz || []).map(function(x){ return String(x).trim(); }).filter(Boolean);
+  var hasMs = !!(s.ms && s.ms.length);
+  var isShoe = cat === '신발' || z.some(function(x){ return /^\d+(?:\.\d+)?\s*cm$/i.test(x); });
+  var isBottom = !isShoe && (cat === '팬츠' || cat === '데님' || z.some(function(x){ return /^W\d{2}/i.test(x); }) || (hasMs && s.ms.some(function(r){ return String(r[1] || '').indexOf('허리') >= 0; })));
   var tip = '';
-  if (cat === '신발' || (!NO_SZ_CATS[cat] && z.some(function(x){ return /^\d+(?:\.\d+)?\s*cm$/i.test(x); }))) {
+  if (isShoe) {
     tip = '일본 사이즈(cm) = 한국 사이즈(mm) ÷ 10이에요. 브랜드마다 다르니 신어 보고 사세요.';
   } else if (z.length && z.some(function(x){ return /^W\d{2}/i.test(x); })) {
     tip = '허리 인치(W) 표기예요. 생지(논워시)는 세탁하면 줄어들 수 있으니 판매처 설명을 확인하세요.';
@@ -602,10 +605,17 @@ function sizeGuideHtml(s){
   } else if (z.length && z.every(function(x){ return /^(XXS|XS|S|M|L|XL|XXL|2XL|3XL|XXXL)$/i.test(x); })) {
     tip = '일본 브랜드는 같은 표기라도 작게 나오는 경우가 많아요. 실측으로 비교하세요.';
   }
-  var linkHtml = s.url ? '<a class="szg-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">실측표 보기 ↗</a>' : '';
+  var cmnHtml = '';
+  if (!isShoe) {
+    var parts = isBottom ? '허리, 총길이, 밑위, 허벅지' : '어깨 너비, 가슴 단면(겨드랑이 아래 가로), 총장, 소매 길이';
+    cmnHtml = hasMs
+      ? '<p class="szg-cmn"><button type="button" class="szg-msbtn" data-openms="1">위의 「실측 사이즈 보기 (cm)」</button>를 집에 있는 잘 맞는 옷과 비교하세요: ' + parts + '</p>'
+      : '<p class="szg-cmn">집에 있는 잘 맞는 옷을 재서 비교하세요: ' + parts + '</p>';
+  }
+  var linkHtml = (!hasMs && s.url) ? '<a class="szg-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">판매처 페이지에서 실측표 보기 ↗</a>' : '';
   return '<details class="szg"><summary>사이즈 고르는 법</summary><div class="szg-body">' +
     (tip ? '<p class="szg-tip">' + esc(tip) + '</p>' : '') +
-    '<p class="szg-cmn">집에 있는 잘 맞는 옷을 재서 비교하세요: 어깨 너비, 가슴 단면(겨드랑이 아래 가로), 총장, 소매 길이</p>' +
+    cmnHtml +
     linkHtml +
     '<ul class="szg-jp">' +
       '<li><strong lang="ja">試着してもいいですか?</strong> (시챠쿠 시테모 이이데스카?) — 입어 봐도 되나요?</li>' +
@@ -624,7 +634,7 @@ function specHtml(s){
       r[1].split(' · ').forEach(function(c){ var x = c.match(/^(.*?)\s*([0-9][0-9.~\/]*~?)$/); if (x) { var k = x[1].trim(); m[k] = x[2]; if (cols.indexOf(k) < 0) cols.push(k); } });
       return [r[0], m];
     });
-    h += '<details><summary>실측 사이즈 보기 (cm)</summary><div class="mt"><table><thead><tr><th>사이즈</th>' + cols.map(function(c){ return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.map(function(r){ return '<tr><td>' + esc(r[0]) + '</td>' + cols.map(function(c){ return '<td>' + esc(r[1][c] || '-') + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></details>';
+    h += '<details id="msDet"><summary>실측 사이즈 보기 (cm)</summary><div class="mt"><table><thead><tr><th>사이즈</th>' + cols.map(function(c){ return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.map(function(r){ return '<tr><td>' + esc(r[0]) + '</td>' + cols.map(function(c){ return '<td>' + esc(r[1][c] || '-') + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></details>';
   }
   h += '<small>출처: ' + esc(s.spSrc || '판매처') + ' 상품 설명을 번역해 정리했습니다. 실측은 판매처 기준이며 개체마다 1~2cm 차이가 날 수 있습니다.</small></div>';
   return h;
@@ -1217,6 +1227,7 @@ app.addEventListener('click', function(e){
   var t = e.target.closest('button'); if (!t) return;
   var d = t.dataset;
   if (d.back) { if (S.navDepth > 1 && history.length > 1) history.back(); else goHash('#/'); return; }
+  if (d.openms) { var ms = document.getElementById('msDet'); if (ms) { ms.open = true; ms.scrollIntoView({behavior:'smooth', block:'start'}); } return; }
   if (d.hs) {
     var box = t.parentNode && t.parentNode.querySelector('.stories, .chips, .frow, .grid');
     if (box) box.scrollBy({left: Number(d.hs) * Math.max(260, Math.round(box.clientWidth * 0.7)), behavior: 'smooth'});
