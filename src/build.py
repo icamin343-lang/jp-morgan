@@ -346,7 +346,7 @@ def seo_shell(
         "<body>\n"
         '<header class="top"><div class="w">'
         '<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><span>KIRA<i>KIRA</i></span><em class="lko" style="font-style:normal">키라키라</em></a>'
-        '<nav class="menu" aria-label="주요 메뉴"><a href="/#/ranking">절약률 순위</a><a href="/#/jponly">일본에서만</a><a href="/#/stores">일본 매장 지도</a><a href="/#/brands">브랜드</a><a href="/#/guide">면세 환급 안내</a><a href="/#/saved">관심 상품</a></nav>'
+        '<nav class="menu" aria-label="주요 메뉴"><a href="/#/ranking">절약률 순위</a><a href="/#/jponly">일본에서만</a><a href="/#/stores">일본 매장 지도</a><a href="/#/brands">브랜드</a><a href="/#/guide">면세 안내</a><a href="/#/saved">관심 상품</a></nav>'
         f'<div class="fx"><i></i><span>100엔 = <strong>{rate_str}원</strong><span class="fxd"> · {esc(fmt_date_kr(fx_date))} 기준</span></span></div>'
         "</div></header>\n"
         f'<main class="w">{body_html}</main>\n'
@@ -840,7 +840,7 @@ def generate_seo_pages(
                 f'<ul style="padding-left:18px;line-height:1.8"><li>{kr_txt}</li><li>{jp_txt}</li></ul>'
                 f'<p style="font-size:13px;color:#595959">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</p>'
                 + (
-                    f'<p style="font-size:13px;color:#B20710"><strong>일본 온라인몰 품절:</strong> {esc(it.get("urlShop") or "일본 판매처")} 온라인몰에서 최근 확인 시 모든 사이즈가 품절이었습니다.</p>'
+                    f'<p style="font-size:13px;color:#B20710"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(it.get("urlShop") or "일본 판매처")} 온라인몰 최근 확인 기준 품절).</p>'
                     if it.get("jpSoldOut") is True
                     else ""
                 )
