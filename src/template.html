@@ -1574,18 +1574,19 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .row.r-sv{font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .rows .rv-p{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
 @media (max-width:760px){
-  section#ranking.blk{padding-top:24px}
+  section#ranking.blk{padding-top:20px;scroll-margin-top:60px}
+  #jponly,#brands,#guide{scroll-margin-top:60px}
   #ranking .sh{gap:4px}
   #ranking .sh h2{font-size:var(--t-title1);line-height:var(--t-title1-lh)}
   #ranking > .wrap > .lead{margin:6px 0 0;font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
   .rank-calc-det{margin-top:6px}
-  .toolbar.rk-tb{margin-top:10px;gap:6px;flex-wrap:nowrap;align-items:center}
+  .toolbar.rk-tb{margin-top:10px;gap:6px;flex-wrap:wrap;align-items:center}
   .rk-tb .rk-desk-t,.rk-tb .rk-full{display:none}
-  .rk-tb .rk-ctrl-row{display:flex;align-items:center;gap:6px;flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .rk-tb .rk-ctrl-row{display:flex;align-items:center;justify-content:space-between;gap:6px;flex:1 1 100%;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   .rk-tb .rk-ctrl-row::-webkit-scrollbar{display:none}
-  .rk-tb .seg{flex:none;padding:3px;gap:2px}
-  .rk-tb .seg button{padding:6px 8px;font-size:var(--t-caption);line-height:var(--t-caption-lh);white-space:nowrap}
-  .rk-fbtn{display:inline-flex;align-items:center;gap:4px;flex:none;border:1px solid #D4D4D4;background:#fff;color:#111;border-radius:999px;padding:6px 11px;font:700 var(--t-caption)/var(--t-caption-lh) var(--font-system);cursor:pointer;white-space:nowrap}
+  .rk-tb .seg{flex:none;padding:2px;gap:1px}
+  .rk-tb .seg button{padding:5px 7px !important;font-size:12px !important;line-height:16px !important;white-space:nowrap}
+  .rk-fbtn{display:inline-flex;align-items:center;gap:4px;flex:none;border:1px solid #D4D4D4;background:#fff;color:#111;border-radius:999px;padding:5px 11px;font:700 var(--t-caption)/var(--t-caption-lh) var(--font-system);cursor:pointer;white-space:nowrap}
   .rk-fbtn.on,.rk-fbtn.open{background:#111;border-color:#111;color:#fff}
   .rk-fbtn .rk-fcnt{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 5px;border-radius:999px;background:var(--red);color:#fff;font-size:11px;font-weight:800;line-height:1}
   .rk-fpanel{display:none;margin-top:10px;padding:12px;border-radius:14px;background:#F6F6F6}
