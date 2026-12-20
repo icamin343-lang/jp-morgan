@@ -2854,8 +2854,8 @@
       "cat": "가방",
       "yen": 22000,
       "kr": 448000,
-      "js": "아마노자쿠 (일본 정식 취급점) 세금 포함가, 12/16 재확인",
-      "ks": "국내 편집샵 판매가 (아이엠샵 정가, 같은 품번 OL-RB-ZAC 확인)",
+      "js": "아마노자쿠 (일본 정식 취급점) 세금 포함가, 12/20 재확인",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가, 같은 품번 OL-RB-ZAC 확인, 12/20 재확인)",
       "ksrc": "IA",
       "it": "bag",
       "url": "https://www.amanojak.jp/products/2160-hender-scheme-4",
@@ -2867,8 +2867,8 @@
         "FREE (W21 × H30.5cm)"
       ],
       "spSrc": "아마노자쿠",
-      "checkedAt": "2026-12-16",
-      "jpCheckedAt": "2026-12-16"
+      "checkedAt": "2026-12-20",
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "TEATORA",
@@ -2886,7 +2886,8 @@
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/TT-CAP-001_AQ_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "TEATORA",
@@ -2914,7 +2915,8 @@
       "it": "hat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/HAT-001-AQ__04_2fac460a-b3df-474a-b6cc-8c2a20b0f353.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "REMI RELIEF",
@@ -5219,7 +5221,7 @@
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0123105010013_800_0060_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "VISVIM",
@@ -5515,7 +5517,7 @@
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/COURT-SWEAT-LS-1.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "UNLIKELY",
@@ -13934,7 +13936,7 @@
       "it": "belt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/3_cf4f8fe9-58f7-4ebc-828c-25d572a72c77.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "WAREHOUSE",
@@ -13959,7 +13961,7 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/1082-3-1.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "WAREHOUSE",
@@ -14157,7 +14159,7 @@
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/2214-1880-2.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "REMI RELIEF",
