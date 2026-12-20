@@ -709,8 +709,11 @@ footer .big{font-family:var(--font-system)!important;color:var(--red)}
 @media (max-width:760px){.rv-sum{grid-template-columns:1fr}.g2{grid-template-columns:1fr}.ph img{width:96px;height:120px}}
 
 /* 10초 후기 · 절약 통장 */
-.mybtn{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#F4F4F4;color:#111;text-decoration:none;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;white-space:nowrap}
+.mybtn{display:flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:#F4F4F4;color:#111;text-decoration:none;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;white-space:nowrap}
 .mybtn[hidden]{display:none}
+.mybtn .uico{width:15px;height:15px;flex:none;color:#555}
+.mybtn:hover .uico{color:#fff}
+.mybtn:hover b{color:#ff6b72 !important}
 .loginbtn{display:flex;align-items:center;gap:6px;padding:8px 14px;border:0;border-radius:999px;background:#FEE500;color:rgba(0,0,0,.85);font:700 var(--t-footnote)/var(--t-footnote-lh) var(--font-system);cursor:pointer;white-space:nowrap}
 .loginbtn[hidden]{display:none}
 .loginbtn svg,.kakao-btn svg{width:16px;height:16px;flex:none}
@@ -735,6 +738,10 @@ footer .big{font-family:var(--font-system)!important;color:var(--red)}
 .toast.out{opacity:0;transform:translate(-50%,20px);transition:all .5s}
 @keyframes tin{from{opacity:0;transform:translate(-50%,40px) scale(.9)}}
 .me-hero{margin-top:18px;background:#000;color:#fff;border-radius:22px;padding:40px}
+.me-id{display:inline-flex;align-items:center;gap:10px}
+.me-av{width:34px;height:34px;border-radius:50%;background:#222;color:#e5e5e5;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.me-av svg{width:18px;height:18px;display:block}
+.rv-nick-note{display:block;margin-top:5px;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;word-break:keep-all}
 .me-hero .kick{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:700;letter-spacing:.14em;color:#999}
 .me-hero h1{margin:12px 0 0;font:800 clamp(var(--t-large),5vw,60px)/1.05 var(--font-system);letter-spacing:-.04em}
 .me-hero h1 em{font-style:normal;color:var(--red)}
@@ -753,7 +760,7 @@ footer .big{font-family:var(--font-system)!important;color:var(--red)}
 .board li.me1{background:#111;color:#fff}
 .bk1{font:700 var(--t-title2)/var(--t-title2-lh) var(--font-system);color:var(--red)}
 .board small{color:#888;font-size:var(--t-caption);line-height:var(--t-caption-lh)}.board em{font-style:normal;font-weight:900}
-@media (max-width:760px){.me-hero{padding:26px}.me-stat{grid-template-columns:1fr 1fr 1fr;gap:8px}.me-stat b{font-size:var(--t-body);line-height:var(--t-body-lh)}.seg4{grid-template-columns:1fr 1fr}.mybtn span{display:none}}
+@media (max-width:760px){.me-hero{padding:26px}.me-stat{grid-template-columns:1fr 1fr 1fr;gap:8px}.me-stat b{font-size:var(--t-body);line-height:var(--t-body-lh)}.seg4{grid-template-columns:1fr 1fr}}
 .story .av.avl{background:#fff !important;padding:6px;overflow:hidden}.story .av.avl img{width:100%;height:100%;object-fit:contain;display:block;border-radius:50%}
 .story .av.avl{background:#fff !important;padding:6px;overflow:hidden}.story .av.avl img{width:100%;height:100%;object-fit:contain;display:block}
 @media (max-width:640px){.dimg.exph::after{content:"상품 리뷰 사진 아직 없음 · 종류별 예시 그림";white-space:normal;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:700;padding:8px 10px}}
@@ -913,17 +920,13 @@ nav.menu a .fc{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px
  .fx .fxd{display:none}
  .loginbtn{padding:7px 11px;font-size:var(--t-caption);line-height:var(--t-caption-lh);gap:5px;white-space:nowrap}
  .loginbtn .lfull{display:none}
- .mybtn{padding:7px 10px;font-size:var(--t-caption);line-height:var(--t-caption-lh)}
+ .mybtn{padding:6px 10px;font-size:var(--t-caption);line-height:var(--t-caption-lh);gap:5px}
  .banner b{font-size:var(--t-title3);line-height:var(--t-title3-lh)}
  .banner{padding:14px 16px}
  .thumb.exph::after{content:"리뷰 사진 없음 · 예시 그림" !important;white-space:nowrap !important;overflow:hidden;text-overflow:ellipsis;font-size:var(--t-caption)!important;line-height:var(--t-caption-lh)!important;padding:6px 8px !important}
 }
 
 /* v31 — usability fixes */
-.mybtn{padding:5px 14px 5px 5px}
-.mybtn .av{width:28px;height:28px;border-radius:50%;object-fit:cover;flex:none;display:inline-flex;align-items:center;justify-content:center;background:#FEE500;color:#191919;font-style:normal;font-weight:900;font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
-.mybtn .nk{font-style:normal;font-weight:800;max-width:7em;overflow:hidden;text-overflow:ellipsis}
-.mybtn .nk::after{content:'님';font-weight:600;margin-left:1px}
 
 #dBn,#buy,#reviews,#sim,#jpAsk,#msDet{scroll-margin-top:84px}
 .qsum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin:14px 0 4px;padding:12px 14px;border-radius:14px;background:#FFF1F1;color:var(--ink);text-decoration:none;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}

@@ -1454,14 +1454,27 @@ var RV = {db:null, user:null, assets:null, uid:null, owner:false, ready:false, e
 function rvList(k){ var out = []; Object.keys(RV.all).forEach(function(uid){ var m = RV.all[uid] || {}; var r = m[k]; if (r) out.push(Object.assign({uid: uid}, r)); }); return out.sort(function(a, b){ return (b.at || 0) - (a.at || 0); }); }
 function stars(n){ var s = ''; for (var i = 1; i <= 5; i++) s += '<i class="' + (i <= n ? 'on' : '') + '">★</i>'; return '<span class="stars">' + s + '</span>'; }
 var RL = ['', '별로예요', '그저 그래요', '괜찮아요', '좋아요', '최고예요'];
-RV.sort = 'new'; RV.photoOnly = false; RV.rate = 0; RV.files = []; RV.keep = [];
+RV.sort = 'new'; RV.photoOnly = false; RV.rate = 0; RV.files = []; RV.keep = []; RV.authorKey = ''; RV.useView = false;
+function sha256Hex16(str){
+  var s = String(str || '').trim().toLowerCase();
+  if (!s) return Promise.resolve('');
+  if (window.crypto && crypto.subtle && typeof TextEncoder !== 'undefined') {
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)).then(function(buf){
+      var a = new Uint8Array(buf), out = '';
+      for (var i = 0; i < 8; i++) out += ('0' + a[i].toString(16)).slice(-2);
+      return out;
+    }, function(){ return ''; });
+  }
+  return Promise.resolve('');
+}
+function myAuthorKey(){ return RV.useView ? (RV.authorKey || '') : (RV.uid || ''); }
 function starBar(v){ return '<span class="sb" aria-label="5점 만점에 ' + (Math.round(v * 10) / 10) + '점"><span class="bg">★★★★★</span><span class="fg" style="width:' + Math.max(0, Math.min(100, v / 5 * 100)) + '%">★★★★★</span></span>'; }
 function rvDate(r){ if (r.at) { var d = new Date(r.at); return d.getFullYear() + '.' + (d.getMonth() + 1) + '.' + d.getDate(); } return ''; }
 function reviewsHtml(s){
   var k = ckey(s);
   if (!RV.ready) return '<div class="rv-off">' + (RV.err || '후기를 불러오는 중입니다…') + '</div>';
   if (RV.offline) return '<div class="rv-off">' + esc(RV.err || '후기 서버에 연결하지 못했습니다.') + '<br><button type="button" class="rv-retry" data-retry="1">다시 연결하기</button></div>';
-  var L = rvList(k), mine = RV.uid && RV.all[RV.uid] && RV.all[RV.uid][k], n = L.length;
+  var mk = myAuthorKey(), L = rvList(k), mine = mk && RV.all[mk] && RV.all[mk][k], n = L.length;
   var avg = n ? L.reduce(function(a, r){ return a + (r.rating || 0); }, 0) / n : 0;
   var h = '';
   if (n) {
@@ -1491,8 +1504,8 @@ function reviewsHtml(s){
   if (RV.sort === 'high') V.sort(function(a, b){ return b.rating - a.rating || b.at - a.at; });
   if (RV.sort === 'low') V.sort(function(a, b){ return a.rating - b.rating || b.at - a.at; });
   h += V.length ? '<div class="rv-list k">' + V.map(function(r){
-    var canDel = RV.db && (r.uid === RV.uid || RV.owner), nm = r.nick || '익명';
-    return '<article class="rvi k"><div class="rh"><div class="who"><span class="av">' + esc(nm.charAt(0)) + '</span><b>' + esc(nm) + '</b></div>' + (r.receipt ? '<span class="vb">영수증 있음</span>' : '') + (r.save > 0 ? '<span class="sv">' + fmt(r.save) + '원 아낌</span>' : '') + (canDel ? '<button type="button" class="rv-del" data-rvact="del" data-uid="' + esc(r.uid) + '" style="margin-left:auto">삭제</button>' : '') + '</div>' +
+    var isMine = !!mk && r.uid === mk, canDel = RV.db && (isMine || (RV.owner && !RV.useView)), nm = r.nick || '익명';
+    return '<article class="rvi k"><div class="rh"><div class="who"><span class="av">' + esc(nm.charAt(0)) + '</span><b>' + esc(nm) + '</b></div>' + (r.receipt ? '<span class="vb">영수증 있음</span>' : '') + (r.save > 0 ? '<span class="sv">' + fmt(r.save) + '원 아낌</span>' : '') + (canDel ? '<button type="button" class="rv-del" data-rvact="del"' + (isMine ? ' data-mine="1"' : ' data-uid="' + esc(r.uid) + '"') + ' style="margin-left:auto">삭제</button>' : '') + '</div>' +
       '<div class="kst">' + starBar(r.rating) + '<span>' + (r.month ? esc(r.month) + ' 구매' : rvDate(r)) + '</span></div>' +
       (r.photos && r.photos.length ? '<div class="ph">' + r.photos.map(function(p){ return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener"><img src="' + esc(p.url) + '" alt="사용자가 올린 상품 사진" loading="lazy"></a>'; }).join('') + '</div>' : '') +
       (r.text ? '<p>' + esc(r.text) + '</p>' : '') +
@@ -1520,7 +1533,7 @@ function formHtml(s, mine){
     '<div class="fg"><label for="rvYen">실제 낸 가격 (엔, 세금 포함 영수증 금액)</label><input id="rvYen" name="yen" type="number" min="0" max="5000000" inputmode="numeric" placeholder="예: ' + (s.yen || 10000) + '" value="' + (m.yen || '') + '"></div>' +
     '<div class="prev" id="rvPrev">' + previewHtml(s, m.yen || '') + '</div>' +
     '<div class="g2"><div class="fg"><label for="rvSize">구매 사이즈</label><input id="rvSize" name="size" maxlength="20" placeholder="예: 32, M, 2" value="' + esc(m.size || '') + '"></div><div class="fg"><label for="rvStore">구매 매장</label><input id="rvStore" name="store" maxlength="40" placeholder="예: BEAMS 하라주쿠" value="' + esc(m.store || '') + '"></div></div>' +
-    '<div class="g2"><div class="fg"><label for="rvMonth">구매 시기</label><input id="rvMonth" name="month" type="month" value="' + esc(m.month || '') + '"></div><div class="fg"><label for="rvNick">닉네임</label><input id="rvNick" name="nick" maxlength="16" placeholder="비워 두면 익명" value="' + esc(m.nick || myNick()) + '"></div></div>' +
+    '<div class="g2"><div class="fg"><label for="rvMonth">구매 시기</label><input id="rvMonth" name="month" type="month" value="' + esc(m.month || '') + '"></div><div class="fg"><label for="rvNick">닉네임</label><input id="rvNick" name="nick" maxlength="16" placeholder="비워 두면 익명" value="' + esc(m.nick || myNick()) + '"><small class="rv-nick-note">카카오 이름은 공개되지 않아요</small></div></div>' +
     '<label class="ck"><input type="checkbox" name="receipt"' + (m.receipt ? ' checked' : '') + '> 영수증을 가지고 있습니다 (카드번호·이름이 보이는 영수증 사진은 올리지 마세요)</label></details>' +
     '<label class="ck"><input type="checkbox" name="agree"' + (mine ? ' checked' : '') + '> 직접 산 상품이고, 내 후기가 키라키라에 게시되는 것에 동의합니다.</label><p class="k-err" id="rvErrAgree"></p>' +
     '<div class="fa"><button type="button" class="rv-cancel" data-rvact="cancel">취소</button><button type="submit" class="rv-submit">' + (mine ? '후기 수정하기' : '후기 올리기') + '</button></div><p class="rv-msg" id="rvMsg" role="status"></p></form>';
@@ -1538,7 +1551,7 @@ function shrink(file){
 }
 document.addEventListener('click', function(e){
   var t = e.target.closest('[data-rvact="open"]');
-  if (t) { var sec = app.querySelector('.rvw'), s0 = sec && ALL.filter(function(d){ return ckey(d) === sec.dataset.rv; })[0]; var mine = s0 && RV.uid && RV.all[RV.uid] && RV.all[RV.uid][ckey(s0)]; RV.rate = Number(t.dataset.rate) || (mine ? mine.rating : 0); RV.files = []; RV.keep = mine && mine.photos ? mine.photos.slice() : []; }
+  if (t) { var sec = app.querySelector('.rvw'), s0 = sec && ALL.filter(function(d){ return ckey(d) === sec.dataset.rv; })[0]; var mk0 = myAuthorKey(), mine = s0 && mk0 && RV.all[mk0] && RV.all[mk0][ckey(s0)]; RV.rate = Number(t.dataset.rate) || (mine ? mine.rating : 0); RV.files = []; RV.keep = mine && mine.photos ? mine.photos.slice() : []; }
   var c = e.target.closest('[data-rvact="cancel"]'); if (c) { RV.rate = 0; RV.files = []; RV.keep = []; }
   var sr = e.target.closest('[data-setrate]');
   if (sr) { var v = Number(sr.dataset.setrate), f = document.getElementById('rvForm'); RV.rate = v; f.rating.value = v; f.querySelectorAll('[data-setrate]').forEach(function(b){ var on = Number(b.dataset.setrate) <= v; b.classList.toggle('on', on); b.setAttribute('aria-checked', Number(b.dataset.setrate) === v); }); document.getElementById('rvLbl').textContent = RL[v]; document.getElementById('rvErrRate').textContent = ''; }
@@ -1566,7 +1579,8 @@ function previewHtml(s, v){
   var sv = s.kr - paidWon(y);
   return sv > 0 ? '면세 환급 기준 ' + fmt(paidWon(y)) + '원 → <b>+' + fmt(sv) + '원 적립 예정</b>' : '한국보다 ' + fmt(-sv) + '원 더 냈어요. 후기는 다른 사람에게 큰 도움이 돼요.';
 }
-function myNick(){ var m = RV.uid && RV.all[RV.uid]; return (m && m._profile && m._profile.nick) || RV.kakaoNick || ''; }
+function myNick(){ var mk = myAuthorKey(), m = mk && RV.all[mk]; return (m && m._profile && m._profile.nick) || ''; }
+var USER_SVG = '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4.5 20c0-4.1 3.4-7 7.5-7s7.5 2.9 7.5 7" fill="currentColor"/></svg>';
 var KAKAO_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg>';
 function loginCta(label){ return '<button type="button" class="kakao-btn" data-login="1">' + KAKAO_SVG + esc(label) + '</button><p class="rv-note">로그인하면 후기를 남길 때마다 아낀 금액이 「내 절약 금액」에 쌓여요.</p>'; }
 function userStats(uid){
@@ -1581,10 +1595,9 @@ function drawMyBtn(){
   var b = document.getElementById('myBtn'); if (!b) return;
   var lb = document.getElementById('loginBtn'); if (lb) lb.hidden = !(!RV.uid && /^https?:$/.test(location.protocol));
   if (!RV.db || !RV.uid) { b.hidden = true; return; }
-  var st = userStats(RV.uid); b.hidden = false;
-  var nk = myNick() || '내 계정', im = /^https:\/\//.test(RV.kakaoImg || '') ? RV.kakaoImg.replace(/^http:/, 'https:') : '';
-  b.setAttribute('aria-label', nk + ' 님으로 로그인됨 · 내 절약 금액 ' + fmt(st.total) + '원');
-  b.innerHTML = (im ? '<img class="av" src="' + esc(im) + '" alt="" referrerpolicy="no-referrer">' : '<i class="av">' + esc(nk.slice(0, 1)) + '</i>') + '<em class="nk">' + esc(nk) + '</em><span>절약</span><b>' + fmt(st.total) + '원</b>';
+  var st = userStats(myAuthorKey()); b.hidden = false;
+  b.setAttribute('aria-label', '내 절약 금액 ' + fmt(st.total) + '원');
+  b.innerHTML = USER_SVG + '<span>내 절약</span><b>' + fmt(st.total) + '원</b>';
 }
 function toast(html){
   var t = document.createElement('div'); t.className = 'toast'; t.innerHTML = html; document.body.appendChild(t);
@@ -1595,15 +1608,15 @@ function mePage(){
   if (!BE && !RV.offline && /^https?:$/.test(location.protocol)) { ensureSupabase().catch(function(){}); }
   if (!RV.ready) { app.innerHTML = h + '<p class="rv-off">불러오는 중입니다…</p></div>'; return; }
   if (!RV.db || !RV.uid) { app.innerHTML = h + '<div class="me-hero"><span class="kick">MY SAVINGS</span><h1>내 절약 금액</h1>' + (RV.offline ? '<p>' + esc(RV.err || '로그인 서버에 연결하지 못했습니다.') + '</p><button type="button" class="rv-retry" data-retry="1">다시 연결하기</button>' : '<p>카카오로 로그인하고 후기를 남기면 아낀 금액이 계속 쌓입니다.</p>' + loginCta('카카오로 시작하기')) + '</div></div>'; return; }
-  var st = userStats(RV.uid), lv = levelOf(st.total), pct = lv.next ? Math.min(100, (st.total - lv.at) / (lv.next[0] - lv.at) * 100) : 100;
-  h += '<div class="me-hero"><span class="kick">MY SAVINGS · ' + esc(st.nick || '익명') + '</span><h1>지금까지 <em>' + fmt(st.total) + '원</em> 아꼈어요</h1>' +
+  var mk = myAuthorKey(), st = userStats(mk), lv = levelOf(st.total), pct = lv.next ? Math.min(100, (st.total - lv.at) / (lv.next[0] - lv.at) * 100) : 100;
+  h += '<div class="me-hero"><div class="me-id"><span class="me-av" aria-hidden="true">' + USER_SVG + '</span><span class="kick">MY SAVINGS · ' + esc(st.nick || '내 계정') + '</span></div><h1>지금까지 <em>' + fmt(st.total) + '원</em> 아꼈어요</h1>' +
     '<div class="lv"><span class="lvb">' + lv.name + '</span>' + (lv.next ? '<span>' + lv.next[1] + '까지 ' + fmt(lv.next[0] - st.total) + '원</span>' : '<span>최고 등급이에요</span>') + '</div><div class="lvbar"><i style="width:' + pct + '%"></i></div>' +
     '<div class="me-stat"><div><b>' + st.n + '</b><span>남긴 후기</span></div><div><b>' + st.list.filter(function(x){ return !x.d || !x.d.kr; }).length + '</b><span>일본 득템</span></div><div><b>' + (st.n ? fmt(st.total / st.n) : 0) + '원</b><span>한 개당 평균 절약</span></div></div></div>';
   h += '<section class="blk"><div class="sh"><span class="no">MY HAUL · 저장 내역</span><h2>내가 산 것</h2></div>' + (st.list.length ? '<div class="haul">' + st.list.map(function(x){
     var d = x.d, r = x.r; return '<a class="hl" href="' + (d ? itemHref(d.id) : '#/me') + '"' + (d ? ' data-item="' + d.id + '"' : '') + '><div><small>' + esc(d ? d.ko : '') + (r.month ? ' · ' + esc(r.month) : '') + '</small><b>' + esc(d ? itemTitle(d) : '삭제된 상품') + '</b><span>' + (r.yen ? '¥' + Number(r.yen).toLocaleString('ja-JP') : '가격 미입력') + (r.store ? ' · ' + esc(r.store) : '') + '</span></div><em>' + (r.save > 0 ? '+' + fmt(r.save) + '원' : (d && !d.kr ? '일본 득템' : '0원')) + '</em></a>';
   }).join('') + '</div>' : '<p class="rv-empty">아직 저장된 절약 금액이 없어요. 일본에서 산 상품의 상세 화면에서 「10초 후기」를 남겨 보세요.</p>') + '</section>';
   var board = Object.keys(RV.all).map(function(uid){ var s2 = userStats(uid); return {uid: uid, nick: s2.nick, total: s2.total, n: s2.n}; }).filter(function(x){ return x.n; }).sort(function(a, b){ return b.total - a.total; }).slice(0, 10);
-  h += '<section class="blk"><div class="sh"><span class="no">LEADERBOARD · 득템왕</span><h2>절약 순위</h2></div>' + (board.length ? '<ol class="board">' + board.map(function(x, i){ return '<li class="' + (x.uid === RV.uid ? 'me1' : '') + '"><span class="bk1">' + (i + 1) + '</span><b>' + esc(x.nick || '익명') + (x.uid === RV.uid ? ' (나)' : '') + '</b><small>후기 ' + x.n + '개</small><em>' + fmt(x.total) + '원</em></li>'; }).join('') + '</ol>' : '<p class="rv-empty">첫 번째 득템왕이 되어 보세요.</p>') + '</section>' + (BE && BE.mode === 'sb' ? '<button type="button" class="logout" data-logout="1">로그아웃</button><button type="button" class="withdraw" data-withdraw="1">회원 탈퇴</button>' : '') + '</div>';
+  h += '<section class="blk"><div class="sh"><span class="no">LEADERBOARD · 득템왕</span><h2>절약 순위</h2></div>' + (board.length ? '<ol class="board">' + board.map(function(x, i){ return '<li class="' + (mk && x.uid === mk ? 'me1' : '') + '"><span class="bk1">' + (i + 1) + '</span><b>' + esc(x.nick || '익명') + (mk && x.uid === mk ? ' (나)' : '') + '</b><small>후기 ' + x.n + '개</small><em>' + fmt(x.total) + '원</em></li>'; }).join('') + '</ol>' : '<p class="rv-empty">첫 번째 득템왕이 되어 보세요.</p>') + '</section>' + (BE && BE.mode === 'sb' ? '<button type="button" class="logout" data-logout="1">로그아웃</button><button type="button" class="withdraw" data-withdraw="1">회원 탈퇴</button>' : '') + '</div>';
   app.innerHTML = h; window.scrollTo(0, 0);
 }
 app.addEventListener('input', function(e){ if (e.target.id === 'rvYen') { var sec = app.querySelector('.rvw'), s = sec && ALL.filter(function(d){ return ckey(d) === sec.dataset.rv; })[0]; if (s) document.getElementById('rvPrev').innerHTML = previewHtml(s, e.target.value); } });
@@ -1787,7 +1800,8 @@ app.addEventListener('click', function(e){
   if (act === 'open' || act === 'cancel') { RV.open = act === 'open'; document.getElementById('rvBody').innerHTML = reviewsHtml(s); if (RV.open) { var f = document.getElementById('rvForm'); if (f) f.scrollIntoView({behavior:'smooth', block:'center'}); } return; }
   if (act === 'del') {
     if (!confirmDel(b)) return;
-    BE.del(b.dataset.uid, ckey(s)).then(rvRefresh, function(){ alert('삭제하지 못했습니다. 잠시 후 다시 시도해 주세요.'); });
+    var targetUid = b.dataset.mine === '1' ? RV.uid : b.dataset.uid;
+    BE.del(targetUid, ckey(s)).then(rvRefresh, function(){ alert('삭제하지 못했습니다. 잠시 후 다시 시도해 주세요.'); });
   }
 });
 function confirmDel(b){ if (b.dataset.sure) return true; b.dataset.sure = '1'; b.textContent = '정말 삭제?'; setTimeout(function(){ b.textContent = '삭제'; delete b.dataset.sure; }, 3000); return false; }
@@ -1851,7 +1865,7 @@ app.addEventListener('submit', function(e){
     var r = {rating: Number(f.rating.value) || 5, size: f.size.value.trim(), fit: f.fit.value, store: f.store.value.trim(), yen: Math.max(0, Math.round(Number(f.yen.value) || 0)), month: f.month.value, nick: f.nick.value.trim(), text: f.text.value.trim(), receipt: f.receipt.checked, photos: (RV.keep || []).concat(ups.map(function(u){ return {id: u.id, url: u.url}; })), at: Date.now()};
     var d0 = ALL.filter(function(d){ return ckey(d) === k; })[0];
     if (r.yen && d0) { r.paidWon = Math.round(paidWon(r.yen)); r.save = d0.kr ? Math.round(d0.kr - r.paidWon) : 0; r.krAt = d0.kr || 0; }
-    var before = userStats(RV.uid).total;
+    var before = userStats(myAuthorKey()).total;
     RV.lastGain = {gain: Math.max(0, r.save || 0), total: before + Math.max(0, r.save || 0), jp: d0 && !d0.kr && r.yen};
     return BE.save(k, r);
   }).then(function(){ RV.open = false; RV.busy = false; RV.rate = 0; RV.files = []; RV.keep = []; rvRefresh(); var g = RV.lastGain || {}; var lv2 = levelOf(g.total || 0); toast(g.gain ? '<b>+' + fmt(g.gain) + '원 절약 저장!</b><span>내 절약 금액 ' + fmt(g.total) + '원 · ' + lv2.name + (lv2.next ? ' · ' + lv2.next[1] + '까지 ' + fmt(lv2.next[0] - g.total) + '원' : '') + '</span><a href="#/me">내 절약 금액 보기 →</a>' : (g.jp ? '<b>일본 득템 +1</b><span>후기가 등록됐어요.</span><a href="#/me">내 절약 금액 보기 →</a>' : '<b>후기가 등록됐어요</b><span>고맙습니다. 다른 여행자에게 큰 도움이 돼요.</span>')); var s2 = ALL.filter(function(d){ return ckey(d) === k; })[0]; if (s2) document.getElementById('rvBody').innerHTML = reviewsHtml(s2); }, function(err){
@@ -1885,20 +1899,29 @@ function sbInit(){
   if (!window.supabase || !window.supabase.createClient) return Promise.reject('nolib');
   var sb = window.supabase.createClient(SB_URL, SB_KEY, {auth:{persistSession:true, autoRefreshToken:true, detectSessionInUrl:true, flowType:'pkce'}});
   var web = /^https?:$/.test(location.protocol);
-  function toR(x){ return {rating:x.rating || 0, size:x.size || '', fit:x.fit || '', store:x.store || '', yen:x.yen || 0, month:x.month || '', nick:x.nick || '', text:x.body || '', receipt:!!x.receipt, photos:Array.isArray(x.photos) ? x.photos : [], at:Date.parse(x.created_at) || 0, paidWon:x.paid_won || 0, save:x.save_won || 0, krAt:x.kr_at || 0}; }
   function load(){
-    return sb.from('reviews').select('*').order('created_at', {ascending:false}).limit(5000).then(function(res){
-      if (res.error) throw res.error;
-      var all = {}; (res.data || []).forEach(function(x){ var m = all[x.user_id] || (all[x.user_id] = {}); m[x.item_key] = toR(x); if (x.nick && !m._profile) m._profile = {nick:x.nick}; });
-      RV.all = all; RV.ready = true; RV.err = '';
+    return sb.from('reviews_public').select('*').order('created_at', {ascending:false}).limit(5000).then(function(res){
+      if (!res.error) {
+        RV.useView = true;
+        RV.all = mapReviews(res.data || [], true);
+        RV.ready = true; RV.err = '';
+        return;
+      }
+      return sb.from('reviews').select('*').order('created_at', {ascending:false}).limit(5000).then(function(res2){
+        if (res2.error) throw res2.error;
+        RV.useView = false;
+        RV.all = mapReviews(res2.data || [], false);
+        RV.ready = true; RV.err = '';
+      });
     });
   }
   function setUser(sess){
-    var u = sess && sess.user, md = (u && u.user_metadata) || {};
-    RV.uid = u ? u.id : null; RV.db = u ? BE : null; RV.assets = u ? BE : null; RV.owner = false;
-    RV.kakaoNick = u ? String(md.name || md.full_name || md.nickname || md.preferred_username || md.user_name || '').slice(0, 16) : '';
-    RV.kakaoImg = u ? String(md.avatar_url || md.picture || md.profile_image || '') : '';
-    if (u) setTimeout(function(){ sb.from('admins').select('user_id').eq('user_id', u.id).maybeSingle().then(function(r){ RV.owner = !!(r && r.data); rvRefresh(); }); }, 0);
+    var u = sess && sess.user;
+    RV.uid = u ? u.id : null; RV.authorKey = ''; RV.db = u ? BE : null; RV.assets = u ? BE : null; RV.owner = false;
+    if (u) {
+      sha256Hex16(u.id).then(function(k){ if (RV.uid === u.id) { RV.authorKey = k; rvRefresh(); } });
+      setTimeout(function(){ sb.from('admins').select('user_id').eq('user_id', u.id).maybeSingle().then(function(r){ RV.owner = !!(r && r.data); rvRefresh(); }); }, 0);
+    }
   }
   BE = {
     mode:'sb', sb:sb, load:load,
@@ -1942,7 +1965,7 @@ function sbInit(){
     try { history.replaceState(null, '', location.pathname + (location.hash && /^#\//.test(location.hash) ? location.hash : '')); } catch (e) {}
   }
   var timeout = new Promise(function(res){ setTimeout(function(){ res('T'); }, window.claude ? 2500 : 7000); });
-  return Promise.race([sb.auth.getSession().then(function(s){ setUser(s.data && s.data.session); return load(); }), timeout]).then(function(v){
+  return Promise.race([sb.auth.getSession().then(function(s){ setUser(s.data && s.data.session); var wk = RV.uid ? sha256Hex16(RV.uid).then(function(k){ if (RV.uid) RV.authorKey = k; }) : Promise.resolve(); return Promise.all([wk, load()]); }), timeout]).then(function(v){
     if (v === 'T') throw {network:true};
     RV.offline = false;
     if (q.get('code')) { try { history.replaceState(null, '', location.pathname + (location.hash || '#/')); } catch (e) {} }
@@ -1952,7 +1975,7 @@ function sbInit(){
         if (ev === 'SIGNED_IN' && !was) {
           var back = ''; try { back = sessionStorage.getItem('jp_after') || ''; sessionStorage.removeItem('jp_after'); } catch (e) {}
           if (back && back !== routeKey()) goRoute(back);
-          toast('<b>' + esc(RV.kakaoNick || '카카오') + ' 님, 환영해요</b><span>이제 후기를 남기면 절약 금액이 쌓여요.</span><a href="/#/me">내 절약 금액 보기 →</a>');
+          toast('<b>환영해요</b><span>이제 후기를 남기면 절약 금액이 쌓여요.</span><a href="/#/me">내 절약 금액 보기 →</a>');
         }
       }
     });
@@ -1970,20 +1993,27 @@ function sbInit(){
   });
 }
 var BE = null, sbLoadP = null;
-function mapReviews(rows){
+function mapReviews(rows, fromView){
   var all = {};
   (rows || []).forEach(function(x){
-    var m = all[x.user_id] || (all[x.user_id] = {});
+    var ak = fromView ? x.author_key : (x.author_key || x.user_id);
+    if (!ak) return;
+    var m = all[ak] || (all[ak] = {});
     m[x.item_key] = {rating:x.rating || 0, size:x.size || '', fit:x.fit || '', store:x.store || '', yen:x.yen || 0, month:x.month || '', nick:x.nick || '', text:x.body || '', receipt:!!x.receipt, photos:Array.isArray(x.photos) ? x.photos : [], at:Date.parse(x.created_at) || 0, paidWon:x.paid_won || 0, save:x.save_won || 0, krAt:x.kr_at || 0};
     if (x.nick && !m._profile) m._profile = {nick:x.nick};
   });
   return all;
 }
 function loadReviewsLite(){
-  return fetch(SB_URL + '/rest/v1/reviews?select=*&order=created_at.desc&limit=5000', {
-    headers: {'apikey': SB_KEY, 'Authorization': 'Bearer ' + SB_KEY}
-  }).then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function(rows){
-    RV.all = mapReviews(rows); RV.ready = true; RV.offline = false; RV.err = ''; rvRefresh();
+  var hdr = {'apikey': SB_KEY, 'Authorization': 'Bearer ' + SB_KEY};
+  return fetch(SB_URL + '/rest/v1/reviews_public?select=*&order=created_at.desc&limit=5000', {headers: hdr}).then(function(r){
+    if (r.ok) return r.json().then(function(rows){ return {rows: rows, fromView: true}; });
+    return fetch(SB_URL + '/rest/v1/reviews?select=*&order=created_at.desc&limit=5000', {headers: hdr}).then(function(r2){
+      if (!r2.ok) throw new Error('HTTP ' + r2.status);
+      return r2.json().then(function(rows){ return {rows: rows, fromView: false}; });
+    });
+  }).then(function(out){
+    RV.useView = out.fromView; RV.all = mapReviews(out.rows, out.fromView); RV.ready = true; RV.offline = false; RV.err = ''; rvRefresh();
   }, function(){
     RV.ready = true; RV.offline = true; RV.err = '로그인·후기 서버(Supabase)에 연결하지 못했습니다.'; rvRefresh();
   });
