@@ -202,6 +202,16 @@ footer .big{font-family:var(--font-system);font-size:clamp(var(--t-large),9vw,12
 .cr .pc .t{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:700;color:var(--sub);margin-top:4px}
 .mapwrap{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:16px;margin-top:14px}
 .slist{display:flex;flex-direction:column;gap:10px;max-height:460px;overflow:auto;padding-right:4px}
+.pstag{display:inline-block;margin:0 0 6px;padding:2px 9px;border-radius:999px;background:#FBE3E4;color:#B20710;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:800}
+.sbtn .pstag{display:table}
+.sbtn.on .pstag{background:#fff;color:#B20710}
+.jpask{margin-top:22px;padding:18px;border-radius:20px;background:var(--paper,#fff);box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.jpask h3{margin:0 0 6px;font-size:var(--t-title3);line-height:var(--t-title3-lh)}
+.jpask .lead{margin:0 0 12px}
+.jpask .seg{margin-bottom:10px}
+.jpask .chips2{margin:0 0 12px}
+.jpt{font-size:var(--t-title3);line-height:1.6;font-weight:700;padding:14px 16px;border-radius:14px;background:#F4F4F4;color:#111;word-break:keep-all;overflow-wrap:anywhere}
+.jpko{margin:8px 0 12px;color:#595959;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .sbtn{text-align:left;font-family:inherit;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:12px 14px;cursor:pointer}
 .sbtn.on{background:var(--ink);color:var(--cream)}
 .sbtn.on .a,.sbtn.on .c{color:var(--sky)}
@@ -2174,8 +2184,13 @@ function detail(id){
   h += '<p class="note">' + (pmNote ? pmNote + ' · ' : '') + '환율 기준 ' + esc(dotDate(FX.date)) + '. 2026년 11월 1일부터 일본 면세는 「매장에서 세금 포함 결제 → 출국 때 세관 확인 → 소비세 환급」 순서입니다. 같은 매장에서 하루 5,000엔 이상(세금 제외) 사고, 산 날부터 90일 안에 직접 가지고 출국해야 합니다. 매장에 따라 환급 수수료를 뗄 수 있습니다. <a href="#/guide">면세 환급 안내 보기</a></p><a class="rp-link" href="#/report" data-reportitem="' + s.id + '">가격·정보가 달라졌나요? 수정 제보하기 →</a></div></div>';
   h += '<section class="blk rvw" id="reviews" data-rv="' + esc(ckey(s)) + '"><div class="sh"><span class="no">REVIEWS · 실구매 후기</span><h2>구매 후기</h2></div><div id="rvBody">' + reviewsHtml(s) + '</div></section>';
   // stores
-  S.mapKeys = [s.brand]; if (S.mapB !== s.brand) { S.mapB = s.brand; S.mapI = 0; }
-  h += '<section class="blk" id="buy"><h2>일본에서 구할 수 있는 곳</h2><p class="lead">' + esc(josa(B[s.brand] ? B[s.brand].ko : s.brand, '을/를')) + ' 살 수 있는 직영점과 취급 편집샵입니다. 매장을 누르면 지도가 바뀝니다.</p><div id="mapsec">' + mapSection([s.brand]) + '</div>';
+  var mk = '@' + s.id, sh0 = shopOf(s), psN = shopStores(s).length, bko = B[s.brand] ? B[s.brand].ko : s.brand;
+  S.mapKeys = [mk]; if (S.mapB !== mk) { S.mapB = mk; S.mapI = 0; }
+  var buyLead = psN
+    ? '이 상품의 일본 가격은 <strong>' + esc(shopName(s)) + '</strong>에서 확인했습니다. 「가격 확인 매장」 표시가 붙은 곳이 그 매장이고, 아래로 ' + esc(bko) + ' 직영점과 다른 취급점이 이어집니다. 매장을 누르면 지도가 바뀝니다.'
+    : (sh0 && sh0.online ? '이 상품의 일본 가격은 <strong>' + esc(shopName(s)) + '</strong> 기준이라, 아래 매장 가격은 조금 다를 수 있습니다. ' + esc(josa(bko, '을/를')) + ' 살 수 있는 매장입니다.' : esc(josa(bko, '을/를')) + ' 살 수 있는 직영점과 취급 편집샵입니다. 매장을 누르면 지도가 바뀝니다.');
+  h += '<section class="blk" id="buy"><h2>일본에서 구할 수 있는 곳</h2><p class="lead">' + buyLead + '</p><div id="mapsec">' + mapSection([mk]) + '</div>';
+  h += jpAskHtml(s);
   h += '</section>';
   var rel = ALL.filter(function(d){ return d.brand === s.brand && d.id !== s.id && d.yen; }).sort(function(a,b){ return (b.pct||0) - (a.pct||0); }).slice(0, 4);
   var sim = simOf(s);
@@ -2199,14 +2214,44 @@ function copyAddr(txt){
     ta.remove();
   }
 }
-function storesOf(k){ var key = (SJ.alias && SJ.alias[k]) || k; return (SJ.stores[key] || []).map(function(x){ return Object.assign({brand:k}, x); }); }
+function storesOf(k){
+  if (String(k).charAt(0) === '@') {
+    var d = ALL[+String(k).slice(1)]; if (!d) return [];
+    var a = shopStores(d), seen = {};
+    a.forEach(function(x){ seen[x.address] = 1; });
+    return a.concat(storesOf(d.brand).filter(function(x){ return !seen[x.address]; }));
+  }
+  var key = (SJ.alias && SJ.alias[k]) || k; return (SJ.stores[key] || []).map(function(x){ return Object.assign({brand:k}, x); });
+}
+/* 일본 가격을 확인한 곳(urlShop)의 실제 매장. data/stores.json의 shops 참고 */
+function shopOf(d){ return d && d.urlShop && SJ.shops ? SJ.shops[d.urlShop] || null : null; }
+function shopName(d){
+  var sh = shopOf(d); if (!sh) return '';
+  if (sh.label) return sh.label;
+  if (sh.ref && SJ.groups && SJ.groups[sh.ref]) return SJ.groups[sh.ref].ko.replace(/\s*\(.*?\)\s*/g, '');
+  return d.urlShop;
+}
+function shopStores(d){
+  var sh = shopOf(d); if (!sh || sh.online) return [];
+  var list = [];
+  if (sh.ref) list = (SJ.stores[sh.ref] || []).map(function(x){ return Object.assign({brand: sh.ref.charAt(0) === '_' ? sh.ref : d.brand}, x); });
+  else if (sh.match) {
+    list = storesOf(d.brand).filter(function(x){ return x.name.indexOf(sh.match) >= 0; });
+    if (!list.length) {
+      var got = {};
+      Object.keys(SJ.stores).forEach(function(k){ (SJ.stores[k] || []).forEach(function(x){ if ((sh.names || []).indexOf(x.name) >= 0 && !got[x.name]) { got[x.name] = 1; list.push(Object.assign({brand: d.brand}, x)); } }); });
+    }
+  }
+  return list.map(function(x){ return Object.assign({}, x, {ps: true}); });
+}
 var ALL_ST = null;
 function allStores(){
   if (ALL_ST) return ALL_ST;
   var out = [];
   Object.keys(SJ.stores || {}).forEach(function(k){
-    var ko = k === '_DIVERSE' ? 'DIVERSE CITY (편집샵)' : ((B[k] && B[k].ko) || k);
-    var dispBrand = k === '_DIVERSE' ? '편집샵 (11개 브랜드 취급)' : (ko + ' · ' + k);
+    var g = SJ.groups && SJ.groups[k];
+    var ko = g ? g.ko : (k === '_DIVERSE' ? 'DIVERSE CITY (편집샵)' : ((B[k] && B[k].ko) || k));
+    var dispBrand = g ? g.disp : (k === '_DIVERSE' ? '편집샵 (11개 브랜드 취급)' : (ko + ' · ' + k));
     (SJ.stores[k] || []).forEach(function(x){
       out.push(Object.assign({}, x, {brand: k, ko: ko, dispBrand: dispBrand, hay: norm(k + ' ' + ko + ' ' + x.city + ' ' + x.name + ' ' + x.area + ' ' + x.address)}));
     });
@@ -2254,7 +2299,7 @@ function pickAllStore(i){
   var gc = document.getElementById('gcopy'); if (gc) gc.dataset.copyaddr = cur.address;
   var gl = document.getElementById('glink'); if (gl) gl.href = gUrl(cur);
   var gb = document.getElementById('gbrand');
-  if (cur.brand !== '_DIVERSE') {
+  if (String(cur.brand).charAt(0) !== '_') {
     if (gb) { gb.href = '#/search/' + encodeURIComponent(cur.ko); gb.textContent = cur.ko + ' 상품 보기'; gb.hidden = false; }
   } else if (gb) { gb.hidden = true; }
 }
@@ -2266,15 +2311,55 @@ function mapSection(keys){
   var h = '';
   if (withSt.length > 1) h += '<div class="chips" style="margin-top:12px">' + withSt.map(function(k){ return '<button type="button" class="chip' + (S.mapB===k?' on':'') + '" data-mb="' + esc(k) + '">' + esc(B[k] ? B[k].ko : k) + ' 매장 ' + storesOf(k).length + '곳</button>'; }).join('') + '</div>';
   var miss = keys.filter(function(k){ return !storesOf(k).length; });
-  h += '<div class="mapwrap"><div class="slist">' + st.map(function(x, i){ return '<button type="button" class="sbtn' + (x === cur ? ' on' : '') + '" data-ms="' + i + '"><span class="c">' + esc(x.city) + '</span><span class="n">' + esc(x.name) + '</span><span class="a">' + esc(x.area) + '</span><span class="a">' + esc(x.hours) + '</span></button>'; }).join('') + '</div>';
+  h += '<div class="mapwrap"><div class="slist">' + st.map(function(x, i){ return '<button type="button" class="sbtn' + (x === cur ? ' on' : '') + '" data-ms="' + i + '">' + (x.ps ? '<span class="pstag">가격 확인 매장</span>' : '') + '<span class="c">' + esc(x.city) + '</span><span class="n">' + esc(x.name) + '</span><span class="a">' + esc(x.area) + '</span><span class="a">' + esc(x.hours) + '</span></button>'; }).join('') + '</div>';
   h += '<div class="mapbox">' + (MAP_OK ? '<iframe id="gmap" title="' + esc(cur.name) + ' 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + mapUrl(cur) + '"></iframe>' : '<div class="nomap">' + ART.suitcase() + '<strong>지도는 실제 사이트에서 표시됩니다</strong><span>미리보기 화면에서는 외부 지도를 불러올 수 없습니다. 아래 버튼으로 구글 지도에서 확인해 주세요.</span></div>') + '<div class="mf"><span id="gaddr">' + esc(cur.address) + '</span><div class="mf-btns"><button type="button" class="copybtn" id="gcopy" data-copyaddr="' + esc(cur.address) + '">주소 복사</button><a id="glink" target="_blank" rel="noopener" href="' + gUrl(cur) + '">구글 지도에서 길찾기 ↗</a></div></div></div></div>';
   if (miss.length) {
-    var mNames = miss.map(function(k){ return B[k] ? B[k].ko : k; });
+    var mNames = miss.map(function(k){ if (String(k).charAt(0) === '@') { var dd = ALL[+String(k).slice(1)]; k = dd ? dd.brand : k; } return B[k] ? B[k].ko : k; });
     var mLast = mNames.pop();
     h += '<p class="note">' + esc((mNames.length ? mNames.join(', ') + ', ' : '') + josa(mLast, '은/는')) + ' 매장 정보를 정리하고 있습니다.</p>';
   }
   h += '<p class="note">매장 정보 ' + SJ.checkedAt + ' 확인 · 방문 전 영업시간과 재고를 확인해 주세요. <a href="#/stores">전체 일본 매장 ' + allStores().length + '곳 지도로 보기 →</a></p>';
   return h;
+}
+/* 매장 재고 문의 일본어 문구 */
+function latinName(d){
+  var c = [d.name_original, d.name].filter(Boolean).map(String);
+  for (var i = 0; i < c.length; i++) if (!/[\uAC00-\uD7A3]/.test(c[i])) return c[i];
+  return '';
+}
+function jpAskText(s){
+  var sz = S.jpSz || '', code = String(s.code || '').toUpperCase(), nm = latinName(s);
+  if (S.jpM === 'call') {
+    return {ja: 'お忙しいところ失礼します。在庫を確認したいのですが、\n' + s.brand + 'の品番「' + code + '」' + (nm ? '（' + nm + '）' : '') + '、サイズ' + (sz || '〇〇') + 'の在庫はございますか？\n近いうちにお店に伺う予定です。取り置きはお願いできますか？',
+      ko: '바쁘신데 실례합니다. 재고를 확인하고 싶은데요, ' + s.brand + ' 품번 「' + code + '」, 사이즈 ' + (sz || '○○') + ' 재고 있나요? 조만간 매장에 갈 예정인데, 따로 보관해 주실 수 있나요?'};
+  }
+  return {ja: 'すみません、この商品の在庫はありますか？\nブランド：' + s.brand + '\n品番：' + code + (nm ? '\n商品名：' + nm : '') + '\nサイズ：' + (sz || '（　　）') + '\n免税で購入できますか？',
+    ko: '실례합니다, 이 상품 재고가 있나요? 브랜드·품번' + (nm ? '·상품명' : '') + '·사이즈를 보여 드리고, 마지막 줄은 「면세로 살 수 있나요?」라는 뜻입니다.'};
+}
+function jpAskInner(s){
+  var t = jpAskText(s);
+  return '<div class="jpt" lang="ja" id="jpT">' + esc(t.ja).replace(/\n/g, '<br>') + '</div><p class="jpko">' + esc(t.ko) + '</p>';
+}
+function jpAskHtml(s){
+  if (!s.code) return '';
+  if (S.jpFor !== s.id) { S.jpFor = s.id; S.jpSz = ''; S.jpM = S.jpM || 'show'; }
+  var szs = (s.sz || []).map(String).filter(function(x){ return x.length <= 8; });
+  return '<div class="jpask" data-jpid="' + s.id + '"><h3>매장에 재고를 물어보는 일본어</h3><p class="lead">매장에서는 화면을 직원에게 보여 주고, 전화로는 그대로 읽어 주세요. 사이즈를 고르면 문장에 들어갑니다.</p>' +
+    '<div class="seg" role="group" aria-label="문의 방법"><button type="button" data-jpm="show" class="' + (S.jpM !== 'call' ? 'on' : '') + '">매장에서 보여 주기</button><button type="button" data-jpm="call" class="' + (S.jpM === 'call' ? 'on' : '') + '">전화로 묻기</button></div>' +
+    (szs.length ? '<div class="chips2" role="group" aria-label="사이즈">' + szs.map(function(z){ return '<button type="button" data-jpsz="' + esc(z) + '" class="' + (S.jpSz === z ? 'on' : '') + '" aria-pressed="' + (S.jpSz === z) + '">' + esc(z) + '</button>'; }).join('') + '</div>' : '') +
+    '<div id="jpBox">' + jpAskInner(s) + '</div><button type="button" class="copybtn" data-jpcopy="1">일본어 문장 복사</button></div>';
+}
+function paintJpAsk(){
+  var w = app.querySelector('.jpask'); if (!w) return; var s = ALL[+w.dataset.jpid]; if (!s) return;
+  document.getElementById('jpBox').innerHTML = jpAskInner(s);
+  w.querySelectorAll('[data-jpm]').forEach(function(b){ b.classList.toggle('on', (b.dataset.jpm === 'call') === (S.jpM === 'call')); });
+  w.querySelectorAll('[data-jpsz]').forEach(function(b){ var on = b.dataset.jpsz === S.jpSz; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+}
+function copyJp(){
+  var w = app.querySelector('.jpask'); if (!w) return; var s = ALL[+w.dataset.jpid]; if (!s) return;
+  var txt = jpAskText(s).ja, ok = function(){ toast('<b>일본어 문장을 복사했어요</b><span>메모나 번역 앱에 붙여 넣어 쓸 수 있어요</span>'); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(ok, function(){});
+  else { var ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); ok(); } catch (e) {} ta.remove(); }
 }
 function pickStore(i){
   var st = storesOf(S.mapB), cur = st[i]; if (!cur) return; S.mapI = i;
@@ -2491,6 +2576,9 @@ app.addEventListener('click', function(e){
   if (d.act === 'go2') return goSearch(document.getElementById('q2').value);
   if (d.act === 'srMore') { S.srN += 12; var y0 = window.scrollY; searchPage(S.q); window.scrollTo(0, y0); return; }
   if (d.copyaddr) return copyAddr(d.copyaddr);
+  if (d.jpm) { S.jpM = d.jpm; return paintJpAsk(); }
+  if (d.jpsz != null) { S.jpSz = S.jpSz === d.jpsz ? '' : d.jpsz; return paintJpAsk(); }
+  if (d.jpcopy) return copyJp();
   if (d.scity) { S.stCity = d.scity; if (d.stclear) S.stQ = ''; S.stI = 0; return storesPage(); }
   if (d.stidx != null) return pickAllStore(Number(d.stidx));
   if (d.mb) { S.mapB = d.mb; S.mapI = 0; document.getElementById('mapsec').innerHTML = mapSection(S.mapKeys); return; }

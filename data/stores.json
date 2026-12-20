@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-16",
-  "note": "브랜드 직영·공식 매장. 출처: 브랜드 공식 발표, WWD Japan, FASHIONSNAP, Houyhnhnm, Time Out 등 · 편집샵 취급점: HINOYA·SUN HOUSE 공식 매장 안내, COVERCHORD 공식 페이지 · 리얼맥코이 도쿄: Time Out Tokyo · KAMIYA: HYPEBEAST Japan·FASHIONSNAP, beautiful people: FASHION PRESS, DESCENTE TOKYO: 데상트 올테레인 공식 · DIVERSE CITY: 매장 공식 사이트, orSlow 취급점: FASHION PRESS·LOFTMAN, MOONSTAR: FASHIONSNAP · 시계·안경: 카시오·그랜드세이코·포나인즈 공식 매장 안내",
+  "note": "브랜드 직영·공식 매장. 출처: 브랜드 공식 발표, WWD Japan, FASHIONSNAP, Houyhnhnm, Time Out 등 · 편집샵 취급점: HINOYA·SUN HOUSE 공식 매장 안내, COVERCHORD 공식 페이지 · 리얼맥코이 도쿄: Time Out Tokyo · KAMIYA: HYPEBEAST Japan·FASHIONSNAP, beautiful people: FASHION PRESS, DESCENTE TOKYO: 데상트 올테레인 공식 · DIVERSE CITY: 매장 공식 사이트, orSlow 취급점: FASHION PRESS·LOFTMAN, MOONSTAR: FASHIONSNAP · 시계·안경: 카시오·그랜드세이코·포나인즈 공식 매장 안내 · 가격 확인처 실제 매장(Amanojak.·COVERCHORD·Crouka·O.L.D): 각 매장 공식 사이트 2026-12-20 확인",
   "alias": {
     "SOUTH2 WEST8": "NEEDLES",
     "BLURHMS": "_DIVERSE",
@@ -624,6 +624,118 @@
         "address": "東京都目黒区上目黒2-30-7 石崎足立ビル1F",
         "hours": "12:00–19:00"
       }
+    ],
+    "_AMANOJAK": [
+      {
+        "city": "도쿄",
+        "name": "Amanojak. 千駄木店 (편집샵 · 엔더스키마 취급)",
+        "area": "센다기",
+        "address": "東京都文京区千駄木3-31-12 ワコーレ千駄木ビル1階",
+        "hours": "13:00–20:00 · 월요일 휴무 (TEL 03-5834-7879)"
+      }
+    ],
+    "_COVERCHORD": [
+      {
+        "city": "도쿄",
+        "name": "COVERCHORD 中目黒 (편집샵)",
+        "area": "나카메구로",
+        "address": "東京都目黒区青葉台1-23-14 1F",
+        "hours": "11:00–19:00 (TEL 03-6452-3072)"
+      },
+      {
+        "city": "후쿠오카",
+        "name": "COVERCHORD 후쿠오카 (편집샵)",
+        "area": "게고",
+        "address": "福岡県福岡市中央区警固2-17-23 1F",
+        "hours": "11:00–19:00 (TEL 092-791-2075)"
+      }
+    ],
+    "_CROUKA": [
+      {
+        "city": "교토부",
+        "name": "CONCEPT SHOP Crouka (편집샵)",
+        "area": "후쿠치야마 유라노가든",
+        "address": "京都府福知山市堀今岡6 ゆらのガーデン内",
+        "hours": "11:00–19:00 · 목요일 휴무 (TEL 0773-24-6106)"
+      }
+    ],
+    "_OLD": [
+      {
+        "city": "나고야",
+        "name": "O.L.D (편집샵 · 오어슬로우 취급)",
+        "area": "덴파쿠구 우에다",
+        "address": "愛知県名古屋市天白区植田3-1403",
+        "hours": "12:00–18:00 · 수요일 휴무 (TEL 052-893-6992)"
+      }
     ]
+  },
+  "groups": {
+    "_DIVERSE": {
+      "ko": "DIVERSE CITY (편집샵)",
+      "disp": "편집샵 (11개 브랜드 취급)"
+    },
+    "_AMANOJAK": {
+      "ko": "Amanojak. (편집샵)",
+      "disp": "편집샵 · 엔더스키마 가격 확인처"
+    },
+    "_COVERCHORD": {
+      "ko": "COVERCHORD (편집샵)",
+      "disp": "편집샵 · 오라리 등 가격 확인처"
+    },
+    "_CROUKA": {
+      "ko": "Crouka (편집샵)",
+      "disp": "편집샵 · 스틸 바이 핸드·캡틴 선샤인 가격 확인처"
+    },
+    "_OLD": {
+      "ko": "O.L.D (편집샵)",
+      "disp": "편집샵 · 오어슬로우 가격 확인처"
+    }
+  },
+  "shops": {
+    "DIVERSE CITY": {
+      "ref": "_DIVERSE"
+    },
+    "HINOYA": {
+      "match": "HINOYA",
+      "names": [
+        "HINOYA 본점 (편집샵 · 취급점)",
+        "HINOYA ONE (편집샵 · 취급점)",
+        "HINOYA MART (편집샵 · 취급점)",
+        "HINOYA 난바파크스 (편집샵 · 취급점)"
+      ]
+    },
+    "COVERCHORD": {
+      "ref": "_COVERCHORD"
+    },
+    "아마노자쿠": {
+      "ref": "_AMANOJAK"
+    },
+    "CROUKA": {
+      "ref": "_CROUKA"
+    },
+    "O.L.D": {
+      "ref": "_OLD"
+    },
+    "FULLCOUNT": {
+      "ref": "FULLCOUNT"
+    },
+    "吉田カバン 공식": {
+      "ref": "PORTER"
+    },
+    "Impress Watch": {
+      "ref": "PORTER"
+    },
+    "ARCH": {
+      "online": true,
+      "label": "ARCH 온라인몰"
+    },
+    "GOTHIC TOKYO": {
+      "online": true,
+      "label": "GOTHIC TOKYO 온라인몰"
+    },
+    "Rakuten RDS": {
+      "online": true,
+      "label": "레이더스 라쿠텐점"
+    }
   }
 }
