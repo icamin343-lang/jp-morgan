@@ -1,0 +1,45 @@
+name: Preview Deploy (feat/brand-page-1221)
+
+# 이 브랜치에 push될 때만 Firebase Hosting "미리보기 채널"에 배포합니다.
+# 실제 사이트(live 채널)는 건드리지 않으며, 미리보기는 7일 뒤 자동 만료됩니다.
+on:
+  push:
+    branches:
+      - feat/brand-page-1221
+
+permissions:
+  contents: write   # 배포 결과(미리보기 주소)를 커밋 댓글로 남기기 위해
+  checks: write
+  pull-requests: write
+
+concurrency:
+  group: preview-brand-page-1221
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Deploy to Firebase preview channel
+        id: deploy
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: '${{ secrets.GITHUB_TOKEN }}'
+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_KIRAKIRA_3F0C2 }}'
+          projectId: kirakira-3f0c2
+          channelId: brand-page-1221
+          expires: 7d
+
+      - name: Leave preview URL as a commit comment
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          URL: ${{ steps.deploy.outputs.details_url }}
+          EXPIRES: ${{ steps.deploy.outputs.expire_time }}
+        run: |
+          echo "Preview: $URL (expires $EXPIRES)" >> "$GITHUB_STEP_SUMMARY"
+          gh api "repos/${GITHUB_REPOSITORY}/commits/${GITHUB_SHA}/comments" \
+            -f body="Firebase 미리보기: ${URL}
+          만료: ${EXPIRES}"

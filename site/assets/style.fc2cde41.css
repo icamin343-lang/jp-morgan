@@ -1643,9 +1643,12 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .me-btn.sec:hover{border-color:#111}
 .me-acct{margin:52px 0 60px;padding:20px 22px;border-radius:16px;background:#F6F6F6;border:1px solid #EAEAEA;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px}
 .me-acct-h{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:800;color:#111;margin:0}
-.me-acct-btns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
-.me-acct .logout{margin-top:0}
-.me-acct .withdraw{margin:0;padding:4px 2px;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;color:#595959}
+.me-acct-btns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.me-acct .logout{margin-top:0;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
+.me-acct .withdraw{margin:0;padding:4px 2px;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:500;color:#595959}
+.me-hero.me-hero-empty{padding:28px 30px}
+.me-hero.me-hero-empty h1.me-empty-h{margin:12px 0 0;font-size:var(--t-title1);line-height:var(--t-title1-lh)}
+.me-hero.me-hero-empty p.me-empty-p{margin:8px 0 0;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:#CCCCCC}
 @media (max-width:760px){
   .me-empty{padding:22px 18px}
   .me-steps{grid-template-columns:1fr;gap:8px}
@@ -1654,6 +1657,40 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
   .me-acts{flex-direction:column}
   .me-btn{width:100%}
   .me-acct{margin:48px 0 56px;padding:18px}
+}
+/* 통합 브랜드 페이지(/b/slug/) */
+.dbrand-link{font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.dbrand-link:hover{color:var(--red-txt)}
+.bp-head{margin-top:16px;padding:28px 30px;border-radius:22px;background:#F6F6F6;word-break:keep-all}
+.bp-top{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
+.bp-logo{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:8px 16px;border-radius:12px;background:#fff;border:1px solid #EAEAEA;flex:none}
+.bp-logo img{width:auto;height:auto;max-width:150px;max-height:38px;object-fit:contain;display:block}
+.bp-titles{min-width:0;flex:1 1 220px}
+.bp-titles h1{margin:0;font-family:var(--font-system);font-weight:800;font-size:clamp(var(--t-title1),3.6vw,40px);line-height:1.12;letter-spacing:-.03em;color:#111;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px}
+.bp-titles .bp-en{font-size:var(--t-body);line-height:var(--t-body-lh);font-weight:700;color:#595959;letter-spacing:.02em}
+.bp-badges{margin-top:8px}
+.bp-ban{margin-top:16px;padding:13px 16px;border-radius:14px;background:#111;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:700}
+.bp-ban.win{background:var(--red)}
+.bp-ban span{font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:700;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;white-space:nowrap}
+.bp-meta{margin:12px 0 0;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);color:#595959}
+.bp-ctrl{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.bp-cats{margin-top:10px}
+.bp-grid{margin-top:18px}
+.bp-cell{display:flex;flex-direction:column}
+.bp-cell .card{flex:1;display:flex;flex-direction:column}
+.bp-cell .card .cb{flex:1}
+.bp-krlose{display:inline-flex;align-self:flex-start;margin-top:6px;padding:3px 9px;border-radius:999px;background:#111;color:#fff;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:800}
+.bp-cbtn{margin-top:8px;width:100%;padding:8px 10px;border-radius:10px;border:1px solid #DCDCDC;background:#fff;color:#111;font:700 var(--t-caption)/var(--t-caption-lh) var(--font-system);cursor:pointer;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.bp-cbtn:hover{border-color:#111}
+.bp-cbtn.on{background:#111;border-color:#111;color:#fff}
+.bp-others{padding-bottom:28px}
+@media (max-width:760px){
+  .bp-head{padding:20px 18px;border-radius:18px}
+  .bp-logo{height:44px;padding:6px 12px}
+  .bp-logo img{max-width:120px;max-height:30px}
+  .bp-ctrl{gap:6px}
+  .bp-ctrl .seg button{padding:6px 9px;font-size:var(--t-caption);line-height:var(--t-caption-lh)}
+  .bp-ctrl .toggle{padding:6px 11px;font-size:var(--t-caption);line-height:var(--t-caption-lh)}
 }
 .szg-link:hover{background:var(--red)}
 .szg-jp{margin:0;padding:10px 12px;border-radius:10px;background:#F2F2F2;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:var(--t-caption);line-height:1.5;color:#333}
