@@ -446,7 +446,8 @@ function rowBrand(r, i, max){
   var tl = lg
     ? '<span class="tl tl-logo"><span class="tl-img"><img src="' + lg + '" alt="' + esc(k) + ' 로고" loading="lazy"></span><i>' + esc(r.b.ko) + '</i></span>'
     : '<span class="tl" style="background:' + tileColor(k) + ';color:' + tileFg(k) + '"><b>' + esc(k) + '</b><i>' + esc(r.b.ko) + '</i></span>';
-  return '<a class="lb" href="' + brandHref(k) + '" data-lb="' + esc(k) + '"><span class="rk">' + (i+1) + '</span>' + tl + '<span class="inf"><strong>' + esc(r.b.ko) + '</strong><small>비교 상품 ' + r.n + '개 중 ' + r.win + '개가 일본이 저렴 · <span style="color:' + o.fg + ';font-weight:700">' + o.t + '</span></small><small>가장 많이 아끼는 상품: ' + esc(itemTitle(r.best)) + ' (' + Math.round(r.best.pct) + '%)</small><span class="bar"><span style="width:' + w + '%"></span></span></span><span class="vv"><div class="p">' + Math.round(r.pct) + '<span class="pct-sym">%</span><small>평균 절약</small></div><div class="a">상품당 평균 ' + (r.save >= 0 ? fmt(r.save) + '원 절약' : fmt(-r.save) + '원 손해') + '</div></span></a>';
+  var otHtml = '<span class="lb-ot-wrap">' + (o.tags || [[o.t, o.bg, o.fg]]).map(function(t){ return '<span class="lb-ot" style="background:' + t[1] + ';color:' + t[2] + '">' + esc(t[0]) + '</span>'; }).join('') + '</span>';
+  return '<a class="lb" href="' + brandHref(k) + '" data-lb="' + esc(k) + '"><span class="rk">' + (i+1) + '</span>' + tl + '<span class="inf"><strong>' + esc(r.b.ko) + '</strong><small class="lb-meta"><span>비교 상품 ' + r.n + '개 중 ' + r.win + '개가 일본이 저렴</span>' + otHtml + '</small><small>가장 많이 아끼는 상품: ' + esc(itemTitle(r.best)) + ' (' + Math.round(r.best.pct) + '%)</small><span class="bar"><span style="width:' + w + '%"></span></span></span><span class="vv"><div class="p">' + Math.round(r.pct) + '<span class="pct-sym">%</span><small>평균 절약</small></div><div class="a">상품당 평균 ' + (r.save >= 0 ? fmt(r.save) + '원 절약' : fmt(-r.save) + '원 손해') + '</div></span></a>';
 }
 function dataCounts(){
   var total = ALL.length;
@@ -1372,21 +1373,48 @@ document.addEventListener('input', function(e){
   var o = document.getElementById('tripOut'); if (o) o.innerHTML = tripInner(cartSummary());
 });
 var CART_ST_EXP = {};
+function loadTaxChk(){
+  try { var raw = localStorage.getItem('jp_taxchk'); var o = raw ? JSON.parse(raw) : {}; return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; }
+}
+function saveTaxChk(o){
+  try { localStorage.setItem('jp_taxchk', JSON.stringify(o || {})); } catch (e) {}
+}
+function syncTaxChkDom(o){
+  document.querySelectorAll('input[data-taxchk]').forEach(function(inp){ inp.checked = !!o[inp.dataset.taxchk]; });
+}
+document.addEventListener('change', function(e){
+  var inp = e.target && e.target.matches && e.target.matches('input[data-taxchk]') ? e.target : null;
+  if (!inp) return;
+  var o = loadTaxChk();
+  if (inp.checked) o[inp.dataset.taxchk] = 1; else delete o[inp.dataset.taxchk];
+  saveTaxChk(o);
+  syncTaxChkDom(o);
+});
+document.addEventListener('click', function(e){
+  var rb = e.target && e.target.closest && e.target.closest('[data-taxchk-reset]');
+  if (!rb) return;
+  e.preventDefault();
+  saveTaxChk({});
+  syncTaxChkDom({});
+});
 function checklistHtml(collapsible){
-  var box = '<svg class="chk-ico" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1.75" y="1.75" width="14.5" height="14.5" rx="3.5" stroke="currentColor" stroke-width="1.6" fill="#fff"/></svg>';
-  var li = function(html){ return '<li>' + box + '<span>' + html + '</span></li>'; };
+  var st = loadTaxChk();
+  var tick = '<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6.3L4.8 9L10 3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var li = function(id, html){
+    return '<li><label class="chk-lbl"><input type="checkbox" data-taxchk="' + id + '"' + (st[id] ? ' checked' : '') + '><span class="chk-box" aria-hidden="true">' + tick + '</span><span class="chk-txt">' + html + '</span></label></li>';
+  };
   var inner = '<div class="chk-body">' +
     '<div class="chk-sec"><h4>일본 출국 때</h4><ul>' +
-    li('<strong>짐을 부치기 전</strong>에 공항 세관(면세 확인)부터 가기 — 여권과 산 물건 필요') +
-    li('산 날부터 <strong>90일</strong> 안에 직접 가지고 출국') +
-    li('일본에서 입거나 쓴 물건은 환급을 못 받을 수 있음') +
-    li('환급 방법과 <strong>환급 수수료</strong>는 매장마다 다름 — 결제할 때 매장에 물어보기') +
+    li('dep1', '<strong>짐을 부치기 전</strong>에 공항 세관(면세 확인)부터 가기 — 여권과 산 물건 필요') +
+    li('dep2', '산 날부터 <strong>90일</strong> 안에 직접 가지고 출국') +
+    li('dep3', '일본에서 입거나 쓴 물건은 환급을 못 받을 수 있음') +
+    li('dep4', '환급 방법과 <strong>환급 수수료</strong>는 매장마다 다름 — 결제할 때 매장에 물어보기') +
     '</ul></div>' +
     '<div class="chk-sec"><h4>한국 입국 때</h4><ul>' +
-    li('1인 면세 한도 <strong>$800</strong> (쇼핑 리스트 위쪽 한도 막대 참고)') +
-    li('넘으면 자진신고: 세금 <strong>30% 감면</strong>(최대 20만 원)') +
-    li('신고 안 하다 적발되면 <strong>가산세 40%</strong>') +
-    '</ul></div></div>';
+    li('arr1', '1인 면세 한도 <strong>$800</strong> (쇼핑 리스트 위쪽 한도 막대 참고)') +
+    li('arr2', '넘으면 자진신고: 세금 <strong>30% 감면</strong>(최대 20만 원)') +
+    li('arr3', '신고 안 하다 적발되면 <strong>가산세 40%</strong>') +
+    '</ul></div></div><div class="chk-foot"><button type="button" class="chk-reset" data-taxchk-reset="1">체크 초기화</button></div>';
   if (collapsible) return '<details class="chkbox"><summary>출국·귀국 체크리스트</summary>' + inner + '</details>';
   return '<div class="guide-chk"><h3>출국·귀국 체크리스트</h3>' + inner + '</div>';
 }
