@@ -1,0 +1,1146 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "i": 51,
+   "brand": "AURALEE",
+   "code": "A24AB03BF",
+   "name": "베이비 캐멀 플란넬 다운 블루종",
+   "kr": 2728000,
+   "candidates": []
+  },
+  {
+   "i": 52,
+   "brand": "AURALEE",
+   "code": "A26AC01BA",
+   "name": "가먼트 다이드 베이비 알파카 퍼 니트 카디건",
+   "kr": 1208000,
+   "candidates": []
+  },
+  {
+   "i": 53,
+   "brand": "AURALEE",
+   "code": "A26AS02TN",
+   "name": "워시드 핑크스 트윌 빅 셔츠",
+   "kr": 558000,
+   "candidates": []
+  },
+  {
+   "i": 54,
+   "brand": "AURALEE",
+   "code": "A26AS01CS",
+   "name": "코튼 실크 스트라이프 셔츠",
+   "kr": 678000,
+   "candidates": []
+  },
+  {
+   "i": 55,
+   "brand": "AURALEE",
+   "code": "A26AS01FW",
+   "name": "핑크스 라이트 웨더 샴브레이 셔츠",
+   "kr": 558000,
+   "candidates": []
+  },
+  {
+   "i": 56,
+   "brand": "AURALEE",
+   "code": "A26AP02MG",
+   "name": "라이트 울 맥스 개버딘 슬랙스",
+   "kr": 718000,
+   "candidates": []
+  },
+  {
+   "i": 57,
+   "brand": "AURALEE",
+   "code": "A26AB01SS",
+   "name": "브러시드 실크 리넨 새틴 패디드 밀리터리 블루종",
+   "kr": 2288000,
+   "candidates": []
+  },
+  {
+   "i": 58,
+   "brand": "AURALEE",
+   "code": "A26AC01AN",
+   "name": "리버시블 울 트위스티드 트윌 시프 레더 하프 코트",
+   "kr": 3580000,
+   "candidates": []
+  },
+  {
+   "i": 59,
+   "brand": "AURALEE",
+   "code": "A26AP02DH",
+   "name": "셀비지 페이디드 헤비 데님 와이드 팬츠",
+   "kr": 798000,
+   "candidates": []
+  },
+  {
+   "i": 60,
+   "brand": "AURALEE",
+   "code": "A26AB09AE",
+   "name": "백팩 메이드 바이 아에타",
+   "kr": 918000,
+   "candidates": []
+  },
+  {
+   "i": 61,
+   "brand": "AURALEE",
+   "code": "A26AS01TN",
+   "name": "워시드 핑크스 트윌 셔츠",
+   "kr": 598000,
+   "candidates": []
+  },
+  {
+   "i": 62,
+   "brand": "AURALEE",
+   "code": "A26AS02OS",
+   "name": "슈퍼 라이트 울 셔츠",
+   "kr": 558000,
+   "candidates": []
+  },
+  {
+   "i": 63,
+   "brand": "AURALEE",
+   "code": "A00P01DM",
+   "name": "하드 트위스트 데님 5P 팬츠",
+   "kr": 568000,
+   "candidates": []
+  },
+  {
+   "i": 64,
+   "brand": "AURALEE",
+   "code": "A26AP01FX",
+   "name": "가먼트 다이드 핑크스 코듀로이 5P 와이드 팬츠",
+   "kr": 794000,
+   "candidates": []
+  },
+  {
+   "i": 65,
+   "brand": "AURALEE",
+   "code": "A26SC01CT",
+   "name": "캐시미어 하드 트위스트 니트 카디건",
+   "kr": 1198000,
+   "candidates": []
+  },
+  {
+   "i": 66,
+   "brand": "AURALEE",
+   "code": "A26AJ01BS",
+   "name": "블루페이스드 울 재킷",
+   "kr": 1588000,
+   "candidates": []
+  },
+  {
+   "i": 67,
+   "brand": "AURALEE",
+   "code": "A26SB01SG",
+   "name": "실키 그레인 스웨이드 블루종",
+   "kr": 4341000,
+   "candidates": []
+  },
+  {
+   "i": 68,
+   "brand": "AURALEE",
+   "code": "A25SB02AE-M",
+   "name": "레더 숄더백 메이드 바이 아에타",
+   "kr": 1058000,
+   "candidates": []
+  },
+  {
+   "i": 69,
+   "brand": "AURALEE",
+   "code": "A26ST02PT",
+   "name": "브러시드 오가닉 코튼 저지 티셔츠",
+   "kr": 318000,
+   "candidates": []
+  },
+  {
+   "i": 70,
+   "brand": "AURALEE",
+   "code": "A26SS03TN",
+   "name": "워시드 핑크스 트윌 빅 반소매 셔츠",
+   "kr": 565000,
+   "candidates": []
+  },
+  {
+   "i": 71,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS26FCO05",
+   "name": "스탠드 칼라 코트",
+   "kr": 2150000,
+   "candidates": []
+  },
+  {
+   "i": 72,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KSBSCO02",
+   "name": "트래블러 코트",
+   "kr": 1970000,
+   "candidates": []
+  },
+  {
+   "i": 73,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS25FJK02",
+   "name": "플라이트 재킷",
+   "kr": 1390000,
+   "candidates": []
+  },
+  {
+   "i": 74,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KSBSJK01",
+   "name": "데님 트래커 1P 재킷",
+   "kr": 715000,
+   "candidates": []
+  },
+  {
+   "i": 75,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS26FCS03",
+   "name": "프론트 집 후디",
+   "kr": 755000,
+   "candidates": []
+  },
+  {
+   "i": 76,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS26FPT02",
+   "name": "코튼 코듀로이 슈컷 슬랙스",
+   "kr": 855000,
+   "candidates": []
+  },
+  {
+   "i": 77,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KSBS203DZ",
+   "name": "1930 스트레이트 데님 (빈티지 워시)",
+   "kr": 515000,
+   "candidates": []
+  },
+  {
+   "i": 78,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KSBS111DZ",
+   "name": "스케이트 슈컷 데님 (빈티지 워시)",
+   "kr": 670000,
+   "candidates": []
+  },
+  {
+   "i": 79,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS26SJK18",
+   "name": "사파리 셔츠 재킷",
+   "kr": 1070000,
+   "candidates": []
+  },
+  {
+   "i": 80,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS25FPT09",
+   "name": "코튼 헴프 페인터 팬츠",
+   "kr": 715000,
+   "candidates": []
+  },
+  {
+   "i": 81,
+   "brand": "HENDER SCHEME",
+   "code": "TQ-S-KLE",
+   "name": "클라인 스니커즈",
+   "kr": 658000,
+   "candidates": []
+  },
+  {
+   "i": 83,
+   "brand": "TEATORA",
+   "code": "TT-CAP-001-AQ",
+   "name": "카트리지 캡 아쿠아키네시스",
+   "kr": 328000,
+   "candidates": []
+  },
+  {
+   "i": 84,
+   "brand": "TEATORA",
+   "code": "TT-HAT-001-AQ",
+   "name": "카트리지 햇 아쿠아키네시스",
+   "kr": 368000,
+   "candidates": []
+  },
+  {
+   "i": 85,
+   "brand": "REMI RELIEF",
+   "code": "RN28369249",
+   "name": "13oz 1954XX 데님 팬츠",
+   "kr": 578000,
+   "candidates": []
+  },
+  {
+   "i": 187,
+   "brand": "YOKO SAKAMOTO",
+   "code": "YS-26AW-07",
+   "name": "BAL COLLAR COAT",
+   "kr": 1878000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=28107",
+     "title": "상품명 : BW BAL COLLAR COAT (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 201,
+   "brand": "FRESH SERVICE",
+   "code": "FSC263-60111",
+   "name": "CORPORATE TRACK SUIT",
+   "kr": 298000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27569",
+     "title": "상품명 : CORPORATE TRACK SUIT - SET (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27568",
+     "title": "상품명 : CORPORATE TRACK SUIT - SET (NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27567",
+     "title": "상품명 : CORPORATE TRACK SUIT - SET (GRAY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 217,
+   "brand": "CCU",
+   "code": "SH-65-C-SHEEP-4",
+   "name": "COACH JKT",
+   "kr": 1210000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=25797",
+     "title": "상품명 : COACH JKT (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 221,
+   "brand": "FRESH SERVICE",
+   "code": "FSR253-60174B",
+   "name": "UTILITY PACKABLE SUIT",
+   "kr": 183000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=24821",
+     "title": "상품명 : UTILITY PACKABLE SUIT - SET (GRAY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=24820",
+     "title": "상품명 : UTILITY PACKABLE SUIT - SET (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 224,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS23FJK18",
+   "name": "Over Vest",
+   "kr": 720000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=23894",
+     "title": "상품명 : OVER VEST (NAVY BLUE)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 227,
+   "brand": "GRAPHPAPER",
+   "code": "GM233-20274C",
+   "name": "PERTEX-SHIELD Reversible Hooded Down",
+   "kr": 1088000,
+   "candidates": []
+  },
+  {
+   "i": 238,
+   "brand": "GRAPHPAPER",
+   "code": "GM263-20450",
+   "name": "Cotton Double Serge Jacket",
+   "kr": 578000,
+   "candidates": []
+  },
+  {
+   "i": 239,
+   "brand": "AURALEE",
+   "code": "A26AB02HM",
+   "name": "GARMENT-DYED ORGANIC COTTON HEAVY MOLESKIN COVERALL",
+   "kr": 895000,
+   "candidates": []
+  },
+  {
+   "i": 240,
+   "brand": "AURALEE",
+   "code": "A26AB01MM",
+   "name": "MERINO MOUTON ZIP BLOUSON",
+   "kr": 5096000,
+   "candidates": []
+  },
+  {
+   "i": 241,
+   "brand": "GRAPHPAPER",
+   "code": "GU251-20087B",
+   "name": "Garment Dyed Typewriter Oversized Jacket",
+   "kr": 768000,
+   "candidates": []
+  },
+  {
+   "i": 242,
+   "brand": "BLURHMS",
+   "code": "BHS26S017",
+   "name": "Hard Twist Gabardine Riding Jacket",
+   "kr": 1028000,
+   "candidates": []
+  },
+  {
+   "i": 244,
+   "brand": "AURALEE",
+   "code": "A26AB01NL",
+   "name": "SUPER LIGHT NYLON RIPSTOP DOWN BLOUSON",
+   "kr": 1348000,
+   "candidates": []
+  },
+  {
+   "i": 245,
+   "brand": "FRESH SERVICE",
+   "code": "FSW-23-ST-261",
+   "name": "FLEECE TRACK SUIT",
+   "kr": 268000,
+   "candidates": []
+  },
+  {
+   "i": 246,
+   "brand": "YOKO SAKAMOTO",
+   "code": "YS-26AW-01",
+   "name": "DOWN PARKA",
+   "kr": 1568000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=25601",
+     "title": "상품명 : PERTEX QUANTUM DOWN PARKA (SHADE BLUE)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 247,
+   "brand": "NANAMICA",
+   "code": "S26FA073",
+   "name": "Hooded Jacket",
+   "kr": 507000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=28170",
+     "title": "상품명 : SILK BLEND COTTON HAND BRUSHED HOODED JACKET (GREY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=28169",
+     "title": "상품명 : SILK BLEND COTTON HAND BRUSHED HOODED JACKET (CHARCOAL GREY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=28168",
+     "title": "상품명 : SILK BLEND COTTON HAND BRUSHED HOODED JACKET (BROWN)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=28167",
+     "title": "상품명 : SILK BLEND COTTON HAND BRUSHED HOODED JACKET (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=28146",
+     "title": "상품명 : PERTEX® QUANTUM FUSION DOWN HOODED JACKET (TEAL BLUE)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27308",
+     "title": "상품명 : NO.216 FLEECE HOODED ZIPPER JACKET (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 248,
+   "brand": "NANAMICA",
+   "code": "S25FA018",
+   "name": "Reversible Insulation Jacket",
+   "kr": 826000,
+   "candidates": []
+  },
+  {
+   "i": 249,
+   "brand": "NANAMICA",
+   "code": "S25FN028",
+   "name": "Zip-Up Mohair Vest",
+   "kr": 464000,
+   "candidates": []
+  },
+  {
+   "i": 250,
+   "brand": "FRESH SERVICE",
+   "code": "FSC253-20232B",
+   "name": "WOOLY TWILL JACKET",
+   "kr": 463000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=22277",
+     "title": "상품명 : WOOLY COTTON TWILL SINGLE JACKET (C.GRAY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=22276",
+     "title": "상품명 : WOOLY COTTON TWILL SINGLE JACKET (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 251,
+   "brand": "GRAPHPAPER",
+   "code": "GU243-20080",
+   "name": "Sheep Mouton Aviator Jacket",
+   "kr": 2488000,
+   "candidates": []
+  },
+  {
+   "i": 258,
+   "brand": "GRAPHPAPER",
+   "code": "GM254-50025STB",
+   "name": "SIDOGRAS Stripe L/S Oversized Regular Collar Shirt",
+   "kr": 373000,
+   "candidates": []
+  },
+  {
+   "i": 262,
+   "brand": "NANAMICA",
+   "code": "S25SH011",
+   "name": "Crew Neck Sweat",
+   "kr": 304000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27534",
+     "title": "상품명 : HARD TERRY CREW NECK SWEAT (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27533",
+     "title": "상품명 : HARD TERRY CREW NECK SWEAT (GRAY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27506",
+     "title": "상품명 : CREWNECK SWEATSHIRT (HEATHER GRAY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27505",
+     "title": "상품명 : CREW NECK SWEATER (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27504",
+     "title": "상품명 : CREW NECK SWEATER (IVORY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27386",
+     "title": "상품명 : CREW NECK THERMAL SWEAT (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 265,
+   "brand": "AURALEE",
+   "code": "A24AP02AK",
+   "name": "BABY SURI ALPACA SHEER KNIT P/O",
+   "kr": 648000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27332",
+     "title": "상품명 : BABY SURI ALPACA SHEER KNIT V-NECK P/O (RED)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27331",
+     "title": "상품명 : BABY SURI ALPACA SHEER KNIT V-NECK P/O (DUSTY MINT)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 268,
+   "brand": "BLURHMS ROOTSTOCK",
+   "code": "BROOTS25S36S26C",
+   "name": "ARMEE 88/12 Print Tee WIDE",
+   "kr": 233000,
+   "candidates": []
+  },
+  {
+   "i": 271,
+   "brand": "REFOMED",
+   "code": "RESH-029",
+   "name": "WRIST PATCH WIDE SHIRT",
+   "kr": 388000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=26870",
+     "title": "상품명 : WRIST PATCH WIDE SHIRT STRIPE (WHITE)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 284,
+   "brand": "NANAMICA",
+   "code": "SUGS404",
+   "name": "Button Down Wind S/S Shirt",
+   "kr": 333000,
+   "candidates": []
+  },
+  {
+   "i": 293,
+   "brand": "IS-NESS",
+   "code": "1008SST01-B",
+   "name": "Border Balloon T-Shirt",
+   "kr": 288000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27688",
+     "title": "상품명 : BALLOON BORDER LONG-SLEEVE T-SHIRT (BLUE X WINE)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=24195",
+     "title": "상품명 : BALLOON BORDER T-SHIRT (BLUE/WHITE/D NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 310,
+   "brand": "GRAPHPAPER",
+   "code": "GM233-50025B",
+   "name": "Oxford Oversized B.D Pullover Shirt",
+   "kr": 253000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=19290",
+     "title": "상품명 : OXFORD OVERSIZED S/S B.D PULLOVER SHIRT (GRAY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 311,
+   "brand": "BLURHMS",
+   "code": "BHS25S037F26",
+   "name": "Co/Silk Nep Half-Zip P/O",
+   "kr": 433000,
+   "candidates": []
+  },
+  {
+   "i": 313,
+   "brand": "AURALEE",
+   "code": "A26SP02MU",
+   "name": "HIGH TWIST LIGHT SWEAT P/O",
+   "kr": 428000,
+   "candidates": []
+  },
+  {
+   "i": 314,
+   "brand": "GRAPHPAPER",
+   "code": "GM261-50180",
+   "name": "Silicon Poplin Oversized Regular Collar Shirt",
+   "kr": 418000,
+   "candidates": []
+  },
+  {
+   "i": 315,
+   "brand": "NANAMICA",
+   "code": "S26SH089",
+   "name": "S/S Polo Shirt",
+   "kr": 262000,
+   "candidates": []
+  },
+  {
+   "i": 316,
+   "brand": "AURALEE",
+   "code": "A00T01ST",
+   "name": "SEAMLESS CREW NECK TEE",
+   "kr": 148000,
+   "candidates": []
+  },
+  {
+   "i": 356,
+   "brand": "NANAMICA",
+   "code": "S25SC003",
+   "name": "Deck Pants",
+   "kr": 388000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=25416",
+     "title": "상품명 : VELVETEEN DECK PANTS (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=23942",
+     "title": "상품명 : CARGO DECK PANTS (GRAY BEIGE)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=22594",
+     "title": "상품명 : DECK PANTS (BRICK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 359,
+   "brand": "NANAMICA",
+   "code": "SUCS408",
+   "name": "Easy Pants",
+   "kr": 526000,
+   "candidates": [
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=28184",
+     "title": "상품명 : SOMOU SHUKUJU WOOL ONE TUCK EASY PANTS (CHARCOAL)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=28183",
+     "title": "상품명 : SOMOU SHUKUJU WOOL ONE TUCK EASY PANTS (BROWN)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=28111",
+     "title": "상품명 : BW WIDE EASY PANTS (CHARCOAL GRAY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27916",
+     "title": "상품명 : CSL WIDE EASY PANTS (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27855",
+     "title": "상품명 : WOOL SMOOTH FLANNEL EASY WIDE PANTS (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27573",
+     "title": "상품명 : PERTEX® QUANTUM ATHLETIC EASY PANTS (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 365,
+   "brand": "AURALEE",
+   "code": "A26SP01BD",
+   "name": "FADED HARD TWIST BROWN DENIM 5P PANTS",
+   "kr": 628000,
+   "candidates": []
+  },
+  {
+   "i": 366,
+   "brand": "BLURHMS",
+   "code": "BHS26F012",
+   "name": "Wool Gabardine Trousers",
+   "kr": 643000,
+   "candidates": []
+  },
+  {
+   "i": 367,
+   "brand": "NANAMICA",
+   "code": "S25FC032",
+   "name": "ALPHADRY Club Pants",
+   "kr": 391000,
+   "candidates": []
+  },
+  {
+   "i": 368,
+   "brand": "FRESH SERVICE",
+   "code": "FSC243-40175",
+   "name": "WARM CLOTH TRACK PANTS w/Octa",
+   "kr": 388000,
+   "candidates": []
+  },
+  {
+   "i": 369,
+   "brand": "FRESH SERVICE",
+   "code": "FSP261-90246B",
+   "name": "ALL WEATHER SHORTS",
+   "kr": 118000,
+   "candidates": []
+  },
+  {
+   "i": 370,
+   "brand": "FRESH SERVICE",
+   "code": "FSW-23-PT-186",
+   "name": "POLARTEC FLEECE PANTS",
+   "kr": 298000,
+   "candidates": []
+  },
+  {
+   "i": 371,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS23FPT03",
+   "name": "Scottish Sideseemless Trousers",
+   "kr": 748000,
+   "candidates": []
+  },
+  {
+   "i": 376,
+   "brand": "FRESH SERVICE",
+   "code": "FSP251-90201",
+   "name": "AS x FS CORPORATE DAYPACK 28L ADDRESS",
+   "kr": 168000,
+   "candidates": []
+  },
+  {
+   "i": 390,
+   "brand": "AURALEE",
+   "code": "A26SC02KT",
+   "name": "GARMENT-DYED FINX CHINO CAP MADE BY KIJIMA TAKAYUKI",
+   "kr": 328000,
+   "candidates": []
+  },
+  {
+   "i": 391,
+   "brand": "NANAMICA",
+   "code": "S25FK056",
+   "name": "Down Muffler",
+   "kr": 159000,
+   "candidates": []
+  },
+  {
+   "i": 397,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS26SJK09",
+   "name": "Wool Poplin Zip Blouson",
+   "kr": 1150000,
+   "candidates": [
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=59781",
+     "title": "상품명 : KAPTAIN SUNSHINE 캡틴 선샤인 WOOL POPLIN ZIP BLOUSON (NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=64839",
+     "title": "상품명 : ISSUETHINGS 이슈띵즈 TYPE 135 -WOOL BLOUSON (GRAY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=67301",
+     "title": "상품명 : STRANGER 스트레인저 RELAXED FIT SYMBOL WOOL BLOUSON (NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=67297",
+     "title": "상품명 : STRANGER 스트레인저 REGULAR FIT SUEDE ZIP-POCKET BLOUSON (KHAKI)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65682",
+     "title": "상품명 : SHIRTER 셔터 WOOL CASHMERE ZIP CARDIGAN (OLIVE)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65914",
+     "title": "상품명 : REWORKS 리웍스 HANDMADE WOOL COWICHAN ZIP UP (NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    }
+   ]
+  },
+  {
+   "i": 398,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS26FPT05",
+   "name": "Wool Light Gabardine Shoecut Slacks",
+   "kr": 715000,
+   "candidates": [
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=64932",
+     "title": "상품명 : KAPTAIN SUNSHINE 캡틴 선샤인 WOOL LIGHT GABARDINE SHOECUT SLACKS (NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=64933",
+     "title": "상품명 : KAPTAIN SUNSHINE 캡틴 선샤인 WOOL LIGHT GABARDINE SHOECUT SLACKS (TOP CHARCOAL)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=64930",
+     "title": "상품명 : KAPTAIN SUNSHINE 캡틴 선샤인 COTTON CORDUROY SHOECUT SLACKS (BROWN)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.4
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=64931",
+     "title": "상품명 : KAPTAIN SUNSHINE 캡틴 선샤인 COTTON CORDUROY SHOECUT SLACKS (NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.4
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=57932",
+     "title": "상품명 : KAPTAIN SUNSHINE 캡틴 선샤인 SKATE SHOECUT CORDUROY PANTS (LIGHT BLUE)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.4
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=55284",
+     "title": "상품명 : AURALEE 오라리 LIGHT MELTON NARROW SLACKS (KHAKI BROWN)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.4
+    }
+   ]
+  },
+  {
+   "i": 400,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KS25FJK06",
+   "name": "Wool Serge Hunter Jacket",
+   "kr": 1890000,
+   "candidates": [
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65924",
+     "title": "상품명 : REWORKS 리웍스 WOOL VARSITY JACKET (NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65922",
+     "title": "상품명 : REWORKS 리웍스 WOOL VARSITY JACKET (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65923",
+     "title": "상품명 : REWORKS 리웍스 WOOL VARSITY JACKET (KHAKI)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65920",
+     "title": "상품명 : REWORKS 리웍스 WOOL DENIM CHORE JACKET (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=63982",
+     "title": "상품명 : ENGINEERED GARMENTS 엔지니어드 가먼츠 WOOL UNIFORM SERGE NECK TIE (DARK NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=66316",
+     "title": "상품명 : +phenix +피닉스 POO-26079 WOOL DOWN JACKET (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 0.5
+    }
+   ]
+  },
+  {
+   "i": 401,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KSBSSH03",
+   "name": "Work Shirt",
+   "kr": 675000,
+   "candidates": [
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65693",
+     "title": "상품명 : SHIRTER 셔터 LINEN VISCOSE WORK SHIRT (NAVY)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65692",
+     "title": "상품명 : SHIRTER 셔터 LINEN VISCOSE WORK SHIRT (BLACK)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=40357",
+     "title": "상품명 : UNIVERSAL WORKS 30187 CAMP SHIRT (RED/YELLOW)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65834",
+     "title": "상품명 : PHIGVEL 피그벨 PRINT FLANNEL WORK LS SHIRT (G.BLUE)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=66066",
+     "title": "상품명 : ORLEANS 올리언스 THEATERWORK LONGSLEEVE T-SHIRT (CHARCOAL)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    },
+    {
+     "url": "https://iamshop-online.com/product/detail.html?product_no=65835",
+     "title": "상품명 : PHIGVEL 피그벨 PRINT FLANNEL WORK LS SHIRT (RUSTY GREEN)",
+     "codeMatch": false,
+     "nameMatch": false,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "i": 402,
+   "brand": "KAPTAIN SUNSHINE",
+   "code": "KSBS201DZ",
+   "name": "1930 Straight Denim Pants (원 워시)",
+   "kr": 515000,
+   "candidates": []
+  },
+  {
+   "i": 422,
+   "brand": "REMI RELIEF",
+   "code": "RN2043SDQ",
+   "name": "와이드 밀리터리 셔츠 빅 플라워 스터즈",
+   "kr": 458000,
+   "candidates": []
+  },
+  {
+   "i": 439,
+   "brand": "AURALEE",
+   "code": "CC-HAIRY-WOOL-MOHAIR-CHAMBRAY-S",
+   "name": "HAIRY WOOL MOHAIR CHAMBRAY SOUTIEN COLLAR COAT",
+   "kr": 2007000,
+   "candidates": []
+  },
+  {
+   "i": 442,
+   "brand": "BLURHMS",
+   "code": "CC-WOOL-BEAVER-WORK-JACKET-WOME",
+   "name": "WOOL BEAVER WORK JACKET (WOMEN’S)",
+   "kr": 1678000,
+   "candidates": []
+  }
+ ]
+}
