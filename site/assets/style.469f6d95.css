@@ -1500,3 +1500,8 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .guide-chk{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;word-break:keep-all}
 .guide-chk h3{margin:0 0 12px;font-size:var(--t-title3);line-height:var(--t-title3-lh);color:var(--ink)}
 .guide-chk .chk-body{margin-top:0;padding-top:0;border-top:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.st-bchips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px 14px;border-top:1px solid #EAEAEA;background:#FAFAFA;word-break:keep-all}
+.st-bchips[hidden]{display:none}
+.st-blbl{font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:800;color:#595959;margin-right:2px}
+.st-bchip{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:#fff;border:1px solid #D4D4D4;color:#111;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:700;text-decoration:none;white-space:nowrap}
+.st-bchip:hover{background:#111;border-color:#111;color:#fff}

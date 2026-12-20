@@ -791,17 +791,50 @@ function shopStores(d){
 var ALL_ST = null;
 function allStores(){
   if (ALL_ST) return ALL_ST;
-  var out = [];
+  var out = [], byAddr = {};
   Object.keys(SJ.stores || {}).forEach(function(k){
     var g = SJ.groups && SJ.groups[k];
+    var isGroup = String(k).charAt(0) === '_';
     var ko = g ? g.ko : (k === '_DIVERSE' ? 'DIVERSE CITY (편집샵)' : ((B[k] && B[k].ko) || k));
     var dispBrand = g ? g.disp : (k === '_DIVERSE' ? '편집샵 (11개 브랜드 취급)' : (ko + ' · ' + k));
+    var bAlias = (!isGroup && B[k] && B[k].alias) ? B[k].alias : '';
     (SJ.stores[k] || []).forEach(function(x){
-      out.push(Object.assign({}, x, {brand: k, ko: ko, dispBrand: dispBrand, hay: norm(k + ' ' + ko + ' ' + x.city + ' ' + x.name + ' ' + x.area + ' ' + x.address)}));
+      var addrKey = x.address || (x.city + '|' + x.name);
+      var ex = byAddr[addrKey];
+      var extraHay = norm(k + ' ' + ko + ' ' + bAlias + ' ' + (g && g.disp ? g.disp : '') + ' ' + x.city + ' ' + x.name + ' ' + x.area + ' ' + x.address);
+      if (!ex) {
+        ex = Object.assign({}, x, {
+          brand: k, ko: ko, dispBrand: dispBrand,
+          brands: [], _bseen: {}, _hayParts: [extraHay]
+        });
+        byAddr[addrKey] = ex;
+        out.push(ex);
+      } else {
+        ex._hayParts.push(extraHay);
+      }
+      if (!isGroup && !ex._bseen[k]) {
+        ex._bseen[k] = 1;
+        ex.brands.push({key: k, ko: ko});
+      }
     });
+  });
+  out.forEach(function(st){
+    st.hay = st._hayParts.join(' ');
+    if (st.brands.length >= 3) st.cardBrand = st.brands[0].ko + ' · ' + st.brands[1].ko + ' 외 ' + (st.brands.length - 2);
+    else if (st.brands.length === 2) st.cardBrand = st.brands[0].ko + ' · ' + st.brands[1].ko;
+    else if (st.brands.length === 1) st.cardBrand = st.brands[0].ko;
+    else st.cardBrand = st.ko;
+    delete st._bseen;
+    delete st._hayParts;
   });
   ALL_ST = out;
   return out;
+}
+function storeBrandsChipsInner(cur){
+  if (!cur || !cur.brands || cur.brands.length < 2) return '';
+  return '<span class="st-blbl">취급 브랜드</span>' + cur.brands.map(function(b){
+    return '<a class="st-bchip" href="/#/search/' + encodeURIComponent(b.ko) + '">' + esc(b.ko) + '</a>';
+  }).join('');
 }
 function filteredStores(){
   var w = (S.stQ || '').trim().split(/\s+/).filter(Boolean).map(norm);
@@ -831,8 +864,10 @@ function storesPage(){
 }
 function storesMapInner(list, cur){
   if (!list.length) return '<div class="empty" style="margin-top:14px">조건에 맞는 매장이 없습니다. <button type="button" class="chip" data-scity="전체" data-stclear="1">전체 매장 보기</button></div>';
-  var h = '<div class="mapwrap"><div class="slist">' + list.map(function(x, i){ return '<button type="button" class="sbtn' + (i === S.stI ? ' on' : '') + '" data-stidx="' + i + '"><span class="c">' + esc(x.city) + '</span><span class="st-brand">' + esc(x.ko) + '</span><span class="n">' + esc(x.name) + '</span><span class="a">' + esc(x.area) + '</span><span class="a">' + esc(x.hours) + '</span></button>'; }).join('') + '</div>';
-  h += '<div class="mapbox">' + (MAP_OK ? '<iframe id="gmap" title="' + esc(cur.name) + ' 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + mapUrl(cur) + '"></iframe>' : '<div class="nomap">' + ART.suitcase() + '<strong>지도는 실제 사이트에서 표시됩니다</strong><span>구글 지도에서 확인해 주세요.</span></div>') + '<div class="mf"><span id="gaddr">' + esc(cur.address) + '</span><div class="mf-btns"><button type="button" class="copybtn" id="gcopy" data-copyaddr="' + esc(cur.address) + '">주소 복사</button><a class="st-go" id="gbrand" href="' + (cur.brand !== '_DIVERSE' ? '#/search/' + encodeURIComponent(cur.ko) : '#/brands') + '"' + (cur.brand === '_DIVERSE' ? ' hidden' : '') + '>' + esc(cur.ko) + ' 상품 보기</a><a id="glink" target="_blank" rel="noopener" href="' + gUrl(cur) + '">구글 지도 길찾기 ↗</a></div></div></div></div>';
+  var oneB = cur && cur.brands && cur.brands.length === 1 ? cur.brands[0] : null;
+  var multiHtml = storeBrandsChipsInner(cur);
+  var h = '<div class="mapwrap"><div class="slist">' + list.map(function(x, i){ return '<button type="button" class="sbtn' + (i === S.stI ? ' on' : '') + '" data-stidx="' + i + '"><span class="c">' + esc(x.city) + '</span><span class="st-brand">' + esc(x.cardBrand || x.ko) + '</span><span class="n">' + esc(x.name) + '</span><span class="a">' + esc(x.area) + '</span><span class="a">' + esc(x.hours) + '</span></button>'; }).join('') + '</div>';
+  h += '<div class="mapbox">' + (MAP_OK ? '<iframe id="gmap" title="' + esc(cur.name) + ' 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + mapUrl(cur) + '"></iframe>' : '<div class="nomap">' + ART.suitcase() + '<strong>지도는 실제 사이트에서 표시됩니다</strong><span>구글 지도에서 확인해 주세요.</span></div>') + '<div class="mf"><span id="gaddr">' + esc(cur.address) + '</span><div class="mf-btns"><button type="button" class="copybtn" id="gcopy" data-copyaddr="' + esc(cur.address) + '">주소 복사</button><a class="st-go" id="gbrand" href="' + (oneB ? '/#/search/' + encodeURIComponent(oneB.ko) : '/#/brands') + '"' + (oneB ? '' : ' hidden') + '>' + (oneB ? esc(oneB.ko) + ' 상품 보기' : '') + '</a><a id="glink" target="_blank" rel="noopener" href="' + gUrl(cur) + '">구글 지도 길찾기 ↗</a></div></div><div class="st-bchips" id="gbrands"' + (multiHtml ? '' : ' hidden') + '>' + multiHtml + '</div></div></div>';
   return h;
 }
 function pickAllStore(i){
@@ -843,9 +878,17 @@ function pickAllStore(i){
   var gc = document.getElementById('gcopy'); if (gc) gc.dataset.copyaddr = cur.address;
   var gl = document.getElementById('glink'); if (gl) gl.href = gUrl(cur);
   var gb = document.getElementById('gbrand');
-  if (String(cur.brand).charAt(0) !== '_') {
-    if (gb) { gb.href = '#/search/' + encodeURIComponent(cur.ko); gb.textContent = cur.ko + ' 상품 보기'; gb.hidden = false; }
-  } else if (gb) { gb.hidden = true; }
+  var oneB = cur.brands && cur.brands.length === 1 ? cur.brands[0] : null;
+  if (gb) {
+    if (oneB) { gb.href = '/#/search/' + encodeURIComponent(oneB.ko); gb.textContent = oneB.ko + ' 상품 보기'; gb.hidden = false; }
+    else { gb.hidden = true; }
+  }
+  var gbs = document.getElementById('gbrands');
+  if (gbs) {
+    var mh = storeBrandsChipsInner(cur);
+    gbs.innerHTML = mh;
+    gbs.hidden = !mh;
+  }
 }
 function mapSection(keys){
   var withSt = keys.filter(function(k){ return storesOf(k).length; });

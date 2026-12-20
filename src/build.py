@@ -978,8 +978,16 @@ def build(skip_seo: bool = False) -> None:
         count=1,
         flags=re.S,
     )
+    unique_store_count = len(
+        {
+            x.get("address") or f"{x.get('city', '')}|{x.get('name', '')}"
+            for lst in sj.get("stores", {}).values()
+            for x in lst
+        }
+    )
     out = out.replace("<!--__PRELOADS__-->", preloads, 1)
     out = out.replace("<!--__BOOT__-->", boot_tags, 1)
+    out = out.replace("<!--__STORE_COUNT__-->", str(unique_store_count))
 
     leftover = re.findall(r"(?:/\*__[A-Z_]+__\*/|<!--__[A-Z_]+__-->)", out)
     if leftover:
@@ -1096,7 +1104,7 @@ def build(skip_seo: bool = False) -> None:
 
     print(
         f"[build.py] 완료: site/index.html ({len(out):,} bytes) | "
-        f"상품 {len(pj.get('items', []))}개 · 매장 {sum(len(v) for v in sj.get('stores', {}).values())}곳 · "
+        f"상품 {len(pj.get('items', []))}개 · 매장 {unique_store_count}곳 · "
         f"SEO 페이지 {seo_count}개 · "
         f"환율 100엔={fx.get('rate')}원 ({fx.get('date')})"
     )
