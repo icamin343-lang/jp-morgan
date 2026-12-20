@@ -1672,9 +1672,12 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .me-btn.sec:hover{border-color:#111}
 .me-acct{margin:52px 0 60px;padding:20px 22px;border-radius:16px;background:#F6F6F6;border:1px solid #EAEAEA;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px}
 .me-acct-h{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:800;color:#111;margin:0}
-.me-acct-btns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
-.me-acct .logout{margin-top:0}
-.me-acct .withdraw{margin:0;padding:4px 2px;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;color:#595959}
+.me-acct-btns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.me-acct .logout{margin-top:0;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
+.me-acct .withdraw{margin:0;padding:4px 2px;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:500;color:#595959}
+.me-hero.me-hero-empty{padding:28px 30px}
+.me-hero.me-hero-empty h1.me-empty-h{margin:12px 0 0;font-size:var(--t-title1);line-height:var(--t-title1-lh)}
+.me-hero.me-hero-empty p.me-empty-p{margin:8px 0 0;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:#CCCCCC}
 @media (max-width:760px){
   .me-empty{padding:22px 18px}
   .me-steps{grid-template-columns:1fr;gap:8px}
@@ -3613,9 +3616,13 @@ function mePage(){
   if (!RV.ready) { app.innerHTML = h + '<p class="rv-off">불러오는 중입니다…</p></div>'; return; }
   if (!RV.db || !RV.uid) { app.innerHTML = h + '<div class="me-hero"><span class="kick">MY SAVINGS</span><h1>내 절약 금액</h1>' + (RV.offline ? '<p>' + esc(RV.err || '로그인 서버에 연결하지 못했습니다.') + '</p><button type="button" class="rv-retry" data-retry="1">다시 연결하기</button>' : '<p>카카오로 로그인하고 후기를 남기면 아낀 금액이 계속 쌓입니다.</p>' + loginCta('카카오로 시작하기')) + '</div></div>'; return; }
   var mk = myAuthorKey(), st = userStats(mk), lv = levelOf(st.total), pct = lv.next ? Math.min(100, (st.total - lv.at) / (lv.next[0] - lv.at) * 100) : 100;
-  h += '<div class="me-hero"><div class="me-id"><span class="me-av" aria-hidden="true">' + USER_SVG + '</span><span class="kick">MY SAVINGS · ' + esc(st.nick || '내 계정') + '</span></div><h1>지금까지 <em>' + fmt(st.total) + '원</em> 아꼈어요</h1>' +
-    '<div class="lv"><span class="lvb">' + lv.name + '</span>' + (lv.next ? '<span>' + lv.next[1] + '까지 ' + fmt(lv.next[0] - st.total) + '원</span>' : '<span>최고 등급이에요</span>') + '</div><div class="lvbar"><i style="width:' + pct + '%"></i></div>' +
-    (st.n > 0 ? '<div class="me-stat"><div><b>' + st.n + '</b><span>남긴 후기</span></div><div><b>' + st.list.filter(function(x){ return !x.d || !x.d.kr; }).length + '</b><span>일본 득템</span></div><div><b>' + fmt(st.total / st.n) + '원</b><span>한 개당 평균 절약</span></div></div>' : '') + '</div>';
+  if (st.n === 0) {
+    h += '<div class="me-hero me-hero-empty"><div class="me-id"><span class="me-av" aria-hidden="true">' + USER_SVG + '</span><span class="kick">MY SAVINGS · ' + esc(st.nick || '내 계정') + '</span></div><h1 class="me-empty-h">아직 기록이 없어요</h1><p class="me-empty-p">첫 후기를 남기면 여기에 절약 금액이 쌓여요</p></div>';
+  } else {
+    h += '<div class="me-hero"><div class="me-id"><span class="me-av" aria-hidden="true">' + USER_SVG + '</span><span class="kick">MY SAVINGS · ' + esc(st.nick || '내 계정') + '</span></div><h1>지금까지 <em>' + fmt(st.total) + '원</em> 아꼈어요</h1>' +
+      '<div class="lv"><span class="lvb">' + lv.name + '</span>' + (lv.next ? '<span>' + lv.next[1] + '까지 ' + fmt(lv.next[0] - st.total) + '원</span>' : '<span>최고 등급이에요</span>') + '</div><div class="lvbar"><i style="width:' + pct + '%"></i></div>' +
+      '<div class="me-stat"><div><b>' + st.n + '</b><span>남긴 후기</span></div><div><b>' + st.list.filter(function(x){ return !x.d || !x.d.kr; }).length + '</b><span>일본 득템</span></div><div><b>' + fmt(st.total / st.n) + '원</b><span>한 개당 평균 절약</span></div></div></div>';
+  }
   if (st.n === 0) {
     var ico1 = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>';
     var ico2 = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>';
