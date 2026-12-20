@@ -1427,7 +1427,7 @@ section.lbk .hbtn{margin-top:24px;background:#fff;color:#000}
 .lbk-t.big img{padding:22px 22px 76px}
 .lbk-t:hover{transform:scale(1.015)}
 .lbk-t:active{transform:scale(.98)}
-.lbk-src{position:absolute;left:10px;top:10px;z-index:2;font:600 var(--t-caption)/var(--t-caption-lh) var(--font-system);color:#fff;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:999px}
+.lbk-cap small i{font-style:normal;font-weight:500;color:#8A8A8A}
 .lbk-pct{position:absolute;right:10px;top:10px;z-index:2;font:700 var(--t-footnote)/var(--t-footnote-lh) var(--font-system);color:#fff;background:#E50914;padding:4px 10px;border-radius:999px}
 .lbk-t.big .lbk-pct{font-size:var(--t-body);line-height:var(--t-body-lh);padding:6px 14px}
 .lbk-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;flex-direction:column;gap:1px;padding:10px 14px 12px;background:linear-gradient(180deg,rgba(244,244,244,0),#F4F4F4 38%)}
@@ -1934,7 +1934,7 @@ function home(scrollTo){
   var lbSeen = {}, lbPicks = ALL.filter(function(d){ return d.both && d.save > 0 && d.ph; }).sort(function(a,b){ return b.pct - a.pct; }).filter(function(d){ if (lbSeen[d.brand]) return false; lbSeen[d.brand] = 1; return true; }).slice(0, 5);
   h += '<section class="lbk"><div class="wrap lbk-in"><div class="lbk-copy"><span class="lbk-kick">일본 편집샵 가격 비교</span><h1>일본에서 사면<br><em>얼마나 아낄까?</em></h1><p>일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 상품 ' + ct.total + '개의 한국 가격과 일본 면세 환급가를 비교합니다.</p><a class="hbtn" href="#/ranking">절약률 순위 보기</a></div>' +
     '<div class="lbk-grid" aria-label="많이 아끼는 상품">' + lbPicks.map(function(d, i){
-      return '<a class="lbk-t' + (i === 0 ? ' big' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><span class="lbk-src">판매처 사진</span><img src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"><span class="lbk-pct">' + Math.round(d.pct) + '% 절약</span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b></span></a>';
+      return '<a class="lbk-t' + (i === 0 ? ' big' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><img src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"><span class="lbk-pct">' + Math.round(d.pct) + '% 절약</span><span class="lbk-cap"><small>' + esc(d.ko) + ' <i>· 판매처 사진</i></small><b>' + esc(itemTitle(d)) + '</b></span></a>';
     }).join('') + '</div></div></section>';
   var bothAll = ALL.filter(function(d){ return d.both && d.save > 0; });
   var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
