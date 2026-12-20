@@ -436,6 +436,8 @@ def generate_seo_pages(
                 if (pct is not None and pct > 0)
                 else (f'<em style="color:#111">한국이 {abs(js_round(pct))}% 저렴</em>' if pct is not None else '<em style="color:#595959">일본가 확인</em>')
             )
+            if it.get("jpSoldOut") is True:
+                sub_txt += " · 일본 온라인 품절"
             rows_html.append(
                 f'<a class="it" href="/p/{idx}/"><div><strong>{esc(it["name"])}</strong>'
                 f'<small>품번 {esc(it.get("code", ""))} · {esc(sub_txt)}</small></div>{badge}</a>'
@@ -628,7 +630,14 @@ def generate_seo_pages(
             f"{ban}"
             f'<div class="cmp">{kr_box}{jp_box}</div>'
             f'<div class="pchk">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</div>'
-            f'<div class="cta-row">'
+            + (
+                f'<div class="pchk" style="word-break:keep-all"><strong>일본 온라인몰 품절:</strong> '
+                f'{esc(it.get("urlShop") or "일본 판매처")} 온라인몰에서 {esc(dot_date(str(it.get("jpCheckedAt") or "")) or "최근")} '
+                "확인했을 때 모든 사이즈가 품절이었습니다. 일본 매장 재고는 다를 수 있습니다.</div>"
+                if it.get("jpSoldOut") is True
+                else ""
+            )
+            + f'<div class="cta-row">'
             f'<a class="btn pri" href="/#/item/{idx}">실구매가 계산기 · KREAM 시세 · 후기 열기 →</a>'
             f'<a class="btn sec" href="/b/{esc(bslug)}/">{esc(bko)} 전체 비교</a>'
             f"{ext_btn}</div>"
