@@ -1464,3 +1464,9 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 @media (prefers-reduced-motion:reduce){
   .hbtn:active,.search .go:active,.more:active,.morebtn:active,.rp-sub:active,.kakao-btn:active,.rv-submit:active,.rv-cancel:active,.favbtn:active,.sharebtn:active,.st-cta:active,.back:active,.copybtn:active,.addc:active,.chip:active,.toggle:active,.seg button:active,.nf-acts a:active,.nf-acts button:active,.fav:active,.grid .card:active,.qn:active,.bt:active,.cr:active,.lb:active,.arr:active{transform:none !important}
 }
+.brands-sub{margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.brands-sub h3{margin:0;font-size:var(--t-title3);line-height:var(--t-title3-lh);color:var(--ink);word-break:keep-all}
+.brands-sub .lead{margin:6px 0 0;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:#595959;word-break:keep-all}
+.brands-sub .bt{opacity:.92}
+.nokr-note{margin:12px 0 14px;padding:12px 16px;border-radius:14px;background:#F4F4F4;color:#333;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;word-break:keep-all}
+.nokr-note a{color:#111;font-weight:700;text-decoration:underline;white-space:nowrap}
