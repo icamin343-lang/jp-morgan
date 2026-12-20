@@ -1499,6 +1499,36 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .brands-sub .bt{opacity:.92}
 .nokr-note{margin:12px 0 14px;padding:12px 16px;border-radius:14px;background:#F4F4F4;color:#333;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;word-break:keep-all}
 .nokr-note a{color:#111;font-weight:700;text-decoration:underline;white-space:nowrap}
+/* 매장별 쇼핑 메모 & 출국·귀국 체크리스트 */
+.dl-groups{display:flex;flex-direction:column;gap:14px;margin:16px 0}
+.dl-grp{border:1px solid #E5E5E5;border-radius:16px;padding:12px;background:#FAFAFA}
+.dl-gh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:0 2px 8px;border-bottom:1px solid #EAEAEA;word-break:keep-all}
+.dl-gh b{font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:800;color:#111}
+.dl-gh b small{font-weight:700;color:#595959;margin-left:5px}
+.dl-gh .dl-yen{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:700;color:#111;white-space:nowrap}
+.dl-grp .dl{margin:10px 0 0;gap:6px}
+.dl-grp .dl li{background:#fff;border:1px solid #EFEFEF}
+.dl-min{grid-column:1 / -1;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#8A5300;background:#FFF7E6;border-radius:8px;padding:6px 9px;margin-top:2px;word-break:keep-all}
+.dl-st{margin-top:10px;padding-top:8px;border-top:1px dashed #E2E2E2}
+.dl-stl{font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:800;color:#595959;margin-bottom:6px}
+.dl-st ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.dl-st li{font-size:var(--t-caption);line-height:1.45;color:#444;word-break:keep-all}
+.dl-st a.dl-stn{color:#111;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.dl-st .dl-stm{color:#595959}
+.dl-st-more{margin-top:6px;border:1px solid #D4D4D4;background:#fff;color:#111;border-radius:999px;padding:4px 11px;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:700;cursor:pointer}
+.dl-st-none{font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;margin:0;word-break:keep-all}
+.sum-sub{font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;margin:-2px 0 4px;word-break:keep-all}
+.chkbox{margin-top:16px;border:1px solid #E5E5E5;border-radius:14px;background:#F9F9F9;padding:12px 14px;word-break:keep-all}
+.chkbox summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:800;color:#111}
+.chkbox summary::-webkit-details-marker{display:none}
+.chkbox summary::after{content:"펼치기 ▾";font-size:var(--t-caption);font-weight:700;color:#595959}
+.chkbox[open] summary::after{content:"접기 ▴"}
+.chk-body{margin-top:10px;padding-top:10px;border-top:1px solid #E8E8E8;display:flex;flex-direction:column;gap:12px}
+.chk-sec h4{margin:0 0 6px;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:800;color:#111}
+.chk-sec ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;font-size:var(--t-footnote);line-height:1.5;color:#333;word-break:keep-all}
+.guide-chk{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;word-break:keep-all}
+.guide-chk h3{margin:0 0 12px;font-size:var(--t-title3);line-height:var(--t-title3-lh);color:var(--ink)}
+.guide-chk .chk-body{margin-top:0;padding-top:0;border-top:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 </style>
 </head>
 <body>
@@ -2087,7 +2117,7 @@ function home(scrollTo){
     '<div class="gd"><span class="n">01.</span><h3>매장에서는 세금 포함 결제</h3><p>2026년 11월 1일부터 일본 매장에서는 소비세 10%가 포함된 가격을 그대로 냅니다. 같은 매장에서 하루 5,000엔 이상(세금 제외) 사면 여권을 보여 주고 면세 구매 기록을 남깁니다.</p></div>' +
     '<div class="gd"><span class="n">02.</span><h3>출국 때 세관 확인</h3><p>산 날부터 90일 안에 물건을 직접 가지고 출국해야 합니다. 세관 확인은 보안 검색 전 출국장 일반 구역의 전용 단말기에서 여권으로 합니다. 물건을 보여 달라고 할 수 있으니 짐을 부치기 전에 받고, 공항에 여유 있게 가세요. 한 영수증에 든 물건 중 하나라도 확인을 못 받으면 그 영수증 전체가 환급되지 않습니다.</p></div>' +
     '<div class="gd"><span class="n">03.</span><h3>소비세 돌려받기</h3><p>세관 확인이 끝나면 매장(환급 업체)이 소비세를 돌려줍니다. 현금·카드·앱·계좌 등 받는 방법은 매장마다 다르고, 수수료를 떼는 곳도 있습니다.</p></div>' +
-    '</div><p class="gfoot">이 사이트의 일본 가격은 소비세 전액을 돌려받았을 때(÷1.1) 기준입니다. 환율은 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원(' + dt(FX.date) + ')이며, 모든 가격에 출처와 확인 날짜를 적습니다. 한국이 더 싸면 그대로 알려 드립니다.</p><div>' +
+    '</div>' + checklistHtml(false) + '<p class="gfoot">이 사이트의 일본 가격은 소비세 전액을 돌려받았을 때(÷1.1) 기준입니다. 환율은 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원(' + dt(FX.date) + ')이며, 모든 가격에 출처와 확인 날짜를 적습니다. 한국이 더 싸면 그대로 알려 드립니다.</p><div>' +
     '</div></div></section>';
   app.innerHTML = h;
   if (scrollTo) { var el = document.getElementById(scrollTo); if (el) el.scrollIntoView(); }
@@ -2640,7 +2670,7 @@ document.addEventListener('click', function(e){
   if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
   var a = e.target.closest('a[href]');
   if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
-  if (a.closest('[data-fav]') || a.dataset.reportitem != null || a.dataset.item != null || a.dataset.brandlink != null || a.dataset.lb != null || a.dataset.bt != null) return;
+  if (a.closest('[data-fav]') || a.dataset.reportitem != null || a.dataset.item != null || a.dataset.brandlink != null || a.dataset.lb != null || a.dataset.bt != null || a.dataset.cx != null) return;
   var href = a.getAttribute('href') || '';
   if (href === '/' || href === '#/' || href === '/#/') {
     e.preventDefault();
@@ -2774,18 +2804,91 @@ document.addEventListener('input', function(e){
   var v = +(e.target.value || '').replace(/[^0-9]/g, ''); TRIP = v; try { localStorage.setItem('jp_trip', v); } catch (x) {}
   var o = document.getElementById('tripOut'); if (o) o.innerHTML = tripInner(cartSummary());
 });
+var CART_ST_EXP = {};
+function checklistHtml(collapsible){
+  var inner = '<div class="chk-body">' +
+    '<div class="chk-sec"><h4>일본 출국 때</h4><ul>' +
+    '<li>짐을 부치기 전에 공항 세관(면세 확인)부터 가기 — 여권과 산 물건 필요</li>' +
+    '<li>산 날부터 90일 안에 직접 가지고 출국</li>' +
+    '<li>일본에서 입거나 쓴 물건은 환급을 못 받을 수 있음</li>' +
+    '<li>환급 방법과 수수료는 매장마다 다름 — 결제할 때 매장에 물어보기</li>' +
+    '</ul></div>' +
+    '<div class="chk-sec"><h4>한국 입국 때</h4><ul>' +
+    '<li>1인 면세 한도 $800 (쇼핑 리스트 위쪽 한도 막대 참고)</li>' +
+    '<li>넘으면 자진신고: 세금 30% 감면(최대 20만 원)</li>' +
+    '<li>신고 안 하다 적발되면 가산세 40%</li>' +
+    '</ul></div></div>';
+  if (collapsible) return '<details class="chkbox"><summary>출국·귀국 체크리스트</summary>' + inner + '</details>';
+  return '<div class="guide-chk"><h3>출국·귀국 체크리스트</h3>' + inner + '</div>';
+}
+function cartBrandStores(items){
+  var out = [], seen = {};
+  items.forEach(function(d){
+    storesOf('@' + d.id).forEach(function(st){
+      var key = st.address || st.name;
+      if (!seen[key]) { seen[key] = 1; out.push(st); }
+    });
+  });
+  return out;
+}
+function cartStoreQuery(brandKo, store){
+  var k = norm(brandKo);
+  if (k && allStores().some(function(x){ return x.hay.indexOf(k) !== -1; })) return brandKo;
+  var nm = String((store && store.name) || '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  return nm || brandKo;
+}
 function drawDrawer(){
   var s = cartSummary(), c = s.c, pct = LIMIT ? Math.min(100, c.total / LIMIT * 100) : 0;
   var h = '<div class="dh"><b>내 쇼핑 리스트</b><button type="button" class="dx" data-cx="close" aria-label="닫기">×</button></div>';
-  h += s.its.length ? '<ul class="dl">' + s.its.map(function(d){ return '<li><div><small>' + esc(d.ko) + '</small><a href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + esc(itemTitle(d)) + '</a></div><div class="dp"><b>' + fmt(d.jp) + '원</b>' + (d.kr ? '<s>' + fmt(d.kr) + '원</s>' : '<i>한국가 없음</i>') + '</div><button type="button" class="rm" data-cx="rm" data-k="' + esc(ckey(d)) + '" aria-label="빼기">−</button></li>'; }).join('') + '</ul>' : '<p class="de">상품 상세 화면에서 「쇼핑 리스트에 담기」를 누르면 여기에 모입니다.</p>';
+  if (s.its.length) {
+    var groups = [], gmap = {};
+    s.its.forEach(function(d){
+      if (!gmap[d.brand]) { gmap[d.brand] = {brand: d.brand, ko: d.ko, items: []}; groups.push(gmap[d.brand]); }
+      gmap[d.brand].items.push(d);
+    });
+    h += '<div class="dl-groups">' + groups.map(function(g){
+      var yenSum = g.items.reduce(function(a, d){ return a + (d.yen || 0); }, 0);
+      var sts = cartBrandStores(g.items);
+      var exp = !!CART_ST_EXP[g.brand];
+      var showSt = (sts.length > 3 && !exp) ? sts.slice(0, 2) : sts;
+      var itemsHtml = '<ul class="dl">' + g.items.map(function(d){
+        var minNote = (d.yen && (d.yen / 1.1) < 5000)
+          ? '<div class="dl-min">같은 매장에서 하루 5,000엔(세금 제외) 이상 사야 면세돼요. 다른 상품과 함께 사세요.</div>'
+          : '';
+        return '<li><div><small>' + esc(d.ko) + '</small><a href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + esc(itemTitle(d)) + '</a></div><div class="dp"><b>' + fmt(d.jp) + '원</b>' + (d.kr ? '<s>' + fmt(d.kr) + '원</s>' : '<i>한국가 없음</i>') + '</div><button type="button" class="rm" data-cx="rm" data-k="' + esc(ckey(d)) + '" aria-label="빼기">−</button>' + minNote + '</li>';
+      }).join('') + '</ul>';
+      var stHtml = '<div class="dl-st"><div class="dl-stl">살 수 있는 매장</div>';
+      if (!sts.length) {
+        stHtml += '<p class="dl-st-none">일본 매장 정보 준비 중</p>';
+      } else {
+        stHtml += '<ul>' + showSt.map(function(st){
+          var q = cartStoreQuery(g.ko, st);
+          var parts = [];
+          if (st.city) parts.push(esc(st.city));
+          parts.push('<a class="dl-stn" href="/#/stores" data-cx="gostore" data-stq="' + esc(q) + '">' + esc(st.name) + '</a>');
+          if (st.area) parts.push('<span class="dl-stm">' + esc(st.area) + '</span>');
+          if (st.hours) parts.push('<span class="dl-stm">' + esc(st.hours) + '</span>');
+          return '<li>' + parts.join(' · ') + '</li>';
+        }).join('') + '</ul>';
+        if (sts.length > 3) {
+          stHtml += '<button type="button" class="dl-st-more" data-cx="stmore" data-br="' + esc(g.brand) + '">' + (exp ? '접기' : '매장 ' + (sts.length - 2) + '곳 더 보기') + '</button>';
+        }
+      }
+      stHtml += '</div>';
+      return '<div class="dl-grp"><div class="dl-gh"><b>' + esc(g.ko) + '<small>' + g.items.length + '개</small></b><span class="dl-yen">¥' + yenSum.toLocaleString('ja-JP') + ' (세금 포함)</span></div>' + itemsHtml + stHtml + '</div>';
+    }).join('') + '</div>';
+  } else {
+    h += '<p class="de">상품 상세 화면에서 「쇼핑 리스트에 담기」를 누르면 여기에 모입니다.</p>';
+  }
   h += c.noUsd
     ? '<div class="lim"><div class="lt"><span>입국 면세 한도 사용</span><b>환율 확인 불가</b></div><div class="lt2">달러 환율을 불러오지 못해 입국 관세($800 한도) 계산을 잠시 중단했습니다.</div></div>'
     : '<div class="lim"><div class="lt"><span>입국 면세 한도 사용</span><b>$' + Math.round(c.usd).toLocaleString('en-US') + ' / $800</b></div><div class="lb2"><i style="width:' + pct + '%;background:' + (c.over ? 'var(--red)' : '#111') + '"></i></div><div class="lt2">' + (c.over ? '한도를 넘었습니다. 넘은 금액에 세금이 붙습니다.' : '아직 ' + fmt(LIMIT - c.total) + '원(약 $' + Math.round(800 - c.usd) + ') 더 사도 세금이 없습니다.') + '</div></div>';
   if (s.its.length) h += '<div class="hid"><div class="ht">어떤 카드로 결제하나요?</div><div class="hs">일본에서 일반 신용카드로 결제하면 해외 이용 수수료가 붙습니다.</div><div class="seg2"><button type="button" data-cx="card" data-v="0" class="' + (CARDFEE ? '' : 'on') + '">트래블카드<br>수수료 0%</button><button type="button" data-cx="card" data-v="1.35" class="' + (CARDFEE ? 'on' : '') + '">일반 신용카드<br>약 1.35%</button></div></div>';
-  h += '<div class="sum"><div class="row"><span>일본 매장에서 결제 (세금 포함)</span><span>' + fmt(s.paid) + '원</span></div><div class="row"><span>출국 때 돌려받는 소비세</span><span style="color:var(--red-txt)">−' + fmt(s.paid - c.total) + '원</span></div><div class="row"><span>카드 해외 결제 수수료 (' + (CARDFEE ? '일반 신용카드 약 1.35%' : '트래블카드 0%') + ')</span><span>' + (s.fee ? '+' + fmt(s.fee) : '0') + '원</span></div><div class="row"><span>예상 세금 · 자진신고 (30% 감면)</span><span>' + (c.noUsd ? '환율 확인 불가' : (c.over ? fmt(c.self) + '원' : '0원')) + '</span></div><div class="row" style="color:var(--muted)"><span>신고 안 하다 적발되면 (가산세 40%)</span><span>' + (c.noUsd ? '환율 확인 불가' : (c.over ? fmt(c.caught) + '원' : '0원')) + '</span></div>';
+  h += '<div class="sum"><div class="row"><span>일본 매장에서 결제 (세금 포함)</span><span>' + fmt(s.paid) + '원</span></div><div class="row"><span>출국 때 돌려받는 소비세</span><span style="color:var(--red-txt)">−' + fmt(s.paid - c.total) + '원</span></div><div class="sum-sub">매장에 따라 환급 수수료가 빠질 수 있어요</div><div class="row"><span>카드 해외 결제 수수료 (' + (CARDFEE ? '일반 신용카드 약 1.35%' : '트래블카드 0%') + ')</span><span>' + (s.fee ? '+' + fmt(s.fee) : '0') + '원</span></div><div class="row"><span>예상 세금 · 자진신고 (30% 감면)</span><span>' + (c.noUsd ? '환율 확인 불가' : (c.over ? fmt(c.self) + '원' : '0원')) + '</span></div><div class="row" style="color:var(--muted)"><span>신고 안 하다 적발되면 (가산세 40%)</span><span>' + (c.noUsd ? '환율 확인 불가' : (c.over ? fmt(c.caught) + '원' : '0원')) + '</span></div>';
   if (s.nKr) h += '<div class="row"><span>같은 상품 한국 가격 합계' + (KRD === -1 ? ' (KREAM가 있는 상품은 KREAM가)' : KRD === -2 ? ' (정가)' : KRD ? ' (' + KRD + '% 할인 가정)' : ' (정가와 KREAM 중 싼 값)') + '</span><span>' + fmt(s.kr) + '원</span></div><div class="row tot"><span>관세·수수료까지 뺀 진짜 절약액</span><span style="color:' + (s.real >= 0 ? 'var(--red-txt)' : '#111') + '">' + (s.real >= 0 ? fmt(s.real) : '−' + fmt(-s.real)) + '원</span></div>';
   h += '</div>';
   if (s.nKr) h += '<div class="hid"><div class="ht">여행 경비, 쇼핑으로 얼마나 돌아올까?</div><div class="hs">항공권·숙소처럼 쇼핑 말고 드는 돈을 넣어 보세요.</div><label class="trip"><input id="tripIn" type="text" inputmode="numeric" placeholder="예: 600000" value="' + (TRIP ? TRIP.toLocaleString('ko-KR') : '') + '" aria-label="항공권과 숙소 비용 (원)"><span>원</span></label><div class="tout" id="tripOut">' + tripInner(s) + '</div></div>';
+  h += checklistHtml(true);
   h += '<p class="dn">' + (USD ? '달러 환율 ' + USD.toLocaleString('ko-KR') + '원 기준 · ' : '달러 환율 미확인 · ') + '일반 물품 간이세율 20%, 200만 원 이상 시계·가방은 개별소비세를 더해 계산한 예상치입니다.' + (s.its.length > s.nKr ? ' 한국 가격이 없는 상품은 절약액 계산에서 빠집니다.' : '') + ' 정확한 세액은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청 「여행자 휴대품 예상세액 조회」</a>에서 확인하세요.</p>';
   document.getElementById('cartBody').innerHTML = h;
 }
@@ -2793,6 +2896,16 @@ document.addEventListener('click', function(e){
   var t = e.target.closest('#cartFab, [data-cx], #cartDrawer .dl a'); if (!t) return;
   var dr = document.getElementById('cartDrawer');
   if (t.id === 'cartFab') { drawDrawer(); dr.classList.add('open'); return; }
+  if (t.dataset.cx === 'stmore') { var br = t.dataset.br || ''; CART_ST_EXP[br] = !CART_ST_EXP[br]; drawDrawer(); return; }
+  if (t.dataset.cx === 'gostore') {
+    e.preventDefault();
+    dr.classList.remove('open');
+    S.stCity = '전체';
+    S.stQ = t.dataset.stq || '';
+    S.stI = 0;
+    goHash('#/stores');
+    return;
+  }
   if (t.dataset.cx === 'close' || t.tagName === 'A') {
     dr.classList.remove('open');
     if (t.tagName === 'A' && t.dataset.item && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) { e.preventDefault(); goItem(Number(t.dataset.item)); }
