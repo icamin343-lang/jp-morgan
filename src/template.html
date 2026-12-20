@@ -2832,9 +2832,7 @@ function cartBrandStores(items){
   return out;
 }
 function cartStoreQuery(brandKo, store){
-  var k = norm(brandKo);
-  if (k && allStores().some(function(x){ return x.hay.indexOf(k) !== -1; })) return brandKo;
-  var nm = String((store && store.name) || '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  var nm = String((store && store.name) || '').replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
   return nm || brandKo;
 }
 function drawDrawer(){
@@ -2865,7 +2863,7 @@ function drawDrawer(){
           var q = cartStoreQuery(g.ko, st);
           var parts = [];
           if (st.city) parts.push(esc(st.city));
-          parts.push('<a class="dl-stn" href="/#/stores" data-cx="gostore" data-stq="' + esc(q) + '">' + esc(st.name) + '</a>');
+          parts.push('<a class="dl-stn" href="/#/stores" data-cx="gostore" data-stq="' + esc(q) + '" data-staddr="' + esc(st.address || '') + '">' + esc(st.name) + '</a>');
           if (st.area) parts.push('<span class="dl-stm">' + esc(st.area) + '</span>');
           if (st.hours) parts.push('<span class="dl-stm">' + esc(st.hours) + '</span>');
           return '<li>' + parts.join(' · ') + '</li>';
@@ -2902,7 +2900,10 @@ document.addEventListener('click', function(e){
     dr.classList.remove('open');
     S.stCity = '전체';
     S.stQ = t.dataset.stq || '';
-    S.stI = 0;
+    var addr = t.dataset.staddr || '';
+    var fl = filteredStores(), idx = 0;
+    if (addr) { for (var j = 0; j < fl.length; j++) { if (fl[j].address === addr) { idx = j; break; } } }
+    S.stI = idx;
     goHash('#/stores');
     return;
   }
