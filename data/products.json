@@ -832,7 +832,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/1341-1101.jpg",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FULLCOUNT",
@@ -865,7 +867,9 @@
       "urlShop": "FULLCOUNT",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/1344-0105.jpg",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FULLCOUNT",
@@ -905,7 +909,9 @@
         "s": 1
       },
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/1345-0105.jpg",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FULLCOUNT",
@@ -939,7 +945,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/2978-2102_front.png",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FULLCOUNT",
@@ -973,7 +981,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/e25855f48bd0248d3346d7303eee2b65.png",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FULLCOUNT",
@@ -1030,7 +1040,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/2015-1.jpg",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FULLCOUNT",
@@ -1054,7 +1066,9 @@
       "urlShop": "FULLCOUNT",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/FULLCOUNT_5503_Pack-T.png",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FULLCOUNT",
@@ -1154,7 +1168,9 @@
         "s": 1
       },
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/1201-20-U.S.Army_Chino_41_Khaki.jpg",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FULLCOUNT",
@@ -1277,7 +1293,9 @@
       "urlShop": "FULLCOUNT",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/1108XXW.jpg",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FULLCOUNT",
@@ -1353,7 +1371,9 @@
       "urlShop": "FULLCOUNT",
       "it": "hoodie",
       "ph": "https://cdn.shopify.com/s/files/1/0733/5690/2656/files/3745-20_front_1.png",
-      "phs": "FULLCOUNT"
+      "phs": "FULLCOUNT",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -1660,7 +1680,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_7173.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -1695,7 +1717,8 @@
       "it": "cardigan",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0045.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -1740,7 +1763,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_7735_53efe9bf-2515-4df6-af35-8632eecc7d84.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -1786,7 +1811,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AURALEE-A26AS01CS-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -1831,7 +1858,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AURALEE-A26AS01FW-2.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -1911,9 +1940,10 @@
       "url": "https://www.diverse-web.com/products/brushed-silk-linen-satin-padded-military-blouson-1",
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
-      "jpCheckedAt": "2026-12-16",
+      "jpCheckedAt": "2026-12-20",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2735_c77f72b4-e632-460f-92e5-211759ab5eed.jpg?v=1786085716",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false
     },
     {
       "brand": "AURALEE",
@@ -1957,9 +1987,10 @@
         "d": "2026-11-22",
         "s": 0
       },
-      "jpCheckedAt": "2026-12-16",
+      "jpCheckedAt": "2026-12-20",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2719_ef45aa4f-965c-4f54-b7d5-37dc5e47a135.jpg?v=1786085798",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false
     },
     {
       "brand": "AURALEE",
@@ -2007,7 +2038,8 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AULAREE-A26AP02DH-1.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2034,7 +2066,8 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/zz-A26AB09AE_7054-1.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2080,7 +2113,8 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_7815_8a64e81b-d70a-402a-a7f9-453cd265450c.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "AURALEE",
@@ -2119,7 +2153,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2699_e5221ac6-6208-4e6d-bf7c-73cde217909f.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -2218,7 +2254,8 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0488_99f60533-14be-4450-9824-286500affd72.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2243,7 +2280,8 @@
       "it": "cardigan",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_8559_eba23494-89c8-4542-9473-64009c42237c.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2278,8 +2316,9 @@
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AURALEE-A26AJ01BS-1.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-16",
+      "jpSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2315,7 +2354,8 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2652_eb4c968d-3497-4cfc-9087-69883baf9024.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2332,7 +2372,9 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/leather-shoulder-bag-made-by-aeta-1",
       "urlShop": "DIVERSE CITY",
-      "it": "bag"
+      "it": "bag",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -2378,8 +2420,9 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_7218_98daf622-245a-43ac-a49f-e2cd100c4bd7.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-16",
+      "jpSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2425,7 +2468,8 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2587_bacd5f63-a743-408c-8f6a-1abc5e50f5bb.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2463,7 +2507,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/KS26FCO05_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2506,7 +2552,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/03_003_7d667dd1-bb31-438c-aa3c-8ef33cc14f86.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2539,7 +2587,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "flight",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_8337_eb7c7195-955f-48d7-a8d8-69af1c780641.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2578,7 +2628,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0166.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2617,7 +2668,8 @@
       "it": "hoodie",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/14_FrontZipHoodie_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2655,7 +2707,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/01_001_f32daf6c-ba3b-4db7-a1b5-668fc6ac8255.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2698,7 +2752,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_6612_53722c4d-1daf-46f6-8df7-aedc728f3153.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2742,7 +2798,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_6636_278e32b2-3c5c-4765-a3d2-25e058a295e7.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2781,7 +2838,8 @@
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/2_70af5089-ae29-4677-a58f-3fecdf27ed6f.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -2820,7 +2878,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_4773_R.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "HENDER SCHEME",
@@ -2845,7 +2904,8 @@
       "it": "sneaker",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/12_0255b4d1-45cc-4dda-9be0-5f4713822e85.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "HENDER SCHEME",
@@ -2867,8 +2927,9 @@
         "FREE (W21 × H30.5cm)"
       ],
       "spSrc": "아마노자쿠",
-      "checkedAt": "2026-12-16",
-      "jpCheckedAt": "2026-12-16"
+      "checkedAt": "2026-12-20",
+      "jpCheckedAt": "2026-12-16",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63262"
     },
     {
       "brand": "TEATORA",
@@ -2886,7 +2947,8 @@
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/TT-CAP-001_AQ_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "TEATORA",
@@ -2914,7 +2976,8 @@
       "it": "hat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/HAT-001-AQ__04_2fac460a-b3df-474a-b6cc-8c2a20b0f353.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "REMI RELIEF",
@@ -2953,8 +3016,9 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/remi_9249_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-16",
+      "jpSoldOut": true
     },
     {
       "brand": "DIGAWEL",
@@ -2984,7 +3048,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/DWAB006_0001.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "DIGAWEL",
@@ -3022,7 +3088,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "flight",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/DWAB044_0003.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "DIGAWEL",
@@ -3055,7 +3123,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/DWAB045_0001.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAMIYA",
@@ -3080,7 +3150,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "sneaker",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_7974_da91f899-118b-40fa-90b0-8930b09ccf4e.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAMIYA",
@@ -3108,7 +3180,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_1274_c4f4c4ea-4113-413d-8908-810c3a17728e.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAMIYA",
@@ -3134,7 +3208,8 @@
       "it": "sneaker",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/G11FW701_015_25b3c589-20ed-4cd3-a385-b829c2d701b9.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "KAMIYA",
@@ -3160,7 +3235,8 @@
       "it": "sneaker",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/KAMIYA_SNEAKER-_1_975cca77-59b9-4ff6-96c7-7a049f6484c3.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "KAMIYA",
@@ -3193,7 +3269,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/kamiya_IMG_7476.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAMIYA",
@@ -3227,7 +3305,8 @@
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/kamiya_014pt076_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "KAMIYA",
@@ -3251,7 +3330,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_3131.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "KAMIYA",
@@ -3280,7 +3360,8 @@
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2698.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -3318,7 +3399,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/5_344854f1-650a-4383-afda-4f184b461165.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3359,7 +3442,8 @@
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_5332.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "NEEDLES",
@@ -3397,7 +3481,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "cardigan",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_5266.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3430,7 +3516,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "coach",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_9624_8134d1eb-222f-47a3-b2b1-3e9d49f6b7d4.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3468,7 +3556,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "coverall",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_7463.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3511,7 +3601,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_6394.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3549,7 +3641,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/10_649f8b36-b8c5-41ac-9336-83af731bc369.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3593,7 +3687,8 @@
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/30_7674796e-00f7-43e8-8d68-a85c6c75aacc.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "NEEDLES",
@@ -3631,7 +3726,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_1988_80b87a9f-a80e-4986-8996-05c09566177d.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3670,7 +3767,8 @@
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/20_ebdaf905-0c49-4885-a567-97d913b30086.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "NEEDLES",
@@ -3714,7 +3812,8 @@
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/1_a87fd811-0d07-4a88-acf2-05f2e254c23b.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "NEEDLES",
@@ -3758,7 +3857,8 @@
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/22_01ceadd5-a701-492c-868e-0b2f65e08e79.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "NEEDLES",
@@ -3797,7 +3897,8 @@
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/needles_hdfati_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "NEEDLES",
@@ -3842,7 +3943,8 @@
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2833_2d13383f-3dca-4bd7-9ff7-eb61dc042fe8.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "NEEDLES",
@@ -3880,7 +3982,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0546_617249f4-7544-400b-a230-cab29a9a04b7.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3918,7 +4022,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_4709_393009ff-b195-4d3a-bbab-2b5cab851ae4.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3956,7 +4062,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "coverall",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_4508_2a7f8cb2-8d77-4df6-a1e1-7a3fa5e8137e.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -3984,7 +4092,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_9940.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -4017,7 +4127,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/JKT_1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -4055,7 +4167,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_8552_d1276f56-f44f-4f32-968e-3de0226c397b.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4088,7 +4202,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/33_cbd756d5-fdd7-4c95-bfd9-f56f5bfae741.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4126,7 +4242,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/2610J-JK27_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4164,7 +4282,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/122_b1db7924-a71e-4b4b-b4f0-ad40b1abec24.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4202,7 +4322,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_3058_fbb11bc4-3259-4afd-ad54-3f7eb3697365.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4230,7 +4352,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/b.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4258,7 +4382,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/241OJ-JK09_02_0c2139f8-dd90-457d-a7da-0dde4a363b4e.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4286,7 +4412,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/oldjoe_JK17_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4319,7 +4447,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/oldjoe_PT12_02-2.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4353,7 +4483,8 @@
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/oldjoe_JK19_01_da937f3d-8c5d-4664-9fad-20aca40504f9.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "OLD JOE",
@@ -4382,7 +4513,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/33_b801ff5c-d726-4927-9685-387f5eef88d9.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "OLD JOE",
@@ -4410,7 +4542,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "cardigan",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/158.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4443,7 +4577,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/25_50d24b78-33c4-4a08-adeb-ae59404f55bf.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4476,7 +4612,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/48_a1e5541a-bdeb-4126-80ba-fbf7f122259a.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "OLD JOE",
@@ -4519,7 +4657,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "souvenir",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/56_36ea04b9-44b6-497b-bdf8-18bf8c09be7d.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -4552,7 +4692,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_7920_f0762a59-cf7e-4a9c-90e1-5c0d10df2ccb.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -4595,7 +4737,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/PU447_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -4639,7 +4782,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_8010.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -4678,7 +4822,8 @@
       "it": "coverall",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_7001.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -4717,7 +4862,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_2355.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -4756,7 +4902,8 @@
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s2w8_NS810_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -4779,7 +4926,8 @@
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_9710.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -4809,7 +4957,8 @@
       "it": "coverall",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/visvim-BAKER-UT.JKT-1.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -4832,7 +4981,8 @@
       "it": "backpack",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/visvim_22L_02.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -4860,7 +5010,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0126205005006_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -4886,7 +5037,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "sneaker",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0126201001003_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "VISVIM",
@@ -4911,7 +5064,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "boots",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0126102002004_800_0030_L0.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "VISVIM",
@@ -4942,9 +5097,10 @@
       "url": "https://www.diverse-web.com/products/judd-shirt-s-s-1",
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
-      "jpCheckedAt": "2026-12-16",
+      "jpCheckedAt": "2026-12-20",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0126105011007_800_0001_L0_6320cfde-1118-4b8d-89c7-810a34182059.jpg?v=1774417082",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -4968,7 +5124,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0125105005012_800_0999_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -4997,7 +5154,8 @@
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0126105006003_01_b57b4559-07cc-4381-b75e-73714f7c9372.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5031,7 +5189,8 @@
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0126105013003_800_0060_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5065,7 +5224,8 @@
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0126105013016_800_0001_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5092,9 +5252,10 @@
       "url": "https://www.diverse-web.com/products/social-sculpture-shirt-dmgd",
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
-      "jpCheckedAt": "2026-12-16",
+      "jpCheckedAt": "2026-12-20",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0125105007001_01.jpg?v=1742986138",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5123,7 +5284,8 @@
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0125205013022_800_0055_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5148,7 +5310,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0125205005010_800_0300_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5175,7 +5338,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "boots",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0124102002015_800_0001_L0_89b34743-b8e5-41c9-968e-77128c060a04.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "VISVIM",
@@ -5196,7 +5361,9 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/skagway-lo-4",
       "urlShop": "DIVERSE CITY",
-      "it": "sneaker"
+      "it": "sneaker",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "VISVIM",
@@ -5219,7 +5386,8 @@
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0123105010013_800_0060_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5242,9 +5410,10 @@
       "url": "https://www.diverse-web.com/products/strato-swing-top-1",
       "urlShop": "DIVERSE CITY",
       "it": "coach",
-      "jpCheckedAt": "2026-12-16",
+      "jpCheckedAt": "2026-12-20",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0125105013016_800_0060_L0.jpg?v=1741081969",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5293,7 +5462,8 @@
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0124205013015_800_0051_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5318,7 +5488,8 @@
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0125205013003_800_0001_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5342,7 +5513,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0124105010028_800_0020_L0_fc0e476f-2e07-4385-8415-8588bd5d96e5.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5366,7 +5538,8 @@
       "it": "hoodie",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0124105013001_800_0055_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5390,7 +5563,8 @@
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0123205013009_800_0051_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5415,7 +5589,8 @@
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0123205013010_800_0054_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5441,7 +5616,8 @@
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/0123105011019_800_0020_L0.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5467,7 +5643,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FLUXUS-01-WIDE-G.CORDS-1.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5490,7 +5667,8 @@
       "it": "backpack",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/visvim_20L_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "VISVIM",
@@ -5515,7 +5693,8 @@
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/COURT-SWEAT-LS-1.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -5551,7 +5730,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/26aw_UNNLIKELY_100.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -5582,7 +5762,8 @@
       "it": "coach",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/26aw_UNNLIKELY_97.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -5622,7 +5803,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/26aw_UNNLIKELY_80.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "UNLIKELY",
@@ -5657,7 +5839,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/26aw_UNNLIKELY_33.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "UNLIKELY",
@@ -5701,7 +5884,8 @@
       "it": "hoodie",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/26aw_UNNLIKELY_55.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "UNLIKELY",
@@ -5721,7 +5905,8 @@
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/197_93c0839f-5e68-43c7-ac43-d85e92c0fb3b.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -5764,7 +5949,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/Unlikely-2026SS-Items00016.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "UNLIKELY",
@@ -5803,7 +5990,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/25AW_UNLIKELY_70.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -5846,7 +6034,8 @@
       "urlShop": "DIVERSE CITY",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/26aw_UNNLIKELY_113.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -5885,7 +6074,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_5007.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -5914,7 +6104,8 @@
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/25AW_UNLIKELY_25.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -5953,7 +6144,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/25AW_UNLIKELY_287.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -5992,7 +6184,8 @@
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/25AW_UNLIKELY_73_ee7c5261-8c66-4340-b1c0-528e552a24c7.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "UNLIKELY",
@@ -6012,7 +6205,8 @@
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/201_d2e3138c-9a9c-41dd-8a5d-ed71c79fdb41.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "BEAUTIFUL PEOPLE",
@@ -6045,7 +6239,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "flight",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/bp_02030_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "BEAUTIFUL PEOPLE",
@@ -6084,7 +6280,8 @@
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/1626402010_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "BEAUTIFUL PEOPLE",
@@ -6123,7 +6320,9 @@
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/bp_1000402025_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-16",
+      "jpSoldOut": true,
+      "jpSale": 99000
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -6161,7 +6360,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/1_46120c5f-4930-4c85-b831-bc55c74a470e.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -6203,7 +6404,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/1_f8ae9d66-13b5-4a11-afe8-25b480eddf84.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -6244,7 +6447,9 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/mizusawa-down-oversized-jacket-mountaineer",
       "urlShop": "DIVERSE CITY",
-      "it": "down"
+      "it": "down",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -6268,7 +6473,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/xDO4FLP03M_BK00_01_10_jpg.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -6302,7 +6509,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/YS-26AW-07_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "REFOMED",
@@ -6336,7 +6545,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "fleece",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/refomed-RECU-074-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28092",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -6381,7 +6594,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AULAREE-A26AC01WM-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28045",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -6415,7 +6632,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AULAREE-A26AC02WH-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28034",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -6450,8 +6671,10 @@
       "it": "coverall",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_3111.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27912",
+      "jpSoldOut": true
     },
     {
       "brand": "GRAPHPAPER",
@@ -6480,7 +6703,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM263-30290_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27866",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -6513,7 +6740,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "flight",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GU263-30411_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27857",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -6551,7 +6782,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/30310_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27849",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -6589,7 +6822,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC263-30309_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27847",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -6628,7 +6863,11 @@
         "n": "오라리 홈스펀 트위드 집 블루종 차콜 그레이 트위드 - 23AW",
         "d": "2026-11-22",
         "s": 0
-      }
+      },
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27749",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -6664,14 +6903,18 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/wool-cashmere-corduroy-zip-blouson-1",
       "urlShop": "DIVERSE CITY",
-      "it": "jacket"
+      "it": "jacket",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27699",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "IS-NESS",
       "name": "Duffle Smock Coat",
       "code": "1007AWCOAT02",
       "cat": "코트",
-      "yen": 85800,
+      "yen": 73700,
       "kr": 938000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
@@ -6697,15 +6940,19 @@
       "urlShop": "DIVERSE CITY",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/isness-1007AWCOAT02-2.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27692",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "IS-NESS",
       "name": "Wool Track Jacket",
       "code": "1008JK07",
       "cat": "재킷",
-      "yen": 46200,
-      "kr": 598000,
+      "yen": 50600,
+      "kr": 648000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -6730,7 +6977,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/1008JK07_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27689",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "REFOMED",
@@ -6769,7 +7020,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "fleece",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/refomed-REJK-044-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27620",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 523600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -6818,7 +7074,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC251-60190_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -6847,7 +7105,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GU263-30320_BLACK_F.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27560",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 1223600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -6885,7 +7148,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM251-20168B_001.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27530",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -6919,7 +7184,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69dc74318ab9f.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27508",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -6957,7 +7226,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69dc717126cbf.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27502",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -6991,7 +7264,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69dc7554906db.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27501",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -7034,7 +7311,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69dc7068c3d60.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27497",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -7058,7 +7339,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69d8c090f0255.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27489",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -7090,7 +7375,12 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/super-high-gauge-sweat-zip-blouson-4",
       "urlShop": "DIVERSE CITY",
-      "it": "sweat"
+      "it": "sweat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27336",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 453600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS",
@@ -7128,7 +7418,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2216.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27121",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 474600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -7161,7 +7456,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM261-30404_TAUPE_4100x_a2d11aeb-59ec-4570-b026-7e12e65312aa.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26785",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 1188600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -7189,7 +7489,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC253-30075_0815_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26468",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 271600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -7217,7 +7522,10 @@
       "urlShop": "DIVERSE CITY",
       "it": "coach",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC253-30113_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25938",
+      "krSale": 278600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -7245,7 +7553,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gu253-30220b_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25912",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -7278,7 +7590,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM253-30394_BLACK_1512x_e2b102f3-7cc2-4275-ba05-962a17c47f7f.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25899",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 362600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -7311,7 +7628,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "fleece",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GU253-30474_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25885",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 509600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "CCU",
@@ -7349,7 +7671,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_9971.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "IS-NESS",
@@ -7373,8 +7697,10 @@
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_9091.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25761",
+      "jpSoldOut": true
     },
     {
       "brand": "FRESH SERVICE",
@@ -7402,7 +7728,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc-30037B_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25494",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 166600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -7435,7 +7766,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/pp_30445_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25450",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 1153600
     },
     {
       "brand": "FRESH SERVICE",
@@ -7475,7 +7810,9 @@
       "url": "https://www.diverse-web.com/products/utility-packable-suit-1",
       "urlShop": "DIVERSE CITY",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSR251-60097-khaki.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -7513,7 +7850,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/12_80630cc9-937c-4cf6-a594-a89ded3b9024.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24639",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -7551,7 +7892,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc_20082B_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24056",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 240100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -7584,7 +7930,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "vest",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/kaptain_fjk18_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -7622,7 +7970,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "coach",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/6731afa543e4d.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23510",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 327600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -7656,8 +8009,10 @@
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM253-10170B_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23218",
+      "jpSoldOut": true
     },
     {
       "brand": "GRAPHPAPER",
@@ -7690,7 +8045,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_9390_beb0118e-fb36-44fc-b016-1888afcfe739.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -7723,7 +8080,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fresh_30026_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23208",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 233100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -7756,7 +8118,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/30174_2WARM-CLOTH-TRACK-BLO_663ff5e5-427f-401b-b9a3-1d44fc641ea6.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23203",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 324100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -7784,7 +8151,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "vest",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fresh_10112_vest02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23195",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 362600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -7812,7 +8184,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fresh_10111_jkt01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23193",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 397600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -7845,7 +8222,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fresh_CT_189_02_a2be85e5-5e55-4010-bb00-62e45b66260a.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22833",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 236600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS",
@@ -7878,7 +8260,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "coach",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/BHS24F019_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22626",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 506100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -7916,7 +8303,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_20072B_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22277",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -7949,7 +8340,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC241-30112_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21869",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 261100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "OUTIL",
@@ -7982,7 +8378,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/outil_T028_02_cbda2ac4-35c9-40b9-ab5a-8756ca096424.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=20191",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 551600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -8026,8 +8427,11 @@
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/6458ad0976114_70114e19-6dde-45ee-9bd3-bc41532842ef.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=19777",
+      "jpSoldOut": true,
+      "krSale": 482300
     },
     {
       "brand": "GRAPHPAPER",
@@ -8060,7 +8464,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM263-20450_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -8084,7 +8490,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "coverall",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AURALEE-A26AB02HM-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -8112,7 +8520,9 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/merino-mouton-zip-blouson-1",
       "urlShop": "DIVERSE CITY",
-      "it": "leatherjk"
+      "it": "leatherjk",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -8136,7 +8546,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/20087_bk.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS",
@@ -8164,7 +8576,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_8332.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "REFOMED",
@@ -8192,7 +8606,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/44b14756-1454-470c-9958-55cd7363910e_1__R.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26150",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 586600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -8237,7 +8656,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AULAREE-A26AB01NL-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -8259,7 +8680,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/ST_261_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -8293,7 +8716,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0588.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -8336,7 +8761,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69dc732c2db3e.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -8379,7 +8806,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/68071510e6a13.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -8404,7 +8833,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "vest",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/6807192830b15.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -8437,7 +8868,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC253-20232B_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -8465,7 +8898,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/1_215c924f-ad1f-4f50-9771-d9db2b55f1f1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS",
@@ -8503,7 +8938,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/blurhms-BHS24F029F26-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28066",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -8541,7 +8980,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "hoodie",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc_70012_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27832",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -8579,7 +9022,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc_70011_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27830",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -8617,7 +9064,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0315_7b63f8a8-5776-45f8-b7d6-6b3a79cda670.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27769",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "IS-NESS",
@@ -8650,7 +9101,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/isness-1003AWSH01SW-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27691",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "IS-NESS",
@@ -8683,7 +9138,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/1004AWCS93-D_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27688",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -8711,7 +9170,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM254-50025STB_1_1512x_b46acbae-25ac-4a36-9e2c-369f6d321350.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -8744,7 +9205,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM263-70254_BLACK_1512x_339aa214-2f92-4f57-b925-55e7388109e2.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27551",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 250600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -8777,7 +9243,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GU261-70121B_GRYxWHT_1512x_6452e40b-d8a1-4882-9f85-148b5be21736.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27523",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -8822,7 +9292,12 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2670_98020945-828e-41ef-89e0-c8a39dcf17c6.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27457",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 345800,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -8847,7 +9322,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/680704d708687.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -8889,7 +9366,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/LS_5.webp",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27369",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -8927,7 +9406,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "polo",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0060.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27334",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 680400,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -8960,7 +9444,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "knit",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/A24AP02AK_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -8968,7 +9454,7 @@
       "code": "A26AP02AK",
       "cat": "의류",
       "yen": 48400,
-      "kr": 598000,
+      "kr": 679000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -8994,7 +9480,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "polo",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0014_e784948f-30ba-4cd0-a8f9-805065db42c2.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27330",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 475300,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -9018,8 +9509,11 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC241-70125_03_b2bd313b-e06a-4b7f-a809-7ce0edbbf1e6.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27144",
+      "jpSoldOut": true,
+      "krSale": 89600
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -9058,7 +9552,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/bROOTS25S36S26C_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -9097,8 +9592,10 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/bROOTS25S34S26B_02.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27131",
+      "jpSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -9122,7 +9619,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_3877_e65c22b0-3280-478b-b478-73eac7cc7d10.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26952",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 516600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "REFOMED",
@@ -9155,7 +9657,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/RESH-29_01_cd627c22-a027-4fe5-a4fe-8fcd7b319437.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -9189,8 +9693,11 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsp261-70130b_03.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26829",
+      "jpSoldOut": true,
+      "krSale": 96600
     },
     {
       "brand": "AURALEE",
@@ -9228,7 +9735,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_8415.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26743",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 208600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -9266,7 +9778,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/68f854c44e09e.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26679",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 316400
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -9305,8 +9821,11 @@
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_9863.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26492",
+      "jpSoldOut": true,
+      "krSale": 296100
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -9340,8 +9859,11 @@
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_1456.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26488",
+      "jpSoldOut": true,
+      "krSale": 481600
     },
     {
       "brand": "GRAPHPAPER",
@@ -9349,7 +9871,7 @@
       "code": "GM263-50021B",
       "cat": "셔츠",
       "yen": 23100,
-      "kr": 278000,
+      "kr": 308000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -9369,7 +9891,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/07091108_62c8e31376314_6b29a332-c2fa-4c27-ad0b-b4ed2c236dfa.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26459",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -9397,7 +9923,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_50030B_03_e9f50495-cbc7-4ef9-be57-4f170860b162.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26456",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -9435,7 +9965,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "hoodie",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2739_31efd8ee-4825-4d53-a1cb-eb8602a534da.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26023",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -9463,7 +9997,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gu253-50221b_03.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25911",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -9497,7 +10035,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GP-GM263-50032B-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25466",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 264600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -9530,7 +10073,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/broots_23F15_02_ca28d1a9-c1f8-4676-88c3-d10cae103c7a.webp",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25437",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -9555,7 +10102,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/6807238a5e764.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25409",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 334600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -9580,7 +10132,8 @@
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/672da6cf1bf5e.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "FRESH SERVICE",
@@ -9613,8 +10166,11 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC251-70187_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24826",
+      "jpSoldOut": true,
+      "krSale": 86100
     },
     {
       "brand": "FRESH SERVICE",
@@ -9664,7 +10220,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "fleece",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/60193B_PILE_SET_04.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24819",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 110600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -9703,8 +10264,10 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/Tee_1_cf595307-fd2b-4291-a928-72cf49dcc9af.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24791",
+      "jpSoldOut": true
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -9743,8 +10306,10 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/Tee_15.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24788",
+      "jpSoldOut": true
     },
     {
       "brand": "URU",
@@ -9777,7 +10342,10 @@
       "urlShop": "DIVERSE CITY",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/26SUC08_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24741",
+      "krSale": 138600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -9801,8 +10369,11 @@
       "it": "polo",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc_70119_03.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24308",
+      "jpSoldOut": true,
+      "krSale": 110600
     },
     {
       "brand": "GRAPHPAPER",
@@ -9835,7 +10406,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "polo",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GU261-70416_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24281",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 187600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -9868,7 +10444,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_70322B_02_c417ee12-430a-4682-b241-6141feb1ce2c.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24265",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "IS-NESS",
@@ -9901,7 +10481,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/isness-1008SST01-B-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -9934,7 +10516,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_50005B_01_d9dea7c2-f835-47d6-8178-9ba21a7f7fba.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24088",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -9962,7 +10548,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "knit",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_70004C_01.png",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24066",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 264600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -9970,7 +10561,7 @@
       "code": "GM263-50001B",
       "cat": "셔츠",
       "yen": 28600,
-      "kr": 333000,
+      "kr": 388000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -9995,7 +10586,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_50001B_02_54600117-cd02-460a-94dd-ff8f888bf176.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26783",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -10033,7 +10628,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_6463.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24018",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 390600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -10041,7 +10641,7 @@
       "code": "S25SG019",
       "cat": "셔츠",
       "yen": 29700,
-      "kr": 407000,
+      "kr": 423000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -10071,7 +10671,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/673187e50e81a.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26492",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 296100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "REFOMED",
@@ -10104,14 +10709,19 @@
       "urlShop": "DIVERSE CITY",
       "it": "hoodie",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_4975.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22800",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 289100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "IS-NESS",
       "name": "BALLOON LONG SLEEVE T SHIRT",
       "code": "1004AWCS03",
       "cat": "셔츠",
-      "yen": 17600,
+      "yen": 18700,
       "kr": 248000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
@@ -10137,7 +10747,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_4007_1cc6d30e-5f9b-4bb2-a115-897e893aaad4.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22447",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -10175,7 +10789,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC261-70261_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22297",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 156100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -10210,7 +10829,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_50002B_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22284",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -10238,7 +10861,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/01141432_63c23e68806fb_cb259274-5475-44d3-bb82-3c57a3c5e95c.webp",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22282",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -10273,7 +10900,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_50062B_01_c94e1171-4ad4-40d4-8a9f-15e605f7aa15.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21610",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -10295,7 +10926,10 @@
       "urlShop": "DIVERSE CITY",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_50056_01_8d99cf24-7b91-42c5-a8d4-ab1dff3e7d34.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21413",
+      "krSale": 232800,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "MFPEN",
@@ -10328,7 +10962,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/mfpen_M124-09_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21173",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 243600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -10371,7 +11010,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/654dbc73908ea_e139d175-a325-4525-868d-35f87bae8a3e.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21039",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 359100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -10403,7 +11047,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/lightoz_MOC_03.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=20584",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 114100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -10431,7 +11080,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC241-50162B_001.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=19342",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 149100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -10459,7 +11113,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/01141432_63c23e673ef99_bbdb087e-7f54-4fc5-b1dd-467235044987.webp",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS",
@@ -10492,7 +11148,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/BHS25S037F26_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -10523,7 +11181,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0380_dfc0991b-7a80-4f27-bea3-dc6b244bf7f6.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27737",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -10568,7 +11230,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_4069_6013aaf8-46a4-4172-9a8c-df97634f8bd5.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -10601,7 +11265,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM261-50180_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -10649,7 +11315,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "polo",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/68f8704707875.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -10736,7 +11404,11 @@
         "s": 1
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0402_368b5b88-6b33-4846-915f-96fbd7e7e73f.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27764",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -10744,7 +11416,7 @@
       "code": "A26AP01KM",
       "cat": "의류",
       "yen": 48400,
-      "kr": 628000,
+      "kr": 679000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -10777,7 +11449,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0419_15fde14b-19f0-40b8-b498-cca12ac89ccb.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27761",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -10802,7 +11478,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "knit",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/680704473fe10.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27505",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -10839,7 +11519,12 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2616_13acaa50-be33-4f62-891a-5ac603c0bdd5.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27431",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 583100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -10847,7 +11532,7 @@
       "code": "S25SH016",
       "cat": "스웨트",
       "yen": 31900,
-      "kr": 398000,
+      "kr": 422000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -10863,7 +11548,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "polo",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/672dbdd29a3fc.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23938",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 295400,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -10901,7 +11591,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "knit",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_3835.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23089",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 1020600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -10939,7 +11634,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "cardigan",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/bROOTS23F25_03_ad2a147b-d6a3-44af-a42e-6320a6d5b708.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23077",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -10973,7 +11672,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0919_0b4cb8fe-bef4-40e8-a807-cc9a09886633.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26489",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 457100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -11006,7 +11710,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0618.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28076",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS",
@@ -11040,7 +11748,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/blurhms-BHS26F033-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28067",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -11095,7 +11807,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AULAREE-A26AP02PD-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28043",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11128,7 +11844,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gu253-40223B_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27855",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -11162,7 +11882,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0366_2d37a6cc-36af-4fc9-9637-4ac7d1a4eaaf.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27770",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -11201,7 +11925,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0465.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27711",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11239,7 +11967,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM263-40452_BLACK_1512x_8dfc47c5-98a1-4029-9ad1-059799fd2ff4.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27556",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 338100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11277,7 +12010,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gm251-40170b_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27532",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11310,7 +12047,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gm261-40169b_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27531",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11343,7 +12084,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/40151B_01_879958a0-d97d-42bc-9418-e09fa264907f.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27528",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -11367,7 +12112,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69dc87ce898f7.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27499",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -11375,7 +12124,7 @@
       "code": "SUCS303",
       "cat": "팬츠",
       "yen": 34100,
-      "kr": 437000,
+      "kr": 454000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -11410,7 +12159,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/654dbe64d84d0_a2ebf5bc-6d20-4ab1-b65d-90622441ed70.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27384",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -11418,7 +12171,7 @@
       "code": "SUCS401",
       "cat": "팬츠",
       "yen": 28600,
-      "kr": 348000,
+      "kr": 365000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -11448,7 +12201,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/68f873609b6c1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26654",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 255500,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "OUTIL",
@@ -11488,7 +12246,10 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/outil-OU-P037-1.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27161",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "MFPEN",
@@ -11521,7 +12282,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shorts",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/mfpen_M124-77_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26934",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 374500,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "IS-NESS",
@@ -11554,7 +12320,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "shorts",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/isness-1005SSPT04-2-3.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26762",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "MFPEN",
@@ -11588,8 +12358,11 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/mfpen_AW22-49A_0q1.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26696",
+      "jpSoldOut": true,
+      "krSale": 427000
     },
     {
       "brand": "NANAMICA",
@@ -11615,8 +12388,11 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/654dbf1165eb8.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26653",
+      "jpSoldOut": true,
+      "krSale": 305900
     },
     {
       "brand": "FRESH SERVICE",
@@ -11649,7 +12425,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc253-40125_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25929",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 278600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -11682,7 +12463,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsw_PT_013_01_37e693bb-0ae5-496a-9a28-214066ffcf03.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25481",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 180600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -11720,7 +12506,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/bROOTS24F9S25USD_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25436",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -11758,7 +12548,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/68073b35528e4.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25149",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 304500,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -11790,7 +12585,12 @@
         "s": 1
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/auralee_P02CD_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24764",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 432600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS",
@@ -11818,7 +12618,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_9091.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24209",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 418600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "REFOMED",
@@ -11857,8 +12662,11 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/REPT-054U_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24145",
+      "jpSoldOut": true,
+      "krSale": 446600
     },
     {
       "brand": "FRESH SERVICE",
@@ -11866,7 +12674,7 @@
       "code": "FSC261-40112B",
       "cat": "팬츠",
       "yen": 13200,
-      "kr": 183000,
+      "kr": 193000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -11891,7 +12699,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_3821.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24047",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 135100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -11929,7 +12742,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSW-23-PT_180_01_72f69783-0540-4b96-ae8f-4c2eb969ce10.webp",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24043",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 138600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -11961,7 +12779,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/40139_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24039",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 187600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -11969,7 +12792,7 @@
       "code": "S25SC006",
       "cat": "팬츠",
       "yen": 33000,
-      "kr": 408000,
+      "kr": 437000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -11986,7 +12809,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/6807037f10bcf.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23942",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 305900,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -12010,7 +12838,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shorts",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/673191baa47e7.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23929",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 253400,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12038,7 +12871,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fresh_PT_191_02_5841be04-3a98-4b14-b104-3157fc317c3d.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22831",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 180600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -12077,8 +12915,9 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/6731a2a25f084.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-16",
+      "jpSoldOut": true
     },
     {
       "brand": "GRAPHPAPER",
@@ -12102,7 +12941,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_40073B_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22275",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12130,7 +12973,10 @@
       "urlShop": "DIVERSE CITY",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/01241446_61ee3d1d9c1f3_c81fe6c6-8ff5-45cf-b547-1d04c9c4ed68.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21428",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -12152,7 +12998,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/654dc19178c24_9cc60e76-a0a3-4b00-b708-42af082c37af.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "CIOTA",
@@ -12189,7 +13037,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/ciota_PTLM-136_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21131",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 313600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "REFOMED",
@@ -12222,7 +13075,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "shorts",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/REPT-001_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21027",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 240100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12255,7 +13113,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/2_e1ecc0c5-58c4-401a-b475-ed5c5cdd6c2f.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=20586",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 138600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12293,7 +13156,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/01211431_63cb78b811a50_f51bf45a-9f3c-46ad-b082-cedd88ad057d.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=18509",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -12336,7 +13203,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/654dbec65ce72_4f0d6310-e3e2-4bcb-ac6a-9d5296b8057d.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=19765",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 224700,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -12391,7 +13263,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/A26SP01BD_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS",
@@ -12421,7 +13295,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_9982_1d53c4c0-b5ec-4daa-81dd-514bdc3356fa.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -12459,7 +13335,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/68f83497ead18.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12492,7 +13370,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/40175_6WARM-CLOTH-TRACK-PAN.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12530,7 +13410,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "shorts",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/90246B_05.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12558,7 +13440,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_9470_9747e693-e6e8-4742-a12b-540ebd3660d3.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -12596,7 +13480,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_7358.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "GRAPHPAPER",
@@ -12623,8 +13508,10 @@
       "it": "sneaker",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gu263-90500_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27868",
+      "jpSoldOut": true
     },
     {
       "brand": "GRAPHPAPER",
@@ -12648,7 +13535,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "sneaker",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/90340_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22814",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12667,7 +13558,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "bag",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GU263-90513_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27372",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12686,7 +13581,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "bag",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GU263-90512_02.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27371",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12707,7 +13606,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "backpack",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/251-90201_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -12727,8 +13628,10 @@
       "it": "scarf",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/YS-26AW-SCARF-LONG-WO_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27922",
+      "jpSoldOut": true
     },
     {
       "brand": "FRESH SERVICE",
@@ -12747,7 +13650,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "scarf",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/30312_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27853",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -12766,7 +13671,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2628_0a83dc38-d42f-462c-91a3-3ee2688875c3.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27454",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 237300,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -12785,7 +13695,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "scarf",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2643_0294c21d-fac0-4ca5-80f7-e84da459c537.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27452",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 410200,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12804,7 +13719,11 @@
       "urlShop": "DIVERSE CITY",
       "it": "scarf",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/90025b_001_GR.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26452",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12823,7 +13742,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "scarf",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gu253-90438_03.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25882",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 103600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12842,7 +13766,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "scarf",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gu253-90468_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25463",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 124600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -12861,7 +13790,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/680706b9d3655.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25160",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 91000,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "CIOTA",
@@ -12880,7 +13814,10 @@
       "urlShop": "DIVERSE CITY",
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/ciota_CAP-1_03_491637e1-5456-4c39-b4cf-ae800315a187.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23867",
+      "krSale": 110600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -12899,7 +13836,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_3797_cab589dd-d4d4-4ef7-a3db-f84af6be59ad.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23087",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 250600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -12925,7 +13867,12 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/auralee_C08KM_01_17f58897-b4c1-4ed7-8a40-3a126f08cd3e.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=20365",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 205100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -12954,8 +13901,11 @@
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/654dd81d59179_2d25df87-8275-479c-848e-c5b76e80ce85.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=19862",
+      "jpSoldOut": true,
+      "krSale": 133000
     },
     {
       "brand": "FRESH SERVICE",
@@ -12985,8 +13935,11 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/05272034_6290b74e11d96_273ebf36-7b90-4e9b-9757-916507410b43.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=14144",
+      "jpSoldOut": true,
+      "krSale": 93100
     },
     {
       "brand": "AURALEE",
@@ -13008,7 +13961,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "cap",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_2827_4b3bbbeb-ed5d-4317-b67b-5a64331e5123.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "NANAMICA",
@@ -13036,7 +13991,9 @@
       "urlShop": "DIVERSE CITY",
       "it": "scarf",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69d8707c67976.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -13055,7 +14012,12 @@
       "urlShop": "DIVERSE CITY",
       "it": "scarf",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/A26AT07OS_tie_01.jpg",
-      "phs": "DIVERSE CITY"
+      "phs": "DIVERSE CITY",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25295",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 212100,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "STILL BY HAND",
@@ -13079,8 +14041,11 @@
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/still-by-hand-wool-mixed-4b-jacket-bl06263_1.jpg",
       "phs": "CROUKA",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64784",
+      "jpSoldOut": false,
+      "krSale": 486000
     },
     {
       "brand": "STILL BY HAND",
@@ -13119,8 +14084,11 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/stillbyhand-corduroy-straight-pants-pt03263_1.jpg",
       "phs": "CROUKA",
-      "jpCheckedAt": "2026-12-16",
-      "checkedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64760",
+      "jpSoldOut": true,
+      "krSale": 262000
     },
     {
       "brand": "STILL BY HAND",
@@ -13128,7 +14096,7 @@
       "code": "PT08263",
       "cat": "팬츠",
       "yen": 24200,
-      "kr": 348000,
+      "kr": 378000,
       "js": "CROUKA (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
       "jsrc": "CR",
@@ -13159,7 +14127,11 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/still-by-hand-wool-nylon-wide-pants-pt08263_12.jpg",
       "phs": "CROUKA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64770",
+      "jpSoldOut": false,
+      "krSale": 302000,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "OUTIL",
@@ -13192,7 +14164,10 @@
       "urlShop": "CROUKA",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/outil-chemisier-wissant-ov-c006_1.jpg",
-      "phs": "CROUKA"
+      "phs": "CROUKA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63460",
+      "krSale": 422000,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -13259,7 +14234,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/kaptainsunshine-wool-light-gabardine-shoecut-slacks-ks26fpt05_1.jpg",
       "phs": "CROUKA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -13287,7 +14263,9 @@
       "urlShop": "CROUKA",
       "it": "glasses",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/kapta-ks23sey01_1.jpg",
-      "phs": "CROUKA"
+      "phs": "CROUKA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=53707",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -13354,7 +14332,8 @@
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/kapta-ksbssh03_1.jpg",
       "phs": "CROUKA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -13398,7 +14377,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/kapta-ksbs201dz_9.jpg",
       "phs": "CROUKA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-20",
+      "jpSoldOut": false
     },
     {
       "brand": "WAREHOUSE",
@@ -14220,7 +15200,11 @@
       "urlShop": "COVERCHORD",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-JU4507_019_02_a7851441-fec2-4b33-aff3-8618eb6598b2.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28047",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14244,7 +15228,11 @@
       "urlShop": "COVERCHORD",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-JU4510_036_02_4e419207-68b4-4317-bf8f-b66907786261.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28040",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14275,7 +15263,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-JU4504_054_02_6705b12d-7eb7-432d-a284-1823a20690e1.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28033",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14305,7 +15297,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-J4513_036_01_a89bb8c0-ee10-4d50-ac7a-eeaa098203cd.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28031",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14327,7 +15323,11 @@
       "urlShop": "COVERCHORD",
       "it": "scarf",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-A4503_018_02_81c91178-1b0e-47f6-8621-0a27d81ecb34.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27765",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14356,7 +15356,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-C4508_022_01_b07eab06-3855-4f96-a320-5a2ef267c79e.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27756",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14385,7 +15389,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-C4507_054_02_28786c08-3ef6-40fc-8033-5c25505cd4fa.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27754",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14407,7 +15415,11 @@
       "urlShop": "COVERCHORD",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-J4509_016_02_d3f2bece-7fce-4607-bd5e-a8fa5e56427c.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27750",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14438,7 +15450,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-J4511_848_02_9788c23c-516e-4aeb-967b-bb36d931ab8d.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27746",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14446,7 +15462,7 @@
       "code": "CC-SUPER-LIGHT-WOOL-CHECK-SHIRT",
       "cat": "셔츠",
       "yen": 52800,
-      "kr": 638000,
+      "kr": 741000,
       "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "CC",
@@ -14470,7 +15486,11 @@
         "s": 1
       },
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-S4506_036_02.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27727",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14494,7 +15514,11 @@
       "urlShop": "COVERCHORD",
       "it": "knit",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-K4507_019_01_68635435-15cd-49a5-8a51-329425070813.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27715",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14525,7 +15549,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-K4506_036_01_a5ec413e-340f-4ee8-b95d-acbc173f1d59.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27713",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14549,7 +15577,11 @@
       "urlShop": "COVERCHORD",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-P4504_036_01_7230e4dd-d9fb-4366-88ba-1ddc7215602c.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27707",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14580,7 +15612,11 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-J4507_018_02_1492d1a2-497f-4f72-849d-63b47236057a.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27704",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14603,7 +15639,11 @@
       "urlShop": "COVERCHORD",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-P4501_127_02_6a64163d-7c8c-4f37-96aa-da0e138a3fc0.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27702",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14626,7 +15666,11 @@
       "urlShop": "COVERCHORD",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-JU4503_054_02_30ec67e3-d1f0-4095-a4b4-3c00a8b6510a.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27698",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14649,7 +15693,9 @@
       "urlShop": "COVERCHORD",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-J4506_036_01_cfb24cc4-d76c-4eaa-85dc-823b24308922.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14678,7 +15724,12 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-K4512_173_02_541ed2fa-d2d8-4593-9be8-7b785aac3163.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27447",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 431900,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "AURALEE",
@@ -14700,7 +15751,12 @@
       "urlShop": "COVERCHORD",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-S4507_127_02_9001e434-e500-4372-983a-041de156ee08.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25283",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20",
+      "krSale": 432600,
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "BLURHMS",
@@ -14722,7 +15778,9 @@
       "urlShop": "COVERCHORD",
       "it": "coverall",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VBLW-J4501_045_02_57d444d0-a084-4e38-8d3b-8e84da2d9951.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "GRAPHPAPER",
@@ -14730,7 +15788,7 @@
       "code": "CC-LIGHT-MELTON-OVERSIZED-COAT",
       "cat": "코트",
       "yen": 107800,
-      "kr": 1348000,
+      "kr": 1380000,
       "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "CC",
@@ -14745,7 +15803,11 @@
       "urlShop": "COVERCHORD",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VGR-JU4503_019_02_90fc3abc-1b26-4121-ac3f-ba1906d67a0f.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28159",
+      "jpSoldOut": true,
+      "jpCheckedAt": "2026-12-20",
+      "checkedAt": "2026-12-20"
     },
     {
       "brand": "NEEDLES",
@@ -14768,7 +15830,9 @@
       "urlShop": "COVERCHORD",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VNE-J4503_019_01_a962faa9-397c-4dd0-a3b8-a6925d6a879d.jpg",
-      "phs": "COVERCHORD"
+      "phs": "COVERCHORD",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-20"
     },
     {
       "brand": "BUZZ RICKSON'S",
