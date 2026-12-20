@@ -50,8 +50,14 @@ var GARMENT = (function(){
 var LOGOS = {};
 var CATIMG = {};
 function escL(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function absAsset(p){
+  if (!p) return '';
+  var s = String(p);
+  if (/^(\/|https?:|data:)/.test(s)) return s;
+  return /^https?:$/.test(location.protocol) ? '/' + s : s;
+}
 function brandSlug(key){ return String(key || '').toLowerCase().replace(/[^0-9a-z]+/g, '-').replace(/^-|-$/g, ''); }
-function logoOf(key){ return LOGOS[brandSlug(key)] || ''; }
+function logoOf(key){ return absAsset(LOGOS[brandSlug(key)] || ''); }
 function itemHref(id){ return '/p/' + id + '/'; }
 function brandHref(key){ return '/b/' + brandSlug(key) + '/'; }
 function brandMark(key, px){ var l = logoOf(key); return l ? '<span class="blogo bn-logo"><img src="' + l + '" alt="' + escL(key) + ' 로고" loading="lazy"></span>' : '<span class="bn" style="font-size:' + px + 'px">' + escL(key) + '</span>'; }
@@ -180,22 +186,64 @@ function krbLabel(d){ return d.kmLow ? '한국 KREAM 최저가' : krShort(d); }
 function jpcLabel(d){ return d.duty ? '일본 환급 후 + 관세' : (d.yen < 5500 ? '일본 합산 면세가' : '일본 환급 후'); }
 var ALL = buildAll();
 var S = {cat:'전체', pb:'전체', q:'', srN:12, mapB:null, mapI:0, mapKeys:[], stCity:'전체', stQ:'', stI:0, view:'item', brand:'전체', sort:'pct', gap:false, hideSo:false, brN:10, rankN:8, jpB:'전체', jpN:8, navDepth:0};
-function saveListState(){
+var IS_WEB = /^https?:$/.test(location.protocol);
+function pathItemId(){
+  var m = location.pathname.match(/^\/p\/(\d+)\/?$/);
+  return m ? Number(m[1]) : null;
+}
+function routeKey(){
+  var pid = pathItemId();
+  if (pid != null) return '/p/' + pid + '/';
+  return location.hash || '#/';
+}
+function isItemKey(k){ return /^(\/p\/|#\/item\/)/.test(String(k || '')); }
+function goItem(id){
+  var cur = routeKey();
+  if (cur && !isItemKey(cur)) saveListState();
+  if (IS_WEB) {
+    var target = '/p/' + id + '/';
+    if (location.pathname !== target || location.hash) history.pushState(null, '', target);
+    route();
+  } else {
+    var h = '#/item/' + id;
+    if (location.hash === h) route(); else location.hash = h;
+  }
+}
+function goHash(h){
+  var nh = (!h || h === '/' || h === '/#/' || h === '#/') ? '#/' : String(h).replace(/^\/(?=#\/)/, '');
+  if (IS_WEB && location.pathname !== '/') {
+    var url = nh === '#/' ? '/' : '/' + nh;
+    history.pushState(null, '', url);
+    route();
+    return;
+  }
+  if ((location.hash || '#/') === nh) route();
+  else location.hash = nh;
+}
+function goRoute(target){
+  var t = String(target || '');
+  var pm = t.match(/^\/p\/(\d+)\/?$/);
+  if (pm) return goItem(Number(pm[1]));
+  var hm = t.match(/^#\/item\/(\d+)$/);
+  if (hm) return goItem(Number(hm[1]));
+  return goHash(t);
+}
+function saveListState(key){
   try {
     sessionStorage.setItem('jp_list_state', JSON.stringify({
-      hash: location.hash || '#/',
+      hash: key || routeKey(),
       y: window.scrollY || 0,
-      cat: S.cat, pb: S.pb, brand: S.brand, sort: S.sort, view: S.view, gap: S.gap,
+      cat: S.cat, pb: S.pb, brand: S.brand, sort: S.sort, view: S.view, gap: S.gap, hideSo: S.hideSo,
       rankN: S.rankN, brN: S.brN, jpB: S.jpB, jpN: S.jpN, srN: S.srN
     }));
   } catch (e) {}
 }
-function popListState(targetHash){
+function popListState(targetKey){
   try {
     var raw = sessionStorage.getItem('jp_list_state');
     if (!raw) return null;
     var st = JSON.parse(raw);
-    if (st && st.hash === targetHash) {
+    if (st && st.hash === targetKey) {
       ['cat','pb','brand','sort','view','gap','hideSo','rankN','brN','jpB','jpN','srN'].forEach(function(k){ if (st[k] != null) S[k] = st[k]; });
       sessionStorage.removeItem('jp_list_state');
       return st;
@@ -280,7 +328,7 @@ function miniThumb(d){
   var k = ckey(d), rk = typeof rkGet === 'function' ? rkGet(k) : null;
   var L = typeof rvList === 'function' ? rvList(k) : [];
   var rvImg = null; L.some(function(r){ if (r.photos && r.photos.length) { rvImg = r.photos[0].url; return true; } });
-  var src = rvImg || (rk && rk.img) || (ALLOW_SHOP_PHOTO && d.ph ? String(d.ph) + '?width=180' : '') || (CATIMG[d.it] || '');
+  var src = rvImg || (rk && rk.img) || (ALLOW_SHOP_PHOTO && d.ph ? String(d.ph) + '?width=180' : '') || absAsset(CATIMG[d.it] || '');
   if (src) {
     return '<span class="rel-th"><img src="' + esc(src) + '" alt="' + esc(d.name) + '" loading="lazy" onerror="this.parentNode.innerHTML=iconSvg(\'' + esc(d.cat) + '\',28)"></span>';
   }
@@ -412,7 +460,7 @@ function bannerVisualHtml(id, fbDef){
     var shopName = ph.shop || ph.brand || '판매처';
     var bgCls = (b.id === 'spotlight' || /아마노자쿠|amanojak/i.test(shopName)) ? ' bg-gray' : '';
     return '<div class="sl-vis"><div class="hb-card hb-photo' + bgCls + '">' +
-      '<img class="hb-img" src="' + esc(ph.src) + '" alt="' + esc(altText) + '" width="' + (ph.width || 800) + '" height="' + (ph.height || 800) + '" loading="lazy" decoding="async" onerror="this.parentNode.classList.add(\'fb-on\')">' +
+      '<img class="hb-img" src="' + esc(absAsset(ph.src)) + '" alt="' + esc(altText) + '" width="' + (ph.width || 800) + '" height="' + (ph.height || 800) + '" loading="lazy" decoding="async" onerror="this.parentNode.classList.add(\'fb-on\')">' +
       '<span class="hb-shade" aria-hidden="true"></span>' +
       '<a class="hb-src-link" href="' + esc(ph.productUrl) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(altText + ' — ' + shopName + ' 상품 페이지 열기') + '">사진 출처: ' + esc(shopName) + ' ↗</a>' +
       fbHtml + '</div></div>';
@@ -686,7 +734,7 @@ function detail(id){
   window.scrollTo(0, 0);
 }
 var MAP_OK = !/claude|anthropic/i.test(location.hostname);
-function goSearch(q){ q = String(q || '').trim(); if (!q) { var el = document.getElementById('q'); if (el) el.focus(); return; } S.q = q; var h = '#/search/' + encodeURIComponent(q); if (location.hash === h) route(); else location.hash = h; }
+function goSearch(q){ q = String(q || '').trim(); if (!q) { var el = document.getElementById('q'); if (el) el.focus(); return; } S.q = q; goHash('#/search/' + encodeURIComponent(q)); }
 function mapUrl(st){ return 'https://maps.google.com/maps?q=' + encodeURIComponent(st.name.replace(/\s*\(.*?\)\s*/g,' ').trim() + ' ' + st.address) + '&hl=ko&z=16&output=embed'; }
 function gUrl(st){ return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(st.name.replace(/\s*\(.*?\)\s*/g,' ') + ' ' + st.address); }
 function copyAddr(txt){
@@ -896,7 +944,7 @@ function legalPage(k){
 var RP = {kind:'missing_item', brand:'', item_name:'', code:'', item_key:'', done:false, busy:false};
 function openReport(init){
   RP = Object.assign({kind:'missing_item', brand:'', item_name:'', code:'', item_key:'', done:false, busy:false}, init || {});
-  if (location.hash === '#/report') reportPage(); else location.hash = '#/report';
+  if (location.pathname === '/' && location.hash === '#/report') reportPage(); else goHash('#/report');
 }
 function reportPage(){
   var kinds = [['missing_item','없는 상품 추가 요청'],['price_fix','가격·환급가 수정'],['store_fix','일본 매장 정보 수정'],['other','기타 의견']];
@@ -961,24 +1009,30 @@ function savedPage(){
   app.innerHTML = h; window.scrollTo(0, 0);
 }
 function tabState(){
-  var h = location.hash, k = /^#\/saved/.test(h) ? 'saved' : ((h.match(/^#\/(ranking|jponly|guide|stores|brands)/) || [])[1] || (/^#\/?$|^$/.test(h) ? 'home' : ''));
+  var pid = pathItemId();
+  var h = pid != null ? '' : location.hash;
+  var k = pid != null ? '' : (/^#\/saved/.test(h) ? 'saved' : ((h.match(/^#\/(ranking|jponly|guide|stores|brands)/) || [])[1] || (/^#\/?$|^$/.test(h) ? 'home' : '')));
   document.querySelectorAll('.tabbar a').forEach(function(a){ var on = a.dataset.tab === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.querySelectorAll('nav.menu a').forEach(function(a){
-    var href = a.getAttribute('href') || '';
-    var on = (k && href === '#/' + k);
+    var href = (a.getAttribute('href') || '').replace(/^\/(?=#\/)/, '');
+    var on = !!(k && href === '#/' + k);
     a.classList.toggle('on', on);
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
-  document.body.classList.toggle('pg-home', k === 'home' || (h.match(/^#\/(ranking|jponly|brands|guide)/) && !/^#\/(item|search|saved|me|stores|report)/.test(h)) || h === '');
+  document.body.classList.toggle('pg-home', pid == null && (k === 'home' || (h.match(/^#\/(ranking|jponly|brands|guide)/) && !/^#\/(item|search|saved|me|stores|report)/.test(h)) || h === ''));
   var t = document.querySelector('#favTab .fc'); if (t) { t.hidden = !FAV.length; t.textContent = FAV.length; }
 }
-function setSeo(title, desc){
+function setSeo(title, desc, canonPath){
   document.title = title ? title + ' — 키라키라' : '일본 편집샵 브랜드 가격 비교 — 키라키라';
   var md = document.querySelector('meta[name="description"]');
   if (md && desc) md.setAttribute('content', desc);
   var ogT = document.querySelector('meta[property="og:title"]'); if (ogT) ogT.setAttribute('content', document.title);
   var twT = document.querySelector('meta[name="twitter:title"]'); if (twT) twT.setAttribute('content', document.title);
-  track('page_view', {page_title: document.title, page_path: location.pathname + (location.hash || '#/')});
+  var baseUrl = 'https://kirakira-3f0c2.web.app';
+  var cUrl = baseUrl + (canonPath || (pathItemId() != null ? '/p/' + pathItemId() + '/' : '/'));
+  var can = document.querySelector('link[rel="canonical"]'); if (can) can.setAttribute('href', cUrl);
+  var ogU = document.querySelector('meta[property="og:url"]'); if (ogU) ogU.setAttribute('content', cUrl);
+  track('page_view', {page_title: document.title, page_path: location.pathname + (location.hash || '')});
 }
 function shareItem(id){
   var s = ALL[id]; if (!s) return;
@@ -997,14 +1051,33 @@ function shareItem(id){
     copyAddr(url);
   }
 }
-function route(){
-  if (S.curHash !== location.hash) {
-    if (S.curHash && !/^#\/item\//.test(S.curHash) && /^#\/item\//.test(location.hash)) saveListState();
-    if (S.curHash != null) S.navDepth = (S.navDepth || 0) + 1;
-    S.prevHash = S.curHash; S.curHash = location.hash;
+function route(ev){
+  // 예전 /#/item/번호 주소로 들어온 경우 공식 상세 주소(/p/번호/)로 정리
+  var hm = location.hash.match(/^#\/item\/(\d+)$/);
+  if (hm && IS_WEB) {
+    try { history.replaceState(null, '', '/p/' + hm[1] + '/'); } catch (e) {}
   }
+  var rk = routeKey();
+  if (ev && (ev.type === 'hashchange' || ev.type === 'popstate') && S.lastRenderedKey === rk) return;
+  if (S.curKey !== rk) {
+    if (S.curKey && !isItemKey(S.curKey) && isItemKey(rk)) saveListState(S.curKey);
+    if (S.curKey != null) S.navDepth = (S.navDepth || 0) + 1;
+    S.prevKey = S.curKey; S.curKey = rk;
+  }
+  S.lastRenderedKey = rk;
   tabState();
-  var restored = popListState(location.hash || '#/');
+  var pid = pathItemId();
+  if (pid != null) {
+    var pit = ALL[pid];
+    if (pit) setSeo(pit.ko + ' ' + pit.name + ' 일본 가격 비교', pit.ko + ' ' + pit.name + ' (' + pit.code + ')의 한국 판매가와 일본 면세 환급가를 비교합니다.', '/p/' + pid + '/');
+    else setSeo('상품을 찾을 수 없어요', '', '/p/' + pid + '/');
+    return detail(pid);
+  }
+  if (/^\/p\/.+/.test(location.pathname)) {
+    setSeo('상품을 찾을 수 없어요');
+    return notFoundPage('item', location.pathname.replace(/^\/p\/|\/$/g, ''));
+  }
+  var restored = popListState(rk);
   if (/^#\/me/.test(location.hash)) { setSeo('내 절약 금액', '카카오 로그인 후 후기를 남기면 내가 아낀 일본 쇼핑 금액이 쌓입니다.'); return mePage(); }
   if (/^#\/report/.test(location.hash)) { setSeo('상품·가격 제보하기', '찾는 일본 편집샵 브랜드나 변경된 가격을 제보해 주세요.'); return reportPage(); }
   if (/^#\/stores/.test(location.hash)) { setSeo('일본 편집샵·직영점 지도', '도쿄·오사카·교토·후쿠오카 일본 편집샵과 직영점 매장을 구글 지도로 찾아보세요.'); return storesPage(); }
@@ -1013,7 +1086,7 @@ function route(){
   var m = location.hash.match(/^#\/item\/(\d+)$/);
   if (m) {
     var it = ALL[Number(m[1])];
-    if (it) setSeo(it.ko + ' ' + it.name + ' 일본 가격 비교', it.ko + ' ' + it.name + ' (' + it.code + ')의 한국 판매가와 일본 면세 환급가를 비교합니다.');
+    if (it) setSeo(it.ko + ' ' + it.name + ' 일본 가격 비교', it.ko + ' ' + it.name + ' (' + it.code + ')의 한국 판매가와 일본 면세 환급가를 비교합니다.', '/p/' + m[1] + '/');
     return detail(Number(m[1]));
   }
   if (/^#\/item\//.test(location.hash)) { setSeo('상품을 찾을 수 없어요'); return notFoundPage('item', location.hash.replace(/^#\/item\//, '')); }
@@ -1027,15 +1100,31 @@ function route(){
   var secTitles = {ranking:'절약률 순위', jponly:'일본에서만 구할 수 있는 상품', brands:'등록된 일본 브랜드', guide:'2026 일본 면세 환급 안내'};
   setSeo(sec ? secTitles[sec] : '', '일본 편집샵 브랜드 ' + PJ.brands.length + '곳, ' + ALL.length + '개 상품의 한국 가격과 일본 면세 환급가를 비교합니다.');
   home(restored ? null : sec);
-  if (restored) window.scrollTo(0, restored.y);
+  if (restored) window.scrollTo({top: restored.y, behavior: 'instant'});
 }
+document.addEventListener('click', function(e){
+  if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+  var a = e.target.closest('a[href]');
+  if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+  if (a.closest('[data-fav]') || a.dataset.reportitem != null || a.dataset.item != null || a.dataset.brandlink != null || a.dataset.lb != null || a.dataset.bt != null) return;
+  var href = a.getAttribute('href') || '';
+  if (href === '/' || href === '#/' || href === '/#/') {
+    e.preventDefault();
+    goHash('#/');
+    return;
+  }
+  if (/^\/?#\//.test(href)) {
+    e.preventDefault();
+    goHash(href.replace(/^\/(?=#\/)/, ''));
+  }
+});
 app.addEventListener('click', function(e){
   var rpi = e.target.closest('[data-reportitem]');
   if (rpi) { e.preventDefault(); var it0 = ALL[Number(rpi.dataset.reportitem)]; if (it0) openReport({kind:'price_fix', brand:it0.brand, item_name:it0.name, code:it0.code, item_key:ckey(it0)}); return; }
   var plain = !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0;
   if (plain) {
     var ia = e.target.closest('a[data-item]');
-    if (ia) { e.preventDefault(); location.hash = '#/item/' + ia.dataset.item; return; }
+    if (ia) { e.preventDefault(); goItem(Number(ia.dataset.item)); return; }
     var bl = e.target.closest('a[data-brandlink]');
     if (bl) { e.preventDefault(); var b0 = B[bl.dataset.brandlink]; if (b0) goSearch(b0.ko); return; }
     var lba = e.target.closest('a[data-lb]');
@@ -1045,7 +1134,7 @@ app.addEventListener('click', function(e){
   }
   var t = e.target.closest('button'); if (!t) return;
   var d = t.dataset;
-  if (d.back) { if (S.navDepth > 1 && history.length > 1) history.back(); else location.hash = '#/'; return; }
+  if (d.back) { if (S.navDepth > 1 && history.length > 1) history.back(); else goHash('#/'); return; }
   if (d.hs) {
     var box = t.parentNode && t.parentNode.querySelector('.stories, .chips, .frow, .grid');
     if (box) box.scrollBy({left: Number(d.hs) * Math.max(260, Math.round(box.clientWidth * 0.7)), behavior: 'smooth'});
@@ -1095,6 +1184,7 @@ app.addEventListener('keydown', function(e){ if (e.key === 'Enter' && !e.isCompo
 function refreshSearch(scroll){ var y = window.scrollY; home(); var q = document.getElementById('q'); if (scroll) { q.scrollIntoView({behavior:'smooth', block:'center'}); } else window.scrollTo(0, y); }
 function rerender(sec){ var y = window.scrollY; var qf = document.activeElement && document.activeElement.id === 'q'; home(); window.scrollTo(0, y); if (qf) document.getElementById('q').focus(); }
 window.addEventListener('hashchange', route);
+window.addEventListener('popstate', route);
 function validUsd(v){ var n = Number(v); return (n >= 800 && n <= 2500) ? n : null; }
 var USD = validUsd(FX.usd), LIMIT = USD ? 800 * USD : null;
 function effRate(it){
@@ -1171,7 +1261,7 @@ document.addEventListener('click', function(e){
   if (t.id === 'cartFab') { drawDrawer(); dr.classList.add('open'); return; }
   if (t.dataset.cx === 'close' || t.tagName === 'A') {
     dr.classList.remove('open');
-    if (t.tagName === 'A' && t.dataset.item && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) { e.preventDefault(); location.hash = '#/item/' + t.dataset.item; }
+    if (t.tagName === 'A' && t.dataset.item && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) { e.preventDefault(); goItem(Number(t.dataset.item)); }
     return;
   }
   if (t.dataset.cx === 'card') { CARDFEE = +t.dataset.v; try { localStorage.setItem('jp_card', CARDFEE); } catch (x) {} drawCartBtn(); drawDrawer(); return; }
@@ -1179,6 +1269,7 @@ document.addEventListener('click', function(e){
 });
 document.addEventListener('keydown', function(e){ if (e.key === 'Escape') document.getElementById('cartDrawer').classList.remove('open'); });
 window.addEventListener('hashchange', function(){ var d = document.getElementById('cartDrawer'); if (d) d.classList.remove('open'); });
+window.addEventListener('popstate', function(){ var d = document.getElementById('cartDrawer'); if (d) d.classList.remove('open'); });
 drawCartBtn(); drawFavNav();
 
 /* ===== 구매 후기 (리뷰·사진) ===== */
@@ -1375,7 +1466,7 @@ function applyFallbackPhoto(el){
   var gc = el.querySelector('.dgal-cnt'); if (gc) gc.remove();
   var gd = el.querySelector('.dgal-dots'); if (gd) gd.remove();
   var cap = el.querySelector('.rkcap'); if (cap) cap.remove();
-  if (CATIMG[el.dataset.cat]) { el.classList.add('exph'); el.style.backgroundImage = 'url("' + CATIMG[el.dataset.cat] + '")'; }
+  if (CATIMG[el.dataset.cat]) { el.classList.add('exph'); el.style.backgroundImage = 'url("' + absAsset(CATIMG[el.dataset.cat]) + '")'; }
   else { el.classList.remove('exph'); el.style.backgroundImage = ''; }
 }
 function mountImg(el, url, alt, cls, capText, capHref){
@@ -1649,9 +1740,9 @@ function sbInit(){
     login:function(){
       if (!web) { alert('카카오 로그인은 인터넷 주소(http/https)로 사이트를 열었을 때만 됩니다.'); return; }
       if (RV.offline) { toast('<b>서버에 연결할 수 없습니다</b><span>잠시 후 다시 시도하거나, 운영자에게 서버 상태를 알려 주세요.</span>'); return; }
-      try { sessionStorage.setItem('jp_after', location.hash || '#/'); } catch (e) {}
+      try { sessionStorage.setItem('jp_after', routeKey()); } catch (e) {}
       track('kakao_login_click', {});
-      sb.auth.signInWithOAuth({provider:'kakao', options:{redirectTo:location.origin + location.pathname}}).then(function(r){ if (r && r.error) toast('<b>카카오 로그인 실패</b><span>' + esc(r.error.message) + '</span>'); });
+      sb.auth.signInWithOAuth({provider:'kakao', options:{redirectTo:location.origin + '/'}}).then(function(r){ if (r && r.error) toast('<b>카카오 로그인 실패</b><span>' + esc(r.error.message) + '</span>'); });
     },
     withdraw:function(){
       var uid = RV.uid; if (!uid) return;
@@ -1661,7 +1752,7 @@ function sbInit(){
       }).then(function(){ return sb.rpc('delete_my_account'); }).then(function(x){
         if (x && x.error) throw x.error;
         return sb.auth.signOut();
-      }).then(function(){ setUser(null); return load(); }).then(function(){ location.hash = '#/'; rvRefresh(); toast('<b>탈퇴가 끝났어요</b><span>후기와 사진이 모두 삭제됐습니다. 그동안 고마웠어요.</span>'); }, function(err){
+      }).then(function(){ setUser(null); return load(); }).then(function(){ goHash('#/'); rvRefresh(); toast('<b>탈퇴가 끝났어요</b><span>후기와 사진이 모두 삭제됐습니다. 그동안 고마웠어요.</span>'); }, function(err){
         console.warn('JP withdraw', err); alert('탈퇴를 끝내지 못했습니다. 잠시 후 다시 시도하거나 icamin343@gmail.com으로 요청해 주세요.'); mePage();
       });
     },
@@ -1683,12 +1774,12 @@ function sbInit(){
         var was = RV.uid; setUser(sess); rvRefresh();
         if (ev === 'SIGNED_IN' && !was) {
           var back = ''; try { back = sessionStorage.getItem('jp_after') || ''; sessionStorage.removeItem('jp_after'); } catch (e) {}
-          if (back && back !== location.hash) location.hash = back;
-          toast('<b>' + esc(RV.kakaoNick || '카카오') + ' 님, 환영해요</b><span>이제 후기를 남기면 절약 금액이 쌓여요.</span><a href="#/me">내 절약 금액 보기 →</a>');
+          if (back && back !== routeKey()) goRoute(back);
+          toast('<b>' + esc(RV.kakaoNick || '카카오') + ' 님, 환영해요</b><span>이제 후기를 남기면 절약 금액이 쌓여요.</span><a href="/#/me">내 절약 금액 보기 →</a>');
         }
       }
     });
-    try { var back0 = sessionStorage.getItem('jp_after'); if (back0 && RV.uid) { sessionStorage.removeItem('jp_after'); if (back0 !== location.hash) location.hash = back0; } } catch (e) {}
+    try { var back0 = sessionStorage.getItem('jp_after'); if (back0 && RV.uid) { sessionStorage.removeItem('jp_after'); if (back0 !== routeKey()) goRoute(back0); } } catch (e) {}
     document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'visible') load().then(rvRefresh, function(){}); });
     rkLoadAll();
     rvRefresh();
@@ -1780,7 +1871,7 @@ function countUp(el){
   node.nodeValue = '0'; requestAnimationFrame(step);
 }
 function enhance(){
-  var view = location.hash.replace(/^#\/(item|search)\/.*/, '$1') || '#/';
+  var view = pathItemId() != null ? 'item' : (location.hash.replace(/^#\/(item|search)\/.*/, '$1') || '#/');
   var isDetail = view === 'item';
   var fresh = view !== lastView; lastView = view;
   var els = app.querySelectorAll('.sh, .lead, .card, .cr, .lb, .bt, .gd, .panel, .st, .sbtn, .toolbar, .mapwrap');

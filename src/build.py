@@ -394,8 +394,61 @@ def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
     return {"jp": jp, "krb": krb, "km_low": km_low, "duty": duty, "jpc": jpc, "both": both, "save": save, "pct": pct}
 
 
+def item_spa_shell(
+    title: str,
+    desc: str,
+    canonical: str,
+    ld_json: list[dict],
+    body_html: str,
+    spa_ctx: dict[str, str],
+) -> str:
+    """/p/{id}/ 상품 상세 페이지: 검색봇용 정적 메타·JSON-LD·본문과 메인 SPA 껍데기(style/app/data)를 하나로 통합합니다."""
+    ld_str = safe_inline(json.dumps(ld_json, ensure_ascii=False))
+    return (
+        "<!DOCTYPE html>\n"
+        '<html lang="ko">\n'
+        "<head>\n"
+        '<meta charset="utf-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        f'<meta name="description" content="{esc(desc)}">\n'
+        '<meta name="theme-color" content="#111111">\n'
+        '<link rel="manifest" href="/manifest.json">\n'
+        '<link rel="apple-touch-icon" href="/icon-192.png">\n'
+        f'{spa_ctx["preloads"]}\n'
+        f'{spa_ctx["verify_meta"]}\n'
+        '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Ccircle cx=\'32\' cy=\'32\' r=\'32\' fill=\'%23111\'/%3E%3Cpath d=\'M20 14 L32 32 L44 14 M32 32 V52 M22 34 H42 M22 42 H42\' fill=\'none\' stroke=\'%23fff\' stroke-width=\'6\' stroke-linecap=\'round\' stroke-linejoin=\'round\'/%3E%3C/svg%3E">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta property="og:site_name" content="키라키라 · KIRAKIRA">\n'
+        f'<meta property="og:title" content="{esc(title)}">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        f'<meta property="og:image" content="{SITE_URL}/og.png?v=3">\n'
+        '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n'
+        '<meta name="twitter:card" content="summary_large_image">\n'
+        f'<meta name="twitter:title" content="{esc(title)}">\n'
+        f'<meta name="twitter:description" content="{esc(desc)}">\n'
+        f'<meta name="twitter:image" content="{SITE_URL}/og.png?v=3">\n'
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        f"<title>{esc(title)}</title>\n"
+        f'<script type="application/ld+json">{ld_str}</script>\n'
+        f'<link rel="stylesheet" href="{spa_ctx["css_url"]}">\n'
+        "</head>\n"
+        "<body>\n"
+        f'{spa_ctx["body_before_app"]}'
+        f'<main id="app">{body_html}</main>'
+        f'{spa_ctx["body_after_app"]}'
+        "</body>\n"
+        "</html>\n"
+    )
+
+
 def generate_seo_pages(
-    pj: dict, sj: dict, fx: dict, logos: dict[str, str], ga_id: str
+    pj: dict,
+    sj: dict,
+    fx: dict,
+    logos: dict[str, str],
+    ga_id: str,
+    spa_ctx: dict[str, str] | None = None,
 ) -> list[tuple[str, str, str]]:
     """532개 상품(/p/{id}/) + 47개 브랜드(/b/{slug}/) 정적 SEO 페이지를 생성하고 sitemap 항목을 반환합니다."""
     rate = float(fx.get("rate") or 833.0)
@@ -719,11 +772,57 @@ def generate_seo_pages(
             },
         ]
 
+        if spa_ctx:
+            # 검색봇·JS 미실행 환경용 시맨틱 정적 요약 (브라우저에서는 즉시 동일 주소 /p/{idx}/에서 전체 인터랙티브 상세로 교체됨)
+            sib_links = "".join(
+                f'<li><a href="/p/{sidx}/">{esc(sit["name"])} ({esc(str(sit.get("code","")).upper())})</a></li>'
+                for sidx, sit in siblings
+            )
+            kr_txt = f"{esc(kr_lbl)} {fmt_won(krb or 0)}원 ({esc(kr_src)})" if kr else "한국 가격: 국내 판매처 없음"
+            jp_txt = (
+                f"일본 면세 환급가 {fmt_won(jp)}원 (세금 포함 ¥{yen:,} ÷ 1.1)"
+                + (f" · 예상 관세 {fmt_won(cv['duty'])}원" if cv["duty"] else "")
+                if jp
+                else "일본 가격 확인 중"
+            )
+            sum_txt = (
+                f"일본에서 사면 {fmt_won(save)}원({js_round(pct)}%) 절약{duty_note}"
+                if (both and save is not None and pct is not None and save > 0)
+                else (
+                    f"한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다"
+                    if (both and save is not None)
+                    else (f"일본 면세 환급 후 {fmt_won(jp)}원" if jp else "일본 가격 확인 중")
+                )
+            )
+            ssr_img = (
+                f'<img src="{esc(shopify_sized(ph_url, 900))}" alt="{esc(bko)} {esc(it["name"])}" loading="eager" decoding="async" referrerpolicy="no-referrer" style="max-width:360px;width:100%;height:auto;border-radius:16px;background:#F4F4F4;object-fit:contain;margin:12px 0">'
+                if ph_url
+                else ""
+            )
+            ssr_body = (
+                '<div class="wrap" style="padding-top:24px;padding-bottom:48px">'
+                f'<p style="font-size:13px;color:#595959;margin:0 0 12px"><a href="/">홈</a> › <a href="/b/{esc(bslug)}/">{esc(bko)}</a> › {esc(it["name"])}</p>'
+                f'<article><h1 style="margin:0 0 8px;font-size:28px;line-height:1.25">{esc(bko)} {esc(it["name"])}</h1>'
+                f'<p style="margin:0 0 12px;color:#595959">{esc(bko)} · {esc(bkey)} · 품번 {esc(str(it.get("code","")).upper())}</p>'
+                f"{ssr_img}"
+                f'<p style="font-size:18px;font-weight:700;margin:12px 0">{esc(sum_txt)}</p>'
+                f'<ul style="padding-left:18px;line-height:1.8"><li>{kr_txt}</li><li>{jp_txt}</li></ul>'
+                f'<p style="font-size:13px;color:#595959">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</p>'
+                + (
+                    f'<p style="font-size:13px;color:#B20710"><strong>일본 온라인몰 품절:</strong> {esc(it.get("urlShop") or "일본 판매처")} 온라인몰에서 최근 확인 시 모든 사이즈가 품절이었습니다.</p>'
+                    if it.get("jpSoldOut") is True
+                    else ""
+                )
+                + (f'<section style="margin-top:24px"><h2 style="font-size:18px">같은 브랜드 다른 상품</h2><ul>{sib_links}</ul></section>' if sib_links else "")
+                + "</article></div>"
+            )
+            page_html = item_spa_shell(title, desc, purl, ld, ssr_body, spa_ctx)
+        else:
+            page_html = seo_shell(title, desc, purl, ld, body, ga_id, fx=fx, pj=pj)
+
         out_dir = SITE_DIR / "p" / str(idx)
         out_dir.mkdir(parents=True, exist_ok=True)
-        (out_dir / "index.html").write_text(
-            seo_shell(title, desc, purl, ld, body, ga_id, fx=fx, pj=pj), encoding="utf-8"
-        )
+        (out_dir / "index.html").write_text(page_html, encoding="utf-8")
         sitemap_urls.append((purl, fx_date, "0.7"))
 
     return sitemap_urls
@@ -788,7 +887,12 @@ def build(skip_seo: bool = False) -> None:
     logos = collect_logos()
     catimg = collect_catimg()
 
-    # 1) <script id="jpApp">...</script> 추출 → 해시된 외부 에셋(/assets/*)으로 분리
+    # 1) <style>...</style> 및 <script id="jpApp">...</script> 추출 → 해시된 외부 에셋(/assets/*)으로 분리
+    m_css = re.search(r"<style>\s*(.*?)\s*</style>", tpl, flags=re.S)
+    if not m_css:
+        raise RuntimeError("src/template.html에서 <style> 블록을 찾을 수 없습니다.")
+    css_raw = m_css.group(1)
+
     m_app = re.search(r'<script id="jpApp">\s*(.*?)\s*</script>', tpl, flags=re.S)
     if not m_app:
         raise RuntimeError('src/template.html에서 <script id="jpApp"> 블록을 찾을 수 없습니다.')
@@ -813,11 +917,13 @@ def build(skip_seo: bool = False) -> None:
         separators=(",", ":"),
     )
 
+    css_url = write_hashed(assets_dir, "style", "css", css_raw)
     sb_url = write_hashed(assets_dir, "supabase", "js", sb_js)
     data_url = write_hashed(assets_dir, "data", "json", bundle_json)
     app_url = write_hashed(assets_dir, "app", "js", app_js)
 
     preloads = (
+        f'<link rel="preload" href="{css_url}" as="style">\n'
         f'<link rel="preload" href="{data_url}" as="fetch" crossorigin>\n'
         f'<link rel="preload" href="{app_url}" as="script">'
     )
@@ -834,6 +940,13 @@ def build(skip_seo: bool = False) -> None:
     )
 
     out = tpl[: m_app.start()] + tpl[m_app.end() :]
+    out = re.sub(
+        r"<style>\s*.*?\s*</style>",
+        f'<link rel="stylesheet" href="{css_url}">',
+        out,
+        count=1,
+        flags=re.S,
+    )
     out = out.replace("<!--__PRELOADS__-->", preloads, 1)
     out = out.replace("<!--__BOOT__-->", boot_tags, 1)
 
@@ -842,6 +955,26 @@ def build(skip_seo: bool = False) -> None:
         raise RuntimeError(f"치환되지 않은 플레이스홀더가 남아 있습니다: {leftover}")
 
     (SITE_DIR / "index.html").write_text(out, encoding="utf-8")
+
+    # /p/{id}/ 통합 상세 페이지가 메인과 동일한 헤더·푸터·부트 스크립트를 공유하도록 추출
+    m_body = re.search(r"<body>\s*(.*?)<main id=\"app\"></main>(.*?)\s*</body>", out, flags=re.S)
+    if not m_body:
+        raise RuntimeError('site/index.html에서 <main id="app"></main> 껍데기를 찾을 수 없습니다.')
+    verify_lines = re.findall(r'<meta name="(?:google|naver)-site-verification"[^>]*>', out)
+    rate_str = f"{float(fx.get('rate') or 833.07):,.2f}".rstrip("0").rstrip(".")
+    fx_date_str = str(fx.get("date") or "2026-12-18")
+    body_before_app = m_body.group(1).replace(
+        '<span id="fxText"></span>',
+        f'<span id="fxText">100엔 = <strong>{rate_str}원</strong><span class="fxd"> · {esc(fmt_date_kr(fx_date_str))} 기준</span></span>',
+        1,
+    )
+    spa_ctx = {
+        "css_url": css_url,
+        "preloads": preloads,
+        "verify_meta": "\n".join(verify_lines),
+        "body_before_app": body_before_app,
+        "body_after_app": m_body.group(2),
+    }
 
     # Netlify _headers (먼저 선언된 일반 규칙을 /assets/*가 덮어써 불변 장기 캐시 유지)
     (SITE_DIR / "_headers").write_text(
@@ -914,7 +1047,7 @@ def build(skip_seo: bool = False) -> None:
 
     seo_count = 0
     if not skip_seo:
-        urls = generate_seo_pages(pj, sj, fx, logos, ga_id)
+        urls = generate_seo_pages(pj, sj, fx, logos, ga_id, spa_ctx=spa_ctx)
         seo_count = len(urls)
         url_xml = "\n".join(
             f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{esc(d)}</lastmod>\n"
