@@ -587,6 +587,32 @@ function sizeHelp(s){
   if (wn.length && wn.length === z.length && /데님|팬츠/.test(s.cat)) return '<div class="szh"><b>허리 인치 → cm</b> (표기 기준, 실측과 다를 수 있음)<div class="zz">' + wn.map(function(x){ return '<i>' + x + '인치 ≈ ' + Math.round(+x * 2.54) + 'cm</i>'; }).join('') + '</div></div>';
   return '';
 }
+var NO_SZ_CATS = {'시계':1,'가방':1,'지갑':1,'안경':1,'주얼리':1,'액세서리':1,'모자':1};
+function sizeGuideHtml(s){
+  var z = (s.sz || []).map(function(x){ return String(x).trim(); }).filter(Boolean);
+  var cat = String(s.cat || '');
+  if (NO_SZ_CATS[cat] && !z.length) return '';
+  var tip = '';
+  if (cat === '신발' || (!NO_SZ_CATS[cat] && z.some(function(x){ return /^\d+(?:\.\d+)?\s*cm$/i.test(x); }))) {
+    tip = '일본 사이즈(cm) = 한국 사이즈(mm) ÷ 10이에요. 브랜드마다 다르니 신어 보고 사세요.';
+  } else if (z.length && z.some(function(x){ return /^W\d{2}/i.test(x); })) {
+    tip = '허리 인치(W) 표기예요. 생지(논워시)는 세탁하면 줄어들 수 있으니 판매처 설명을 확인하세요.';
+  } else if (z.length && z.every(function(x){ return /^[0-6]$/.test(x); })) {
+    tip = '일본 브랜드 자체 사이즈예요. 한국 S/M/L과 1:1로 맞지 않으니 실측표(cm)를 확인하세요.';
+  } else if (z.length && z.every(function(x){ return /^(XXS|XS|S|M|L|XL|XXL|2XL|3XL|XXXL)$/i.test(x); })) {
+    tip = '일본 브랜드는 같은 표기라도 작게 나오는 경우가 많아요. 실측으로 비교하세요.';
+  }
+  var linkHtml = s.url ? '<a class="szg-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">실측표 보기 ↗</a>' : '';
+  return '<details class="szg"><summary>사이즈 고르는 법</summary><div class="szg-body">' +
+    (tip ? '<p class="szg-tip">' + esc(tip) + '</p>' : '') +
+    '<p class="szg-cmn">집에 있는 잘 맞는 옷을 재서 비교하세요: 어깨 너비, 가슴 단면(겨드랑이 아래 가로), 총장, 소매 길이</p>' +
+    linkHtml +
+    '<ul class="szg-jp">' +
+      '<li><strong lang="ja">試着してもいいですか?</strong> (시챠쿠 시테모 이이데스카?) — 입어 봐도 되나요?</li>' +
+      '<li><strong lang="ja">サイズ違いはありますか?</strong> (사이즈 치가이와 아리마스카?) — 다른 사이즈 있나요?</li>' +
+    '</ul>' +
+  '</div></details>';
+}
 function specHtml(s){
   if (!s.mat && !s.sz && !s.ms) return '<div class="spec"><small>소재·사이즈 정보는 아직 확인 중입니다.</small></div>';
   var h = '<div class="spec">';
@@ -686,7 +712,7 @@ function detail(id){
   h += '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px"><span class="meta" style="font-weight:700">' + esc(s.brandLine) + '</span>' + offBadges(s.official) + '</div>';
   var nSt = storesOf(s.brand).length;
   h += '<h1 class="dname">' + esc(itemTitle(s)) + '</h1>' + (itemOrig(s) ? '<div class="meta" style="margin-bottom:2px">' + esc(itemOrig(s)) + '</div>' : '') + '<div class="meta">품번 ' + esc(String(s.code || '').toUpperCase()) + ' · ' + esc(s.cat) + '</div>' + qsumHtml(s, jpOnly) + '<div class="dact"><button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button><button type="button" class="sharebtn" data-shareitem="' + s.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>공유하기</button></div>';
-  h += '<div class="jump">' + (nSt ? '<a href="#buy" data-jump="buy">일본 매장 ' + nSt + '곳 · 지도</a>' : '') + '<a href="#reviews" data-jump="reviews">구매 후기</a>' + (simOf(s).length ? '<a href="#sim" data-jump="sim">비슷한 상품 비교</a>' : '') + '</div>' + specHtml(s) + realLink(s) + '</div>';
+  h += '<div class="jump">' + (nSt ? '<a href="#buy" data-jump="buy">일본 매장 ' + nSt + '곳 · 지도</a>' : '') + '<a href="#reviews" data-jump="reviews">구매 후기</a>' + (simOf(s).length ? '<a href="#sim" data-jump="sim">비슷한 상품 비교</a>' : '') + '</div>' + specHtml(s) + sizeGuideHtml(s) + realLink(s) + '</div>';
   h += '<div class="panel">';
   if (s.both) {
     h += '<div class="banner" id="dBn" style="background:' + (discVals(s).cheap ? 'var(--red)' : 'var(--blue)') + '">' + bannerInner(s) + '</div>';
