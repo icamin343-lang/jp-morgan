@@ -1412,6 +1412,46 @@ a{color:var(--ios-blue)}
 .thumb{will-change:auto !important}
 .hero.offscreen .hg,.hero.offscreen .hg .sg,.marq.offscreen .mq-t{animation-play-state:paused !important}
 .hg{filter:none !important}
+/* 사진 중심 첫 화면 (2026-12-20) */
+section.lbk{position:relative;background:#0B0B0B;color:#fff;padding:48px 0 76px;overflow:hidden}
+.lbk-in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr);gap:36px;align-items:center}
+.lbk-kick{display:inline-block;color:rgba(255,255,255,.78);font:600 var(--t-subhead)/var(--t-subhead-lh) var(--font-system);letter-spacing:.08em}
+section.lbk h1{margin:12px 0 0;color:#fff;font-family:var(--font-system);font-weight:700;font-size:clamp(var(--t-large),5vw,72px);line-height:1.08;letter-spacing:-.02em;word-break:keep-all}
+section.lbk h1 em{font-style:normal;color:#FF2A34}
+section.lbk p{margin:16px 0 0;color:rgba(255,255,255,.82);font-size:var(--t-body);line-height:var(--t-body-lh);max-width:440px;word-break:keep-all}
+section.lbk .hbtn{margin-top:24px;background:#fff;color:#000}
+.lbk-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,200px);gap:12px}
+.lbk-t{position:relative;display:block;overflow:hidden;border-radius:22px;background:#F4F4F4;text-decoration:none;color:#111;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.lbk-t.big{grid-column:span 2;grid-row:span 2}
+.lbk-t img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14px 14px 58px;mix-blend-mode:multiply}
+.lbk-t.big img{padding:22px 22px 76px}
+.lbk-t:hover{transform:scale(1.015)}
+.lbk-t:active{transform:scale(.98)}
+.lbk-src{position:absolute;left:10px;top:10px;z-index:2;font:600 var(--t-caption)/var(--t-caption-lh) var(--font-system);color:#fff;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:999px}
+.lbk-pct{position:absolute;right:10px;top:10px;z-index:2;font:700 var(--t-footnote)/var(--t-footnote-lh) var(--font-system);color:#fff;background:#E50914;padding:4px 10px;border-radius:999px}
+.lbk-t.big .lbk-pct{font-size:var(--t-body);line-height:var(--t-body-lh);padding:6px 14px}
+.lbk-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;flex-direction:column;gap:1px;padding:10px 14px 12px;background:linear-gradient(180deg,rgba(244,244,244,0),#F4F4F4 38%)}
+.lbk-cap small{font:600 var(--t-caption)/var(--t-caption-lh) var(--font-system);color:#595959}
+.lbk-cap b{font:600 var(--t-subhead)/var(--t-subhead-lh) var(--font-system);color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lbk-t.big .lbk-cap{padding:14px 20px 18px}
+.lbk-t.big .lbk-cap small{font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
+.lbk-t.big .lbk-cap b{font-size:var(--t-title3);line-height:var(--t-title3-lh)}
+@media (max-width:1024px){.lbk-in{grid-template-columns:1fr;gap:24px}.lbk-copy{max-width:640px}}
+@media (max-width:760px){
+  section.lbk{padding:22px 0 54px}
+  section.lbk h1{font-size:var(--t-large);line-height:var(--t-large-lh);margin-top:6px}
+  section.lbk p{margin-top:8px;font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
+  section.lbk .hbtn{margin-top:14px}
+  .lbk-in{gap:18px}
+  .lbk-grid{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scrollbar-width:none}
+  .lbk-grid::-webkit-scrollbar{display:none}
+  .lbk-t,.lbk-t.big{flex:0 0 46%;height:220px;scroll-snap-align:start;border-radius:18px}
+  .lbk-t.big{flex-basis:62%}
+  .lbk-t img,.lbk-t.big img{padding:12px 12px 56px}
+  .lbk-t.big .lbk-cap b{font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
+  .lbk-t.big .lbk-pct{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);padding:4px 10px}
+}
+@media (prefers-reduced-motion:reduce){.lbk-t:hover,.lbk-t:active{transform:none}}
 /* 이름은 작게, 가격 비교가 먼저 보이게 (2026-12-20) */
 header.top .logo span{font-size:var(--t-body) !important;line-height:var(--t-body-lh) !important;font-weight:700 !important;letter-spacing:-.02em !important}
 header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !important}
@@ -1890,10 +1930,12 @@ function home(scrollTo){
   if (totalSaved().n < 1) SL = SL.filter(function(x){ return x.k !== 'TOGETHER WE SAVED'; });
   var cur = (S.slide || 0) % SL.length;
   var rkFoot = hasBannerRakuten() ? '<div class="hero-rk-credit"><a href="https://developers.rakuten.com/" target="_blank" rel="noopener noreferrer">Supported by Rakuten Developers</a></div>' : '';
-  h += '<section class="hero hc" aria-roledescription="carousel"><div class="arc"></div><div class="rack"><div class="rail"></div><div class="hangers">' + rackHtml(panelKeys) + '</div></div><div class="wrap">' +
-    SL.map(function(s, i){ return '<div class="slide' + (i === cur ? ' on' : '') + '" data-sl="' + i + '"><div class="sl-grid"><div class="sl-copy"><span class="kick">' + s.k + '</span><' + (i === 0 ? 'h1' : 'h2') + ' class="disp">' + s.t + '</' + (i === 0 ? 'h1' : 'h2') + '><p>' + s.s + '</p>' + s.b + '</div>' + bannerVisualHtml(s.id, s.fb) + '</div></div>'; }).join('') +
-    '<div class="dots">' + SL.map(function(s, i){ return '<button type="button" class="dot' + (i === cur ? ' on' : '') + '" data-dot="' + i + '" aria-label="' + (i+1) + '번 배너"></button>'; }).join('') + '</div>' + rkFoot + '</div>' +
-    '<button type="button" class="arr l" data-dot="prev" aria-label="이전 배너">‹</button><button type="button" class="arr r" data-dot="next" aria-label="다음 배너">›</button></section>';
+  // 사진 중심 첫 화면 (룩북): 절약률 높은 상품 중 사진 있는 것, 브랜드 겹치지 않게 5개
+  var lbSeen = {}, lbPicks = ALL.filter(function(d){ return d.both && d.save > 0 && d.ph; }).sort(function(a,b){ return b.pct - a.pct; }).filter(function(d){ if (lbSeen[d.brand]) return false; lbSeen[d.brand] = 1; return true; }).slice(0, 5);
+  h += '<section class="lbk"><div class="wrap lbk-in"><div class="lbk-copy"><span class="lbk-kick">일본 편집샵 가격 비교</span><h1>일본에서 사면<br><em>얼마나 아낄까?</em></h1><p>일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 상품 ' + ct.total + '개의 한국 가격과 일본 면세 환급가를 비교합니다.</p><a class="hbtn" href="#/ranking">절약률 순위 보기</a></div>' +
+    '<div class="lbk-grid" aria-label="많이 아끼는 상품">' + lbPicks.map(function(d, i){
+      return '<a class="lbk-t' + (i === 0 ? ' big' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><span class="lbk-src">판매처 사진</span><img src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"><span class="lbk-pct">' + Math.round(d.pct) + '% 절약</span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b></span></a>';
+    }).join('') + '</div></div></section>';
   var bothAll = ALL.filter(function(d){ return d.both && d.save > 0; });
   var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
   var isMobW = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
