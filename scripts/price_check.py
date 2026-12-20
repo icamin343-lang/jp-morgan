@@ -1,0 +1,312 @@
+#!/usr/bin/env python3
+"""키라키라 주 1회 가격 확인 스크립트.
+
+하는 일
+  1) 한국 상품 주소 찾기 (--map): 슬로우스테디클럽·아이엠샵 검색 결과에서
+     품번이 상품명에 들어간 상품을 찾았을 때만 krUrl로 저장합니다.
+     애매한 것은 data/kr_url_candidates.json에 후보로만 남깁니다.
+  2) 가격 확인 (--check): 일본은 쇼피파이 매장의 공개 상품 정보(.js),
+     한국은 krUrl 상품 페이지의 가격 메타 태그를 읽습니다.
+     - 20% 이하로 바뀌었으면 값과 확인일을 바꿉니다 (--apply일 때만).
+     - 20% 넘게 바뀌었거나, 페이지가 없거나, 읽지 못했으면 값은 그대로 두고
+       data/price_review.json "확인 필요" 목록에 올립니다.
+     - 일본 품절 여부는 jpSoldOut 으로 기록합니다.
+
+자동 대상에서 빼는 곳 (사람이 확인)
+  - HINOYA: 이용약관 제12조가 크롤링·스크레이핑 금지
+  - 스컬프스토어: 사람 확인(클라우드플레어) 화면
+  - KREAM: 자동 접속 거부
+표준 라이브러리만 사용합니다. 매장마다 요청 사이에 쉬고, 429 응답이면 기다립니다.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import html as htmlmod
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data" / "products.json"
+REVIEW = ROOT / "data" / "price_review.json"
+CANDIDATES = ROOT / "data" / "kr_url_candidates.json"
+
+UA = "KIRAKIRA-PriceCheck/1.0 (+https://kirakira-3f0c2.web.app; weekly public price check)"
+DELAY = 2.0          # 같은 매장 요청 사이 쉬는 시간(초)
+THRESHOLD = 0.20     # 이보다 크게 바뀌면 확인 필요
+KST = dt.timezone(dt.timedelta(hours=9))
+
+# 일본: 쇼피파이 매장 (공개 상품 정보 .js)
+JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com"}
+# 한국: 카페24 매장 (ksrc 코드 → 주소)
+KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
+EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부"}
+
+_last_hit: dict[str, float] = {}
+
+
+def today() -> str:
+    return dt.datetime.now(KST).date().isoformat()
+
+
+def fetch(url: str) -> tuple[int, str, str]:
+    """(상태코드, 최종주소, 본문). 같은 호스트는 DELAY 간격, 429는 한 번 기다렸다 재시도."""
+    host = urllib.parse.urlparse(url).netloc
+    wait = DELAY - (time.time() - _last_hit.get(host, 0))
+    if wait > 0:
+        time.sleep(wait)
+    for attempt in range(2):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko,ja;q=0.8,en;q=0.5"})
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                _last_hit[host] = time.time()
+                return r.status, r.geturl(), r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            _last_hit[host] = time.time()
+            if e.code == 429 and attempt == 0:
+                ra = e.headers.get("Retry-After") or "30"
+                time.sleep(min(int(ra) if ra.isdigit() else 30, 60))
+                continue
+            return e.code, url, ""
+        except Exception as e:  # 네트워크 오류
+            _last_hit[host] = time.time()
+            return 0, url, f"ERROR {type(e).__name__}: {e}"
+    return 429, url, ""
+
+
+def blocked(final_url: str, body: str) -> bool:
+    return "veritas-hub" in final_url or "/challenge" in final_url or "cf-challenge" in body[:5000]
+
+
+def norm(s: str) -> str:
+    return re.sub(r"[^0-9a-z가-힣]", "", (s or "").lower())
+
+
+# ---------- 일본 ----------
+
+def check_jp(item: dict) -> dict:
+    url = item.get("url") or ""
+    host = urllib.parse.urlparse(url).netloc
+    if host not in JP_HOSTS:
+        return {"skip": EXCLUDED.get(host, "자동 대상 아님")}
+    base = url.split("?")[0].rstrip("/")
+    st, final, body = fetch(base + ".js")
+    if st != 200 or not body.lstrip().startswith("{"):
+        return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
+    try:
+        p = json.loads(body)
+        price = round(int(p["price"]) / 100)
+        avail = any(v.get("available") for v in p.get("variants", []))
+    except Exception as e:
+        return {"error": f"일본 가격 형식 이상 ({type(e).__name__})"}
+    return {"price": price, "soldOut": not avail}
+
+
+# ---------- 한국 ----------
+
+PRICE_PATTERNS = [
+    r'property="product:price:amount"\s+content="([\d.,]+)"',
+    r'content="([\d.,]+)"\s+property="product:price:amount"',
+    r"product_price\s*=\s*'([\d.,]+)'",
+    r'"product_price"\s*:\s*"?([\d.,]+)',
+]
+SALE_PATTERNS = [
+    r'property="product:sale_price:amount"\s+content="([\d.,]+)"',
+    r'content="([\d.,]+)"\s+property="product:sale_price:amount"',
+]
+
+
+def _num(s: str) -> int:
+    return round(float(s.replace(",", "")))
+
+
+def check_kr(item: dict) -> dict:
+    url = item.get("krUrl")
+    if not url:
+        return {"skip": "한국 주소 없음"}
+    st, final, body = fetch(url)
+    if blocked(final, body):
+        return {"error": "한국 매장 접속 확인 화면"}
+    if st != 200:
+        return {"error": f"한국 페이지 읽기 실패 (HTTP {st})"}
+    price = sale = None
+    for pat in PRICE_PATTERNS:
+        m = re.search(pat, body)
+        if m:
+            price = _num(m.group(1))
+            break
+    for pat in SALE_PATTERNS:
+        m = re.search(pat, body)
+        if m:
+            sale = _num(m.group(1))
+            break
+    if not price:
+        return {"error": "한국 가격을 찾지 못함"}
+    sold = None
+    m = re.search(r'property="product:availability"\s+content="([^"]+)"', body)
+    if m:
+        sold = m.group(1).lower() in ("oos", "out of stock", "outofstock")
+    out = {"price": price, "soldOut": sold}
+    if sale and sale < price:
+        out["sale"] = sale
+    return out
+
+
+# ---------- 한국 주소 찾기 ----------
+
+LINK_RE = re.compile(r'<a[^>]+href="([^"]*(?:product_no=\d+|/product/[^"]+/\d+/)[^"]*)"[^>]*>(.*?)</a>', re.S | re.I)
+
+
+def search_kr(item: dict) -> list[dict]:
+    base = KR_SHOPS[item["ksrc"]]
+    code = item.get("code") or ""
+    real_code = code and not code.startswith("CC-")
+    keyword = code if real_code else item["name"]
+    q = urllib.parse.urlencode({"keyword": keyword})
+    st, final, body = fetch(f"{base}/product/search.html?{q}")
+    if blocked(final, body) or st != 200:
+        return [{"error": f"검색 실패 (HTTP {st})"}]
+    seen: dict[str, dict] = {}
+    for href, inner in LINK_RE.findall(body):
+        text = htmlmod.unescape(re.sub(r"<[^>]+>", " ", inner))
+        text = re.sub(r"\s+", " ", text).strip()
+        m = re.search(r"product_no=(\d+)", href) or re.search(r"/product/[^/]+/(\d+)/", href)
+        if not m:
+            continue
+        no = m.group(1)
+        full = f"{base}/product/detail.html?product_no={no}"
+        c = seen.setdefault(no, {"url": full, "title": ""})
+        if len(text) > len(c["title"]):
+            c["title"] = text[:160]
+    cands = list(seen.values())
+    nc, nn = norm(code), norm(item["name"])
+    for c in cands:
+        t = norm(c["title"])
+        c["codeMatch"] = bool(real_code and nc and nc in t)
+        words = [w for w in re.split(r"[^0-9a-z가-힣]+", item["name"].lower()) if len(w) > 2]
+        c["score"] = sum(1 for w in words if w in c["title"].lower()) / max(len(words), 1)
+    cands.sort(key=lambda c: (c["codeMatch"], c["score"]), reverse=True)
+    return cands[:6]
+
+
+# ---------- 실행 ----------
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--map", action="store_true", help="한국 상품 주소 찾기")
+    ap.add_argument("--check", action="store_true", help="가격 확인")
+    ap.add_argument("--apply", action="store_true", help="데이터 파일에 반영")
+    ap.add_argument("--limit", type=int, default=0, help="시험용: 앞에서 N개만")
+    ap.add_argument("--summary", default="", help="마크다운 요약을 쓸 파일")
+    a = ap.parse_args()
+
+    raw = DATA.read_text(encoding="utf-8")
+    pj = json.loads(raw)
+    items = pj["items"]
+    day = today()
+    lines: list[str] = [f"## 키라키라 가격 확인 ({day})", ""]
+
+    if a.map:
+        cand_out, mapped, ambiguous, failed = [], 0, 0, 0
+        todo = [(i, it) for i, it in enumerate(items)
+                if it.get("ksrc") in KR_SHOPS and it.get("kr") and not it.get("krUrl")]
+        if a.limit:
+            todo = todo[: a.limit]
+        for i, it in todo:
+            cands = search_kr(it)
+            if cands and "error" in cands[0]:
+                failed += 1
+                cand_out.append({"i": i, "brand": it["brand"], "code": it.get("code"), "name": it["name"], "error": cands[0]["error"]})
+                continue
+            hits = [c for c in cands if c.get("codeMatch")]
+            # 같은 품번의 색상별 상품이 여럿이면 첫 번째를 씁니다(가격이 같음). 짧은 품번은 하나일 때만.
+            if len(hits) == 1 or (hits and len(norm(it.get("code") or "")) >= 5):
+                mapped += 1
+                if a.apply:
+                    it["krUrl"] = hits[0]["url"]
+            else:
+                ambiguous += 1
+                cand_out.append({"i": i, "brand": it["brand"], "code": it.get("code"), "name": it["name"],
+                                 "kr": it["kr"], "candidates": cands})
+        CANDIDATES.write_text(json.dumps({"date": day, "items": cand_out}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        lines += [f"### 한국 주소 찾기: {len(todo)}개 검색",
+                  f"- 품번으로 하나만 찾음(자동 저장): {mapped}개",
+                  f"- 후보가 애매함(확인 필요): {ambiguous}개",
+                  f"- 검색 실패: {failed}개", ""]
+
+    if a.check:
+        review, stats = [], {"jp_ok": 0, "jp_upd": 0, "kr_ok": 0, "kr_upd": 0, "soldout": 0, "err": 0, "skip": 0}
+        rng = list(enumerate(items))
+        if a.limit:
+            rng = rng[: a.limit]
+        for i, it in rng:
+            label = f'{it["brand"]} {it["name"]}'
+            for side, fn, key, datekey in (("jp", check_jp, "yen", "jpCheckedAt"), ("kr", check_kr, "kr", "checkedAt")):
+                if side == "jp" and not it.get("url"):
+                    continue
+                if side == "kr" and not it.get("krUrl"):
+                    stats["skip"] += 1
+                    continue
+                r = fn(it)
+                if "skip" in r:
+                    stats["skip"] += 1
+                    continue
+                if "error" in r:
+                    stats["err"] += 1
+                    review.append({"i": i, "item": label, "side": side, "reason": r["error"]})
+                    continue
+                if side == "jp" and r.get("soldOut") is not None:
+                    if a.apply:
+                        it["jpSoldOut"] = r["soldOut"]
+                    if r["soldOut"]:
+                        stats["soldout"] += 1
+                if side == "kr" and a.apply:
+                    if r.get("sale"):
+                        it["krSale"] = r["sale"]
+                    else:
+                        it.pop("krSale", None)
+                old, new = it.get(key) or 0, r["price"]
+                change = abs(new - old) / old if old else 1.0
+                if change > THRESHOLD:
+                    review.append({"i": i, "item": label, "side": side, "reason": f"가격이 {change:.0%} 바뀜",
+                                   "old": old, "new": new})
+                    continue
+                stats[f"{side}_ok"] += 1
+                if new != old:
+                    stats[f"{side}_upd"] += 1
+                if a.apply:
+                    it[key] = new
+                    it[datekey] = day
+        REVIEW.write_text(json.dumps({"date": day, "items": review}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        lines += ["### 가격 확인",
+                  f"- 일본 확인 {stats['jp_ok']}개 (가격 바뀜 {stats['jp_upd']}개, 일본 품절 {stats['soldout']}개)",
+                  f"- 한국 확인 {stats['kr_ok']}개 (가격 바뀜 {stats['kr_upd']}개)",
+                  f"- 확인 필요 {len(review)}개 (20% 넘는 변동 또는 읽기 실패)",
+                  f"- 자동 대상 아님 {stats['skip']}개", ""]
+        if review:
+            lines += ["| 상품 | 쪽 | 이유 |", "|---|---|---|"]
+            for r in review[:40]:
+                extra = f" ({r['old']:,} → {r['new']:,})" if "new" in r else ""
+                lines.append(f"| {r['item'][:40]} | {r['side']} | {r['reason']}{extra} |")
+            lines.append("")
+
+    if a.apply:
+        indent = 2 if '\n  "' in raw[:300] else 1
+        DATA.write_text(json.dumps(pj, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
+
+    text = "\n".join(lines)
+    print(text)
+    if a.summary:
+        Path(a.summary).write_text(text + "\n", encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
