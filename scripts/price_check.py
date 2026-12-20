@@ -103,10 +103,14 @@ def check_jp(item: dict) -> dict:
     try:
         p = json.loads(body)
         price = round(int(p["price"]) / 100)
+        compare = round(int(p.get("compare_at_price") or 0) / 100)
         avail = any(v.get("available") for v in p.get("variants", []))
     except Exception as e:
         return {"error": f"일본 가격 형식 이상 ({type(e).__name__})"}
-    return {"price": price, "soldOut": not avail}
+    out = {"price": price, "soldOut": not avail}
+    if compare > price:  # 세일 중: 사이트 기준은 정가, 세일가는 따로 기록
+        out = {"price": compare, "sale": price, "soldOut": not avail}
+    return out
 
 
 # ---------- 한국 ----------
@@ -164,15 +168,29 @@ def check_kr(item: dict) -> dict:
 LINK_RE = re.compile(r'<a[^>]+href="([^"]*(?:product_no=\d+|/product/[^"]+/\d+/)[^"]*)"[^>]*>(.*?)</a>', re.S | re.I)
 
 
+def _search_links(base: str, keyword: str) -> tuple[int, str, str]:
+    q = urllib.parse.urlencode({"keyword": keyword})
+    return fetch(f"{base}/product/search.html?{q}")
+
+
+def _clean_name(s: str) -> str:
+    s = re.sub(r"^\s*상품명\s*:\s*", "", s or "")
+    return re.sub(r"\([^)]*\)\s*$", "", s).strip()
+
+
 def search_kr(item: dict) -> list[dict]:
     base = KR_SHOPS[item["ksrc"]]
     code = item.get("code") or ""
-    real_code = code and not code.startswith("CC-")
-    keyword = code if real_code else item["name"]
-    q = urllib.parse.urlencode({"keyword": keyword})
-    st, final, body = fetch(f"{base}/product/search.html?{q}")
-    if blocked(final, body) or st != 200:
-        return [{"error": f"검색 실패 (HTTP {st})"}]
+    real_code = bool(code) and not code.startswith("CC-")
+    ascii_name = bool(re.fullmatch(r"[\x20-\x7e]+", item["name"] or ""))
+    keywords = ([code] if real_code else []) + ([_clean_name(item["name"])] if ascii_name else [])
+    body, st, final = "", 0, ""
+    for kw in keywords:
+        st, final, body = _search_links(base, kw)
+        if blocked(final, body) or st != 200:
+            return [{"error": f"검색 실패 (HTTP {st})"}]
+        if LINK_RE.search(body):
+            break
     seen: dict[str, dict] = {}
     for href, inner in LINK_RE.findall(body):
         text = htmlmod.unescape(re.sub(r"<[^>]+>", " ", inner))
@@ -187,12 +205,15 @@ def search_kr(item: dict) -> list[dict]:
             c["title"] = text[:160]
     cands = list(seen.values())
     nc, nn = norm(code), norm(item["name"])
+    nname = norm(_clean_name(item["name"]))
     for c in cands:
         t = norm(c["title"])
         c["codeMatch"] = bool(real_code and nc and nc in t)
+        # 영문 상품명이 그대로 들어 있고(10자 이상) 매장 상품명과 같으면 이름으로 일치
+        c["nameMatch"] = bool(ascii_name and len(nname) >= 10 and norm(_clean_name(c["title"])) == nname)
         words = [w for w in re.split(r"[^0-9a-z가-힣]+", item["name"].lower()) if len(w) > 2]
         c["score"] = sum(1 for w in words if w in c["title"].lower()) / max(len(words), 1)
-    cands.sort(key=lambda c: (c["codeMatch"], c["score"]), reverse=True)
+    cands.sort(key=lambda c: (c["codeMatch"], c["nameMatch"], c["score"]), reverse=True)
     return cands[:6]
 
 
@@ -225,9 +246,9 @@ def main() -> int:
                 failed += 1
                 cand_out.append({"i": i, "brand": it["brand"], "code": it.get("code"), "name": it["name"], "error": cands[0]["error"]})
                 continue
-            hits = [c for c in cands if c.get("codeMatch")]
+            hits = [c for c in cands if c.get("codeMatch")] or [c for c in cands if c.get("nameMatch")]
             # 같은 품번의 색상별 상품이 여럿이면 첫 번째를 씁니다(가격이 같음). 짧은 품번은 하나일 때만.
-            if len(hits) == 1 or (hits and len(norm(it.get("code") or "")) >= 5):
+            if len(hits) == 1 or (hits and (hits[0].get("nameMatch") or len(norm(it.get("code") or "")) >= 5)):
                 mapped += 1
                 if a.apply:
                     it["krUrl"] = hits[0]["url"]
@@ -267,6 +288,11 @@ def main() -> int:
                         it["jpSoldOut"] = r["soldOut"]
                     if r["soldOut"]:
                         stats["soldout"] += 1
+                if side == "jp" and a.apply:
+                    if r.get("sale"):
+                        it["jpSale"] = r["sale"]
+                    else:
+                        it.pop("jpSale", None)
                 if side == "kr" and a.apply:
                     if r.get("sale"):
                         it["krSale"] = r["sale"]
