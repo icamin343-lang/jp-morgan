@@ -423,11 +423,11 @@ function home(scrollTo){
   var jpCount = ct.jpOnly;
   var panelKeys = PJ.brands.map(function(b){ return b.key; }).filter(function(k){ return k.length <= 12; });
   var SL = [
-    {id:'main', k:'✦ KIRAKIRA · 키라키라', t:'일본에서 사면<br><em>얼마나 아낄까?</em>', s:'일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 전체 ' + ct.total + '개 상품(가격 비교 ' + ct.compared + '개 · 일본 전용 ' + ct.jpOnly + '개)을 비교합니다.', b:'<a class="hbtn" href="#/ranking">절약률 순위 보기</a>', fb:{kind:'denim',c1:'#2E4466',c2:'#1B2A42',line:'#7C93B4',tag:'ORSLOW'}},
+    {id:'main', k:'일본 편집샵 가격 비교', t:'일본에서 사면<br><em>얼마나 아낄까?</em>', s:'일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 전체 ' + ct.total + '개 상품(가격 비교 ' + ct.compared + '개 · 일본 전용 ' + ct.jpOnly + '개)을 비교합니다.', b:'<a class="hbtn" href="#/ranking">절약률 순위 보기</a>', fb:{kind:'denim',c1:'#2E4466',c2:'#1B2A42',line:'#7C93B4',tag:'ORSLOW'}},
     {id:'spotlight', k:'BRAND SPOTLIGHT', t:esc(spot.ko) + ' ' + esc(itemTitle(spot)) + '<br><em>' + Math.round(spot.pct) + '% 절약</em>', s:'한국 ' + fmt(spot.kr) + '원 → 일본 ' + fmt(spot.jp) + '원 (소비세 환급 후)', b:'<button type="button" class="hbtn" data-q="' + esc(spot.ko) + '">' + esc(spot.ko) + ' 전체 비교</button>', fb:{kind:'jacket',c1:'#E50914',c2:'#8A050C',line:'#5E0308',tag:spot.brand.toUpperCase()}},
     {id:'jponly', k:'JAPAN ONLY', t:'한국엔 없는<br><em>' + jpCount + '개 상품</em>', s:'국내 판매처가 없는 브랜드는 일본 매장에서만 새 상품을 살 수 있습니다.', b:'<a class="hbtn" href="#/jponly">일본에서만 보기</a>', fb:{kind:'shirt',c1:'#EDE9E1',c2:'#CFC8BB',line:'#B5AC9C',tag:'SUN SURF'}},
     {id:'taxfree', k:'TAX FREE', t:'소비세 10%까지<br><em>빼고 계산</em>', s:'엔화 정가 × 오늘 환율 ÷ 1.1 — 면세 환급 후 실제로 내는 금액입니다.', b:'<a class="hbtn" href="#/guide">계산 방법 보기</a>', fb:{kind:'coat',c1:'#242424',c2:'#101010',line:'#444444',tag:'PORTER'}},
-    {id:'saved', k:'TOGETHER WE SAVED', t:'키라키라 사용자들이 지금까지<br><em><span class="totSave">' + fmt(totalSaved().sum) + '</span>원</em> 아꼈습니다', s:'<span class="totN">' + totalSaved().n + '</span>개의 실구매 후기가 모였습니다. 후기를 남기면 내가 아낀 금액도 함께 저장됩니다.', b:'<a class="hbtn" href="#/me">내 절약 금액 보기</a>', fb:{kind:'tee',c1:'#F4F1EA',c2:'#D8D2C6',line:'#BDB5A6',tag:'KIRAKIRA'}}
+    {id:'saved', k:'TOGETHER WE SAVED', t:'사용자들이 지금까지<br><em><span class="totSave">' + fmt(totalSaved().sum) + '</span>원</em> 아꼈습니다', s:'<span class="totN">' + totalSaved().n + '</span>개의 실구매 후기가 모였습니다. 후기를 남기면 내가 아낀 금액도 함께 저장됩니다.', b:'<a class="hbtn" href="#/me">내 절약 금액 보기</a>', fb:{kind:'tee',c1:'#F4F1EA',c2:'#D8D2C6',line:'#BDB5A6',tag:'KIRAKIRA'}}
   ];
   if (totalSaved().n < 1) SL = SL.filter(function(x){ return x.k !== 'TOGETHER WE SAVED'; });
   var cur = (S.slide || 0) % SL.length;
@@ -455,7 +455,6 @@ function home(scrollTo){
     var parts = String(b.key || b.ko).split(/\s+/).slice(0, 3);
     return '<span class="av av-stack st-sans">' + parts.map(function(l){ return '<b>' + esc(l) + '</b>'; }).join('') + '</span>';
   }
-  h += '<div class="wrap">' + hwrap('<div class="stories" aria-label="브랜드 바로가기">' + PJ.brands.map(function(b){ return '<a class="story" href="' + brandHref(b.key) + '" data-brandlink="' + esc(b.key) + '"><span class="ring">' + storyAvatar(b) + '</span><span class="sn">' + esc(b.ko) + '</span></a>'; }).join('') + '</div>') + '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   // ranking
   h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><p class="lead">한국·일본 가격을 모두 확인한 <strong>' + ct.compared + '개 상품</strong> 중 일본 면세 환급 시 절약 비율입니다.</p><p class="rank-fx">환율 기준 ' + esc(dotDate(FX.date)) + ' · 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원</p><p class="rank-note">※ 소비세 전액 환급(÷1.1)·트래블카드(수수료 0%) 기준입니다. 일반 카드 수수료(약 1.35%)·환급 대행 수수료·$800 초과 입국 관세는 상품 상세에서 합산해 볼 수 있습니다.</p>';
   h += '<div class="toolbar"><div class="seg"><button type="button" data-view="item" class="' + (S.view==='item'?'on':'') + '">상품별 순위</button><button type="button" data-view="brand" class="' + (S.view==='brand'?'on':'') + '">브랜드별 순위</button></div><button type="button" class="toggle' + (S.gap?' on':'') + '" data-act="gap" aria-pressed="' + S.gap + '">' + (S.gap ? '✓ ' : '') + '국내 공식 판매처 없는 브랜드만</button><span class="sep"></span>' + (S.view === 'brand' ? '<div class="seg"><button type="button" data-sort="pct" class="' + (S.sort!=='amt'?'on':'') + '">절약률순</button><button type="button" data-sort="amt" class="' + (S.sort==='amt'?'on':'') + '">절약 금액순</button></div>' : sortSeg()) + '</div>';
@@ -470,6 +469,7 @@ function home(scrollTo){
     h += ranked.length ? '<div class="grid">' + ranked.slice(0, S.rankN).map(cardRank).join('') + '</div><div class="count">' + rankCountLabel + '</div>' + (ranked.length > S.rankN ? '<button type="button" class="more" data-act="rankMore">순위 더 보기</button>' : '') : '<div class="empty" style="margin-top:14px">조건에 맞는 상품이 없습니다. <button type="button" class="chip" data-act="freset">필터 지우기</button></div>';
   }
   h += '</div></section>';
+  h += '<div class="wrap">' + hwrap('<div class="stories" aria-label="브랜드 바로가기">' + PJ.brands.map(function(b){ return '<a class="story" href="' + brandHref(b.key) + '" data-brandlink="' + esc(b.key) + '"><span class="ring">' + storyAvatar(b) + '</span><span class="sn">' + esc(b.ko) + '</span></a>'; }).join('') + '</div>') + '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   // jp only
   h += '<section class="band" id="jponly"><div class="wrap"><div class="band-top"><div><span class="pill" style="background:var(--cream);color:var(--red)">국내 판매처 없음 · 일본 전용 ' + ct.jpOnly + '개</span><div class="sh" style="margin-top:12px"><span class="no">02 · JAPAN ONLY</span><h2>일본에서만 구할 수 있는 상품</h2></div><p class="lead">한국에서는 새 상품을 파는 곳이 없는 브랜드의 일본 전용 상품 ' + ct.jpOnly + '개입니다. 면세 환급 후 아래 가격으로 살 수 있습니다.</p></div>' + ART.shop() + '</div>';
   h += hwrap('<div class="chips" style="margin-top:16px">' + ['전체'].concat(jpBrands.map(function(b){ return b.key; })).map(function(k){ return '<button type="button" class="chip blue' + (S.jpB===k?' on':'') + '" data-jpb="' + esc(k) + '">' + esc(k==='전체'?'전체':B[k].ko) + '</button>'; }).join('') + '</div>');
@@ -1241,7 +1241,7 @@ function totalSaved(){ var sum = 0, n = 0; Object.keys(RV.all || {}).forEach(fun
 function saveBarInner(){
   var ts = totalSaved();
   if (ts.n > 0 && ts.sum > 0) {
-    return '<div class="sb-l"><span class="sb-k">✦ TOGETHER WE SAVED</span><div class="sb-t">키라키라 사용자들이 지금까지 <em><span class="totSave" data-v="' + ts.sum + '">' + fmt(ts.sum) + '</span>원</em> 아꼈어요</div><div class="sb-s">실구매 후기 <span class="totN">' + ts.n + '</span>건에 기록된 절약 금액 합계입니다.</div></div><a class="sb-a" href="#/me">내 절약 금액 보기 →</a>';
+    return '<div class="sb-l"><span class="sb-k">TOGETHER WE SAVED</span><div class="sb-t">사용자들이 지금까지 <em><span class="totSave" data-v="' + ts.sum + '">' + fmt(ts.sum) + '</span>원</em> 아꼈어요</div><div class="sb-s">실구매 후기 <span class="totN">' + ts.n + '</span>건에 기록된 절약 금액 합계입니다.</div></div><a class="sb-a" href="#/me">내 절약 금액 보기 →</a>';
   }
   return '<div class="sb-l"><span class="sb-k">MY SAVINGS</span><div class="sb-t">일본에서 산 상품, <em>얼마나 아꼈는지</em> 기록해 보세요</div><div class="sb-s">카카오 로그인 후 후기를 남기면 개인·전체 누적 절약 금액이 자동으로 쌓입니다.</div></div><a class="sb-a" href="#/me">내 절약 기록 시작하기 →</a>';
 }
@@ -1669,7 +1669,7 @@ if (needsAuthNow()) {
 if (window.JP_HOOK) window.JP_HOOK({RV: RV, ALL: ALL, refresh: function(){ rvRefresh(); }, setBE: function(b){ BE = b; }});
 
 var mqBrands = PJ.brands.map(function(b){ return b.key; });
-document.getElementById('mqT').innerHTML = (function(){ var s = mqBrands.map(function(k){ return '<span>' + esc(k) + '</span><i>✦</i>'; }).join(''); return s + s; })();
+document.getElementById('mqT').innerHTML = (function(){ var s = mqBrands.map(function(k){ return '<span>' + esc(k) + '</span><i>·</i>'; }).join(''); return s + s; })();
 var lastView = null, RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function countUp(el){
   var m = el.firstChild && el.firstChild.nodeType === 3 ? el.firstChild.nodeValue.match(/^(\d+)$/) : null; if (!m || RM) return;

@@ -11,20 +11,20 @@
 <meta name="google-site-verification" content="cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc" />
 <meta name="google-site-verification" content="JiFhzbQMdCujhfseFQ8vkzWFs_TJvvecTGkWZOvlYmo" />
 <meta name="naver-site-verification" content="4cbd960d9b1a7569ea3645d3caaffc9da1a3f51f" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23111'/%3E%3Cpath d='M32 10 L37.5 26.5 L54 32 L37.5 37.5 L32 54 L26.5 37.5 L10 32 L26.5 26.5 Z' fill='%23E50914'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23111'/%3E%3Cpath d='M20 14 L32 32 L44 14 M32 32 V52 M22 34 H42 M22 42 H42' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="키라키라 · KIRAKIRA">
 <meta property="og:title" content="일본에서 사면 얼마나 아낄까? — 키라키라 (KIRAKIRA)">
 <meta property="og:description" content="일본 편집샵 브랜드 47곳, 532개 상품의 한국 가격과 일본 면세 환급가 비교 · 일본 매장 77곳 구글 지도">
 <meta property="og:url" content="https://kirakira-3f0c2.web.app/">
-<meta property="og:image" content="https://kirakira-3f0c2.web.app/og.png?v=2">
+<meta property="og:image" content="https://kirakira-3f0c2.web.app/og.png?v=3">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="일본에서 사면 얼마나 아낄까? — 키라키라 (KIRAKIRA)">
 <meta name="twitter:description" content="일본 편집샵 브랜드 47곳, 532개 상품의 한국 가격과 일본 면세 환급가 비교 · 일본 매장 77곳 구글 지도">
-<meta name="twitter:image" content="https://kirakira-3f0c2.web.app/og.png?v=2">
+<meta name="twitter:image" content="https://kirakira-3f0c2.web.app/og.png?v=3">
 <link rel="canonical" href="https://kirakira-3f0c2.web.app/">
-<title>키라키라 (KIRAKIRA) — 일본 편집샵 브랜드 가격 비교</title>
+<title>일본 편집샵 브랜드 가격 비교 — 키라키라</title>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"키라키라 · KIRAKIRA","alternateName":["키라키라","KIRAKIRA","キラキラ"],"url":"https://kirakira-3f0c2.web.app/","description":"일본 편집샵 브랜드 47곳, 532개 상품의 한국 판매가와 일본 면세 환급가를 비교하고 일본 현지 매장 지도를 제공합니다.","inLanguage":"ko"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"일본 면세 환급 후 가격은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"일본 공식몰·정식 취급점의 소비세 포함 정가를 1.1로 나눈 뒤 당일 고시 매매기준율 환율을 곱해 계산합니다."}},{"@type":"Question","name":"2026년 11월 1일 바뀐 일본 면세 제도(리펀드 방식)는 어떻게 이용하나요?","acceptedAnswer":{"@type":"Answer","text":"매장에서는 소비세 포함 금액을 그대로 결제하고 여권으로 면세 구매 기록을 남긴 뒤, 90일 이내 출국 시 공항 세관 확인을 거쳐 소비세를 환급받습니다."}},{"@type":"Question","name":"일본 쇼핑 후 한국 입국 시 면세 한도는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"1인당 입국 면세 한도는 미화 800달러이며, 초과 금액에 대해 자진신고 시 산출세액의 30%(최대 20만 원)가 감면됩니다."}}]}]</script>
 <style>
 :root{--red:#E50914;--red2:#B20710;--sky:#EDEDED;--sky2:#F4F4F4;--cream:#F6F6F6;--paper:#FFFDF8;--ink:#262421;--sub:#41566F;--muted:#6A7B90;--line:#E4DCCB;--pink:#FBE3E4;--blue:#111111;--blueBg:#F4F4F4;--green:var(--ios-green)}
@@ -1405,6 +1405,16 @@ a{color:var(--ios-blue)}
 .searchbox{border-radius:28px !important;box-shadow:0 1px 2px rgba(0,0,0,.04),0 20px 50px -24px rgba(0,0,0,.25) !important}
 .thumb{border-radius:var(--card-in-r)}
 
+/* 이름은 작게, 가격 비교가 먼저 보이게 (2026-12-20) */
+header.top .logo span{font-size:var(--t-body) !important;line-height:var(--t-body-lh) !important;font-weight:700 !important;letter-spacing:-.02em !important}
+header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !important}
+@media (min-width:761px){
+  .hero.hc{min-height:0 !important}
+  .hero.hc .wrap{padding-top:56px !important;padding-bottom:44px !important}
+  .hb-card{max-width:260px}
+  .dots{margin-top:24px}
+}
+.stories{margin-top:8px}
 @media (max-width:760px){
   .grid .card{--card-r:18px;--card-pad:6px;--card-in-r:12px;padding-bottom:12px}
   .grid .card .cb{padding:10px 6px 0}
@@ -1863,11 +1873,11 @@ function home(scrollTo){
   var jpCount = ct.jpOnly;
   var panelKeys = PJ.brands.map(function(b){ return b.key; }).filter(function(k){ return k.length <= 12; });
   var SL = [
-    {id:'main', k:'✦ KIRAKIRA · 키라키라', t:'일본에서 사면<br><em>얼마나 아낄까?</em>', s:'일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 전체 ' + ct.total + '개 상품(가격 비교 ' + ct.compared + '개 · 일본 전용 ' + ct.jpOnly + '개)을 비교합니다.', b:'<a class="hbtn" href="#/ranking">절약률 순위 보기</a>', fb:{kind:'denim',c1:'#2E4466',c2:'#1B2A42',line:'#7C93B4',tag:'ORSLOW'}},
+    {id:'main', k:'일본 편집샵 가격 비교', t:'일본에서 사면<br><em>얼마나 아낄까?</em>', s:'일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 전체 ' + ct.total + '개 상품(가격 비교 ' + ct.compared + '개 · 일본 전용 ' + ct.jpOnly + '개)을 비교합니다.', b:'<a class="hbtn" href="#/ranking">절약률 순위 보기</a>', fb:{kind:'denim',c1:'#2E4466',c2:'#1B2A42',line:'#7C93B4',tag:'ORSLOW'}},
     {id:'spotlight', k:'BRAND SPOTLIGHT', t:esc(spot.ko) + ' ' + esc(itemTitle(spot)) + '<br><em>' + Math.round(spot.pct) + '% 절약</em>', s:'한국 ' + fmt(spot.kr) + '원 → 일본 ' + fmt(spot.jp) + '원 (소비세 환급 후)', b:'<button type="button" class="hbtn" data-q="' + esc(spot.ko) + '">' + esc(spot.ko) + ' 전체 비교</button>', fb:{kind:'jacket',c1:'#E50914',c2:'#8A050C',line:'#5E0308',tag:spot.brand.toUpperCase()}},
     {id:'jponly', k:'JAPAN ONLY', t:'한국엔 없는<br><em>' + jpCount + '개 상품</em>', s:'국내 판매처가 없는 브랜드는 일본 매장에서만 새 상품을 살 수 있습니다.', b:'<a class="hbtn" href="#/jponly">일본에서만 보기</a>', fb:{kind:'shirt',c1:'#EDE9E1',c2:'#CFC8BB',line:'#B5AC9C',tag:'SUN SURF'}},
     {id:'taxfree', k:'TAX FREE', t:'소비세 10%까지<br><em>빼고 계산</em>', s:'엔화 정가 × 오늘 환율 ÷ 1.1 — 면세 환급 후 실제로 내는 금액입니다.', b:'<a class="hbtn" href="#/guide">계산 방법 보기</a>', fb:{kind:'coat',c1:'#242424',c2:'#101010',line:'#444444',tag:'PORTER'}},
-    {id:'saved', k:'TOGETHER WE SAVED', t:'키라키라 사용자들이 지금까지<br><em><span class="totSave">' + fmt(totalSaved().sum) + '</span>원</em> 아꼈습니다', s:'<span class="totN">' + totalSaved().n + '</span>개의 실구매 후기가 모였습니다. 후기를 남기면 내가 아낀 금액도 함께 저장됩니다.', b:'<a class="hbtn" href="#/me">내 절약 금액 보기</a>', fb:{kind:'tee',c1:'#F4F1EA',c2:'#D8D2C6',line:'#BDB5A6',tag:'KIRAKIRA'}}
+    {id:'saved', k:'TOGETHER WE SAVED', t:'사용자들이 지금까지<br><em><span class="totSave">' + fmt(totalSaved().sum) + '</span>원</em> 아꼈습니다', s:'<span class="totN">' + totalSaved().n + '</span>개의 실구매 후기가 모였습니다. 후기를 남기면 내가 아낀 금액도 함께 저장됩니다.', b:'<a class="hbtn" href="#/me">내 절약 금액 보기</a>', fb:{kind:'tee',c1:'#F4F1EA',c2:'#D8D2C6',line:'#BDB5A6',tag:'KIRAKIRA'}}
   ];
   if (totalSaved().n < 1) SL = SL.filter(function(x){ return x.k !== 'TOGETHER WE SAVED'; });
   var cur = (S.slide || 0) % SL.length;
@@ -1895,7 +1905,6 @@ function home(scrollTo){
     var parts = String(b.key || b.ko).split(/\s+/).slice(0, 3);
     return '<span class="av av-stack st-sans">' + parts.map(function(l){ return '<b>' + esc(l) + '</b>'; }).join('') + '</span>';
   }
-  h += '<div class="wrap">' + hwrap('<div class="stories" aria-label="브랜드 바로가기">' + PJ.brands.map(function(b){ return '<a class="story" href="' + brandHref(b.key) + '" data-brandlink="' + esc(b.key) + '"><span class="ring">' + storyAvatar(b) + '</span><span class="sn">' + esc(b.ko) + '</span></a>'; }).join('') + '</div>') + '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   // ranking
   h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><p class="lead">한국·일본 가격을 모두 확인한 <strong>' + ct.compared + '개 상품</strong> 중 일본 면세 환급 시 절약 비율입니다.</p><p class="rank-fx">환율 기준 ' + esc(dotDate(FX.date)) + ' · 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원</p><p class="rank-note">※ 소비세 전액 환급(÷1.1)·트래블카드(수수료 0%) 기준입니다. 일반 카드 수수료(약 1.35%)·환급 대행 수수료·$800 초과 입국 관세는 상품 상세에서 합산해 볼 수 있습니다.</p>';
   h += '<div class="toolbar"><div class="seg"><button type="button" data-view="item" class="' + (S.view==='item'?'on':'') + '">상품별 순위</button><button type="button" data-view="brand" class="' + (S.view==='brand'?'on':'') + '">브랜드별 순위</button></div><button type="button" class="toggle' + (S.gap?' on':'') + '" data-act="gap" aria-pressed="' + S.gap + '">' + (S.gap ? '✓ ' : '') + '국내 공식 판매처 없는 브랜드만</button><span class="sep"></span>' + (S.view === 'brand' ? '<div class="seg"><button type="button" data-sort="pct" class="' + (S.sort!=='amt'?'on':'') + '">절약률순</button><button type="button" data-sort="amt" class="' + (S.sort==='amt'?'on':'') + '">절약 금액순</button></div>' : sortSeg()) + '</div>';
@@ -1910,6 +1919,7 @@ function home(scrollTo){
     h += ranked.length ? '<div class="grid">' + ranked.slice(0, S.rankN).map(cardRank).join('') + '</div><div class="count">' + rankCountLabel + '</div>' + (ranked.length > S.rankN ? '<button type="button" class="more" data-act="rankMore">순위 더 보기</button>' : '') : '<div class="empty" style="margin-top:14px">조건에 맞는 상품이 없습니다. <button type="button" class="chip" data-act="freset">필터 지우기</button></div>';
   }
   h += '</div></section>';
+  h += '<div class="wrap">' + hwrap('<div class="stories" aria-label="브랜드 바로가기">' + PJ.brands.map(function(b){ return '<a class="story" href="' + brandHref(b.key) + '" data-brandlink="' + esc(b.key) + '"><span class="ring">' + storyAvatar(b) + '</span><span class="sn">' + esc(b.ko) + '</span></a>'; }).join('') + '</div>') + '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   // jp only
   h += '<section class="band" id="jponly"><div class="wrap"><div class="band-top"><div><span class="pill" style="background:var(--cream);color:var(--red)">국내 판매처 없음 · 일본 전용 ' + ct.jpOnly + '개</span><div class="sh" style="margin-top:12px"><span class="no">02 · JAPAN ONLY</span><h2>일본에서만 구할 수 있는 상품</h2></div><p class="lead">한국에서는 새 상품을 파는 곳이 없는 브랜드의 일본 전용 상품 ' + ct.jpOnly + '개입니다. 면세 환급 후 아래 가격으로 살 수 있습니다.</p></div>' + ART.shop() + '</div>';
   h += hwrap('<div class="chips" style="margin-top:16px">' + ['전체'].concat(jpBrands.map(function(b){ return b.key; })).map(function(k){ return '<button type="button" class="chip blue' + (S.jpB===k?' on':'') + '" data-jpb="' + esc(k) + '">' + esc(k==='전체'?'전체':B[k].ko) + '</button>'; }).join('') + '</div>');
@@ -2681,7 +2691,7 @@ function totalSaved(){ var sum = 0, n = 0; Object.keys(RV.all || {}).forEach(fun
 function saveBarInner(){
   var ts = totalSaved();
   if (ts.n > 0 && ts.sum > 0) {
-    return '<div class="sb-l"><span class="sb-k">✦ TOGETHER WE SAVED</span><div class="sb-t">키라키라 사용자들이 지금까지 <em><span class="totSave" data-v="' + ts.sum + '">' + fmt(ts.sum) + '</span>원</em> 아꼈어요</div><div class="sb-s">실구매 후기 <span class="totN">' + ts.n + '</span>건에 기록된 절약 금액 합계입니다.</div></div><a class="sb-a" href="#/me">내 절약 금액 보기 →</a>';
+    return '<div class="sb-l"><span class="sb-k">TOGETHER WE SAVED</span><div class="sb-t">사용자들이 지금까지 <em><span class="totSave" data-v="' + ts.sum + '">' + fmt(ts.sum) + '</span>원</em> 아꼈어요</div><div class="sb-s">실구매 후기 <span class="totN">' + ts.n + '</span>건에 기록된 절약 금액 합계입니다.</div></div><a class="sb-a" href="#/me">내 절약 금액 보기 →</a>';
   }
   return '<div class="sb-l"><span class="sb-k">MY SAVINGS</span><div class="sb-t">일본에서 산 상품, <em>얼마나 아꼈는지</em> 기록해 보세요</div><div class="sb-s">카카오 로그인 후 후기를 남기면 개인·전체 누적 절약 금액이 자동으로 쌓입니다.</div></div><a class="sb-a" href="#/me">내 절약 기록 시작하기 →</a>';
 }
@@ -3109,7 +3119,7 @@ if (needsAuthNow()) {
 if (window.JP_HOOK) window.JP_HOOK({RV: RV, ALL: ALL, refresh: function(){ rvRefresh(); }, setBE: function(b){ BE = b; }});
 
 var mqBrands = PJ.brands.map(function(b){ return b.key; });
-document.getElementById('mqT').innerHTML = (function(){ var s = mqBrands.map(function(k){ return '<span>' + esc(k) + '</span><i>✦</i>'; }).join(''); return s + s; })();
+document.getElementById('mqT').innerHTML = (function(){ var s = mqBrands.map(function(k){ return '<span>' + esc(k) + '</span><i>·</i>'; }).join(''); return s + s; })();
 var lastView = null, RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function countUp(el){
   var m = el.firstChild && el.firstChild.nodeType === 3 ? el.firstChild.nodeValue.match(/^(\d+)$/) : null; if (!m || RM) return;
