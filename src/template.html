@@ -1667,11 +1667,22 @@ function buildAll(){
   return PJ.items.map(function(d, i){
     var b = B[d.brand] || {ko:d.brand, alias:'', official:'no'};
     var jp = d.yen ? d.yen * RATE / 100 / 1.1 : null;
-    var both = !!(d.yen && d.kr), save = both ? d.kr - jp : null, pct = both ? save / d.kr * 100 : null;
-    return Object.assign({}, d, {id:i, ko:b.ko, official:b.official, brandLine:b.ko + ' · ' + d.brand, jp:jp, both:both, save:save, pct:pct,
+    var kmLow = !!(d.kr && d.km && d.km.p && d.km.p < d.kr), krb = d.kr ? (kmLow ? d.km.p : d.kr) : 0;
+    var duty = jp ? dutyOne(jp, d.cat) : 0, jpc = jp ? jp + duty : null;
+    var both = !!(d.yen && d.kr), save = both ? krb - jpc : null, pct = both ? save / krb * 100 : null;
+    return Object.assign({}, d, {id:i, ko:b.ko, official:b.official, brandLine:b.ko + ' · ' + d.brand, jp:jp, krb:krb, kmLow:kmLow, duty:duty, jpc:jpc, both:both, save:save, pct:pct,
       hay: norm(b.alias + ' ' + d.brand + ' ' + d.name + ' ' + d.code + ' ' + d.cat)});
   });
 }
+/* 순위 기준: 한국은 정가와 KREAM 최저가 중 낮은 값, 일본은 환급가 + (한 상품만으로 $800 초과 시) 자진신고 예상 세금 */
+function dutyOne(v, cat){
+  var u = validUsd(FX.usd); if (!u || !v) return 0;
+  var lim = 800 * u; if (v <= lim) return 0;
+  var t = (v - lim) * effRate({v: v, cat: cat});
+  return t - Math.min(t * 0.3, 200000);
+}
+function krbLabel(d){ return d.kmLow ? '한국 KREAM 최저가' : krShort(d); }
+function jpcLabel(d){ return d.duty ? '일본 환급 후 + 관세' : (d.yen < 5500 ? '일본 합산 면세가' : '일본 환급 후'); }
 var ALL = buildAll();
 var S = {cat:'전체', pb:'전체', q:'', srN:12, mapB:null, mapI:0, mapKeys:[], stCity:'전체', stQ:'', stI:0, view:'item', brand:'전체', sort:'pct', gap:false, hideSo:false, brN:10, rankN:8, jpB:'전체', jpN:8, navDepth:0};
 function saveListState(){
@@ -1796,7 +1807,7 @@ function resultsHtml(){
   if (!r) return '';
   if (!r.length) return '<div class="results"><div class="empty"><span>검색 결과가 없습니다. 찾는 상품이 없다면 제보해 주세요!</span><button type="button" class="chip on" data-reportq="' + esc(S.q) + '">‘' + esc(S.q) + '’ 상품 추가 제보하기 →</button></div></div>';
   return '<div class="results"><div style="display:flex;justify-content:space-between;align-items:center;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:var(--muted)"><span>' + r.length + '개 상품' + (r.length > 5 ? ' 중 5개 미리 보기' : '') + '</span><button type="button" class="chip" data-act="go" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh);padding:6px 14px">전체 비교와 매장 지도 보기 →</button></div>' + r.slice(0,5).map(function(d){
-    var line = d.both ? '한국 ' + fmt(d.kr) + '원 → 일본 ' + fmt(d.jp) + '원' : (d.yen ? (d.official==='jp' ? '국내 판매처 없음 · 일본에서만' : '한국 정가 확인 중') : '일본 정가 확인 중');
+    var line = d.both ? '한국 ' + fmt(d.krb) + '원 → 일본 ' + fmt(d.jpc) + '원' : (d.yen ? (d.official==='jp' ? '국내 판매처 없음 · 일본에서만' : '한국 정가 확인 중') : '일본 정가 확인 중');
     return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong><em>' + line + '</em></div></div>' + badgeOf(d)[0] + '</a>';
   }).join('') + '</div>';
 }
@@ -1840,13 +1851,15 @@ function itemBadgesHtml(d){
   var out = [];
   if (soldOut(d)) out.push('<span class="cbadge so">일본 온라인 품절</span>');
   if (d.yen && d.yen < 5500) out.push('<span class="cbadge min">단독 면세 불가 (5,000엔 미만)</span>');
-  if (d.jp && LIMIT && d.jp > LIMIT) out.push('<span class="cbadge tax">관세 별도 ($800↑)</span>');
+  if (d.duty) out.push('<span class="cbadge tax">관세 ' + fmt(d.duty) + '원 포함 ($800↑)</span>');
+  else if (d.jp && LIMIT && d.jp > LIMIT) out.push('<span class="cbadge tax">관세 별도 ($800↑)</span>');
   if (d.jp && d.km && d.km.p && d.km.p < d.jp) out.push('<span class="cbadge krm">KREAM이 더 저렴 (' + fmt(d.km.p) + '원)</span>');
+  else if (d.kmLow) out.push('<span class="cbadge krm">KREAM 최저가 기준</span>');
   return out.length ? '<div class="cbadges">' + out.join('') + '</div>' : '';
 }
 function cardRank(d, i){
   var rc = i === 0 && !soldOut(d) ? ' top1' : '';
-  return '<a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><div class="rank-row"><span class="rank-pill' + rc + '">' + (i+1) + '위</span><span class="rank-br">' + esc(d.ko) + '</span></div><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + '<span class="pct">' + Math.round(d.pct) + '<span class="pct-sym">%</span><small>절약</small></span><div class="rows"><div class="row"><span>' + krShort(d) + '</span><span class="strike">' + fmt(d.kr) + '원</span></div><div class="row"><span>' + (d.yen < 5500 ? '일본 합산 면세가' : '일본 환급 후') + '</span><strong>' + fmt(d.jp) + '원</strong></div><div class="row" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh)"><span class="red-t" style="font-weight:700">절약 금액</span><strong class="red-t" style="font-weight:900">' + fmt(d.save) + '원</strong></div></div></div></a>';
+  return '<a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><div class="rank-row"><span class="rank-pill' + rc + '">' + (i+1) + '위</span><span class="rank-br">' + esc(d.ko) + '</span></div><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + '<span class="pct">' + Math.round(d.pct) + '<span class="pct-sym">%</span><small>절약</small></span><div class="rows"><div class="row"><span>' + krbLabel(d) + '</span><span class="strike">' + fmt(d.krb) + '원</span></div><div class="row"><span>' + jpcLabel(d) + '</span><strong>' + fmt(d.jpc) + '원</strong></div><div class="row" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh)"><span class="red-t" style="font-weight:700">절약 금액</span><strong class="red-t" style="font-weight:900">' + fmt(d.save) + '원</strong></div></div></div></a>';
 }
 function cardJp(d){
   return '<a class="card" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span><div class="rows"><div class="row"><span>한국</span><strong style="color:var(--blue)">판매처 없음</strong></div><div class="row"><span>일본 정가</span><span>¥' + d.yen.toLocaleString('ja-JP') + '</span></div><div class="row" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh)"><span style="font-weight:700">일본 환급 후</span><strong style="font-weight:900">' + fmt(d.jp) + '원</strong></div></div></div></a>';
@@ -1922,6 +1935,7 @@ function bannerVisualHtml(id, fbDef){
 function home(scrollTo){
   var ct = dataCounts();
   var SO_N = ALL.filter(function(d){ return d.both && d.save > 0 && soldOut(d); }).length;
+  var KR_LOSE = ALL.filter(function(d){ return d.both && d.save <= 0 && d.kmLow; }).length;
   var rankBase = ALL.filter(function(d){ return d.both && d.save > 0 && (S.brand === '전체' || d.brand === S.brand) && (!S.gap || d.official === 'no') && (!S.hideSo || !soldOut(d)); });
   var ranked = rankBase.filter(passF).sort(sortF);
   var rbrands = PJ.brands.filter(function(b){ return b.official !== 'jp' && ALL.some(function(d){ return d.brand === b.key && d.both; }); });
@@ -1935,7 +1949,7 @@ function home(scrollTo){
   var panelKeys = PJ.brands.map(function(b){ return b.key; }).filter(function(k){ return k.length <= 12; });
   var SL = [
     {id:'main', k:'일본 편집샵 가격 비교', t:'일본에서 사면<br><em>얼마나 아낄까?</em>', s:'일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 전체 ' + ct.total + '개 상품(가격 비교 ' + ct.compared + '개 · 일본 전용 ' + ct.jpOnly + '개)을 비교합니다.', b:'<a class="hbtn" href="#/ranking">절약률 순위 보기</a>', fb:{kind:'denim',c1:'#2E4466',c2:'#1B2A42',line:'#7C93B4',tag:'ORSLOW'}},
-    {id:'spotlight', k:'BRAND SPOTLIGHT', t:esc(spot.ko) + ' ' + esc(itemTitle(spot)) + '<br><em>' + Math.round(spot.pct) + '% 절약</em>', s:'한국 ' + fmt(spot.kr) + '원 → 일본 ' + fmt(spot.jp) + '원 (소비세 환급 후)', b:'<button type="button" class="hbtn" data-q="' + esc(spot.ko) + '">' + esc(spot.ko) + ' 전체 비교</button>', fb:{kind:'jacket',c1:'#E50914',c2:'#8A050C',line:'#5E0308',tag:spot.brand.toUpperCase()}},
+    {id:'spotlight', k:'BRAND SPOTLIGHT', t:esc(spot.ko) + ' ' + esc(itemTitle(spot)) + '<br><em>' + Math.round(spot.pct) + '% 절약</em>', s:'한국 ' + fmt(spot.krb) + '원 → 일본 ' + fmt(spot.jpc) + '원 (' + (spot.duty ? '환급 후 + 관세' : '소비세 환급 후') + ')', b:'<button type="button" class="hbtn" data-q="' + esc(spot.ko) + '">' + esc(spot.ko) + ' 전체 비교</button>', fb:{kind:'jacket',c1:'#E50914',c2:'#8A050C',line:'#5E0308',tag:spot.brand.toUpperCase()}},
     {id:'jponly', k:'JAPAN ONLY', t:'한국엔 없는<br><em>' + jpCount + '개 상품</em>', s:'국내 판매처가 없는 브랜드는 일본 매장에서만 새 상품을 살 수 있습니다.', b:'<a class="hbtn" href="#/jponly">일본에서만 보기</a>', fb:{kind:'shirt',c1:'#EDE9E1',c2:'#CFC8BB',line:'#B5AC9C',tag:'SUN SURF'}},
     {id:'taxfree', k:'TAX FREE', t:'소비세 10%까지<br><em>빼고 계산</em>', s:'엔화 정가 × 오늘 환율 ÷ 1.1 — 면세 환급 후 실제로 내는 금액입니다.', b:'<a class="hbtn" href="#/guide">계산 방법 보기</a>', fb:{kind:'coat',c1:'#242424',c2:'#101010',line:'#444444',tag:'PORTER'}},
     {id:'saved', k:'TOGETHER WE SAVED', t:'사용자들이 지금까지<br><em><span class="totSave">' + fmt(totalSaved().sum) + '</span>원</em> 아꼈습니다', s:'<span class="totN">' + totalSaved().n + '</span>개의 실구매 후기가 모였습니다. 후기를 남기면 내가 아낀 금액도 함께 저장됩니다.', b:'<a class="hbtn" href="#/me">내 절약 금액 보기</a>', fb:{kind:'tee',c1:'#F4F1EA',c2:'#D8D2C6',line:'#BDB5A6',tag:'KIRAKIRA'}}
@@ -1969,7 +1983,7 @@ function home(scrollTo){
     return '<span class="av av-stack st-sans">' + parts.map(function(l){ return '<b>' + esc(l) + '</b>'; }).join('') + '</span>';
   }
   // ranking
-  h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><p class="lead">한국·일본 가격을 모두 확인한 <strong>' + ct.compared + '개 상품</strong> 중 일본 면세 환급 시 절약 비율입니다.</p><p class="rank-fx">환율 기준 ' + esc(dotDate(FX.date)) + ' · 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원</p><p class="rank-note">※ 소비세 전액 환급(÷1.1)·트래블카드(수수료 0%) 기준입니다. 일반 카드 수수료(약 1.35%)·환급 대행 수수료·$800 초과 입국 관세는 상품 상세에서 합산해 볼 수 있습니다.</p>' + (SO_N ? '<p class="rank-note so-note">※ 일본 온라인몰에서 모든 사이즈 품절로 확인된 상품 ' + SO_N + '개는 「일본 온라인 품절」로 표시하고 순위 뒤쪽에 둡니다. 일본 매장 재고는 다를 수 있습니다.</p>' : '');
+  h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><p class="lead">한국·일본 가격을 모두 확인한 <strong>' + ct.compared + '개 상품</strong> 중 일본 면세 환급 시 절약 비율입니다.</p><p class="rank-fx">환율 기준 ' + esc(dotDate(FX.date)) + ' · 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원</p><p class="rank-note">※ 한국 가격은 국내 정가(편집샵·공식몰)와 KREAM 최저 구매가 중 더 싼 쪽, 일본 가격은 소비세 전액 환급(÷1.1)·트래블카드(수수료 0%) 기준입니다. 한 상품만으로 입국 면세 한도($800)를 넘으면 자진신고 시 예상 세금을 더해 계산했습니다.</p>' + (KR_LOSE ? '<p class="rank-note">※ KREAM에서 사는 편이 더 싼 상품 ' + KR_LOSE + '개는 「한국이 저렴」이라 순위에서 뺐습니다. 브랜드 페이지와 상품 상세에서 볼 수 있습니다.</p>' : '') + (SO_N ? '<p class="rank-note so-note">※ 일본 온라인몰에서 모든 사이즈 품절로 확인된 상품 ' + SO_N + '개는 「일본 온라인 품절」로 표시하고 순위 뒤쪽에 둡니다. 일본 매장 재고는 다를 수 있습니다.</p>' : '');
   h += '<div class="toolbar"><div class="seg"><button type="button" data-view="item" class="' + (S.view==='item'?'on':'') + '">상품별 순위</button><button type="button" data-view="brand" class="' + (S.view==='brand'?'on':'') + '">브랜드별 순위</button></div><button type="button" class="toggle' + (S.gap?' on':'') + '" data-act="gap" aria-pressed="' + S.gap + '">' + (S.gap ? '✓ ' : '') + '국내 공식 판매처 없는 브랜드만</button><button type="button" class="toggle' + (S.hideSo?' on':'') + '" data-act="hideSo" aria-pressed="' + S.hideSo + '">' + (S.hideSo ? '✓ ' : '') + '품절 상품 빼기</button><span class="sep"></span>' + (S.view === 'brand' ? '<div class="seg"><button type="button" data-sort="pct" class="' + (S.sort!=='amt'?'on':'') + '">절약률순</button><button type="button" data-sort="amt" class="' + (S.sort==='amt'?'on':'') + '">절약 금액순</button></div>' : sortSeg()) + '</div>';
   if (S.view === 'brand') {
     var bs = brandStats(), mx = bs.reduce(function(m,r){ return Math.max(m, S.sort === 'pct' ? r.pct : r.save); }, 1);
@@ -2050,21 +2064,21 @@ function krShort(d){
   if (/편집샵/.test(ks)) return '한국 편집샵가';
   return '한국 공식가';
 }
-function krLabel(d){ if (KRD === -1 && d.km && d.km.p) return '한국 KREAM 최저가'; if (KRD > 0) return '한국 할인가 (가정)'; return krShort(d); }
-function krOf(d){ if (!d.kr) return 0; if (KRD === -1) return d.km && d.km.p ? d.km.p : d.kr; return Math.round(d.kr * (1 - KRD / 100)); }
-function krSub(d){ if (KRD === -1) return d.km && d.km.p ? 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원' : 'KREAM 가격이 없어 정가로 계산 · ' + esc(d.ks); return KRD ? '정가 ' + fmt(d.kr) + '원에서 ' + KRD + '% 할인 가정 · ' + esc(d.ks) : esc(d.ks); }
+function krLabel(d){ if (KRD === -1 && d.km && d.km.p) return '한국 KREAM 최저가'; if (KRD > 0) return '한국 할인가 (가정)'; if (KRD === -2) return krShort(d); return krbLabel(d); }
+function krOf(d){ if (!d.kr) return 0; if (KRD === -1) return d.km && d.km.p ? d.km.p : d.kr; if (KRD === -2) return d.kr; if (!KRD) return d.krb || d.kr; return Math.round(d.kr * (1 - KRD / 100)); }
+function krSub(d){ if (KRD === -1) return d.km && d.km.p ? 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원' : 'KREAM 가격이 없어 정가로 계산 · ' + esc(d.ks); if (KRD === -2) return '정가 그대로 · ' + esc(d.ks); if (!KRD && d.kmLow) return 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원보다 쌈'; return KRD ? '정가 ' + fmt(d.kr) + '원에서 ' + KRD + '% 할인 가정 · ' + esc(d.ks) : esc(d.ks); }
 function kreamRow(s){
   if (s.km && s.km.p) { var lo = s.kr && s.km.p < s.kr; return '<div class="kr2"><span class="k1">KREAM 최저 구매가<small>' + esc(s.km.n) + (s.km.s ? ' · 스토어 할인가' : '') + '</small></span><span class="k2">' + fmt(s.km.p) + '원<small>' + (lo ? '정가보다 ' + fmt(s.kr - s.km.p) + '원 쌈 · ' : '') + dt(s.km.d) + ' 확인</small></span><a href="https://kream.co.kr/products/' + s.km.id + '" target="_blank" rel="noopener">보기 ↗</a></div>'; }
   if (s.km && s.km.id) return '<div class="kr2"><span class="k1">KREAM · 지금은 판매 입찰 없음<small>' + esc(s.km.n) + ' · ' + dt(s.km.d) + ' 확인</small></span><a href="https://kream.co.kr/products/' + s.km.id + '" target="_blank" rel="noopener">보기 ↗</a></div>';
   return '<div class="kr2"><span class="k1">KREAM<small>같은 상품을 찾지 못했습니다</small></span><span class="k2 dn">직접 검색</span><a href="https://kream.co.kr/search?keyword=' + qOf(s) + '" target="_blank" rel="noopener">검색 ↗</a></div>';
 }
 function qsumHtml(s, jpOnly){
-  if (s.both) { var v = discVals(s); return '<a class="qsum' + (v.cheap ? '' : ' lose') + '" id="dQs" href="#dBn" data-jump="dBn"><span>한국 ' + fmt(v.k) + '원 → 일본 환급 후 ' + fmt(s.jp) + '원</span><b>' + (v.cheap ? Math.round(v.pct) + '% 절약' : '한국이 ' + Math.abs(Math.round(v.pct)) + '% 저렴') + '</b></a>'; }
+  if (s.both) { var v = discVals(s); return '<a class="qsum' + (v.cheap ? '' : ' lose') + '" id="dQs" href="#dBn" data-jump="dBn"><span>한국 ' + fmt(v.k) + '원 → 일본 ' + (s.duty ? '환급 후 + 관세 ' + fmt(s.jpc) : '환급 후 ' + fmt(s.jp)) + '원</span><b>' + (v.cheap ? Math.round(v.pct) + '% 절약' : '한국이 ' + Math.abs(Math.round(v.pct)) + '% 저렴') + '</b></a>'; }
   if (jpOnly && s.yen) return '<a class="qsum jo" id="dQs" href="#dBn" data-jump="dBn"><span>일본 환급 후 ' + fmt(s.jp) + '원</span><b>국내 판매처 없음</b></a>';
   return '';
 }
-function discVals(s){ var k = krOf(s), sv = k - s.jp; return {k: k, sv: sv, pct: k ? sv / k * 100 : 0, cheap: sv > 0}; }
-function bannerInner(s){ var v = discVals(s); return '<b>' + (v.cheap ? '일본에서 사면 ' + fmt(v.sv) + '원 절약' : '한국에서 사는 편이 ' + fmt(-v.sv) + '원 저렴합니다') + '</b><span style="color:' + (v.cheap ? 'var(--red2)' : 'var(--blue)') + '">' + Math.abs(Math.round(v.pct)) + '% ' + (v.cheap ? '절약' : '손해') + '</span>'; }
+function discVals(s){ var k = krOf(s), sv = k - s.jp - (s.duty || 0); return {k: k, sv: sv, pct: k ? sv / k * 100 : 0, cheap: sv > 0}; }
+function bannerInner(s){ var v = discVals(s); return '<b>' + (v.cheap ? '일본에서 사면 ' + fmt(v.sv) + '원 절약' : '한국에서 사는 편이 ' + fmt(-v.sv) + '원 저렴합니다') + (s.duty ? ' (관세 포함)' : '') + '</b><span style="color:' + (v.cheap ? 'var(--red2)' : 'var(--blue)') + '">' + Math.abs(Math.round(v.pct)) + '% ' + (v.cheap ? '절약' : '손해') + '</span>'; }
 function realInner(s){ var c1 = customs([{v: s.jp, cat: s.cat}]), r = krOf(s) - s.jp - c1.self; return '<span class="' + (r >= 0 ? 'red-dk' : '') + '" style="color:' + (r >= 0 ? '#FF6B72' : '#fff') + '">' + (r >= 0 ? fmt(r) + '원' : fmt(-r) + '원 손해') + '</span>'; }
 function isSelectShopKr(d){ return /편집샵|슬로우스테디|스컬프|아이엠샵/.test(String((d && d.ks) || '')); }
 function krBasisText(d){
@@ -2082,7 +2096,7 @@ function qOf(d){
 function kCheck(s, jpOnly){
   var h = '<div class="kchk">';
   var baseLbl = isSelectShopKr(s) ? '판매가 그대로' : '정가 그대로';
-  if (s.both) h += '<div class="kt">한국에서 더 싸게 산다면?</div><div class="kh">한국 가격은 ' + krBasisText(s) + ' 기준입니다. 세일가나 KREAM 가격으로 바꿔 다시 계산해 볼 수 있습니다.</div><div class="chips2" role="group" aria-label="한국 할인율 가정">' + [0, 10, 20, 30].concat(s.km && s.km.p ? [-1] : []).map(function(v){ return '<button type="button" data-krd="' + v + '" data-sid="' + s.id + '" class="' + (KRD === v ? 'on' : '') + '" aria-pressed="' + (KRD === v) + '">' + (v === -1 ? 'KREAM 가격으로' : v ? v + '% 할인' : baseLbl) + '</button>'; }).join('') + '</div>';
+  if (s.both) h += '<div class="kt">한국에서 더 싸게 산다면?</div><div class="kh">' + (s.kmLow ? '한국 가격은 정가보다 싼 KREAM 최저 구매가로 계산했습니다. ' : '한국 가격은 ' + krBasisText(s) + ' 기준입니다. ') + '세일가나 다른 가격으로 바꿔 다시 계산해 볼 수 있습니다.</div><div class="chips2" role="group" aria-label="한국 할인율 가정">' + (s.kmLow ? [0, -2, 10, 20, 30] : [0, 10, 20, 30].concat(s.km && s.km.p ? [-1] : [])).map(function(v){ return '<button type="button" data-krd="' + v + '" data-sid="' + s.id + '" class="' + (KRD === v ? 'on' : '') + '" aria-pressed="' + (KRD === v) + '">' + (v === -1 ? 'KREAM 가격으로' : v === -2 ? baseLbl : v ? v + '% 할인' : (s.kmLow ? '가장 싼 값 (KREAM)' : baseLbl)) + '</button>'; }).join('') + '</div>';
   else h += '<div class="kt">' + (jpOnly ? '국내 중고·병행수입 가격 찾아보기' : '한국 현재가 찾아보기') + '</div><div class="kh">' + (jpOnly ? '국내에 새 상품 판매처는 없지만, 리셀·중고 가격은 있을 수 있습니다.' : '국내 판매가를 확인하는 동안 아래에서 직접 찾아볼 수 있습니다.') + '</div>';
   h += '<div class="kp">' + kreamRow(s) + '<div class="kr2"><span class="k1">네이버쇼핑 최저가<small>여러 판매처 가격을 한 번에 비교합니다</small></span><span class="k2 dn">네이버에서 확인</span><a href="https://search.shopping.naver.com/search/all?query=' + qOf(s) + '" target="_blank" rel="noopener">비교 ↗</a></div><div class="kr2"><span class="k1">무신사<small>국내 정식 판매가·세일가</small></span><span class="k2 dn">무신사에서 확인</span><a href="https://www.musinsa.com/search/goods?keyword=' + qOf(s) + '" target="_blank" rel="noopener">검색 ↗</a></div></div></div>';
   return h;
@@ -2139,7 +2153,7 @@ function detail(id){
   h += '<div class="pchk' + (pm.stale ? ' stale' : '') + '"><span>' + pmTxt + ' · 환율 기준 ' + esc(dotDate(FX.date)) + '</span>' + (pm.stale ? '<a class="pbadge" href="#/report" data-reportitem="' + s.id + '">가격 확인 필요 · 수정 제보</a>' : '') + '</div>';
   if (soldOut(s)) h += '<div class="pchk stale so-note"><span><strong>일본 온라인몰 품절:</strong> ' + esc(s.urlShop || '일본 판매처') + ' 온라인몰에서 ' + esc(soDate(s) || '최근') + ' 확인했을 때 모든 사이즈가 품절이었습니다. 일본 매장 재고는 다를 수 있으니 방문 전에 매장에 확인해 주세요.</span></div>';
   if (s.yen && s.yen < 5500) h += '<div class="pchk stale"><span><strong>단독 면세 불가 (세전 5,000엔 미만):</strong> 이 상품은 ¥' + s.yen.toLocaleString('ja-JP') + '으로 단독 구매 시 면세가 적용되지 않습니다. 같은 매장·같은 날 다른 상품과 합산해 세전 5,000엔 이상 구매해야 환급받을 수 있습니다.</span></div>';
-  if (s.jp && s.km && s.km.p && s.km.p < s.jp) h += '<div class="pchk" style="background:#E8F1FF;color:#0E4194"><span><strong>KREAM이 일본 환급가보다 ' + fmt(s.jp - s.km.p) + '원 더 저렴해요</strong> (KREAM 최저가 ' + fmt(s.km.p) + '원) · 아래에서 「KREAM 가격으로」를 눌러 비교해 보세요.</span></div>';
+  if (s.jp && s.km && s.km.p && s.km.p < s.jp) h += '<div class="pchk" style="background:#E8F1FF;color:#0E4194"><span><strong>KREAM이 일본 환급가보다 ' + fmt(s.jp - s.km.p) + '원 더 저렴해요</strong> (KREAM 최저가 ' + fmt(s.km.p) + '원) · 이 상품은 한국에서 KREAM으로 사는 편이 쌉니다.</span></div>';
   h += kCheck(s, jpOnly);
   if (s.yen) h += '<div class="calc"><div class="row"><span>① 매장에서 결제 (세금 포함 ¥' + s.yen.toLocaleString('ja-JP') + ')</span><span>' + fmt(won) + '원</span></div><div class="row"><span>② 출국 때 세관 확인 후 돌려받는 소비세' + (s.yen < 5500 ? ' (합산 5,000엔↑ 조건)' : '') + '</span><span style="color:var(--red-txt);font-weight:700">−' + fmt(won - s.jp) + '원</span></div><div class="row tot"><span>일본 실구매가 (환급 후)</span><span>' + fmt(s.jp) + '원</span></div><div class="row fee"><span>일반 신용카드로 내면 해외 결제 수수료 약 1.35%가 더 붙습니다. 트래블카드는 0%입니다.</span><span>+' + fmt(won * 0.0135) + '원</span></div><div class="row fee" style="border-top:0;margin-top:0;padding-top:0"><span>환율 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원 (' + dt(FX.date) + ')</span><span></span></div></div>';
   if (s.yen) {
@@ -2165,7 +2179,7 @@ function detail(id){
   h += '</section>';
   var rel = ALL.filter(function(d){ return d.brand === s.brand && d.id !== s.id && d.yen; }).sort(function(a,b){ return (b.pct||0) - (a.pct||0); }).slice(0, 4);
   var sim = simOf(s);
-  if (sim.length) h += '<section class="blk" id="sim"><h2>같은 종류, 다른 브랜드</h2><p class="lead">' + esc(s.cat) + ' 중 일본에서 사면 많이 아끼는 상품입니다.</p><div class="results" style="margin-top:12px">' + sim.map(function(d){ return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong><em>한국 ' + fmt(d.kr) + '원 → 일본 ' + fmt(d.jp) + '원</em></div></div>' + badgeOf(d)[0] + '</a>'; }).join('') + '</div></section>';
+  if (sim.length) h += '<section class="blk" id="sim"><h2>같은 종류, 다른 브랜드</h2><p class="lead">' + esc(s.cat) + ' 중 일본에서 사면 많이 아끼는 상품입니다.</p><div class="results" style="margin-top:12px">' + sim.map(function(d){ return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong><em>한국 ' + fmt(d.krb) + '원 → 일본 ' + fmt(d.jpc) + '원</em></div></div>' + badgeOf(d)[0] + '</a>'; }).join('') + '</div></section>';
   if (rel.length) h += '<section class="blk"><h2>같은 브랜드 다른 상품</h2><div class="results" style="margin-top:12px">' + rel.map(function(d){ return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong></div></div>' + badgeOf(d)[0] + '</a>'; }).join('') + '</div></section>';
   h += '</div>';
   app.innerHTML = h;
@@ -2271,19 +2285,19 @@ function pickStore(i){
   document.getElementById('glink').href = gUrl(cur);
 }
 function cmpRow(d, max){
-  var kw = d.kr ? Math.max(3, d.kr / max * 100) : 0, jw = d.yen ? Math.max(3, d.jp / max * 100) : 0;
+  var kw = d.kr ? Math.max(3, d.krb / max * 100) : 0, jw = d.yen ? Math.max(3, d.jpc / max * 100) : 0;
   var right;
   if (d.both) right = d.save > 0 ? '<div class="p">' + Math.round(d.pct) + '<span class="pct-sym">%</span><small>절약</small></div><div class="t">' + fmt(d.save) + '원 아낌</div>' : '<div class="p" style="color:var(--blue)">' + Math.abs(Math.round(d.pct)) + '<span class="pct-sym">%</span><small style="color:var(--blue)">손해</small></div><div class="t">한국이 저렴</div>';
   else right = '<div class="t">' + (d.yen ? (d.official === 'jp' ? '국내 판매처 없음' : '한국 가격 확인 중') : '일본 가격 확인 중') + '</div>';
   var fv = /^#\/saved/.test(location.hash);
-  return '<a class="cr' + (fv ? ' hasfav' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '" style="position:relative">' + (fv ? favTag(d) : '') + '<span class="mi" style="background:' + iconBg(d.cat) + '">' + iconSvg(d.cat, 30) + '</span><div class="cm"><small>' + esc(d.brandLine) + '</small><strong class="nm">' + esc(itemTitle(d)) + '</strong>' + itemBadgesHtml(d) + '<div class="bars"><div class="bar2"><span>' + (d.kr ? krShort(d) : '한국 가격') + '</span><span class="trk"><i style="width:' + kw + '%;background:var(--ink)"></i></span><b>' + (d.kr ? fmt(d.kr) + '원' : (d.official === 'jp' ? '판매처 없음' : '확인 중')) + '</b></div><div class="bar2"><span>일본 환급 후</span><span class="trk"><i style="width:' + jw + '%;background:var(--red)"></i></span><b style="color:var(--red-txt)">' + (d.yen ? fmt(d.jp) + '원' : '확인 중') + '</b></div></div></div><div class="pc">' + right + '</div></a>';
+  return '<a class="cr' + (fv ? ' hasfav' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '" style="position:relative">' + (fv ? favTag(d) : '') + '<span class="mi" style="background:' + iconBg(d.cat) + '">' + iconSvg(d.cat, 30) + '</span><div class="cm"><small>' + esc(d.brandLine) + '</small><strong class="nm">' + esc(itemTitle(d)) + '</strong>' + itemBadgesHtml(d) + '<div class="bars"><div class="bar2"><span>' + (d.kr ? krbLabel(d) : '한국 가격') + '</span><span class="trk"><i style="width:' + kw + '%;background:var(--ink)"></i></span><b>' + (d.kr ? fmt(d.krb) + '원' : (d.official === 'jp' ? '판매처 없음' : '확인 중')) + '</b></div><div class="bar2"><span>' + (d.yen ? jpcLabel(d) : '일본 환급 후') + '</span><span class="trk"><i style="width:' + jw + '%;background:var(--red)"></i></span><b style="color:var(--red-txt)">' + (d.yen ? fmt(d.jpc) + '원' : '확인 중') + '</b></div></div></div><div class="pc">' + right + '</div></a>';
 }
 function searchPage(q){
   S.q = q;
   var r0 = searchRes() || [], r = r0.filter(passF).sort(function(a, b){ return (b.both?1:0)-(a.both?1:0) || sortF(a, b); });
   var both = r.filter(function(d){ return d.both; }), win = both.filter(function(d){ return d.save > 0; });
   var avg = both.length ? both.reduce(function(s,d){ return s + d.pct; }, 0) / both.length : 0;
-  var max = r.reduce(function(m,d){ return Math.max(m, d.kr || 0, d.jp || 0); }, 1);
+  var max = r.reduce(function(m,d){ return Math.max(m, d.kr || 0, d.jpc || 0); }, 1);
   var keys = []; r.forEach(function(d){ if (keys.indexOf(d.brand) === -1) keys.push(d.brand); });
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button>';
   h += '<label class="search" style="margin-top:12px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">다시 검색</span><input id="q2" type="search" autocomplete="off" value="' + esc(q) + '"><button type="button" class="go" data-act="go2">다시 검색 →</button></label>';
@@ -2366,7 +2380,7 @@ function rkPump(){
 function savedPage(){
   var L = FAV.map(function(k){ return ALL.filter(function(d){ return ckey(d) === k; })[0]; }).filter(Boolean);
   var r = L.filter(passF).sort(function(a, b){ return (b.both?1:0)-(a.both?1:0) || sortF(a, b); });
-  var max = r.reduce(function(m,d){ return Math.max(m, d.kr || 0, d.jp || 0); }, 1);
+  var max = r.reduce(function(m,d){ return Math.max(m, d.kr || 0, d.jpc || 0); }, 1);
   var sv = L.filter(function(d){ return d.both && d.save > 0; }).reduce(function(a, d){ return a + d.save; }, 0);
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button><div class="sr-top"><h1>관심 상품</h1></div>';
   if (!L.length) { h += '<div class="empty" style="margin-top:18px">아직 저장한 상품이 없습니다. 상품 사진 오른쪽 위의 하트를 누르면 여기에 모입니다.<a class="chip" href="#/ranking" style="text-decoration:none">절약률 순위 보러 가기</a></div></div>'; app.innerHTML = h; window.scrollTo(0, 0); return; }
@@ -2401,7 +2415,7 @@ function shareItem(id){
   var base = /^https?:$/.test(location.protocol) ? location.origin : 'https://kirakira-3f0c2.web.app';
   var url = base + '/p/' + s.id + '/';
   var ttl = s.ko + ' ' + s.name + (s.both && s.save > 0 ? ' — 일본에서 ' + Math.round(s.pct) + '% 절약' : ' — 일본 면세가 비교');
-  var txt = s.both && s.save > 0 ? '한국 ' + fmt(s.kr) + '원 → 일본 환급 후 ' + fmt(s.jp) + '원 (' + fmt(s.save) + '원 절약)' : '키라키라(KIRAKIRA)에서 일본 면세 환급가 확인하기';
+  var txt = s.both && s.save > 0 ? '한국 ' + fmt(s.krb) + '원 → 일본 ' + (s.duty ? '환급 후 + 관세 ' + fmt(s.jpc) : '환급 후 ' + fmt(s.jp)) + '원 (' + fmt(s.save) + '원 절약)' : '키라키라(KIRAKIRA)에서 일본 면세 환급가 확인하기';
   track('share_item', {item_id: ckey(s), brand: s.brand});
   if (navigator.share) {
     navigator.share({title: ttl, text: txt, url: url}).catch(function(){});
@@ -2572,7 +2586,7 @@ function drawDrawer(){
     : '<div class="lim"><div class="lt"><span>입국 면세 한도 사용</span><b>$' + Math.round(c.usd).toLocaleString('en-US') + ' / $800</b></div><div class="lb2"><i style="width:' + pct + '%;background:' + (c.over ? 'var(--red)' : '#111') + '"></i></div><div class="lt2">' + (c.over ? '한도를 넘었습니다. 넘은 금액에 세금이 붙습니다.' : '아직 ' + fmt(LIMIT - c.total) + '원(약 $' + Math.round(800 - c.usd) + ') 더 사도 세금이 없습니다.') + '</div></div>';
   if (s.its.length) h += '<div class="hid"><div class="ht">어떤 카드로 결제하나요?</div><div class="hs">일본에서 일반 신용카드로 결제하면 해외 이용 수수료가 붙습니다.</div><div class="seg2"><button type="button" data-cx="card" data-v="0" class="' + (CARDFEE ? '' : 'on') + '">트래블카드<br>수수료 0%</button><button type="button" data-cx="card" data-v="1.35" class="' + (CARDFEE ? 'on' : '') + '">일반 신용카드<br>약 1.35%</button></div></div>';
   h += '<div class="sum"><div class="row"><span>일본 매장에서 결제 (세금 포함)</span><span>' + fmt(s.paid) + '원</span></div><div class="row"><span>출국 때 돌려받는 소비세</span><span style="color:var(--red-txt)">−' + fmt(s.paid - c.total) + '원</span></div><div class="row"><span>카드 해외 결제 수수료 (' + (CARDFEE ? '일반 신용카드 약 1.35%' : '트래블카드 0%') + ')</span><span>' + (s.fee ? '+' + fmt(s.fee) : '0') + '원</span></div><div class="row"><span>예상 세금 · 자진신고 (30% 감면)</span><span>' + (c.noUsd ? '환율 확인 불가' : (c.over ? fmt(c.self) + '원' : '0원')) + '</span></div><div class="row" style="color:var(--muted)"><span>신고 안 하다 적발되면 (가산세 40%)</span><span>' + (c.noUsd ? '환율 확인 불가' : (c.over ? fmt(c.caught) + '원' : '0원')) + '</span></div>';
-  if (s.nKr) h += '<div class="row"><span>같은 상품 한국 가격 합계' + (KRD === -1 ? ' (KREAM가 있는 상품은 KREAM가)' : KRD ? ' (' + KRD + '% 할인 가정)' : ' (정가)') + '</span><span>' + fmt(s.kr) + '원</span></div><div class="row tot"><span>관세·수수료까지 뺀 진짜 절약액</span><span style="color:' + (s.real >= 0 ? 'var(--red-txt)' : '#111') + '">' + (s.real >= 0 ? fmt(s.real) : '−' + fmt(-s.real)) + '원</span></div>';
+  if (s.nKr) h += '<div class="row"><span>같은 상품 한국 가격 합계' + (KRD === -1 ? ' (KREAM가 있는 상품은 KREAM가)' : KRD === -2 ? ' (정가)' : KRD ? ' (' + KRD + '% 할인 가정)' : ' (정가와 KREAM 중 싼 값)') + '</span><span>' + fmt(s.kr) + '원</span></div><div class="row tot"><span>관세·수수료까지 뺀 진짜 절약액</span><span style="color:' + (s.real >= 0 ? 'var(--red-txt)' : '#111') + '">' + (s.real >= 0 ? fmt(s.real) : '−' + fmt(-s.real)) + '원</span></div>';
   h += '</div>';
   if (s.nKr) h += '<div class="hid"><div class="ht">여행 경비, 쇼핑으로 얼마나 돌아올까?</div><div class="hs">항공권·숙소처럼 쇼핑 말고 드는 돈을 넣어 보세요.</div><label class="trip"><input id="tripIn" type="text" inputmode="numeric" placeholder="예: 600000" value="' + (TRIP ? TRIP.toLocaleString('ko-KR') : '') + '" aria-label="항공권과 숙소 비용 (원)"><span>원</span></label><div class="tout" id="tripOut">' + tripInner(s) + '</div></div>';
   h += '<p class="dn">' + (USD ? '달러 환율 ' + USD.toLocaleString('ko-KR') + '원 기준 · ' : '달러 환율 미확인 · ') + '일반 물품 간이세율 20%, 200만 원 이상 시계·가방은 개별소비세를 더해 계산한 예상치입니다.' + (s.its.length > s.nKr ? ' 한국 가격이 없는 상품은 절약액 계산에서 빠집니다.' : '') + ' 정확한 세액은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청 「여행자 휴대품 예상세액 조회」</a>에서 확인하세요.</p>';

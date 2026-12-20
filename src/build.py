@@ -363,11 +363,46 @@ def seo_shell(
     )
 
 
+def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
+    """화면(template.html buildAll)과 같은 기준: 한국은 정가와 KREAM 최저가 중 낮은 값,
+    일본은 환급가 + (한 상품만으로 $800 초과 시) 자진신고 예상 세금."""
+    yen = it.get("yen")
+    kr = it.get("kr")
+    jp = yen * rate / 100 / 1.1 if yen else None
+    km = (it.get("km") or {}).get("p")
+    km_low = bool(kr and km and km < kr)
+    krb = (km if km_low else kr) if kr else None
+    duty = 0.0
+    if jp and usd and 800 <= usd <= 2500:
+        lim = 800 * usd
+        if jp > lim:
+            v = jp
+            if it.get("cat") in ("시계", "가방") and v >= 2000000:
+                d = v * 0.08
+                sp = (v - 2000000) * 0.2
+                edu = sp * 0.3
+                vat = (v + d + sp + edu) * 0.1
+                er = (d + sp + edu + vat) / v
+            else:
+                er = 0.20
+            t = (v - lim) * er
+            duty = t - min(t * 0.3, 200000)
+    jpc = (jp + duty) if jp else None
+    both = bool(jp and kr)
+    save = (krb - jpc) if both else None
+    pct = (save / krb * 100) if both else None
+    return {"jp": jp, "krb": krb, "km_low": km_low, "duty": duty, "jpc": jpc, "both": both, "save": save, "pct": pct}
+
+
 def generate_seo_pages(
     pj: dict, sj: dict, fx: dict, logos: dict[str, str], ga_id: str
 ) -> list[tuple[str, str, str]]:
     """532개 상품(/p/{id}/) + 47개 브랜드(/b/{slug}/) 정적 SEO 페이지를 생성하고 sitemap 항목을 반환합니다."""
     rate = float(fx.get("rate") or 833.0)
+    try:
+        usd = float(fx.get("usd")) if fx.get("usd") else None
+    except (TypeError, ValueError):
+        usd = None
     fx_date = str(fx.get("date") or pj.get("updatedAt") or "2026-12-16")
     updated = str(pj.get("updatedAt") or "")
     brands_map = {b["key"]: b for b in pj.get("brands", [])}
@@ -403,8 +438,9 @@ def generate_seo_pages(
         for idx, it in b_items:
             yen = it.get("yen")
             kr = it.get("kr")
-            jp = yen * rate / 100 / 1.1 if yen else None
-            pct = ((kr - jp) / kr * 100) if (jp and kr) else None
+            cv = compare_vals(it, rate, usd)
+            jp = cv["jp"]
+            pct = cv["pct"]
             both_list.append((idx, it, jp, pct))
         both_list.sort(key=lambda x: (x[3] is None, -(x[3] or -999)))
 
@@ -513,20 +549,24 @@ def generate_seo_pages(
         purl = f"{SITE_URL}/p/{idx}/"
         yen = it.get("yen")
         kr = it.get("kr")
-        jp = yen * rate / 100 / 1.1 if yen else None
-        both = bool(jp and kr)
-        save = (kr - jp) if both else None
-        pct = (save / kr * 100) if (both and kr) else None
+        cv = compare_vals(it, rate, usd)
+        jp = cv["jp"]
+        both = cv["both"]
+        save = cv["save"]
+        pct = cv["pct"]
+        krb = cv["krb"]
+        jpc = cv["jpc"]
+        duty_note = " (관세 포함)" if cv["duty"] else ""
         logo_path = logos.get(bslug)
 
         if both and save is not None and pct is not None:
             if save > 0:
                 title = f"{bko} {it['name']} 일본 면세가 {fmt_won(jp)}원 ({js_round(pct)}% 절약) — 키라키라"
-                desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(kr)}원 vs 일본 면세 환급가 {fmt_won(jp)}원(¥{yen:,} ÷ 1.1). 일본에서 사면 {fmt_won(save)}원({js_round(pct)}%) 절약."
-                ban = f'<div class="ban win"><b>일본에서 사면 {fmt_won(save)}원 절약</b><span>{js_round(pct)}% 절약</span></div>'
+                desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(krb)}원 vs 일본 면세 환급가 {fmt_won(jp)}원(¥{yen:,} ÷ 1.1){duty_note}. 일본에서 사면 {fmt_won(save)}원({js_round(pct)}%) 절약."
+                ban = f'<div class="ban win"><b>일본에서 사면 {fmt_won(save)}원 절약{duty_note}</b><span>{js_round(pct)}% 절약</span></div>'
             else:
                 title = f"{bko} {it['name']} 한국·일본 가격 비교 — 키라키라"
-                desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(kr)}원 vs 일본 면세 환급가 {fmt_won(jp)}원. 한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다."
+                desc = f"{bko} {it['name']} ({it.get('code','')}) 한국가 {fmt_won(krb)}원 vs 일본 면세 환급가 {fmt_won(jp)}원{duty_note}. 한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다."
                 ban = f'<div class="ban lose"><b>한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다</b><span>한국 저렴</span></div>'
         elif jp:
             title = f"{bko} {it['name']} 일본 면세 환급가 {fmt_won(jp)}원 — 키라키라"
@@ -537,17 +577,20 @@ def generate_seo_pages(
             desc = f"{bko} {it['name']} ({it.get('code','')}) 한국 판매가 {fmt_won(kr or 0)}원 및 일본 매장 정보."
             ban = '<div class="ban jp"><b>일본 가격 확인 중</b><span>정보 안내</span></div>'
 
-        kr_lbl = kr_short_label(it)
+        kr_lbl = "한국 KREAM 최저가" if cv["km_low"] else kr_short_label(it)
+        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else (it.get("ks") or "국내 판매처 기준"))
         kr_box = (
-            f'<div class="box"><div class="lb">{esc(kr_lbl)}</div><div class="vl">{fmt_won(kr)}원</div>'
-            f'<div class="src">{esc(it.get("ks") or "국내 판매처 기준")}</div></div>'
+            f'<div class="box"><div class="lb">{esc(kr_lbl)}</div><div class="vl">{fmt_won(krb or 0)}원</div>'
+            f'<div class="src">{esc(kr_src)}</div></div>'
             if kr
             else '<div class="box"><div class="lb">한국 가격</div><div class="vl" style="color:#595959">판매처 없음</div>'
             '<div class="src">국내 공식 매장·편집샵에서 새 상품을 팔지 않습니다</div></div>'
         )
         jp_box = (
             f'<div class="box jp-box"><div class="lb">일본 실구매가 (환급 후)</div><div class="vl">{fmt_won(jp)}원</div>'
-            f'<div class="src">세금 포함 ¥{yen:,} ÷ 1.1 · {esc(it.get("js") or "일본 공식 출처")}</div></div>'
+            f'<div class="src">세금 포함 ¥{yen:,} ÷ 1.1 · {esc(it.get("js") or "일본 공식 출처")}'
+            + (f' · $800 초과로 예상 관세 {fmt_won(cv["duty"])}원 별도 (비교에는 포함)' if cv["duty"] else "")
+            + '</div></div>'
             if jp
             else '<div class="box"><div class="lb">일본 실구매가 (환급 후)</div><div class="vl" style="color:#595959">확인 중</div>'
             '<div class="src">일본 가격을 확인하고 있습니다</div></div>'
@@ -600,8 +643,7 @@ def generate_seo_pages(
         if siblings:
             sib_rows = []
             for sidx, sit in siblings:
-                sjp = sit["yen"] * rate / 100 / 1.1 if sit.get("yen") else None
-                spct = ((sit["kr"] - sjp) / sit["kr"] * 100) if (sjp and sit.get("kr")) else None
+                spct = compare_vals(sit, rate, usd)["pct"]
                 sib_rows.append(
                     f'<a class="it" href="/p/{sidx}/"><div><strong>{esc(sit["name"])}</strong>'
                     f'<small>품번 {esc(sit.get("code",""))}</small></div>'
