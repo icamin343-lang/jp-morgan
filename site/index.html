@@ -1313,6 +1313,111 @@ html,body{font-family:var(--font-system)}
 body{font-size:var(--t-body);line-height:var(--t-body-lh);word-break:keep-all;overflow-wrap:break-word}
 a{color:var(--ios-blue)}
 :focus-visible{outline:2px solid var(--ios-blue);outline-offset:2px}
+
+/* ===== 애플 iOS 27 키트 — 버튼·카드 모양 (2026-12-20) =====
+   키트 기준: 버튼은 알약 모양(높이 작게 28 · 보통 34 · 크게 50), 회색 바탕 버튼은 rgba(118,118,128,.12),
+   세그먼트는 회색 트랙 + 흰 선택칸, 카드는 둥근 모서리 22px + 안쪽 사진 14px(같은 중심 모서리).
+   색·글꼴은 위 "애플 iOS 디자인 기준" 블록 그대로 쓰고, 여기서는 모양만 바꿉니다. */
+:root{
+  --btn-s:28px;--btn-m:34px;--btn-l:50px;
+  --fill-gray:rgba(118,118,128,.12);--fill-gray-hover:rgba(118,118,128,.2);
+  --card-r:22px;--card-pad:8px;--card-in-r:14px;
+  --card-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 28px -14px rgba(0,0,0,.16);
+  --press:cubic-bezier(.2,.8,.2,1);
+}
+/* 공통: 눌렀을 때 살짝 줄어드는 반응 (키트의 눌림 상태) · 떠오르는 hover 효과는 없앰 */
+.hbtn,.search .go,.more,.morebtn,.rp-sub,.kakao-btn,.rv-submit,.rv-cancel,.favbtn,.sharebtn,.st-cta,.back,.copybtn,.addc,.chip,.toggle,.seg button,.nf-acts a,.nf-acts button,.arr,.fav,.hs-btn{
+  transition:transform .15s var(--press),background-color .2s,color .2s,opacity .15s !important;-webkit-tap-highlight-color:transparent}
+.hbtn:hover,.search .go:hover,.more:hover,.addc:hover,.fav:hover{transform:none !important}
+.hbtn:active,.search .go:active,.more:active,.morebtn:active,.rp-sub:active,.kakao-btn:active,.rv-submit:active,.rv-cancel:active,.favbtn:active,.sharebtn:active,.st-cta:active,.back:active,.copybtn:active,.addc:active,.chip:active,.toggle:active,.seg button:active,.nf-acts a:active,.nf-acts button:active,.fav:active{transform:scale(.96) !important;opacity:.82}
+.rp-sub:disabled:active,.rv-submit:disabled:active{transform:none !important;opacity:.55}
+
+/* 크게(50px) — 채운 버튼 */
+.hbtn,.search .go,.more,.morebtn,.rp-sub,.kakao-btn,.rv-submit,.rv-cancel{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:var(--btn-l);padding:0 22px !important;border-radius:999px !important;border:0 !important;
+  font:600 var(--t-body)/var(--t-body-lh) var(--font-system) !important;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.morebtn{display:flex;background:var(--fill-gray);color:#111}
+.morebtn:hover{background:var(--fill-gray-hover);color:#111}
+.rp-sub{display:flex;width:100%}
+.rv-cancel{background:var(--fill-gray);color:#111}
+.search{border-radius:999px !important;background:var(--fill-gray) !important;min-height:60px;padding:5px 5px 5px 20px !important}
+.search:focus-within{box-shadow:0 0 0 3px rgba(0,136,255,.35) !important}
+
+/* 보통(34px) — 회색 바탕 버튼 · 채운 버튼 */
+.favbtn,.sharebtn,.st-cta,.back,.nf-acts a,.nf-acts button{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:var(--btn-m);padding:0 14px !important;border-radius:999px !important;
+  font:600 var(--t-subhead)/var(--t-subhead-lh) var(--font-system) !important;white-space:nowrap}
+.favbtn,.back,.nf-acts a,.nf-acts button:not(.pri){border:0 !important;background:var(--fill-gray) !important;color:#111}
+.favbtn:hover,.back:hover,.nf-acts a:not(.pri):hover,.nf-acts button:not(.pri):hover{background:var(--fill-gray-hover) !important}
+.favbtn.on{background:rgba(229,9,20,.12) !important;color:var(--red-txt)}
+.sharebtn,.nf-acts .pri{border:0 !important}
+.back{margin:20px 0 8px}
+/* 작게(28px) */
+.copybtn{min-height:var(--btn-s);padding:0 10px !important;border:0 !important;border-radius:999px;background:var(--fill-gray) !important;color:#111;font:600 var(--t-footnote)/var(--t-footnote-lh) var(--font-system) !important}
+.copybtn:hover{background:var(--fill-gray-hover) !important;color:#111}
+/* 쇼핑 리스트 담기 버튼 */
+.addc{min-height:var(--btn-l);border-radius:999px !important;font:600 var(--t-body)/var(--t-body-lh) var(--font-system) !important}
+
+/* 칩(필터) — 키트의 회색 바탕 작은 알약 */
+.chip{display:inline-flex;align-items:center;min-height:var(--btn-m);padding:0 14px !important;border:0 !important;border-radius:999px !important;background:var(--fill-gray) !important;color:#111 !important;
+  font:600 var(--t-subhead)/var(--t-subhead-lh) var(--font-system) !important}
+.chip:hover{background:var(--fill-gray-hover) !important}
+.chip.on{background:#111 !important;color:#fff !important}
+.chip.blue.on{background:var(--red) !important;color:#fff !important}
+.band .chip{background:rgba(255,255,255,.14) !important;color:#fff !important}
+.band .chip:hover{background:rgba(255,255,255,.22) !important}
+.band .chip.on{background:#fff !important;color:#111 !important}
+
+/* 세그먼트 — 회색 트랙 + 흰 선택칸 (키트 Segmented Control) */
+.seg{display:inline-flex;gap:0;padding:2px !important;border:0 !important;border-radius:999px !important;background:var(--fill-gray) !important;overflow:visible}
+.seg button{min-height:32px;padding:0 14px !important;border:0 !important;border-radius:999px !important;background:transparent !important;color:#111 !important;
+  font:500 var(--t-subhead)/var(--t-subhead-lh) var(--font-system) !important;box-shadow:none}
+.seg button.on{background:#fff !important;color:#111 !important;font-weight:600 !important;box-shadow:0 3px 8px rgba(0,0,0,.12),0 1px 1px rgba(0,0,0,.04)}
+.seg2 button{border:0 !important;border-radius:999px !important;background:var(--fill-gray) !important;color:#111}
+.seg2 button.on{background:#111 !important;color:#fff !important}
+/* 단독 토글 알약 */
+.toggle{min-height:36px;padding:0 14px !important;border:0 !important;border-radius:999px !important;background:var(--fill-gray) !important;color:#111;font:600 var(--t-subhead)/var(--t-subhead-lh) var(--font-system) !important}
+.toggle.on{background:var(--red) !important;color:#fff !important}
+
+/* 둥근 아이콘 버튼 — 하트·스크롤 화살표 (키트 Liquid Glass 원형) */
+.fav{background:rgba(255,255,255,.78) !important;backdrop-filter:blur(12px) saturate(1.6);-webkit-backdrop-filter:blur(12px) saturate(1.6);border:0 !important;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.hs-btn{width:34px;height:34px;border:0 !important;background:rgba(255,255,255,.82) !important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 2px 10px rgba(0,0,0,.14)}
+.band .hs-btn{background:rgba(60,60,67,.6) !important;color:#fff}
+/* 히어로 배너 화살표: 제목 글자와 겹치지 않게 오른쪽 아래로 (데스크톱) */
+.arr{width:44px !important;height:44px !important;top:auto !important;bottom:44px;transform:none !important;font-size:var(--t-title2) !important;
+  background:rgba(255,255,255,.16) !important;backdrop-filter:blur(14px) saturate(1.6);-webkit-backdrop-filter:blur(14px) saturate(1.6);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.3)}
+.arr.l{left:auto !important;right:84px !important}.arr.r{right:32px !important}
+.arr:hover{background:rgba(255,255,255,.28) !important}
+.arr:active{transform:scale(.94) !important}
+
+/* 상품 카드 — 흰 카드 22px + 안쪽 사진 14px */
+.grid .card{background:#fff !important;border:0 !important;border-radius:var(--card-r) !important;padding:var(--card-pad) var(--card-pad) 16px;box-shadow:var(--card-shadow) !important;overflow:hidden;transition:transform .2s var(--press),box-shadow .2s !important}
+.grid .card:hover{box-shadow:0 1px 2px rgba(0,0,0,.05),0 16px 36px -16px rgba(0,0,0,.24) !important}
+.grid .card:active{transform:scale(.985)}
+.grid .card .thumb,.grid .card .thumb.hasph{border:0 !important;border-radius:var(--card-in-r) !important}
+.grid .card:hover .thumb{transform:none}
+.grid .card .cb{padding:12px 8px 0}
+.band .grid .card{background:#1C1C1E !important;box-shadow:0 1px 2px rgba(0,0,0,.3),0 12px 30px -16px rgba(0,0,0,.6) !important}
+.band .grid .card .thumb.hasph{border:0 !important}
+/* 빠른 탐색 · 브랜드 타일 · 목록 행 — 같은 카드 모양 */
+.qn,.bt,.cr,.lb{border:0 !important;border-radius:var(--card-r) !important;background:#fff;box-shadow:var(--card-shadow)}
+.qn:hover,.bt:hover,.cr:hover,.lb:hover{transform:none !important;box-shadow:0 1px 2px rgba(0,0,0,.05),0 16px 36px -16px rgba(0,0,0,.24) !important}
+.qn:active,.bt:active,.cr:active,.lb:active{transform:scale(.985) !important}
+.searchbox{border-radius:28px !important;box-shadow:0 1px 2px rgba(0,0,0,.04),0 20px 50px -24px rgba(0,0,0,.25) !important}
+.thumb{border-radius:var(--card-in-r)}
+
+@media (max-width:760px){
+  .grid .card{--card-r:18px;--card-pad:6px;--card-in-r:12px;padding-bottom:12px}
+  .grid .card .cb{padding:10px 6px 0}
+  .qn{border-radius:18px !important}
+  .search{min-height:54px;padding-left:16px !important}
+}
+@media (max-width:500px){
+  .hbtn{min-height:44px;padding:0 18px !important;font-size:var(--t-subhead) !important;line-height:var(--t-subhead-lh) !important}
+}
+@media (prefers-reduced-motion:reduce){
+  .hbtn:active,.search .go:active,.more:active,.morebtn:active,.rp-sub:active,.kakao-btn:active,.rv-submit:active,.rv-cancel:active,.favbtn:active,.sharebtn:active,.st-cta:active,.back:active,.copybtn:active,.addc:active,.chip:active,.toggle:active,.seg button:active,.nf-acts a:active,.nf-acts button:active,.fav:active,.grid .card:active,.qn:active,.bt:active,.cr:active,.lb:active,.arr:active{transform:none !important}
+}
 </style>
 </head>
 <body>

@@ -147,6 +147,20 @@ html,body{font-family:var(--font-system)}
 body{font-size:var(--t-body);line-height:var(--t-body-lh);word-break:keep-all;overflow-wrap:break-word}
 a{color:var(--ios-blue)}
 :focus-visible{outline:2px solid var(--ios-blue);outline-offset:2px}
+
+/* ===== 애플 iOS 27 키트 — 버튼·카드 모양 (2026-12-20) ===== */
+:root{--fill-gray:rgba(118,118,128,.12);--fill-gray-hover:rgba(118,118,128,.2);--card-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 28px -14px rgba(0,0,0,.16)}
+.btn{min-height:50px;padding:0 22px;border:0;font-weight:600;font-size:var(--t-body);line-height:var(--t-body-lh);transition:transform .15s,background-color .2s,opacity .15s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.96);opacity:.82}
+.btn.out{background:var(--fill-gray);color:#111;border:0}.btn.out:hover{background:var(--fill-gray-hover)}
+.card{border:0;border-radius:22px;box-shadow:var(--card-shadow)}
+.pframe{border:0;border-radius:14px}
+.box{border:0;border-radius:16px}
+.box.jp-box{box-shadow:inset 0 0 0 1px #F3B6BF}
+.it,.st{border-radius:16px}
+.pill{background:var(--fill-gray)}
+@media (max-width:760px){.card{border-radius:18px}}
+@media (prefers-reduced-motion:reduce){.btn:active{transform:none}}
 """.strip()
 
 
