@@ -1629,6 +1629,38 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
   .gd-arr .arr-h{display:none}
   .gd-arr .arr-v{display:inline}
 }
+/* 내 절약 페이지(#/me): 빈 상태 안내 카드 · 계정 칸 */
+.me-empty{margin-top:24px;background:#F6F6F6;border-radius:20px;padding:28px 26px;word-break:keep-all}
+.me-empty h2{margin:0;font-size:var(--t-title2);line-height:var(--t-title2-lh);font-weight:800;color:#111}
+.me-steps{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:center;margin-top:18px}
+.me-step{background:#fff;border:1px solid #EAEAEA;border-radius:14px;padding:16px 14px;display:flex;align-items:center;gap:10px}
+.me-sico{width:34px;height:34px;border-radius:10px;background:#F4F4F4;color:#111;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.me-sico svg{width:18px;height:18px;display:block}
+.me-stxt{min-width:0}
+.me-stxt small{display:block;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:800;color:var(--red-txt)}
+.me-stxt b{display:block;margin-top:2px;font-size:var(--t-footnote);line-height:1.4;font-weight:700;color:#111;word-break:keep-all}
+.me-sarr{font-size:var(--t-body);font-weight:800;color:#595959;text-align:center;user-select:none}
+.me-sarr .arr-v{display:none}
+.me-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.me-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:700;text-decoration:none;white-space:nowrap}
+.me-btn.pri{background:#111;color:#fff}
+.me-btn.pri:hover{background:var(--red)}
+.me-btn.sec{background:#fff;color:#111;border:1px solid #D4D4D4}
+.me-btn.sec:hover{border-color:#111}
+.me-acct{margin:52px 0 60px;padding:20px 22px;border-radius:16px;background:#F6F6F6;border:1px solid #EAEAEA;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px}
+.me-acct-h{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:800;color:#111;margin:0}
+.me-acct-btns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.me-acct .logout{margin-top:0}
+.me-acct .withdraw{margin:0;padding:4px 2px;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;color:#595959}
+@media (max-width:760px){
+  .me-empty{padding:22px 18px}
+  .me-steps{grid-template-columns:1fr;gap:8px}
+  .me-sarr .arr-h{display:none}
+  .me-sarr .arr-v{display:inline}
+  .me-acts{flex-direction:column}
+  .me-btn{width:100%}
+  .me-acct{margin:48px 0 56px;padding:18px}
+}
 .szg-link:hover{background:var(--red)}
 .szg-jp{margin:0;padding:10px 12px;border-radius:10px;background:#F2F2F2;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:var(--t-caption);line-height:1.5;color:#333}
 .szg-jp strong{color:#111;font-weight:800}
@@ -3305,12 +3337,28 @@ function mePage(){
   var mk = myAuthorKey(), st = userStats(mk), lv = levelOf(st.total), pct = lv.next ? Math.min(100, (st.total - lv.at) / (lv.next[0] - lv.at) * 100) : 100;
   h += '<div class="me-hero"><div class="me-id"><span class="me-av" aria-hidden="true">' + USER_SVG + '</span><span class="kick">MY SAVINGS · ' + esc(st.nick || '내 계정') + '</span></div><h1>지금까지 <em>' + fmt(st.total) + '원</em> 아꼈어요</h1>' +
     '<div class="lv"><span class="lvb">' + lv.name + '</span>' + (lv.next ? '<span>' + lv.next[1] + '까지 ' + fmt(lv.next[0] - st.total) + '원</span>' : '<span>최고 등급이에요</span>') + '</div><div class="lvbar"><i style="width:' + pct + '%"></i></div>' +
-    '<div class="me-stat"><div><b>' + st.n + '</b><span>남긴 후기</span></div><div><b>' + st.list.filter(function(x){ return !x.d || !x.d.kr; }).length + '</b><span>일본 득템</span></div><div><b>' + (st.n ? fmt(st.total / st.n) : 0) + '원</b><span>한 개당 평균 절약</span></div></div></div>';
-  h += '<section class="blk"><div class="sh"><span class="no">MY HAUL · 저장 내역</span><h2>내가 산 것</h2></div>' + (st.list.length ? '<div class="haul">' + st.list.map(function(x){
-    var d = x.d, r = x.r; return '<a class="hl" href="' + (d ? itemHref(d.id) : '#/me') + '"' + (d ? ' data-item="' + d.id + '"' : '') + '><div><small>' + esc(d ? d.ko : '') + (r.month ? ' · ' + esc(r.month) : '') + '</small><b>' + esc(d ? itemTitle(d) : '삭제된 상품') + '</b><span>' + (r.yen ? '¥' + Number(r.yen).toLocaleString('ja-JP') : '가격 미입력') + (r.store ? ' · ' + esc(r.store) : '') + '</span></div><em>' + (r.save > 0 ? '+' + fmt(r.save) + '원' : (d && !d.kr ? '일본 득템' : '0원')) + '</em></a>';
-  }).join('') + '</div>' : '<p class="rv-empty">아직 저장된 절약 금액이 없어요. 일본에서 산 상품의 상세 화면에서 「10초 후기」를 남겨 보세요.</p>') + '</section>';
-  var board = Object.keys(RV.all).map(function(uid){ var s2 = userStats(uid); return {uid: uid, nick: s2.nick, total: s2.total, n: s2.n}; }).filter(function(x){ return x.n; }).sort(function(a, b){ return b.total - a.total; }).slice(0, 10);
-  h += '<section class="blk"><div class="sh"><span class="no">LEADERBOARD · 득템왕</span><h2>절약 순위</h2></div>' + (board.length ? '<ol class="board">' + board.map(function(x, i){ return '<li class="' + (mk && x.uid === mk ? 'me1' : '') + '"><span class="bk1">' + (i + 1) + '</span><b>' + esc(x.nick || '익명') + (mk && x.uid === mk ? ' (나)' : '') + '</b><small>후기 ' + x.n + '개</small><em>' + fmt(x.total) + '원</em></li>'; }).join('') + '</ol>' : '<p class="rv-empty">첫 번째 득템왕이 되어 보세요.</p>') + '</section>' + (BE && BE.mode === 'sb' ? '<button type="button" class="logout" data-logout="1">로그아웃</button><button type="button" class="withdraw" data-withdraw="1">회원 탈퇴</button>' : '') + '</div>';
+    (st.n > 0 ? '<div class="me-stat"><div><b>' + st.n + '</b><span>남긴 후기</span></div><div><b>' + st.list.filter(function(x){ return !x.d || !x.d.kr; }).length + '</b><span>일본 득템</span></div><div><b>' + fmt(st.total / st.n) + '원</b><span>한 개당 평균 절약</span></div></div>' : '') + '</div>';
+  if (st.n === 0) {
+    var ico1 = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>';
+    var ico2 = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>';
+    var ico3 = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.9L12 16.4 6.8 19.2l1-5.9-4.3-4.1 5.9-.9L12 3z"/></svg>';
+    var arr3 = '<div class="me-sarr" aria-hidden="true"><span class="arr-h">→</span><span class="arr-v">↓</span></div>';
+    h += '<section class="me-empty"><h2>일본에서 산 상품을 기록해 보세요</h2>' +
+      '<div class="me-steps">' +
+      '<div class="me-step"><span class="me-sico" aria-hidden="true">' + ico1 + '</span><div class="me-stxt"><small>STEP 01</small><b>상품 찾기</b></div></div>' + arr3 +
+      '<div class="me-step"><span class="me-sico" aria-hidden="true">' + ico2 + '</span><div class="me-stxt"><small>STEP 02</small><b>일본에서 구매</b></div></div>' + arr3 +
+      '<div class="me-step"><span class="me-sico" aria-hidden="true">' + ico3 + '</span><div class="me-stxt"><small>STEP 03</small><b>후기 남기면 절약 금액이 쌓여요</b></div></div>' +
+      '</div><div class="me-acts"><a class="me-btn pri" href="#/ranking">절약률 순위 보기</a><a class="me-btn sec" href="#/saved">관심 상품 보기</a></div></section>';
+  } else {
+    h += '<section class="blk"><div class="sh"><span class="no">MY HAUL · 내가 산 것</span><h2>내가 산 것</h2></div><div class="haul">' + st.list.map(function(x){
+      var d = x.d, r = x.r; return '<a class="hl" href="' + (d ? itemHref(d.id) : '#/me') + '"' + (d ? ' data-item="' + d.id + '"' : '') + '><div><small>' + esc(d ? d.ko : '') + (r.month ? ' · ' + esc(r.month) : '') + '</small><b>' + esc(d ? itemTitle(d) : '삭제된 상품') + '</b><span>' + (r.yen ? '¥' + Number(r.yen).toLocaleString('ja-JP') : '가격 미입력') + (r.store ? ' · ' + esc(r.store) : '') + '</span></div><em>' + (r.save > 0 ? '+' + fmt(r.save) + '원' : (d && !d.kr ? '일본 득템' : '0원')) + '</em></a>';
+    }).join('') + '</div></section>';
+    var board = Object.keys(RV.all).map(function(uid){ var s2 = userStats(uid); return {uid: uid, nick: s2.nick, total: s2.total, n: s2.n}; }).filter(function(x){ return x.n; }).sort(function(a, b){ return b.total - a.total; }).slice(0, 10);
+    if (board.length >= 3) {
+      h += '<section class="blk"><div class="sh"><span class="no">LEADERBOARD · 득템왕</span><h2>절약 순위</h2></div><ol class="board">' + board.map(function(x, i){ return '<li class="' + (mk && x.uid === mk ? 'me1' : '') + '"><span class="bk1">' + (i + 1) + '</span><b>' + esc(x.nick || '익명') + (mk && x.uid === mk ? ' (나)' : '') + '</b><small>후기 ' + x.n + '개</small><em>' + fmt(x.total) + '원</em></li>'; }).join('') + '</ol></section>';
+    }
+  }
+  h += (BE && BE.mode === 'sb' ? '<section class="me-acct"><h3 class="me-acct-h">계정</h3><div class="me-acct-btns"><button type="button" class="logout" data-logout="1">로그아웃</button><button type="button" class="withdraw" data-withdraw="1">회원 탈퇴</button></div></section>' : '') + '</div>';
   app.innerHTML = h; window.scrollTo(0, 0);
 }
 app.addEventListener('input', function(e){ if (e.target.id === 'rvYen') { var sec = app.querySelector('.rvw'), s = sec && ALL.filter(function(d){ return ckey(d) === sec.dataset.rv; })[0]; if (s) document.getElementById('rvPrev').innerHTML = previewHtml(s, e.target.value); } });
