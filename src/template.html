@@ -1548,6 +1548,11 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .szg-msbtn{border:0;background:none;padding:0;margin:0;font:inherit;font-weight:800;color:#111;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 .szg-msbtn:hover{color:var(--red)}
 .szg-link{display:inline-flex;align-items:center;gap:4px;align-self:flex-start;padding:6px 12px;border-radius:999px;background:#111;color:#fff;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:700;text-decoration:none}
+/* 브랜드별 순위 로고 타일 */
+.lb .tl.tl-logo{background:#fff;color:#111;border:1px solid #EAEAEA;padding:6px 10px 5px;gap:3px}
+.lb .tl.tl-logo .tl-img{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+.lb .tl.tl-logo img{width:auto;height:auto;max-width:124px;max-height:38px;object-fit:contain;display:block}
+.lb .tl.tl-logo i{color:#595959;opacity:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;line-height:1.2}
 .szg-link:hover{background:var(--red)}
 .szg-jp{margin:0;padding:10px 12px;border-radius:10px;background:#F2F2F2;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:var(--t-caption);line-height:1.5;color:#333}
 .szg-jp strong{color:#111;font-weight:800}
@@ -1994,9 +1999,12 @@ function brandStats(){
   return out.sort(function(x,y){ return S.sort === 'pct' ? y.pct - x.pct : y.save - x.save; });
 }
 function rowBrand(r, i, max){
-  var o = offInfo(r.b.official), k = r.b.key;
+  var o = offInfo(r.b.official), k = r.b.key, lg = logoOf(k);
   var w = Math.max(4, Math.round((S.sort === 'pct' ? r.pct / max : r.save / max) * 100));
-  return '<a class="lb" href="' + brandHref(k) + '" data-lb="' + esc(k) + '"><span class="rk">' + (i+1) + '</span><span class="tl" style="background:' + tileColor(k) + ';color:' + tileFg(k) + '"><b>' + esc(k) + '</b><i>' + esc(r.b.ko) + '</i></span><span class="inf"><strong>' + esc(r.b.ko) + '</strong><small>비교 상품 ' + r.n + '개 중 ' + r.win + '개가 일본이 저렴 · <span style="color:' + o.fg + ';font-weight:700">' + o.t + '</span></small><small>가장 많이 아끼는 상품: ' + esc(itemTitle(r.best)) + ' (' + Math.round(r.best.pct) + '%)</small><span class="bar"><span style="width:' + w + '%"></span></span></span><span class="vv"><div class="p">' + Math.round(r.pct) + '<span class="pct-sym">%</span><small>평균 절약</small></div><div class="a">상품당 평균 ' + (r.save >= 0 ? fmt(r.save) + '원 절약' : fmt(-r.save) + '원 손해') + '</div></span></a>';
+  var tl = lg
+    ? '<span class="tl tl-logo"><span class="tl-img"><img src="' + lg + '" alt="' + esc(k) + ' 로고" loading="lazy"></span><i>' + esc(r.b.ko) + '</i></span>'
+    : '<span class="tl" style="background:' + tileColor(k) + ';color:' + tileFg(k) + '"><b>' + esc(k) + '</b><i>' + esc(r.b.ko) + '</i></span>';
+  return '<a class="lb" href="' + brandHref(k) + '" data-lb="' + esc(k) + '"><span class="rk">' + (i+1) + '</span>' + tl + '<span class="inf"><strong>' + esc(r.b.ko) + '</strong><small>비교 상품 ' + r.n + '개 중 ' + r.win + '개가 일본이 저렴 · <span style="color:' + o.fg + ';font-weight:700">' + o.t + '</span></small><small>가장 많이 아끼는 상품: ' + esc(itemTitle(r.best)) + ' (' + Math.round(r.best.pct) + '%)</small><span class="bar"><span style="width:' + w + '%"></span></span></span><span class="vv"><div class="p">' + Math.round(r.pct) + '<span class="pct-sym">%</span><small>평균 절약</small></div><div class="a">상품당 평균 ' + (r.save >= 0 ? fmt(r.save) + '원 절약' : fmt(-r.save) + '원 손해') + '</div></span></a>';
 }
 function dataCounts(){
   var total = ALL.length;
