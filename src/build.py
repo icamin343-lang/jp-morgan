@@ -442,6 +442,18 @@ def item_spa_shell(
     )
 
 
+def brand_spa_shell(
+    title: str,
+    desc: str,
+    canonical: str,
+    ld_json: list[dict],
+    body_html: str,
+    spa_ctx: dict[str, str],
+) -> str:
+    """/b/{slug}/ 브랜드 페이지: 검색봇용 정적 메타·JSON-LD·본문과 메인 SPA 껍데기를 하나로 통합합니다."""
+    return item_spa_shell(title, desc, canonical, ld_json, body_html, spa_ctx)
+
+
 def generate_seo_pages(
     pj: dict,
     sj: dict,
@@ -609,9 +621,59 @@ def generate_seo_pages(
 
         out_dir = SITE_DIR / "b" / bslug
         out_dir.mkdir(parents=True, exist_ok=True)
-        (out_dir / "index.html").write_text(
-            seo_shell(title, desc, burl, ld, body, ga_id, fx=fx, pj=pj), encoding="utf-8"
-        )
+        if spa_ctx:
+            ssr_rows = "".join(
+                f'<li><a href="/p/{idx}/">{esc(it["name"])}</a> — 품번 {esc(it.get("code", ""))} · '
+                + (
+                    f"한국 {fmt_won(it['kr'])}원 → 일본 환급 후 {fmt_won(jp)}원"
+                    if (jp and it.get("kr"))
+                    else (f"일본 환급 후 {fmt_won(jp)}원" if jp else f"한국 {fmt_won(it.get('kr', 0))}원")
+                )
+                + (
+                    f" ({js_round(pct)}% 절약)"
+                    if (pct is not None and pct > 0)
+                    else (f" (한국이 {abs(js_round(pct))}% 저렴)" if pct is not None else "")
+                )
+                + (" · 일본 온라인 품절" if it.get("jpSoldOut") is True else "")
+                + "</li>"
+                for idx, it, jp, pct in both_list
+            )
+            ssr_stores = ""
+            if b_stores:
+                st_lis = "".join(
+                    f'<li><strong>[{esc(st.get("city", ""))}] {esc(st.get("name", ""))}</strong> — '
+                    f'{esc(st.get("area", ""))} · {esc(st.get("hours", ""))} · {esc(st.get("address", ""))}</li>'
+                    for st in b_stores
+                )
+                ssr_stores = f'<section style="margin-top:24px"><h2 style="font-size:18px">일본 매장 ({len(b_stores)}곳)</h2><ul style="padding-left:18px;line-height:1.8">{st_lis}</ul></section>'
+            ssr_sum = (
+                f"일본 면세 환급 시 평균 {avg_pct}% 절약 ({len(valid_pcts)}개 비교)"
+                if avg_pct is not None and avg_pct > 0
+                else (
+                    "일본 면세 환급가와 일본 매장만 먼저 안내합니다 (한국가 확인 중)"
+                    if is_jp_guide_brand
+                    else (
+                        "국내 판매처가 없는 일본 전용 브랜드입니다 (일본에서만)"
+                        if is_jp_only_brand
+                        else ""
+                    )
+                )
+            )
+            ssr_body = (
+                '<div class="wrap" style="padding-top:24px;padding-bottom:48px">'
+                f'<p style="font-size:13px;color:#595959;margin:0 0 12px"><a href="/">홈</a> › <a href="/#/brands">브랜드</a> › {esc(bko)}</p>'
+                f'<article><h1 style="margin:0 0 8px;font-size:28px;line-height:1.25">{b_h1}</h1>'
+                f'<p style="margin:0 0 12px;color:#595959">{esc(desc)}</p>'
+                + (f'<p style="font-size:17px;font-weight:700;margin:12px 0">{esc(ssr_sum)}</p>' if ssr_sum else "")
+                + f'<p style="font-size:13px;color:#595959">등록 상품 {len(b_items)}개 · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</p>'
+                + f'<section style="margin-top:24px"><h2 style="font-size:18px">등록 상품 목록 ({len(b_items)}개)</h2><ul style="padding-left:18px;line-height:1.8">{ssr_rows}</ul></section>'
+                + ssr_stores
+                + "</article></div>"
+            )
+            b_html = brand_spa_shell(title, desc, burl, ld, ssr_body, spa_ctx)
+        else:
+            b_html = seo_shell(title, desc, burl, ld, body, ga_id, fx=fx, pj=pj)
+        (out_dir / "index.html").write_text(b_html, encoding="utf-8")
         sitemap_urls.append((burl, fx_date, "0.8"))
 
     # 2) 532개 상품 페이지 (/p/{id}/)
