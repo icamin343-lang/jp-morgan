@@ -875,7 +875,7 @@ function tabState(){
   var t = document.querySelector('#favTab .fc'); if (t) { t.hidden = !FAV.length; t.textContent = FAV.length; }
 }
 function setSeo(title, desc){
-  document.title = title ? title + ' — 키라키라 (KIRAKIRA)' : '키라키라 (KIRAKIRA) — 일본 편집샵 브랜드 가격 비교';
+  document.title = title ? title + ' — 키라키라' : '일본 편집샵 브랜드 가격 비교 — 키라키라';
   var md = document.querySelector('meta[name="description"]');
   if (md && desc) md.setAttribute('content', desc);
   var ogT = document.querySelector('meta[property="og:title"]'); if (ogT) ogT.setAttribute('content', document.title);

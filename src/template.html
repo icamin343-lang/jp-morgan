@@ -14,13 +14,13 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23111'/%3E%3Cpath d='M20 14 L32 32 L44 14 M32 32 V52 M22 34 H42 M22 42 H42' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="키라키라 · KIRAKIRA">
-<meta property="og:title" content="일본에서 사면 얼마나 아낄까? — 키라키라 (KIRAKIRA)">
+<meta property="og:title" content="일본에서 사면 얼마나 아낄까? — 일본 편집샵 가격 비교">
 <meta property="og:description" content="일본 편집샵 브랜드 47곳, 532개 상품의 한국 가격과 일본 면세 환급가 비교 · 일본 매장 77곳 구글 지도">
 <meta property="og:url" content="https://kirakira-3f0c2.web.app/">
 <meta property="og:image" content="https://kirakira-3f0c2.web.app/og.png?v=3">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="일본에서 사면 얼마나 아낄까? — 키라키라 (KIRAKIRA)">
+<meta name="twitter:title" content="일본에서 사면 얼마나 아낄까? — 일본 편집샵 가격 비교">
 <meta name="twitter:description" content="일본 편집샵 브랜드 47곳, 532개 상품의 한국 가격과 일본 면세 환급가 비교 · 일본 매장 77곳 구글 지도">
 <meta name="twitter:image" content="https://kirakira-3f0c2.web.app/og.png?v=3">
 <link rel="canonical" href="https://kirakira-3f0c2.web.app/">
@@ -1419,7 +1419,8 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
   .grid .card{--card-r:18px;--card-pad:6px;--card-in-r:12px;padding-bottom:12px}
   .grid .card .cb{padding:10px 6px 0}
   .qn{border-radius:18px !important}
-  .search{min-height:54px;padding-left:16px !important}
+  .search{min-height:54px;border-radius:26px !important;padding:6px 6px 6px 16px !important;row-gap:6px}
+  .search .go{width:100%}
 }
 @media (max-width:500px){
   .hbtn{min-height:44px;padding:0 18px !important;font-size:var(--t-subhead) !important;line-height:var(--t-subhead-lh) !important}
@@ -2325,7 +2326,7 @@ function tabState(){
   var t = document.querySelector('#favTab .fc'); if (t) { t.hidden = !FAV.length; t.textContent = FAV.length; }
 }
 function setSeo(title, desc){
-  document.title = title ? title + ' — 키라키라 (KIRAKIRA)' : '키라키라 (KIRAKIRA) — 일본 편집샵 브랜드 가격 비교';
+  document.title = title ? title + ' — 키라키라' : '일본 편집샵 브랜드 가격 비교 — 키라키라';
   var md = document.querySelector('meta[name="description"]');
   if (md && desc) md.setAttribute('content', desc);
   var ogT = document.querySelector('meta[property="og:title"]'); if (ogT) ogT.setAttribute('content', document.title);
