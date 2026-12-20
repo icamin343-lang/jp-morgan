@@ -442,10 +442,10 @@ function home(scrollTo){
   var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
   var isMobW = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
   h += '<div class="wrap"><div class="searchbox"><label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (isMobW ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label>';
-  h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','버즈릭슨 A-2','웨어하우스 세컨드 핸드','오라리 셔츠','슈가케인 1947','테일러 토요 스카잔'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
-  h += '<div class="trust-strip" aria-label="서비스 데이터 요약"><span>전체 <b>' + ct.total + '개</b> (비교 ' + ct.compared + ' · 일본 전용 ' + ct.jpOnly + (ct.krChecking ? ' · 확인 중 ' + ct.krChecking : '') + ')</span><span>평균 <b>' + avgAll + '% 절약</b></span><span class="live">환율 <b>' + dt(FX.date) + ' 고시 기준</b></span><span>일본 현지 매장 <b>' + allStores().length + '곳</b></span><span>구매대행가 <b>제외</b> · 출처 표기</span></div>';
+  h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','오라리 셔츠'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
+  h += '<p class="trust-line">평균 <b>' + avgAll + '% 절약</b> · 환율 ' + dt(FX.date) + ' 고시 기준 · 구매대행가 제외</p>';
   h += '<div id="res">' + resultsHtml() + '</div></div>';
-  h += '<div class="qnav" aria-label="빠른 탐색"><a class="qn" href="#/ranking"><b><i></i>절약률 순위</b><span>가격 비교 ' + ct.compared + '개 · 최대 ' + Math.round(spot.pct) + '%</span></a><a class="qn" href="#/stores"><b><i></i>일본 매장 지도</b><span>도쿄·오사카 등 ' + allStores().length + '곳 길찾기</span></a><a class="qn" href="#/guide"><b><i></i>면세 환급 안내</b><span>2026 리펀드 방식 3단계</span></a><a class="qn" href="#/report"><b><i></i>상품·가격 제보</b><span>없는 브랜드 10초 요청</span></a></div></div>';
+  h += '</div>';
   var STORY_STACK = {
     'KAPTAIN SUNSHINE': {cls:'st-serif', lines:['KAPTAIN','SUNSHINE']},
     'HENDER SCHEME': {cls:'st-sans', lines:['Hender','Scheme']}
@@ -1671,7 +1671,7 @@ if (needsAuthNow()) {
 if (window.JP_HOOK) window.JP_HOOK({RV: RV, ALL: ALL, refresh: function(){ rvRefresh(); }, setBE: function(b){ BE = b; }});
 
 var mqBrands = PJ.brands.map(function(b){ return b.key; });
-document.getElementById('mqT').innerHTML = (function(){ var s = mqBrands.map(function(k){ return '<span>' + esc(k) + '</span><i>·</i>'; }).join(''); return s + s; })();
+if (document.getElementById('mqT')) document.getElementById('mqT').innerHTML = (function(){ var s = mqBrands.map(function(k){ return '<span>' + esc(k) + '</span><i>·</i>'; }).join(''); return s + s; })();
 var lastView = null, RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function countUp(el){
   var m = el.firstChild && el.firstChild.nodeType === 3 ? el.firstChild.nodeValue.match(/^(\d+)$/) : null; if (!m || RM) return;

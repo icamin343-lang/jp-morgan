@@ -8,7 +8,7 @@
 <link rel="manifest" href="/manifest.json">
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="preload" href="/assets/data.c22ff2c4.json" as="fetch" crossorigin>
-<link rel="preload" href="/assets/app.497e741a.js" as="script">
+<link rel="preload" href="/assets/app.b711b03e.js" as="script">
 <meta name="google-site-verification" content="cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc" />
 <meta name="google-site-verification" content="JiFhzbQMdCujhfseFQ8vkzWFs_TJvvecTGkWZOvlYmo" />
 <meta name="naver-site-verification" content="4cbd960d9b1a7569ea3645d3caaffc9da1a3f51f" />
@@ -1453,6 +1453,11 @@ section.lbk .hbtn{margin-top:24px;background:#fff;color:#000}
   .lbk-t.big .lbk-pct{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);padding:4px 10px}
 }
 @media (prefers-reduced-motion:reduce){.lbk-t:hover,.lbk-t:active{transform:none}}
+
+/* 꼭 필요한 것만 (2026-12-20) */
+.trust-line{margin:14px 2px 0;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);color:#6E6E73;word-break:keep-all}
+.trust-line b{color:#111;font-weight:700}
+@media (max-width:760px){.trust-line{margin-top:10px;font-size:var(--t-caption);line-height:var(--t-caption-lh)}}
 /* 이름은 작게, 가격 비교가 먼저 보이게 (2026-12-20) */
 header.top .logo span{font-size:var(--t-body) !important;line-height:var(--t-body-lh) !important;font-weight:700 !important;letter-spacing:-.02em !important}
 header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !important}
@@ -1484,7 +1489,6 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 <nav class="menu" aria-label="주요 메뉴"><a href="#/ranking">절약률 순위</a><a href="#/jponly">일본에서만</a><a href="#/stores">일본 매장 지도</a><a href="#/brands">브랜드</a><a href="#/guide">면세 환급 안내</a><a href="#/saved" id="favNav">관심 상품</a></nav>
 <a class="mybtn" id="myBtn" href="#/me" hidden></a><button type="button" class="loginbtn" id="loginBtn" data-login="1" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg><span class="lfull">카카오 </span>로그인</button><div class="fx"><i></i><span id="fxText"></span></div>
 </div></header>
-<div class="marq" aria-hidden="true"><div class="mq-t" id="mqT"></div></div>
 <main id="app"></main>
 <nav class="tabbar" aria-label="하단 메뉴"><a href="#/" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</a><a href="#/ranking" data-tab="ranking"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>절약 순위</a><a href="#/jponly" data-tab="jponly"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>일본에서만</a><a href="#/guide" data-tab="guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11a3 3 0 0 1 3 3v12H7a3 3 0 0 1-3-3z"/><path d="M8 9h6M8 13h6"/></svg>면세 안내</a><a href="#/saved" data-tab="saved" id="favTab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>관심<span class="fc" hidden></span></a></nav>
 <footer><div class="wrap"><div class="big">KIRAKIRA</div>
@@ -1496,7 +1500,7 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 <span class="flinks"><a href="#/report">상품·가격 제보</a><a href="#/stores">일본 매장 지도</a><a href="#/privacy">개인정보처리방침</a><a href="#/terms">이용약관</a><a href="mailto:icamin343@gmail.com">문의·신고</a><a id="rkCredit" href="https://developer.yahoo.co.jp/sitemap/" target="_blank" rel="noopener" hidden>Webサービス by Yahoo! JAPAN</a><a id="rakCredit" href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener" hidden>Supported by Rakuten Developers</a></span>
 </div></footer>
 <script>window.__JP_BOOT__={"fx":{"rate":831.25,"date":"2026-12-18","source":"하나은행 고시 매매기준율","updatedAt":"2026-12-19T17:23:42+09:00","usd":1345.0,"usdDate":"2026-12-18","usdSource":"하나은행 고시 매매기준율"},"dataUrl":"/assets/data.c22ff2c4.json","sbUrl":"/assets/supabase.8816af04.js"};</script>
-<script defer src="/assets/app.497e741a.js"></script>
+<script defer src="/assets/app.b711b03e.js"></script>
 
 <button type="button" id="cartFab" class="fab" hidden></button>
 <aside id="cartDrawer" class="drawer" aria-label="내 쇼핑 리스트"><div id="cartBody"></div></aside>
