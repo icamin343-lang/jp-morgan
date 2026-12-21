@@ -1112,8 +1112,9 @@ function storesMapInner(list, cur){
   if (!list.length) return '<div class="empty" style="margin-top:14px">조건에 맞는 매장이 없습니다. <button type="button" class="chip" data-scity="전체" data-stclear="1">전체 매장 보기</button></div>';
   var oneB = cur && cur.brands && cur.brands.length === 1 ? cur.brands[0] : null;
   var multiHtml = storeBrandsChipsInner(cur);
+  var curTel = telHref(cur);
   var h = '<div class="mapwrap"><div class="slist">' + list.map(function(x, i){ return '<button type="button" class="sbtn' + (i === S.stI ? ' on' : '') + '" data-stidx="' + i + '"><span class="c">' + esc(x.city) + '</span><span class="st-brand">' + esc(x.cardBrand || x.ko) + '</span><span class="n">' + esc(x.name) + '</span><span class="a">' + esc(x.area) + '</span><span class="a">' + esc(x.hours) + '</span></button>'; }).join('') + '</div>';
-  h += '<div class="mapbox">' + (MAP_OK ? '<iframe id="gmap" title="' + esc(cur.name) + ' 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + mapUrl(cur) + '"></iframe>' : '<div class="nomap">' + ART.suitcase() + '<strong>지도는 실제 사이트에서 표시됩니다</strong><span>구글 지도에서 확인해 주세요.</span></div>') + '<div class="mf"><span id="gaddr">' + esc(cur.address) + '</span><div class="mf-btns"><button type="button" class="copybtn" id="gcopy" data-copyaddr="' + esc(cur.address) + '">주소 복사</button><a class="st-go" id="gbrand" href="' + (oneB ? '/#/search/' + encodeURIComponent(oneB.ko) : '/#/brands') + '"' + (oneB ? '' : ' hidden') + '>' + (oneB ? esc(oneB.ko) + ' 상품 보기' : '') + '</a><a id="glink" target="_blank" rel="noopener" href="' + gUrl(cur) + '">구글 지도 길찾기 ↗</a></div></div><div class="st-bchips" id="gbrands"' + (multiHtml ? '' : ' hidden') + '>' + multiHtml + '</div></div></div>';
+  h += '<div class="mapbox">' + (MAP_OK ? '<iframe id="gmap" title="' + esc(cur.name) + ' 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + mapUrl(cur) + '"></iframe>' : '<div class="nomap">' + ART.suitcase() + '<strong>지도는 실제 사이트에서 표시됩니다</strong><span>구글 지도에서 확인해 주세요.</span></div>') + '<div class="mf"><span id="gaddr">' + esc(cur.address) + '</span><div class="mf-btns"><button type="button" class="copybtn" id="gcopy" data-copyaddr="' + esc(cur.address) + '">주소 복사</button><a class="telbtn" id="gtel" href="' + esc(curTel || '#') + '"' + (curTel ? '' : ' hidden') + '>전화 걸기</a><a class="st-go" id="gbrand" href="' + (oneB ? '/#/search/' + encodeURIComponent(oneB.ko) : '/#/brands') + '"' + (oneB ? '' : ' hidden') + '>' + (oneB ? esc(oneB.ko) + ' 상품 보기' : '') + '</a><a id="glink" target="_blank" rel="noopener" href="' + gUrl(cur) + '">구글 지도 길찾기 ↗</a></div></div><div class="st-bchips" id="gbrands"' + (multiHtml ? '' : ' hidden') + '>' + multiHtml + '</div></div></div>';
   return h;
 }
 function pickAllStore(i){
@@ -1122,6 +1123,7 @@ function pickAllStore(i){
   var f = document.getElementById('gmap'); if (f) { f.src = mapUrl(cur); f.title = cur.name + ' 위치 지도'; }
   var ga = document.getElementById('gaddr'); if (ga) ga.textContent = cur.address;
   var gc = document.getElementById('gcopy'); if (gc) gc.dataset.copyaddr = cur.address;
+  var gt = document.getElementById('gtel'); if (gt) { var th = telHref(cur); if (th) { gt.href = th; gt.hidden = false; } else { gt.hidden = true; } }
   var gl = document.getElementById('glink'); if (gl) gl.href = gUrl(cur);
   var gb = document.getElementById('gbrand');
   var oneB = cur.brands && cur.brands.length === 1 ? cur.brands[0] : null;
@@ -1137,7 +1139,13 @@ function pickAllStore(i){
   }
 }
 function telHref(st){
-  var raw = String((st && (st.tel || st.phone)) || '').trim();
+  if (!st) return '';
+  var raw = String(st.tel || st.phone || '').trim();
+  if (!raw) {
+    var hay = [st.hours, st.note, st.area, st.name, st.address].filter(Boolean).join(' ');
+    var m = hay.match(/TEL\s*[:：]?\s*(\+?\d[\d\- ]{6,16}\d)/i);
+    if (m) raw = m[1];
+  }
   var num = raw.replace(/[^+0-9]/g, '');
   return num ? 'tel:' + num : '';
 }
@@ -1168,12 +1176,19 @@ function latinName(d){
 }
 function jpAskText(s){
   var sz = S.jpSz || '', code = String(s.code || '').toUpperCase(), nm = latinName(s);
+  var sp = sz.indexOf(' / ');
+  var col = sp >= 0 ? sz.slice(0, sp).trim() : '';
+  var szOnly = sp >= 0 ? sz.slice(sp + 3).trim() : sz;
+  var hasCol = !!(col && szOnly);
   if (S.jpM === 'call') {
-    return {ja: 'お忙しいところ失礼します。在庫を確認したいのですが、\n' + s.brand + 'の品番「' + code + '」' + (nm ? '（' + nm + '）' : '') + '、サイズ' + (sz || '〇〇') + 'の在庫はございますか？\n近いうちにお店に伺う予定です。取り置きはお願いできますか？',
-      ko: '바쁘신데 실례합니다. 재고를 확인하고 싶은데요, ' + s.brand + ' 품번 「' + code + '」, 사이즈 ' + (sz || '○○') + ' 재고 있나요? 조만간 매장에 갈 예정인데, 따로 보관해 주실 수 있나요?'};
+    var jaSpec = hasCol ? 'カラー' + col + '、サイズ' + szOnly : 'サイズ' + (sz || '〇〇');
+    var koSpec = hasCol ? '색상 ' + col + '·사이즈 ' + szOnly : '사이즈 ' + (sz || '○○');
+    return {ja: 'お忙しいところ失礼します。在庫を確認したいのですが、\n' + s.brand + 'の品番「' + code + '」' + (nm ? '（' + nm + '）' : '') + '、' + jaSpec + 'の在庫はございますか？\n近いうちにお店に伺う予定です。取り置きはお願いできますか？',
+      ko: '바쁘신데 실례합니다. 재고를 확인하고 싶은데요, ' + s.brand + ' 품번 「' + code + '」, ' + koSpec + ' 재고 있나요? 조만간 매장에 갈 예정인데, 따로 보관해 주실 수 있나요?'};
   }
-  return {ja: 'すみません、この商品の在庫はありますか？\nブランド：' + s.brand + '\n品番：' + code + (nm ? '\n商品名：' + nm : '') + '\nサイズ：' + (sz || '（　　）') + '\n免税で購入できますか？',
-    ko: '실례합니다, 이 상품 재고가 있나요? 브랜드·품번' + (nm ? '·상품명' : '') + '·사이즈를 보여 드리고, 마지막 줄은 「면세로 살 수 있나요?」라는 뜻입니다.'};
+  var showLine = hasCol ? 'カラー：' + col + ' / サイズ：' + szOnly : 'サイズ：' + (sz || '（　　）');
+  return {ja: 'すみません、この商品の在庫はありますか？\nブランド：' + s.brand + '\n品番：' + code + (nm ? '\n商品名：' + nm : '') + '\n' + showLine + '\n免税で購入できますか？',
+    ko: '실례합니다, 이 상품 재고가 있나요? 브랜드·품번' + (nm ? '·상품명' : '') + (hasCol ? '·색상·사이즈' : '·사이즈') + '를 보여 드리고, 마지막 줄은 「면세로 살 수 있나요?」라는 뜻입니다.'};
 }
 function jpAskInner(s){
   var t = jpAskText(s);
