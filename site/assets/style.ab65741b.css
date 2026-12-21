@@ -1690,7 +1690,7 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .sz-stock-note{margin:6px 0 0;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;word-break:keep-all}
 .jpask .chips2 button.st-ok{color:#111;font-weight:800;border-color:#111}
 .jpask .chips2 button.st-out{color:#666;text-decoration:line-through;opacity:.75}
-.jpask .chips2 button.st-out.on{color:#fff;opacity:1}
+.jpask .chips2 button.st-ok.on,.jpask .chips2 button.st-out.on{background:#111;border-color:#111;color:#fff;opacity:1}
 .mapbox .mf a.telbtn{background:#111;color:#fff;font-weight:700;padding:6px 12px;border-radius:999px;text-decoration:none;font-size:var(--t-caption);line-height:var(--t-caption-lh);white-space:nowrap}
 .mapbox .mf a.telbtn[hidden]{display:none}
 .cbadge.tax .tx-mb{display:none}
