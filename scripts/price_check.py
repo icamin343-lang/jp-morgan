@@ -26,6 +26,8 @@ import datetime as dt
 import html as htmlmod
 import json
 import re
+import shutil
+import subprocess
 import sys
 import time
 import urllib.error
@@ -38,8 +40,8 @@ DATA = ROOT / "data" / "products.json"
 REVIEW = ROOT / "data" / "price_review.json"
 CANDIDATES = ROOT / "data" / "kr_url_candidates.json"
 
-UA = "KIRAKIRA-PriceCheck/1.0 (+https://kirakira-3f0c2.web.app; weekly public price check)"
-DELAY = 2.0          # 같은 매장 요청 사이 쉬는 시간(초)
+UA = "KIRAKIRA-PriceCheck/1.0 (+https://kirakira-3f0c2.web.app; daily public price and stock check)"
+DELAY = 0.8          # 같은 매장 요청 사이 쉬는 시간(초, 0.5초 이상 유지)
 THRESHOLD = 0.20     # 이보다 크게 바뀌면 확인 필요
 KST = dt.timezone(dt.timedelta(hours=9))
 
@@ -56,29 +58,53 @@ def today() -> str:
     return dt.datetime.now(KST).date().isoformat()
 
 
+_CURL = shutil.which("curl")
+_MAC_CURL_HOSTS = {"www.diverse-web.com", "crouka.store"}
+
+
 def fetch(url: str) -> tuple[int, str, str]:
-    """(상태코드, 최종주소, 본문). 같은 호스트는 DELAY 간격, 429는 한 번 기다렸다 재시도."""
+    """(상태코드, 최종주소, 본문). 같은 호스트는 DELAY 간격, 실패 시 재요청하지 않음."""
     host = urllib.parse.urlparse(url).netloc
     wait = DELAY - (time.time() - _last_hit.get(host, 0))
     if wait > 0:
         time.sleep(wait)
-    for attempt in range(2):
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko,ja;q=0.8,en;q=0.5"})
+    if _CURL and sys.platform == "darwin" and host in _MAC_CURL_HOSTS:
+        marker = "\n__KK_META__"
         try:
-            with urllib.request.urlopen(req, timeout=25) as r:
-                _last_hit[host] = time.time()
-                return r.status, r.geturl(), r.read().decode("utf-8", "replace")
-        except urllib.error.HTTPError as e:
+            cp = subprocess.run(
+                [
+                    _CURL, "-sS", "-L", "--max-time", "25",
+                    "-A", UA,
+                    "-H", "Accept-Language: ko,ja;q=0.8,en;q=0.5",
+                    "-w", f"{marker}%{{http_code}}\t%{{url_effective}}",
+                    url,
+                ],
+                capture_output=True,
+                timeout=30,
+            )
             _last_hit[host] = time.time()
-            if e.code == 429 and attempt == 0:
-                ra = e.headers.get("Retry-After") or "30"
-                time.sleep(min(int(ra) if ra.isdigit() else 30, 60))
-                continue
-            return e.code, url, ""
-        except Exception as e:  # 네트워크 오류
+            raw = cp.stdout.decode("utf-8", "replace")
+            if marker in raw:
+                body, meta = raw.rsplit(marker, 1)
+                parts = meta.split("\t", 1)
+                code = int(parts[0]) if parts[0].isdigit() else 0
+                final_url = parts[1].strip() if len(parts) > 1 and parts[1].strip() else url
+                return code, final_url, body
+            return 0, url, f"ERROR curl rc={cp.returncode}"
+        except Exception as e:
             _last_hit[host] = time.time()
             return 0, url, f"ERROR {type(e).__name__}: {e}"
-    return 429, url, ""
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko,ja;q=0.8,en;q=0.5"})
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            _last_hit[host] = time.time()
+            return r.status, r.geturl(), r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        _last_hit[host] = time.time()
+        return e.code, url, ""
+    except Exception as e:  # 네트워크 오류
+        _last_hit[host] = time.time()
+        return 0, url, f"ERROR {type(e).__name__}: {e}"
 
 
 def blocked(final_url: str, body: str) -> bool:
@@ -90,6 +116,46 @@ def norm(s: str) -> str:
 
 
 # ---------- 일본 ----------
+
+def _extract_stock(p: dict) -> list[dict]:
+    """Shopify 상품 .js의 variants에서 사이즈별 재고 [{'s': 이름, 'ok': bool}] 추출."""
+    variants = p.get("variants") or []
+    if not variants:
+        return []
+    opt1s = {str(v.get("option1") or "").strip() for v in variants if v.get("option1")}
+    opt2s = {str(v.get("option2") or "").strip() for v in variants if v.get("option2")}
+    has_opt2 = bool(opt2s)
+    out: list[dict] = []
+    idx_by_s: dict[str, int] = {}
+    for v in variants:
+        raw_title = " ".join(str(v.get("title") or "").split())
+        o1 = " ".join(str(v.get("option1") or "").split())
+        o2 = " ".join(str(v.get("option2") or "").split())
+        if not raw_title and not o1:
+            continue
+        if (raw_title or o1).lower() == "default title":
+            continue
+        if has_opt2:
+            if len(opt1s) > 1 and len(opt2s) > 1:
+                label = raw_title or f"{o1} / {o2}".strip(" /")
+            elif len(opt1s) == 1 and o2:
+                label = o2
+            elif len(opt2s) == 1 and o1:
+                label = o1
+            else:
+                label = raw_title or o1 or o2
+        else:
+            label = o1 or raw_title
+        if not label or label.lower() == "default title":
+            continue
+        ok = bool(v.get("available"))
+        if label in idx_by_s:
+            out[idx_by_s[label]]["ok"] = out[idx_by_s[label]]["ok"] or ok
+        else:
+            idx_by_s[label] = len(out)
+            out.append({"s": label, "ok": ok})
+    return out
+
 
 def check_jp(item: dict) -> dict:
     url = item.get("url") or ""
@@ -105,11 +171,15 @@ def check_jp(item: dict) -> dict:
         price = round(int(p["price"]) / 100)
         compare = round(int(p.get("compare_at_price") or 0) / 100)
         avail = any(v.get("available") for v in p.get("variants", []))
+        stock = _extract_stock(p)
     except Exception as e:
         return {"error": f"일본 가격 형식 이상 ({type(e).__name__})"}
-    out = {"price": price, "soldOut": not avail}
+    out: dict = {"price": price, "soldOut": not avail}
+    if stock:
+        out["stock"] = stock
     if compare > price:  # 세일 중: 사이트 기준은 정가, 세일가는 따로 기록
-        out = {"price": compare, "sale": price, "soldOut": not avail}
+        out["price"] = compare
+        out["sale"] = price
     return out
 
 
@@ -223,6 +293,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--map", action="store_true", help="한국 상품 주소 찾기")
     ap.add_argument("--check", action="store_true", help="가격 확인")
+    ap.add_argument("--jp-only", action="store_true", help="일본 Shopify 매장만 확인")
     ap.add_argument("--apply", action="store_true", help="데이터 파일에 반영")
     ap.add_argument("--limit", type=int, default=0, help="시험용: 앞에서 N개만")
     ap.add_argument("--summary", default="", help="마크다운 요약을 쓸 파일")
@@ -263,13 +334,14 @@ def main() -> int:
                   f"- 검색 실패: {failed}개", ""]
 
     if a.check:
-        review, stats = [], {"jp_ok": 0, "jp_upd": 0, "kr_ok": 0, "kr_upd": 0, "soldout": 0, "err": 0, "skip": 0}
+        review, stats = [], {"jp_ok": 0, "jp_upd": 0, "kr_ok": 0, "kr_upd": 0, "soldout": 0, "stock_ok": 0, "stock_upd": 0, "err": 0, "skip": 0}
         rng = list(enumerate(items))
         if a.limit:
             rng = rng[: a.limit]
+        sides = (("jp", check_jp, "yen", "jpCheckedAt"),) if a.jp_only else (("jp", check_jp, "yen", "jpCheckedAt"), ("kr", check_kr, "kr", "checkedAt"))
         for i, it in rng:
             label = f'{it["brand"]} {it["name"]}'
-            for side, fn, key, datekey in (("jp", check_jp, "yen", "jpCheckedAt"), ("kr", check_kr, "kr", "checkedAt")):
+            for side, fn, key, datekey in sides:
                 if side == "jp" and not it.get("url"):
                     continue
                 if side == "kr" and not it.get("krUrl"):
@@ -288,6 +360,13 @@ def main() -> int:
                         it["jpSoldOut"] = r["soldOut"]
                     if r["soldOut"]:
                         stats["soldout"] += 1
+                if side == "jp" and r.get("stock"):
+                    stats["stock_ok"] += 1
+                    if it.get("jpStock") != r["stock"]:
+                        stats["stock_upd"] += 1
+                    if a.apply:
+                        it["jpStock"] = r["stock"]
+                        it["jpStockAt"] = day
                 if side == "jp" and a.apply:
                     if r.get("sale"):
                         it["jpSale"] = r["sale"]
@@ -299,6 +378,10 @@ def main() -> int:
                     else:
                         it.pop("krSale", None)
                 old, new = it.get(key) or 0, r["price"]
+                if side == "jp" and old and abs(new * 1.1 - old) / old < 0.005:
+                    # 해외 IP(한국 등) 접속 시 Shopify가 소비세 10%를 뺀 금액을 내려주는 경우 기존 세금 포함 정가 유지
+                    stats["jp_ok"] += 1
+                    continue
                 change = abs(new - old) / old if old else 1.0
                 if change > THRESHOLD:
                     review.append({"i": i, "item": label, "side": side, "reason": f"가격이 {change:.0%} 바뀜",
@@ -310,9 +393,10 @@ def main() -> int:
                 if a.apply:
                     it[key] = new
                     it[datekey] = day
-        REVIEW.write_text(json.dumps({"date": day, "items": review}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        if not a.jp_only:
+            REVIEW.write_text(json.dumps({"date": day, "items": review}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         lines += ["### 가격 확인",
-                  f"- 일본 확인 {stats['jp_ok']}개 (가격 바뀜 {stats['jp_upd']}개, 일본 품절 {stats['soldout']}개)",
+                  f"- 일본 확인 {stats['jp_ok']}개 (가격 바뀜 {stats['jp_upd']}개, 일본 품절 {stats['soldout']}개, 사이즈별 재고 {stats['stock_ok']}개)",
                   f"- 한국 확인 {stats['kr_ok']}개 (가격 바뀜 {stats['kr_upd']}개)",
                   f"- 확인 필요 {len(review)}개 (20% 넘는 변동 또는 읽기 실패)",
                   f"- 자동 대상 아님 {stats['skip']}개", ""]
