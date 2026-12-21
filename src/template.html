@@ -1713,6 +1713,15 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .bp-cbtn:hover{border-color:#111}
 .bp-cbtn.on{background:#111;border-color:#111;color:#fff}
 .bp-others{padding-bottom:28px}
+.cbadge.part{background:#F4F4F4;color:#333;border:1px solid #DCDCDC}
+.szc i.st-ok{background:#fff;border:1.5px solid #111;color:#111;font-weight:800}
+.szc i.st-out{background:#F4F4F4;border:1px solid #E5E5E5;color:#666;text-decoration:line-through;opacity:.75;font-weight:500}
+.sz-stock-note{margin:6px 0 0;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;word-break:keep-all}
+.jpask .chips2 button.st-ok{color:#111;font-weight:800;border-color:#111}
+.jpask .chips2 button.st-out{color:#666;text-decoration:line-through;opacity:.75}
+.jpask .chips2 button.st-out.on{color:#fff;opacity:1}
+.mapbox .mf a.telbtn{background:#111;color:#fff;font-weight:700;padding:6px 12px;border-radius:999px;text-decoration:none;font-size:var(--t-caption);line-height:var(--t-caption-lh);white-space:nowrap}
+.mapbox .mf a.telbtn[hidden]{display:none}
 .cbadge.tax .tx-mb{display:none}
 @media (max-width:760px){
   .cbadge{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -2181,9 +2190,20 @@ function itemNameHtml(d){
   var main = esc(itemTitle(d)), orig = itemOrig(d);
   return main + (orig ? '<span class="nm-orig">' + esc(orig) + '</span>' : '');
 }
+function partialStock(d){
+  if (!d || !Array.isArray(d.jpStock) || !d.jpStock.length || soldOut(d)) return false;
+  var hasOk = false, hasOut = false;
+  d.jpStock.forEach(function(x){ if (x.ok) hasOk = true; else hasOut = true; });
+  return hasOk && hasOut;
+}
+function mdDate(s){
+  var m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+  return m ? (+m[2]) + '월 ' + (+m[3]) + '일' : '';
+}
 function itemBadgesHtml(d){
   var out = [];
   if (soldOut(d)) out.push('<span class="cbadge so">일본 온라인 품절</span>');
+  else if (partialStock(d)) out.push('<span class="cbadge part">일부 사이즈 재고</span>');
   if (d.yen && d.yen < 5500) out.push('<span class="cbadge min">단독 면세 불가 (5,000엔 미만)</span>');
   if (d.duty) out.push('<span class="cbadge tax"><span class="tx-pc">관세 ' + fmt(d.duty) + '원 포함 ($800↑)</span><span class="tx-mb">관세 포함 ($800↑)</span></span>');
   else if (d.jp && LIMIT && d.jp > LIMIT) out.push('<span class="cbadge tax">관세 별도 ($800↑)</span>');
@@ -2547,10 +2567,18 @@ function sizeGuideHtml(s){
   '</div></details>';
 }
 function specHtml(s){
-  if (!s.mat && !s.sz && !s.ms) return '<div class="spec"><small>소재·사이즈 정보는 아직 확인 중입니다.</small></div>';
+  var hasStock = Array.isArray(s.jpStock) && s.jpStock.length > 0;
+  if (!s.mat && !s.sz && !s.ms && !hasStock) return '<div class="spec"><small>소재·사이즈 정보는 아직 확인 중입니다.</small></div>';
   var h = '<div class="spec">';
   if (s.mat) h += '<div class="sr"><span>소재</span><b>' + esc(s.mat).replace(/ (\d+(\.\d+)?%)/g, '\u00a0$1') + '</b></div>';
-  if (s.sz && s.sz.length) h += '<div class="sr"><span>사이즈</span><div class="szc">' + s.sz.map(function(z){ return '<i>' + esc(z) + '</i>'; }).join('') + '</div></div>' + sizeHelp(s);
+  if (hasStock) {
+    var stDt = mdDate(s.jpStockAt || s.jpCheckedAt);
+    h += '<div class="sr"><span>사이즈</span><div><div class="szc">' + s.jpStock.map(function(x){
+      return '<i class="' + (x.ok ? 'st-ok' : 'st-out') + '" title="' + (x.ok ? '온라인 재고 있음' : '온라인 품절') + '">' + esc(x.s) + '</i>';
+    }).join('') + '</div><p class="sz-stock-note">일본 온라인 재고' + (stDt ? ' · ' + esc(stDt) + ' 확인' : '') + ' · 매장 재고는 다를 수 있어요</p></div></div>' + sizeHelp(s);
+  } else if (s.sz && s.sz.length) {
+    h += '<div class="sr"><span>사이즈</span><div class="szc">' + s.sz.map(function(z){ return '<i>' + esc(z) + '</i>'; }).join('') + '</div></div>' + sizeHelp(s);
+  }
   if (s.ms && s.ms.length) {
     var cols = [], rows = s.ms.map(function(r){
       var m = {};
@@ -2867,16 +2895,22 @@ function pickAllStore(i){
     gbs.hidden = !mh;
   }
 }
+function telHref(st){
+  var raw = String((st && (st.tel || st.phone)) || '').trim();
+  var num = raw.replace(/[^+0-9]/g, '');
+  return num ? 'tel:' + num : '';
+}
 function mapSection(keys){
   var withSt = keys.filter(function(k){ return storesOf(k).length; });
   if (!withSt.length) return '<div class="empty" style="margin-top:12px">' + ART.suitcase() + '<span>이 브랜드의 일본 매장 정보를 정리하고 있습니다. 가격 출처의 일본 매장·온라인숍에서도 구할 수 있습니다.</span></div>';
   if (withSt.indexOf(S.mapB) === -1) { S.mapB = withSt[0]; S.mapI = 0; }
   var st = storesOf(S.mapB), cur = st[S.mapI] || st[0];
+  var curTel = telHref(cur);
   var h = '';
   if (withSt.length > 1) h += '<div class="chips" style="margin-top:12px">' + withSt.map(function(k){ return '<button type="button" class="chip' + (S.mapB===k?' on':'') + '" data-mb="' + esc(k) + '">' + esc(B[k] ? B[k].ko : k) + ' 매장 ' + storesOf(k).length + '곳</button>'; }).join('') + '</div>';
   var miss = keys.filter(function(k){ return !storesOf(k).length; });
   h += '<div class="mapwrap"><div class="slist">' + st.map(function(x, i){ return '<button type="button" class="sbtn' + (x === cur ? ' on' : '') + '" data-ms="' + i + '">' + (x.ps ? '<span class="pstag">가격 확인 매장</span>' : '') + '<span class="c">' + esc(x.city) + '</span><span class="n">' + esc(x.name) + '</span><span class="a">' + esc(x.area) + '</span><span class="a">' + esc(x.hours) + '</span></button>'; }).join('') + '</div>';
-  h += '<div class="mapbox">' + (MAP_OK ? '<iframe id="gmap" title="' + esc(cur.name) + ' 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + mapUrl(cur) + '"></iframe>' : '<div class="nomap">' + ART.suitcase() + '<strong>지도는 실제 사이트에서 표시됩니다</strong><span>미리보기 화면에서는 외부 지도를 불러올 수 없습니다. 아래 버튼으로 구글 지도에서 확인해 주세요.</span></div>') + '<div class="mf"><span id="gaddr">' + esc(cur.address) + '</span><div class="mf-btns"><button type="button" class="copybtn" id="gcopy" data-copyaddr="' + esc(cur.address) + '">주소 복사</button><a id="glink" target="_blank" rel="noopener" href="' + gUrl(cur) + '">구글 지도에서 길찾기 ↗</a></div></div></div></div>';
+  h += '<div class="mapbox">' + (MAP_OK ? '<iframe id="gmap" title="' + esc(cur.name) + ' 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + mapUrl(cur) + '"></iframe>' : '<div class="nomap">' + ART.suitcase() + '<strong>지도는 실제 사이트에서 표시됩니다</strong><span>미리보기 화면에서는 외부 지도를 불러올 수 없습니다. 아래 버튼으로 구글 지도에서 확인해 주세요.</span></div>') + '<div class="mf"><span id="gaddr">' + esc(cur.address) + '</span><div class="mf-btns"><button type="button" class="copybtn" id="gcopy" data-copyaddr="' + esc(cur.address) + '">주소 복사</button><a class="telbtn" id="gtel" href="' + esc(curTel || '#') + '"' + (curTel ? '' : ' hidden') + '>전화 걸기</a><a id="glink" target="_blank" rel="noopener" href="' + gUrl(cur) + '">구글 지도에서 길찾기 ↗</a></div></div></div></div>';
   if (miss.length) {
     var mNames = miss.map(function(k){ if (String(k).charAt(0) === '@') { var dd = ALL[+String(k).slice(1)]; k = dd ? dd.brand : k; } else if (String(k).charAt(0) === '#') { k = String(k).slice(1); } return B[k] ? B[k].ko : k; });
     var mLast = mNames.pop();
@@ -2907,10 +2941,16 @@ function jpAskInner(s){
 function jpAskHtml(s){
   if (!s.code) return '';
   if (S.jpFor !== s.id) { S.jpFor = s.id; S.jpSz = ''; S.jpM = S.jpM || 'show'; }
-  var szs = (s.sz || []).map(String).filter(function(x){ return x.length <= 8; });
+  var hasStock = Array.isArray(s.jpStock) && s.jpStock.length > 0;
+  var szItems = hasStock
+    ? s.jpStock.filter(function(x){ return x && x.s && String(x.s).length <= 24; }).map(function(x){ return {s: String(x.s), ok: !!x.ok}; })
+    : (s.sz || []).map(String).filter(function(x){ return x.length <= 8; }).map(function(x){ return {s: x, ok: null}; });
   return '<div class="jpask" id="jpAsk" data-jpid="' + s.id + '"><h3>매장에 재고를 물어보는 일본어</h3><p class="lead">매장에서는 화면을 직원에게 보여 주고, 전화로는 그대로 읽어 주세요. 사이즈를 고르면 문장에 들어갑니다.</p>' +
     '<div class="seg" role="group" aria-label="문의 방법"><button type="button" data-jpm="show" class="' + (S.jpM !== 'call' ? 'on' : '') + '">매장에서 보여 주기</button><button type="button" data-jpm="call" class="' + (S.jpM === 'call' ? 'on' : '') + '">전화로 묻기</button></div>' +
-    (szs.length ? '<div class="chips2" role="group" aria-label="사이즈">' + szs.map(function(z){ return '<button type="button" data-jpsz="' + esc(z) + '" class="' + (S.jpSz === z ? 'on' : '') + '" aria-pressed="' + (S.jpSz === z) + '">' + esc(z) + '</button>'; }).join('') + '</div>' : '') +
+    (szItems.length ? '<div class="chips2" role="group" aria-label="사이즈">' + szItems.map(function(z){
+      var stCls = z.ok === true ? ' st-ok' : (z.ok === false ? ' st-out' : '');
+      return '<button type="button" data-jpsz="' + esc(z.s) + '" class="' + (S.jpSz === z.s ? 'on' : '') + stCls + '" aria-pressed="' + (S.jpSz === z.s) + '">' + esc(z.s) + '</button>';
+    }).join('') + '</div>' : '') +
     '<div id="jpBox">' + jpAskInner(s) + '</div><button type="button" class="copybtn" data-jpcopy="1">일본어 문장 복사</button></div>';
 }
 function paintJpAsk(){
@@ -2931,6 +2971,7 @@ function pickStore(i){
   var f = document.getElementById('gmap'); if (f) { f.src = mapUrl(cur); f.title = cur.name + ' 위치 지도'; }
   document.getElementById('gaddr').textContent = cur.address;
   var gc = document.getElementById('gcopy'); if (gc) gc.dataset.copyaddr = cur.address;
+  var gt = document.getElementById('gtel'); if (gt) { var th = telHref(cur); if (th) { gt.href = th; gt.hidden = false; } else { gt.hidden = true; } }
   document.getElementById('glink').href = gUrl(cur);
 }
 function cmpRow(d, max){

@@ -1684,6 +1684,15 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .bp-cbtn:hover{border-color:#111}
 .bp-cbtn.on{background:#111;border-color:#111;color:#fff}
 .bp-others{padding-bottom:28px}
+.cbadge.part{background:#F4F4F4;color:#333;border:1px solid #DCDCDC}
+.szc i.st-ok{background:#fff;border:1.5px solid #111;color:#111;font-weight:800}
+.szc i.st-out{background:#F4F4F4;border:1px solid #E5E5E5;color:#666;text-decoration:line-through;opacity:.75;font-weight:500}
+.sz-stock-note{margin:6px 0 0;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;word-break:keep-all}
+.jpask .chips2 button.st-ok{color:#111;font-weight:800;border-color:#111}
+.jpask .chips2 button.st-out{color:#666;text-decoration:line-through;opacity:.75}
+.jpask .chips2 button.st-out.on{color:#fff;opacity:1}
+.mapbox .mf a.telbtn{background:#111;color:#fff;font-weight:700;padding:6px 12px;border-radius:999px;text-decoration:none;font-size:var(--t-caption);line-height:var(--t-caption-lh);white-space:nowrap}
+.mapbox .mf a.telbtn[hidden]{display:none}
 .cbadge.tax .tx-mb{display:none}
 @media (max-width:760px){
   .cbadge{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
