@@ -2149,6 +2149,33 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 .msearch input{width:100%}
 .msearch button{flex:none}
 @media (max-width:760px){header.top .fx{margin-right:auto!important}}
+/* 상품 카드: 가격 아래 작은 설명(환급 후 + 관세·KREAM 최저가)이 잘리지 않게 한 줄을 다 쓴다 */
+.grid .card .rows .row{align-items:start}
+.grid .card .rl-src,.card .rows .rl-src{overflow:visible;text-overflow:clip;max-width:none}
+/* 브랜드 로고: 상자보다 넓어지지 않게 */
+.bt .blogo img{max-width:min(148px,100%)!important}
+/* 제보 보내기·필터 켜짐 표시: 빨강은 절약 숫자에만 */
+.rp-sub,.rk-mob-toggles .toggle.on{background:var(--n-ink)!important;color:#fff!important}
+.rp-sub:hover{background:#000!important}
+.rk-fbtn .rk-fcnt{background:#fff!important;color:var(--n-ink)!important}
+/* 필터 상자 안: 끝부분 흐림을 상자 색에 맞춤 */
+.rk-fpanel .hscroll::after{background:linear-gradient(90deg,rgba(246,246,246,0),#F6F6F6 92%)}
+@media (max-width:760px){
+  /* 검색 상자: 버튼 양옆 여백 같게 */
+  .searchbox .search .go,.sr-top .search .go,.search .go{width:calc(100% + 10px);flex:1 0 calc(100% + 10px);margin-left:-10px}
+  /* 순위: 첫 줄 보기 방식 + 필터, 둘째 줄 정렬 */
+  .rk-tb .rk-ctrl-row{display:contents}
+  .rk-tb .rk-ctrl-row .seg:first-child{order:1;flex:none!important;width:auto!important}
+  .rk-tb .rk-ctrl-row .seg:first-child button{flex:none!important}
+  .rk-tb .rk-fbtn{order:2;margin-left:auto;min-height:36px;padding:7px 14px;font-size:13px}
+  .rk-tb .rk-ctrl-row .seg:last-child{order:3;flex:1 1 100%;display:flex}
+  .rk-tb .rk-ctrl-row .seg:last-child button{flex:1}
+  .rk-tb .seg button{padding:7px 14px!important;font-size:13px!important}
+}
+/* 브랜드별 순위: 순위 숫자는 무채색, 휴대폰은 아래 줄을 위아래 두 줄로 */
+.lb .rk,.lb:first-child .rk{background:#EFEFEF!important;color:var(--n-ink)!important}
+.lb .vv .p,.lb .vv .p small{white-space:nowrap}
+@media (max-width:760px){.lb .vv{flex-direction:column;align-items:flex-start;gap:2px;text-align:left}}
 /* 홈 첫 화면: 소개 문장과 환율 문장 간격 */
 .lbk-copy .lbk-trust{margin-top:16px!important}
 </style>
@@ -3045,7 +3072,7 @@ function specHtml(s){
     });
     h += '<details id="msDet"><summary>실측 사이즈 보기 (cm)</summary><div class="mt"><table><thead><tr><th>사이즈</th>' + cols.map(function(c){ return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.map(function(r){ return '<tr><td>' + esc(r[0]) + '</td>' + cols.map(function(c){ return '<td>' + esc(r[1][c] || '-') + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></details>';
   }
-  h += '<small>출처: ' + esc(s.spSrc || '판매처') + ' 상품 설명을 번역해 정리했습니다. 실측은 판매처 기준이며 개체마다 1~2cm 차이가 날 수 있습니다.</small></div>';
+  h += '<small>출처: ' + esc(String(s.spSrc || '판매처').replace(/\s*상품 설명$/, '')) + ' 상품 설명을 번역해 정리했습니다. 실측은 판매처 기준이며 개체마다 1~2cm 차이가 날 수 있습니다.</small></div>';
   return h;
 }
 var KRD = 0; try { KRD = +localStorage.getItem('jp_krd') || 0; } catch (e) {}
@@ -3400,7 +3427,7 @@ function mapSection(keys){
     var mLast = mNames.pop();
     h += '<p class="note">' + esc((mNames.length ? mNames.join(', ') + ', ' : '') + josa(mLast, '은/는')) + ' 매장 정보를 정리하고 있습니다.</p>';
   }
-  h += '<p class="note">매장 정보 ' + SJ.checkedAt + ' 확인 · 방문 전 영업시간과 재고를 확인해 주세요. <a href="#/stores">전체 일본 매장 ' + allStores().length + '곳 지도로 보기 →</a></p>';
+  h += '<p class="note">매장 정보 ' + SJ.checkedAt + ' 확인 · 방문 전 영업시간과 재고를 확인해 주세요. <a href="#/stores">전체 일본 매장 ' + allStores().length + '곳 지도로 보기\u00a0→</a></p>';
   return h;
 }
 /* 매장 재고 문의 일본어 문구 */

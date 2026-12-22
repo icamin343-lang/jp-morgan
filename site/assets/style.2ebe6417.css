@@ -2120,5 +2120,32 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 .msearch input{width:100%}
 .msearch button{flex:none}
 @media (max-width:760px){header.top .fx{margin-right:auto!important}}
+/* 상품 카드: 가격 아래 작은 설명(환급 후 + 관세·KREAM 최저가)이 잘리지 않게 한 줄을 다 쓴다 */
+.grid .card .rows .row{align-items:start}
+.grid .card .rl-src,.card .rows .rl-src{overflow:visible;text-overflow:clip;max-width:none}
+/* 브랜드 로고: 상자보다 넓어지지 않게 */
+.bt .blogo img{max-width:min(148px,100%)!important}
+/* 제보 보내기·필터 켜짐 표시: 빨강은 절약 숫자에만 */
+.rp-sub,.rk-mob-toggles .toggle.on{background:var(--n-ink)!important;color:#fff!important}
+.rp-sub:hover{background:#000!important}
+.rk-fbtn .rk-fcnt{background:#fff!important;color:var(--n-ink)!important}
+/* 필터 상자 안: 끝부분 흐림을 상자 색에 맞춤 */
+.rk-fpanel .hscroll::after{background:linear-gradient(90deg,rgba(246,246,246,0),#F6F6F6 92%)}
+@media (max-width:760px){
+  /* 검색 상자: 버튼 양옆 여백 같게 */
+  .searchbox .search .go,.sr-top .search .go,.search .go{width:calc(100% + 10px);flex:1 0 calc(100% + 10px);margin-left:-10px}
+  /* 순위: 첫 줄 보기 방식 + 필터, 둘째 줄 정렬 */
+  .rk-tb .rk-ctrl-row{display:contents}
+  .rk-tb .rk-ctrl-row .seg:first-child{order:1;flex:none!important;width:auto!important}
+  .rk-tb .rk-ctrl-row .seg:first-child button{flex:none!important}
+  .rk-tb .rk-fbtn{order:2;margin-left:auto;min-height:36px;padding:7px 14px;font-size:13px}
+  .rk-tb .rk-ctrl-row .seg:last-child{order:3;flex:1 1 100%;display:flex}
+  .rk-tb .rk-ctrl-row .seg:last-child button{flex:1}
+  .rk-tb .seg button{padding:7px 14px!important;font-size:13px!important}
+}
+/* 브랜드별 순위: 순위 숫자는 무채색, 휴대폰은 아래 줄을 위아래 두 줄로 */
+.lb .rk,.lb:first-child .rk{background:#EFEFEF!important;color:var(--n-ink)!important}
+.lb .vv .p,.lb .vv .p small{white-space:nowrap}
+@media (max-width:760px){.lb .vv{flex-direction:column;align-items:flex-start;gap:2px;text-align:left}}
 /* 홈 첫 화면: 소개 문장과 환율 문장 간격 */
 .lbk-copy .lbk-trust{margin-top:16px!important}

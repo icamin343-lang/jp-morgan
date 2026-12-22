@@ -873,7 +873,7 @@ function specHtml(s){
     });
     h += '<details id="msDet"><summary>실측 사이즈 보기 (cm)</summary><div class="mt"><table><thead><tr><th>사이즈</th>' + cols.map(function(c){ return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.map(function(r){ return '<tr><td>' + esc(r[0]) + '</td>' + cols.map(function(c){ return '<td>' + esc(r[1][c] || '-') + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></details>';
   }
-  h += '<small>출처: ' + esc(s.spSrc || '판매처') + ' 상품 설명을 번역해 정리했습니다. 실측은 판매처 기준이며 개체마다 1~2cm 차이가 날 수 있습니다.</small></div>';
+  h += '<small>출처: ' + esc(String(s.spSrc || '판매처').replace(/\s*상품 설명$/, '')) + ' 상품 설명을 번역해 정리했습니다. 실측은 판매처 기준이며 개체마다 1~2cm 차이가 날 수 있습니다.</small></div>';
   return h;
 }
 var KRD = 0; try { KRD = +localStorage.getItem('jp_krd') || 0; } catch (e) {}
@@ -1228,7 +1228,7 @@ function mapSection(keys){
     var mLast = mNames.pop();
     h += '<p class="note">' + esc((mNames.length ? mNames.join(', ') + ', ' : '') + josa(mLast, '은/는')) + ' 매장 정보를 정리하고 있습니다.</p>';
   }
-  h += '<p class="note">매장 정보 ' + SJ.checkedAt + ' 확인 · 방문 전 영업시간과 재고를 확인해 주세요. <a href="#/stores">전체 일본 매장 ' + allStores().length + '곳 지도로 보기 →</a></p>';
+  h += '<p class="note">매장 정보 ' + SJ.checkedAt + ' 확인 · 방문 전 영업시간과 재고를 확인해 주세요. <a href="#/stores">전체 일본 매장 ' + allStores().length + '곳 지도로 보기\u00a0→</a></p>';
   return h;
 }
 /* 매장 재고 문의 일본어 문구 */
