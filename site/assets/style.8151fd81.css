@@ -1983,3 +1983,5 @@ header.top,body.scrolled header.top{background:rgba(255,255,255,.94)!important;b
 .warn-alert-h,.warn-alert .warn-list li::before,.warn-alert .warn-red{color:var(--n-ink)!important}
 .sh h2,.blk h2,.band h2{font-size:clamp(28px,2.6vw,40px)!important;line-height:1.2!important}
 @media (max-width:760px){.hprev .rrow:nth-child(6){display:none}}
+.wrap:has(> .msearch) + .blk,.wrap:has(> .msearch) + .band,.wrap:has(> .msearch) + .guide-wrap{padding-top:28px!important;margin-top:0!important}
+.wrap:has(> .msearch) + .band{margin-top:16px!important;padding-top:48px!important}
