@@ -1860,6 +1860,11 @@ details.fold>.note{margin:0 0 12px}
 .dcta{display:none}
 @media (max-width:760px){
   .dtop.dtop2{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "p" "b";grid-template-rows:auto}
+  .dtop.dtop2{gap:0}
+  .dtop2>.dl-a{padding-bottom:6px}
+  .dtop2>.dpanel{padding-top:6px}
+  .dtop2>.dl-b{padding-top:6px}
+  .dtop2 .dimg{height:300px}
   .dcta{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:calc(61px + env(safe-area-inset-bottom));z-index:64;padding:10px 16px;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid #E5E5EA}
   .dcta a,.dcta button{min-height:48px;padding:0 18px;border:0;border-radius:999px;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:700 var(--t-body)/1 var(--font-system);text-decoration:none;cursor:pointer}
   .dcta a{background:rgba(118,118,128,.12);color:var(--ink)}
