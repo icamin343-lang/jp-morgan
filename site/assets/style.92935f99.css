@@ -1785,7 +1785,9 @@ nav.menu .nav-cart .fc{display:inline-block;min-width:18px;margin-left:4px;paddi
 .grid .card .rows .row{align-items:end}
 /* 배지가 있어도 가격 줄은 카드 아래쪽에 맞춤 */
 .grid .card .cb > .pct,.grid .card .cb > .bp-krlose{margin-top:auto}
-.grid .card .cb > .nm + .rows,.grid .card .cb > .cbadges + .rows{margin-top:auto}
+.grid .card .cb > .nm + .rows{margin-top:auto}
+.grid .card .cb > .cbadges{margin-top:auto}
+.grid .card .cb > .cbadges + .pct,.grid .card .cb > .cbadges + .bp-krlose{margin-top:4px}
 /* 4. 순위 위 품절 정렬 안내 */
 .rk-sortnote{margin:12px 0 0;padding:9px 12px;border-radius:12px;background:#F4F4F4;color:#444;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);word-break:keep-all}
 /* 5. 컴퓨터에서도 순위 필터를 「필터」 버튼 하나로 접기, 목록 사진의 「판매처 사진」 배지는 상세에만 */
