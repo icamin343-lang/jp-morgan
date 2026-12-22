@@ -590,6 +590,16 @@ function cardBrandItem(d){
   var cbtn = d.yen ? '<button type="button" class="bp-cbtn' + (inC ? ' on' : '') + '" data-cart="' + d.id + '">' + (inC ? '✓ 쇼핑 리스트 담김' : '+ 쇼핑 리스트') + '</button>' : '';
   return '<div class="bp-cell"><a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + body + '</div></a>' + cbtn + '</div>';
 }
+function brandIntroHtml(b){
+  var n = b.intro; if (!n) return '';
+  var st = (SJ.stores || {})[b.key] || [], own = st.filter(function(x){ return /직영/.test(x.name); }), etc = st.length - own.length;
+  var cities = st.map(function(x){ return x.city; }).filter(function(c, i, a){ return c && a.indexOf(c) === i; }).join('·');
+  var shop = [own.length ? '직영점 ' + own.length + '곳' : '', etc ? '취급 편집샵 ' + etc + '곳' : ''].filter(Boolean).join(', ');
+  var rows = n.facts.map(function(f){ return '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('') +
+    (shop ? '<div><dt>일본 매장</dt><dd><a href="#buy">' + shop + '</a> <span class="bi-city">(' + esc(cities) + ')</span></dd></div>' : '');
+  return '<div class="bp-intro"><p class="bi-lead">' + esc(n.lead) + '</p><details class="bi-more"' + (window.innerWidth > 760 ? ' open' : '') + '><summary>브랜드 더 알아보기</summary><p>' + esc(n.more) + '</p><dl>' + rows + '</dl><p class="bi-src">참고 ' +
+    n.src.map(function(x){ return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>'; }).join(', ') + '</p></details></div>';
+}
 function brandPage(b, keepScroll){
   var bkey = b.key, bslug = brandSlug(bkey);
   var allItems = ALL.filter(function(d){ return d.brand === bkey; });
@@ -638,14 +648,14 @@ function brandPage(b, keepScroll){
   }
   var sorted = filtered.slice().sort(bpCmp);
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button>';
-  h += '<header class="bp-head"><div class="bp-top">' +
+  h += '<header class="bp-head' + (b.intro ? ' has-intro' : '') + '"><div class="bp-main"><div class="bp-top">' +
     (lg ? '<span class="bp-logo"><img src="' + lg + '" alt="' + esc(bkey) + ' 로고" loading="eager"></span>' : '') +
     '<div class="bp-titles"><h1>' + esc(b.ko) + ' <span class="bp-en">' + esc(bkey) + '</span></h1><div class="bp-badges">' + offBadges(b.official) + '</div></div></div>' +
     banHtml +
-    '<p class="bp-meta">등록 상품 ' + allItems.length + '개' + (bMax ? ' · 가격 확인 ' + esc(dotDate(bMax)) : '') + ' · 환율 기준 ' + esc(dotDate(FX.date)) + ' (100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원)</p></header>';
+    '<p class="bp-meta">등록 상품 ' + allItems.length + '개' + (bMax ? ' · 가격 확인 ' + esc(dotDate(bMax)) : '') + '<span class="bp-fx"> · 환율 기준 ' + esc(dotDate(FX.date)) + ' (100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원)</span></p></div>' + brandIntroHtml(b) + '</header>';
   h += '<section class="bp-sec"><div class="bp-ctrl">' +
     '<div class="seg" role="group" aria-label="정렬"><button type="button" data-bpsort="pct" class="' + (S.bpSort==='pct'?'on':'') + '">절약률순</button><button type="button" data-bpsort="amt" class="' + (S.bpSort==='amt'?'on':'') + '">절약 금액순</button><button type="button" data-bpsort="low" class="' + (S.bpSort==='low'?'on':'') + '">낮은 가격순</button></div>' +
-    '<button type="button" class="toggle' + (S.bpHideSo?' on':'') + '" data-act="bpHideSo" aria-pressed="' + S.bpHideSo + '">' + (S.bpHideSo ? '✓ ' : '') + '품절 상품 빼기</button>' +
+    '<button type="button" class="toggle' + (S.bpHideSo?' on':'') + '" data-act="bpHideSo" aria-pressed="' + S.bpHideSo + '">' + (S.bpHideSo ? '✓ ' : '') + '<span>품절 <span class="bp-long">상품 </span>빼기</span></button>' +
     '</div>';
   if (presentCats.length > 2) {
     h += '<div class="bp-cats">' + hwrap('<div class="frow" role="group" aria-label="종류"><span class="fl">종류</span>' + presentCats.map(function(c){

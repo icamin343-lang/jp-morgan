@@ -2115,6 +2115,34 @@ body:has(.dtop) .blk h2,body:has(.bp-head) .blk h2,body:has(.sr-top) .blk h2{fon
 .bp-ban em{font-style:normal;color:var(--red-txt)}
 .bp-ban span{background:none!important;padding:0!important;color:var(--n-3)!important;font-size:14px!important;font-weight:500!important}
 .bp-meta{color:var(--n-3)!important}
+/* 브랜드 소개: 왼쪽 이름·절약률, 오른쪽 짧은 글과 정보 */
+.bp-intro{margin-top:18px;word-break:keep-all;color:var(--n-ink)}
+.bp-intro p{margin:0;font-size:16px;line-height:1.7}
+.bi-more>p:not(.bi-src){margin-top:10px}
+.bi-more>summary{display:flex;align-items:center;justify-content:space-between;min-height:46px;margin-top:10px;border-top:1px solid var(--n-line);border-bottom:1px solid var(--n-line);font-size:15px;font-weight:600;cursor:pointer;list-style:none}
+.bi-more>summary::-webkit-details-marker{display:none}
+.bi-more>summary::after{content:"";width:8px;height:8px;margin-right:6px;border-right:2px solid var(--n-3);border-bottom:2px solid var(--n-3);transform:rotate(45deg)}
+.bi-more[open]>summary::after{transform:rotate(-135deg)}
+.bp-intro dl{margin:16px 0 0}
+.bp-intro dl>div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--n-line);font-size:15px;line-height:1.5}
+.bp-intro dt{color:var(--n-3)}
+.bp-intro dd{margin:0}
+.bp-intro a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.bp-intro .bi-src{margin-top:10px;color:var(--n-3);font-size:13px;line-height:1.6}
+@media (min-width:761px){
+  .bp-head.has-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px 56px;align-items:start}
+  .bp-head.has-intro .bp-intro{margin-top:0}
+  .bi-more[open]>summary{display:none}
+}
+.bi-city{white-space:nowrap}
+@media (max-width:760px){
+  .bp-fx,.bp-long{display:none}
+  .bp-ctrl{gap:8px 6px!important}
+  .bp-ctrl .seg button{padding:7px 10px!important;font-size:13px!important}
+  .bp-ctrl .toggle{padding:8px 11px!important;font-size:13px!important}
+}
+/* 태블릿: 위쪽 메뉴가 잘리지 않게 환율 날짜를 줄인다 */
+@media (min-width:761px) and (max-width:960px){.fx .fxd{display:none!important}}
 /* 검색 결과: 제목 크기 맞추고 요약은 한 줄 */
 .sr-top{margin-top:28px!important}
 .sr-top h1{font-size:clamp(28px,2.6vw,40px)!important;line-height:1.2!important}
@@ -2793,6 +2821,16 @@ function cardBrandItem(d){
   var cbtn = d.yen ? '<button type="button" class="bp-cbtn' + (inC ? ' on' : '') + '" data-cart="' + d.id + '">' + (inC ? '✓ 쇼핑 리스트 담김' : '+ 쇼핑 리스트') + '</button>' : '';
   return '<div class="bp-cell"><a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + body + '</div></a>' + cbtn + '</div>';
 }
+function brandIntroHtml(b){
+  var n = b.intro; if (!n) return '';
+  var st = (SJ.stores || {})[b.key] || [], own = st.filter(function(x){ return /직영/.test(x.name); }), etc = st.length - own.length;
+  var cities = st.map(function(x){ return x.city; }).filter(function(c, i, a){ return c && a.indexOf(c) === i; }).join('·');
+  var shop = [own.length ? '직영점 ' + own.length + '곳' : '', etc ? '취급 편집샵 ' + etc + '곳' : ''].filter(Boolean).join(', ');
+  var rows = n.facts.map(function(f){ return '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('') +
+    (shop ? '<div><dt>일본 매장</dt><dd><a href="#buy">' + shop + '</a> <span class="bi-city">(' + esc(cities) + ')</span></dd></div>' : '');
+  return '<div class="bp-intro"><p class="bi-lead">' + esc(n.lead) + '</p><details class="bi-more"' + (window.innerWidth > 760 ? ' open' : '') + '><summary>브랜드 더 알아보기</summary><p>' + esc(n.more) + '</p><dl>' + rows + '</dl><p class="bi-src">참고 ' +
+    n.src.map(function(x){ return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>'; }).join(', ') + '</p></details></div>';
+}
 function brandPage(b, keepScroll){
   var bkey = b.key, bslug = brandSlug(bkey);
   var allItems = ALL.filter(function(d){ return d.brand === bkey; });
@@ -2841,14 +2879,14 @@ function brandPage(b, keepScroll){
   }
   var sorted = filtered.slice().sort(bpCmp);
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button>';
-  h += '<header class="bp-head"><div class="bp-top">' +
+  h += '<header class="bp-head' + (b.intro ? ' has-intro' : '') + '"><div class="bp-main"><div class="bp-top">' +
     (lg ? '<span class="bp-logo"><img src="' + lg + '" alt="' + esc(bkey) + ' 로고" loading="eager"></span>' : '') +
     '<div class="bp-titles"><h1>' + esc(b.ko) + ' <span class="bp-en">' + esc(bkey) + '</span></h1><div class="bp-badges">' + offBadges(b.official) + '</div></div></div>' +
     banHtml +
-    '<p class="bp-meta">등록 상품 ' + allItems.length + '개' + (bMax ? ' · 가격 확인 ' + esc(dotDate(bMax)) : '') + ' · 환율 기준 ' + esc(dotDate(FX.date)) + ' (100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원)</p></header>';
+    '<p class="bp-meta">등록 상품 ' + allItems.length + '개' + (bMax ? ' · 가격 확인 ' + esc(dotDate(bMax)) : '') + '<span class="bp-fx"> · 환율 기준 ' + esc(dotDate(FX.date)) + ' (100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원)</span></p></div>' + brandIntroHtml(b) + '</header>';
   h += '<section class="bp-sec"><div class="bp-ctrl">' +
     '<div class="seg" role="group" aria-label="정렬"><button type="button" data-bpsort="pct" class="' + (S.bpSort==='pct'?'on':'') + '">절약률순</button><button type="button" data-bpsort="amt" class="' + (S.bpSort==='amt'?'on':'') + '">절약 금액순</button><button type="button" data-bpsort="low" class="' + (S.bpSort==='low'?'on':'') + '">낮은 가격순</button></div>' +
-    '<button type="button" class="toggle' + (S.bpHideSo?' on':'') + '" data-act="bpHideSo" aria-pressed="' + S.bpHideSo + '">' + (S.bpHideSo ? '✓ ' : '') + '품절 상품 빼기</button>' +
+    '<button type="button" class="toggle' + (S.bpHideSo?' on':'') + '" data-act="bpHideSo" aria-pressed="' + S.bpHideSo + '">' + (S.bpHideSo ? '✓ ' : '') + '<span>품절 <span class="bp-long">상품 </span>빼기</span></button>' +
     '</div>';
   if (presentCats.length > 2) {
     h += '<div class="bp-cats">' + hwrap('<div class="frow" role="group" aria-label="종류"><span class="fl">종류</span>' + presentCats.map(function(c){

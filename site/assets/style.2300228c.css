@@ -2082,6 +2082,34 @@ body:has(.dtop) .blk h2,body:has(.bp-head) .blk h2,body:has(.sr-top) .blk h2{fon
 .bp-ban em{font-style:normal;color:var(--red-txt)}
 .bp-ban span{background:none!important;padding:0!important;color:var(--n-3)!important;font-size:14px!important;font-weight:500!important}
 .bp-meta{color:var(--n-3)!important}
+/* 브랜드 소개: 왼쪽 이름·절약률, 오른쪽 짧은 글과 정보 */
+.bp-intro{margin-top:18px;word-break:keep-all;color:var(--n-ink)}
+.bp-intro p{margin:0;font-size:16px;line-height:1.7}
+.bi-more>p:not(.bi-src){margin-top:10px}
+.bi-more>summary{display:flex;align-items:center;justify-content:space-between;min-height:46px;margin-top:10px;border-top:1px solid var(--n-line);border-bottom:1px solid var(--n-line);font-size:15px;font-weight:600;cursor:pointer;list-style:none}
+.bi-more>summary::-webkit-details-marker{display:none}
+.bi-more>summary::after{content:"";width:8px;height:8px;margin-right:6px;border-right:2px solid var(--n-3);border-bottom:2px solid var(--n-3);transform:rotate(45deg)}
+.bi-more[open]>summary::after{transform:rotate(-135deg)}
+.bp-intro dl{margin:16px 0 0}
+.bp-intro dl>div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--n-line);font-size:15px;line-height:1.5}
+.bp-intro dt{color:var(--n-3)}
+.bp-intro dd{margin:0}
+.bp-intro a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.bp-intro .bi-src{margin-top:10px;color:var(--n-3);font-size:13px;line-height:1.6}
+@media (min-width:761px){
+  .bp-head.has-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px 56px;align-items:start}
+  .bp-head.has-intro .bp-intro{margin-top:0}
+  .bi-more[open]>summary{display:none}
+}
+.bi-city{white-space:nowrap}
+@media (max-width:760px){
+  .bp-fx,.bp-long{display:none}
+  .bp-ctrl{gap:8px 6px!important}
+  .bp-ctrl .seg button{padding:7px 10px!important;font-size:13px!important}
+  .bp-ctrl .toggle{padding:8px 11px!important;font-size:13px!important}
+}
+/* 태블릿: 위쪽 메뉴가 잘리지 않게 환율 날짜를 줄인다 */
+@media (min-width:761px) and (max-width:960px){.fx .fxd{display:none!important}}
 /* 검색 결과: 제목 크기 맞추고 요약은 한 줄 */
 .sr-top{margin-top:28px!important}
 .sr-top h1{font-size:clamp(28px,2.6vw,40px)!important;line-height:1.2!important}

@@ -709,6 +709,11 @@ def generate_seo_pages(
                 f'<p style="font-size:13px;color:#595959;margin:0 0 12px"><a href="/">홈</a> › <a href="/#/brands">브랜드</a> › {esc(bko)}</p>'
                 f'<article><h1 style="margin:0 0 8px;font-size:28px;line-height:1.25">{b_h1}</h1>'
                 f'<p style="margin:0 0 12px;color:#595959">{esc(desc)}</p>'
+                + (
+                    f'<p style="margin:0 0 12px;line-height:1.7">{esc(b["intro"]["lead"])} {esc(b["intro"]["more"])}</p>'
+                    if b.get("intro")
+                    else ""
+                )
                 + (f'<p style="font-size:17px;font-weight:700;margin:12px 0">{esc(ssr_sum)}</p>' if ssr_sum else "")
                 + f'<p style="font-size:13px;color:#595959">등록 상품 {len(b_items)}개 · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</p>'
                 + f'<section style="margin-top:24px"><h2 style="font-size:18px">등록 상품 목록 ({len(b_items)}개)</h2><ul style="padding-left:18px;line-height:1.8">{ssr_rows}</ul></section>'
