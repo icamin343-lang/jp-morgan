@@ -1804,3 +1804,15 @@ nav.menu .nav-cart .fc{display:inline-block;min-width:18px;margin-left:4px;paddi
 .rk-fpanel .chip{background:#fff}
 .rk-fpanel .chip.on{background:#111;color:#fff}
 .thumb.shopph::before{content:none!important;display:none!important}
+
+/* 출국 전 체크리스트: 체크 반응·진행 표시 */
+.chk-prog{display:flex;align-items:center;gap:10px;margin:2px 0 10px}
+.chk-prog-n{flex:none;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:800;color:#111;font-variant-numeric:tabular-nums}
+.chk-bar{position:relative;flex:1;height:6px;border-radius:99px;background:#E6E6E6;overflow:hidden}
+.chk-bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:99px;background:#34C759;transition:width .3s cubic-bezier(.2,.8,.2,1)}
+.chk-sec li.done .chk-txt,.chk-sec li.done .chk-txt strong{color:#8A8A8A;font-weight:500;text-decoration:line-through;text-decoration-color:#B5B5B5}
+.chk-lbl input:checked + .chk-box{background:#34C759;border-color:#34C759}
+.chk-sec li{transition:opacity .2s}
+.chk-done{margin:10px 0 0;padding:9px 12px;border-radius:10px;background:#EAF8EE;color:#1F7A3A;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:700;word-break:keep-all}
+.chk-done[hidden],.chk-reset[hidden]{display:none}
+.chk-sec.chk-todo.all-done{border-color:#BFE8CB}

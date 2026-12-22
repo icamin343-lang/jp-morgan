@@ -1661,8 +1661,21 @@ function loadTaxChk(){
 function saveTaxChk(o){
   try { localStorage.setItem('jp_taxchk', JSON.stringify(o || {})); } catch (e) {}
 }
+function paintTaxProg(){
+  document.querySelectorAll('.chk-todo').forEach(function(sec){
+    var all = sec.querySelectorAll('input[data-taxchk]'), n = 0;
+    all.forEach(function(inp){ if (inp.checked) n++; var li = inp.closest('li'); if (li) li.classList.toggle('done', inp.checked); });
+    var tot = all.length, done = tot && n === tot;
+    var t = sec.querySelector('.chk-prog-n'); if (t) t.textContent = n + ' / ' + tot + ' 완료';
+    var b = sec.querySelector('.chk-bar i'); if (b) b.style.width = (tot ? Math.round(n / tot * 100) : 0) + '%';
+    sec.classList.toggle('all-done', !!done);
+    var dn = sec.querySelector('.chk-done'); if (dn) dn.hidden = !done;
+    var rs = sec.querySelector('.chk-reset'); if (rs) rs.hidden = !n;
+  });
+}
 function syncTaxChkDom(o){
   document.querySelectorAll('input[data-taxchk]').forEach(function(inp){ inp.checked = !!o[inp.dataset.taxchk]; });
+  paintTaxProg();
 }
 document.addEventListener('change', function(e){
   var inp = e.target && e.target.matches && e.target.matches('input[data-taxchk]') ? e.target : null;
@@ -1683,13 +1696,15 @@ function checklistHtml(collapsible){
   var st = loadTaxChk();
   var tick = '<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6.3L4.8 9L10 3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var li = function(id, html){
-    return '<li><label class="chk-lbl"><input type="checkbox" data-taxchk="' + id + '"' + (st[id] ? ' checked' : '') + '><span class="chk-box" aria-hidden="true">' + tick + '</span><span class="chk-txt">' + html + '</span></label></li>';
+    return '<li' + (st[id] ? ' class="done"' : '') + '><label class="chk-lbl"><input type="checkbox" data-taxchk="' + id + '"' + (st[id] ? ' checked' : '') + '><span class="chk-box" aria-hidden="true">' + tick + '</span><span class="chk-txt">' + html + '</span></label></li>';
   };
+  var ckIds = ['dep1', 'dep2'], ckN = ckIds.filter(function(k){ return st[k]; }).length, ckAll = ckN === ckIds.length;
   var inner = '<div class="chk-body">' +
-    '<div class="chk-sec chk-todo"><h4>출국 전 할 일 <span class="chk-tag">체크</span></h4><ul>' +
+    '<div class="chk-sec chk-todo' + (ckAll ? ' all-done' : '') + '"><h4>출국 전 할 일 <span class="chk-tag">체크</span></h4>' +
+    '<div class="chk-prog" aria-live="polite"><span class="chk-prog-n">' + ckN + ' / ' + ckIds.length + ' 완료</span><span class="chk-bar" aria-hidden="true"><i style="width:' + Math.round(ckN / ckIds.length * 100) + '%"></i></span></div><ul>' +
     li('dep1', '<strong>짐을 부치기 전</strong>에 공항 세관(면세 확인)부터 가기 — 여권과 산 물건 필요') +
     li('dep2', '산 날부터 <strong>90일</strong> 안에 직접 가지고 출국') +
-    '</ul><div class="chk-foot"><button type="button" class="chk-reset" data-taxchk-reset="1">체크 초기화</button></div></div>' +
+    '</ul><p class="chk-done"' + (ckAll ? '' : ' hidden') + '>출국 전 할 일을 모두 확인했어요. 체크한 내용은 이 기기에 저장됩니다.</p><div class="chk-foot"><button type="button" class="chk-reset" data-taxchk-reset="1"' + (ckN ? '' : ' hidden') + '>체크 초기화</button></div></div>' +
     '<div class="chk-sec chk-warn"><h4><span class="warn-ic" aria-hidden="true">!</span> 꼭 알아둘 주의·세관 안내</h4>' +
     '<ul class="warn-list">' +
     '<li>일본에서 입거나 쓴 물건은 환급을 못 받을 수 있음</li>' +
