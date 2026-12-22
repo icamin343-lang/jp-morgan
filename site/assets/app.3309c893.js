@@ -592,12 +592,13 @@ function cardBrandItem(d){
 }
 function brandIntroHtml(b){
   var n = b.intro; if (!n) return '';
+  var cur = document.querySelector('.bi-more'), open = cur && cur.dataset.bi === b.key ? cur.open : window.innerWidth > 760; // 정렬·필터를 눌러도 펼친 상태 유지
   var st = (SJ.stores || {})[b.key] || [], own = st.filter(function(x){ return /직영/.test(x.name); }), etc = st.length - own.length;
   var cities = st.map(function(x){ return x.city; }).filter(function(c, i, a){ return c && a.indexOf(c) === i; }).join('·');
   var shop = [own.length ? '직영점 ' + own.length + '곳' : '', etc ? '취급 편집샵 ' + etc + '곳' : ''].filter(Boolean).join(', ');
   var rows = n.facts.map(function(f){ return '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('') +
     (shop ? '<div><dt>일본 매장</dt><dd><a href="#buy">' + shop + '</a> <span class="bi-city">(' + esc(cities) + ')</span></dd></div>' : '');
-  return '<div class="bp-intro"><p class="bi-lead">' + esc(n.lead) + '</p><details class="bi-more"' + (window.innerWidth > 760 ? ' open' : '') + '><summary>브랜드 더 알아보기</summary><p>' + esc(n.more) + '</p><dl>' + rows + '</dl><p class="bi-src">참고 ' +
+  return '<div class="bp-intro"><p class="bi-lead">' + esc(n.lead) + '</p><details class="bi-more" data-bi="' + esc(b.key) + '"' + (open ? ' open' : '') + '><summary>브랜드 더 알아보기</summary><p>' + esc(n.more) + '</p><dl>' + rows + '</dl><p class="bi-src">참고 ' +
     n.src.map(function(x){ return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>'; }).join(', ') + '</p></details></div>';
 }
 function brandPage(b, keepScroll){
