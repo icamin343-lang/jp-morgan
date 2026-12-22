@@ -1424,7 +1424,7 @@ function setSeo(title, desc, canonPath){
   if (md && desc) md.setAttribute('content', desc);
   var ogT = document.querySelector('meta[property="og:title"]'); if (ogT) ogT.setAttribute('content', document.title);
   var twT = document.querySelector('meta[name="twitter:title"]'); if (twT) twT.setAttribute('content', document.title);
-  var baseUrl = 'https://kirakira-3f0c2.web.app';
+  var baseUrl = 'https://kirakira-jp.shop';
   var cUrl = baseUrl + (canonPath || (pathItemId() != null ? '/p/' + pathItemId() + '/' : (pathBrandSlug() != null ? '/b/' + pathBrandSlug() + '/' : '/')));
   var can = document.querySelector('link[rel="canonical"]'); if (can) can.setAttribute('href', cUrl);
   var ogU = document.querySelector('meta[property="og:url"]'); if (ogU) ogU.setAttribute('content', cUrl);
@@ -1432,7 +1432,7 @@ function setSeo(title, desc, canonPath){
 }
 function shareItem(id){
   var s = ALL[id]; if (!s) return;
-  var base = /^https?:$/.test(location.protocol) ? location.origin : 'https://kirakira-3f0c2.web.app';
+  var base = /^https?:$/.test(location.protocol) ? location.origin : 'https://kirakira-jp.shop';
   var url = base + '/p/' + s.id + '/';
   var ttl = s.ko + ' ' + s.name + (s.both && s.save > 0 ? ' — 일본에서 ' + Math.round(s.pct) + '% 절약' : ' — 일본 면세가 비교');
   var txt = s.both && s.save > 0 ? '한국 ' + fmt(s.krb) + '원 → 일본 ' + (s.duty ? '환급 후 + 관세 ' + fmt(s.jpc) : '환급 후 ' + fmt(s.jp)) + '원 (' + fmt(s.save) + '원 절약)' : '키라키라(KIRAKIRA)에서 일본 면세 환급가 확인하기';

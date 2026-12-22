@@ -24,7 +24,11 @@ SRC_DIR = ROOT / "src"
 DATA_DIR = ROOT / "data"
 SITE_DIR = ROOT / "site"
 
-SITE_URL = "https://kirakira-3f0c2.web.app"
+SITE_URL = "https://kirakira-jp.shop"
+# 옛 주소(web.app)로 오면 대표 주소로 이동. 새 주소가 열리지 않으면 그대로 둔다 (template.html 과 같은 코드)
+MOVE_SCRIPT = (
+    "<script>(function(){var h=location.hostname;if(h!=='kirakira-3f0c2.web.app'&&h!=='kirakira-3f0c2.firebaseapp.com')return;var n='https://kirakira-jp.shop';fetch(n+'/robots.txt',{mode:'no-cors',cache:'no-store'}).then(function(){location.replace(n+location.pathname+location.search+location.hash)}).catch(function(){})})();</script>"
+)
 GOOGLE_VERIFY = "cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc"
 IMG_EXTS = {"svg", "png", "webp", "jpg", "jpeg"}
 
@@ -337,6 +341,7 @@ def seo_shell(
         '<html lang="ko">\n'
         "<head>\n"
         '<meta charset="utf-8">\n'
+        f"{MOVE_SCRIPT}\n"
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         f'<meta name="description" content="{esc(desc)}">\n'
         f'<meta name="google-site-verification" content="{GOOGLE_VERIFY}" />\n'
@@ -345,7 +350,7 @@ def seo_shell(
         '<link rel="apple-touch-icon" href="/icon-192.png">\n'
         '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Ccircle cx=\'32\' cy=\'32\' r=\'32\' fill=\'%23111\'/%3E%3Cpath d=\'M20 14 L32 32 L44 14 M32 32 V52 M22 34 H42 M22 42 H42\' fill=\'none\' stroke=\'%23fff\' stroke-width=\'6\' stroke-linecap=\'round\' stroke-linejoin=\'round\'/%3E%3C/svg%3E">\n'
         '<meta property="og:type" content="website">\n'
-        '<meta property="og:site_name" content="키라키라 · KIRAKIRA">\n'
+        '<meta property="og:site_name" content="키라키라">\n'
         f'<meta property="og:title" content="{esc(title)}">\n'
         f'<meta property="og:description" content="{esc(desc)}">\n'
         f'<meta property="og:url" content="{esc(canonical)}">\n'
@@ -427,6 +432,7 @@ def item_spa_shell(
         '<html lang="ko">\n'
         "<head>\n"
         '<meta charset="utf-8">\n'
+        f"{MOVE_SCRIPT}\n"
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         f'<meta name="description" content="{esc(desc)}">\n'
         '<meta name="theme-color" content="#111111">\n'
@@ -436,7 +442,7 @@ def item_spa_shell(
         f'{spa_ctx["verify_meta"]}\n'
         '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Ccircle cx=\'32\' cy=\'32\' r=\'32\' fill=\'%23111\'/%3E%3Cpath d=\'M20 14 L32 32 L44 14 M32 32 V52 M22 34 H42 M22 42 H42\' fill=\'none\' stroke=\'%23fff\' stroke-width=\'6\' stroke-linecap=\'round\' stroke-linejoin=\'round\'/%3E%3C/svg%3E">\n'
         '<meta property="og:type" content="website">\n'
-        '<meta property="og:site_name" content="키라키라 · KIRAKIRA">\n'
+        '<meta property="og:site_name" content="키라키라">\n'
         f'<meta property="og:title" content="{esc(title)}">\n'
         f'<meta property="og:description" content="{esc(desc)}">\n'
         f'<meta property="og:url" content="{esc(canonical)}">\n'
@@ -470,6 +476,27 @@ def brand_spa_shell(
 ) -> str:
     """/b/{slug}/ 브랜드 페이지: 검색봇용 정적 메타·JSON-LD·본문과 메인 SPA 껍데기를 하나로 통합합니다."""
     return item_spa_shell(title, desc, canonical, ld_json, body_html, spa_ctx)
+
+
+def brand_links_html(pj: dict, skip: str = "") -> str:
+    """검색봇이 브랜드 페이지를 찾을 수 있게 하는 정적 링크 목록."""
+    return " · ".join(
+        f'<a href="/b/{slugify(b["key"])}/">{esc(b.get("ko") or b["key"])}</a>'
+        for b in pj.get("brands", [])
+        if b["key"] != skip
+    )
+
+
+def home_static_html(pj: dict) -> str:
+    """홈 화면이 그려지기 전의 기본 본문. app.js 가 실행되면 실제 홈으로 바뀐다."""
+    return (
+        '<div class="wrap" style="padding-top:32px;padding-bottom:48px">'
+        '<h1 style="margin:0 0 10px;font-size:28px;line-height:1.3">일본에서 사면 얼마나 아낄까?</h1>'
+        f'<p style="margin:0 0 20px;color:#595959">일본 편집샵 브랜드 {len(pj.get("brands", []))}곳, '
+        f'상품 {len(pj.get("items", []))}개의 한국 가격과 일본 면세 환급가를 비교합니다.</p>'
+        '<h2 style="margin:0 0 8px;font-size:18px">브랜드별 일본 가격</h2>'
+        f'<p style="margin:0;color:#595959;line-height:2">{brand_links_html(pj)}</p></div>'
+    )
 
 
 def generate_seo_pages(
@@ -686,6 +713,8 @@ def generate_seo_pages(
                 + f'<p style="font-size:13px;color:#595959">등록 상품 {len(b_items)}개 · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</p>'
                 + f'<section style="margin-top:24px"><h2 style="font-size:18px">등록 상품 목록 ({len(b_items)}개)</h2><ul style="padding-left:18px;line-height:1.8">{ssr_rows}</ul></section>'
                 + ssr_stores
+                + '<section style="margin-top:24px"><h2 style="font-size:18px">다른 브랜드 일본 가격</h2>'
+                + f'<p style="color:#595959;line-height:2">{brand_links_html(pj, bkey)}</p></section>'
                 + "</article></div>"
             )
             b_html = brand_spa_shell(title, desc, burl, ld, ssr_body, spa_ctx)
@@ -1073,7 +1102,9 @@ def build(skip_seo: bool = False) -> None:
     if leftover:
         raise RuntimeError(f"치환되지 않은 플레이스홀더가 남아 있습니다: {leftover}")
 
-    (SITE_DIR / "index.html").write_text(out, encoding="utf-8")
+    (SITE_DIR / "index.html").write_text(
+        out.replace('<main id="app"></main>', f'<main id="app">{home_static_html(pj)}</main>', 1), encoding="utf-8"
+    )
 
     # /p/{id}/ 통합 상세 페이지가 메인과 동일한 헤더·푸터·부트 스크립트를 공유하도록 추출
     m_body = re.search(r"<body>\s*(.*?)<main id=\"app\"></main>(.*?)\s*</body>", out, flags=re.S)

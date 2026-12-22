@@ -40,7 +40,7 @@ DATA = ROOT / "data" / "products.json"
 REVIEW = ROOT / "data" / "price_review.json"
 CANDIDATES = ROOT / "data" / "kr_url_candidates.json"
 
-UA = "KIRAKIRA-PriceCheck/1.0 (+https://kirakira-3f0c2.web.app; daily public price and stock check)"
+UA = "KIRAKIRA-PriceCheck/1.0 (+https://kirakira-jp.shop; daily public price and stock check)"
 DELAY = 0.8          # 같은 매장 요청 사이 쉬는 시간(초, 0.5초 이상 유지)
 THRESHOLD = 0.20     # 이보다 크게 바뀌면 확인 필요
 KST = dt.timezone(dt.timedelta(hours=9))
