@@ -432,10 +432,10 @@
       "code": "01-1050-84",
       "cat": "데님",
       "yen": 38500,
-      "kr": 391000,
+      "kr": 406000,
       "js": "BEAMS 공식 온라인 정가 (세금 포함)",
-      "ks": "KREAM 오어슬로우 브랜드 스토어 판매가",
-      "ksrc": "KB",
+      "ks": "KREAM 즉시구매가 (일시품절)",
+      "ksrc": "KR",
       "mat": "13.5oz 셀비지 데님 (면 100%)",
       "sz": [
         "0",
@@ -456,7 +456,8 @@
       },
       "url": "https://www.beams.co.jp/item/beams/pants/11210174611/",
       "urlShop": "BEAMS",
-      "jpCheckedAt": "2026-12-22"
+      "jpCheckedAt": "2026-12-22",
+      "checkedAt": "2026-12-22"
     },
     {
       "brand": "orSlow",
@@ -569,9 +570,9 @@
       "it": "bag",
       "km": {
         "id": 397333,
-        "p": 520000,
+        "p": 650000,
         "n": "포터 올 뉴 탱커 숏 헬멧백 블랙",
-        "d": "2026-11-22",
+        "d": "2026-12-22",
         "s": 0
       },
       "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
@@ -584,23 +585,24 @@
       "code": "622-01630",
       "cat": "가방",
       "yen": 88000,
-      "kr": 636000,
+      "kr": 685000,
       "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-22 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
       "spSrc": "해외 판매처 상품 설명",
       "it": "backpack",
       "km": {
         "id": 397310,
-        "p": 636000,
+        "p": 685000,
         "n": "포터 올 뉴 탱커 럭색 블랙",
-        "d": "2026-11-22",
+        "d": "2026-12-22",
         "s": 0
       },
       "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
       "urlShop": "st company",
-      "jpCheckedAt": "2026-12-22"
+      "jpCheckedAt": "2026-12-22",
+      "checkedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
@@ -608,23 +610,24 @@
       "code": "622-19842",
       "cat": "가방",
       "yen": 143000,
-      "kr": 1065000,
+      "kr": 1190000,
       "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-22 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
       "spSrc": "해외 판매처 상품 설명",
       "it": "backpack",
       "km": {
         "id": 397313,
-        "p": 1065000,
+        "p": 1190000,
         "n": "포터 올 뉴 탱커 데이팩 라지 블랙",
-        "d": "2026-11-22",
+        "d": "2026-12-22",
         "s": 0
       },
       "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
       "urlShop": "st company",
-      "jpCheckedAt": "2026-12-22"
+      "jpCheckedAt": "2026-12-22",
+      "checkedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
@@ -632,23 +635,24 @@
       "code": "622-15150",
       "cat": "가방",
       "yen": 70400,
-      "kr": 542000,
+      "kr": 590000,
       "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-22 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
       "spSrc": "해외 판매처 상품 설명",
       "it": "bag",
       "km": {
         "id": 397347,
-        "p": 542000,
+        "p": 590000,
         "n": "포터 올 뉴 탱커 롤백 블랙",
-        "d": "2026-11-22",
+        "d": "2026-12-22",
         "s": 0
       },
       "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
       "urlShop": "st company",
-      "jpCheckedAt": "2026-12-22"
+      "jpCheckedAt": "2026-12-22",
+      "checkedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
@@ -656,7 +660,7 @@
       "code": "622-15151",
       "cat": "가방",
       "yen": 99000,
-      "kr": 800000,
+      "kr": 831000,
       "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
@@ -665,7 +669,15 @@
       "it": "bag",
       "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
       "urlShop": "st company",
-      "jpCheckedAt": "2026-12-22"
+      "jpCheckedAt": "2026-12-22",
+      "checkedAt": "2026-12-22",
+      "km": {
+        "id": 397337,
+        "p": 831000,
+        "n": "포터 올 뉴 탱커 투웨이 도큐먼트백 집 블랙",
+        "d": "2026-12-22",
+        "s": 0
+      }
     },
     {
       "brand": "PORTER",
@@ -690,23 +702,24 @@
       "code": "622-08634",
       "cat": "가방",
       "yen": 49500,
-      "kr": 349000,
+      "kr": 393000,
       "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-22 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
       "spSrc": "해외 판매처 상품 설명",
       "it": "bag",
       "km": {
         "id": 397318,
-        "p": 349000,
+        "p": 393000,
         "n": "포터 올 뉴 탱커 슬링백 블랙",
-        "d": "2026-11-22",
+        "d": "2026-12-22",
         "s": 0
       },
       "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
       "urlShop": "st company",
-      "jpCheckedAt": "2026-12-22"
+      "jpCheckedAt": "2026-12-22",
+      "checkedAt": "2026-12-22"
     },
     {
       "brand": "WAREHOUSE",
