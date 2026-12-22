@@ -1761,19 +1761,7 @@ nav.menu .nav-cart .fc{display:inline-block;min-width:18px;margin-left:4px;paddi
 .tabbar button{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;justify-content:center;border:0;background:none;padding:0;font:700 var(--t-caption)/var(--t-caption-lh) var(--font-system);color:#4A4A4A;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .tabbar button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .tabbar button.on{color:var(--ink)}.tabbar button.on svg{stroke:var(--red)}
-.tabbar #moreTab svg circle{fill:currentColor;stroke:none}
 .tabbar a,.tabbar button{font-size:var(--t-caption)!important;line-height:var(--t-caption-lh)!important}
-.msheet{position:fixed;inset:0;z-index:80}
-.msheet[hidden]{display:none}
-.msheet-bg{position:absolute;inset:0;border:0;padding:0;background:rgba(0,0,0,.32);cursor:pointer}
-.msheet-in{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:20px 20px 0 0;padding:10px 16px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px -16px rgba(0,0,0,.35);word-break:keep-all}
-.msheet-hd{display:flex;align-items:center;justify-content:space-between;padding:6px 4px 8px}
-.msheet-hd b{font-size:var(--t-headline);line-height:var(--t-headline-lh);font-weight:800}
-.msheet-x{border:0;background:#F2F2F2;border-radius:999px;padding:6px 14px;font:700 var(--t-footnote)/var(--t-footnote-lh) var(--font-system);color:#111;cursor:pointer}
-.msheet-in a{display:flex;flex-direction:column;gap:2px;padding:13px 6px;border-top:1px solid #EFEFEF;text-decoration:none;color:var(--ink)}
-.msheet-in a span{font-size:var(--t-body);line-height:var(--t-body-lh);font-weight:700}
-.msheet-in a small{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);color:#595959}
-@media (min-width:761px){.msheet{display:none!important}}
 @media (max-width:760px){
   .fab{display:none!important}
 }
@@ -1991,7 +1979,9 @@ header.top .fx{background:transparent!important;color:var(--n-3)!important;paddi
 header.top .fx i{display:none!important}
 header.top .fx strong{color:var(--n-2)!important;font-weight:600!important}
 .loginbtn{background:transparent!important;color:var(--n-ink)!important;padding:8px 12px!important;font-weight:600!important;border:1px solid var(--n-line)!important}
-.loginbtn svg,.loginbtn .lfull{display:none!important}
+.loginbtn svg{display:none!important}
+.loginbtn .lfull{display:inline!important}
+.loginbtn{gap:0!important;white-space:pre!important}
 .loginbtn:hover{background:var(--n-fill)!important}
 /* 바닥글: 흰 바탕, 같은 크기의 회색 글자 */
 footer{background:#fff!important;color:var(--n-3)!important;border-top:1px solid var(--n-line)!important;margin-top:72px!important;padding-top:32px!important;font-size:13px!important;line-height:1.7!important}
@@ -2116,3 +2106,19 @@ main#app:has(> .guide-wrap:last-child) ~ footer{margin-top:0!important}
 .tabbar a.on,.tabbar button.on{color:var(--n-ink)!important}
 .tabbar a.on svg,.tabbar button.on svg{stroke:var(--n-ink)!important}
 .tabbar .fc,nav.menu .fc{background:var(--n-ink)!important;color:#fff!important}
+/* 휴대폰: 순위·일본에서만·브랜드 전환 탭 (컴퓨터는 위쪽 메뉴에 있음) */
+.sectabs{display:none}
+@media (max-width:760px){
+  .sectabs{display:flex;margin-top:14px;border-bottom:1px solid var(--n-line)}
+  .sectabs a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;margin-bottom:-1px;border-bottom:2px solid transparent;color:var(--n-3);font-size:15px;line-height:1.3;font-weight:600;text-decoration:none;white-space:nowrap}
+  .sectabs a.on{color:var(--n-ink);border-bottom-color:var(--n-ink);font-weight:700}
+}
+/* 떠 있는 쇼핑 리스트 알약: 같은 내용이 있거나 가격을 가리는 화면에서는 숨김 */
+body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
+/* 휴대폰: 글꼴이 넓어도 검색 버튼이 잘리지 않게, 로그인은 오른쪽 끝으로 */
+.msearch label{min-width:0}
+.msearch input{width:100%}
+.msearch button{flex:none}
+@media (max-width:760px){header.top .fx{margin-right:auto!important}}
+/* 홈 첫 화면: 소개 문장과 환율 문장 간격 */
+.lbk-copy .lbk-trust{margin-top:16px!important}

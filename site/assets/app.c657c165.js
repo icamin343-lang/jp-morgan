@@ -775,7 +775,7 @@ function home(scrollTo){
     '</div></div></section>';
   var gdH = h;
   var secH = {ranking: rankH, jponly: jpH, brands: brH, guide: gdH}[scrollTo];
-  if (secH) h = '<div class="wrap">' + miniSearch() + '</div>' + secH;
+  if (secH) h = '<div class="wrap">' + miniSearch() + secTabs(scrollTo) + '</div>' + secH;
   else {
     var prev = ALL.filter(function(d){ return d.both && d.save > 0 && !soldOut(d); }).sort(function(a, b){ return b.pct - a.pct; }).slice(0, 6);
     var prevH = '<section class="blk hprev"><div class="wrap"><div class="sh"><h2>많이 아끼는 순위</h2></div><p class="lead">일본 온라인에 재고가 있는 상품 중 절약률이 높은 순서입니다.</p><div class="rlist">' + prev.map(rowRank).join('') + '</div><a class="morebtn" href="/#/ranking">순위 전체 보기 (' + (ct.compared - KR_LOSE) + '개)</a></div></section>';
@@ -1329,6 +1329,10 @@ function searchPage(q){
   app.innerHTML = h;
   window.scrollTo(0, 0);
 }
+function secTabs(k){
+  if (['ranking','jponly','brands'].indexOf(k) < 0) return '';
+  return '<nav class="sectabs" aria-label="상품 보기 방식">' + [['ranking','절약률 순위'],['jponly','일본에서만'],['brands','브랜드']].map(function(x){ return '<a href="/#/' + x[0] + '"' + (x[0] === k ? ' class="on" aria-current="page"' : '') + '>' + x[1] + '</a>'; }).join('') + '</nav>';
+}
 function legalPage(k){
   var L = LEGAL || {};
   app.innerHTML = '<div class="wrap legal"><button type="button" class="back" data-back="1">← 뒤로</button><div class="ltabs"><a href="#/privacy" class="' + (k === 'privacy' ? 'on' : '') + '">개인정보처리방침</a><a href="#/terms" class="' + (k === 'terms' ? 'on' : '') + '">이용약관</a></div>' + (L[k] || '<p>준비 중입니다.</p>') + '</div>';
@@ -1405,8 +1409,7 @@ function tabState(){
   var pid = pathItemId(), bsl = pathBrandSlug();
   var h = (pid != null || bsl != null) ? '' : location.hash;
   var k = pid != null ? '' : (bsl != null || /^#\/b\//.test(location.hash) ? 'brands' : (/^#\/(saved|trip)/.test(h) ? 'trip' : ((h.match(/^#\/(ranking|jponly|guide|stores|brands)/) || [])[1] || (/^#\/?$|^$/.test(h) ? 'home' : ''))));
-  var mt = document.getElementById('moreTab'); if (mt) mt.classList.toggle('on', ['jponly','brands','guide','report'].indexOf(k) >= 0 || /^#\/report/.test(h));
-  document.querySelectorAll('.tabbar a').forEach(function(a){ var on = a.dataset.tab === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('.tabbar a').forEach(function(a){ var on = a.dataset.tab === (k === 'jponly' || k === 'brands' ? 'ranking' : k); a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.querySelectorAll('nav.menu a').forEach(function(a){
     var href = (a.getAttribute('href') || '').replace(/^\/(?=#\/)/, '');
     var on = !!(k && href === '#/' + k);
@@ -1849,16 +1852,6 @@ function drawDrawer(){
   h += '<p class="dn">' + (USD ? '달러 환율 ' + USD.toLocaleString('ko-KR') + '원 기준 · ' : '달러 환율 미확인 · ') + '일반 물품 간이세율 20%, 200만 원 이상 시계·가방은 개별소비세를 더해 계산한 예상치입니다.' + (s.its.length > s.nKr ? ' 한국 가격이 없는 상품은 절약액 계산에서 빠집니다.' : '') + ' 정확한 세액은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청 「여행자 휴대품 예상세액 조회」</a>에서 확인하세요.</p>';
   document.getElementById('cartBody').innerHTML = h;
 }
-function moreSheet(open){
-  var ms = document.getElementById('moreSheet'), mt = document.getElementById('moreTab'); if (!ms) return;
-  ms.hidden = !open; if (mt) mt.setAttribute('aria-expanded', open ? 'true' : 'false');
-  document.body.classList.toggle('more-open', !!open);
-}
-document.addEventListener('click', function(e){
-  if (e.target.closest('#moreTab')) { var ms0 = document.getElementById('moreSheet'); moreSheet(ms0 && ms0.hidden); return; }
-  if (e.target.closest('[data-more-close], #moreSheet a, [data-open-cart]')) moreSheet(false);
-});
-document.addEventListener('keydown', function(e){ if (e.key === 'Escape') moreSheet(false); });
 document.addEventListener('click', function(e){
   var t = e.target.closest('#cartFab, [data-open-cart], [data-cx], #cartDrawer .dl a'); if (!t) return;
   var dr = document.getElementById('cartDrawer');
