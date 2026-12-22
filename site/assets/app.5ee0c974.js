@@ -790,7 +790,7 @@ function tripPage(){
   var L = FAV.map(function(k){ return ALL.filter(function(d){ return ckey(d) === k; })[0]; }).filter(Boolean);
   var sv = L.filter(function(d){ return d.both && d.save > 0; }).reduce(function(a, d){ return a + d.save; }, 0);
   var nCart = cartSummary().its.length;
-  var h = '<div class="wrap trip">' + miniSearch() + '<div class="sr-top"><h1>내 여행</h1></div><p class="lead">담은 상품, 관심 상품, 출국 전 할 일을 한곳에 모았어요.</p>';
+  var h = '<div class="wrap trippg">' + miniSearch() + '<div class="sr-top"><h1>내 여행</h1></div><p class="lead">담은 상품, 관심 상품, 출국 전 할 일을 한곳에 모았어요.</p>';
   h += '<div class="trip-jump" role="navigation" aria-label="내 여행 바로가기"><button type="button" data-jump="tpCart">쇼핑 리스트 <b>' + nCart + '</b></button><button type="button" data-jump="tpFav">관심 상품 <b>' + L.length + '</b></button><button type="button" data-jump="tpChk">체크리스트</button></div>';
   h += '<section class="tp-sec" id="tpCart"><div class="hcart" id="homeCartBox">' + homeCartInner() + '</div></section>';
   h += '<section class="tp-sec" id="tpFav"><div class="tp-h"><h2>관심 상품</h2>' + (L.length ? '<span>저장 ' + L.length + '개' + (sv ? ' · 모두 일본에서 사면 <em>' + fmt(sv) + '원 절약</em>' : '') + '</span>' : '') + '</div>';
