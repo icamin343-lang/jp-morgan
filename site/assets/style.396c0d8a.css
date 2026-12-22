@@ -1906,3 +1906,20 @@ details.fold>.note{margin:0 0 12px}
   .rrow .thumb.rr-th{width:84px;height:84px}
   .rr-s b{font-size:30px}
 }
+
+/* 디자인 개선 1222 · 3단계 — 신뢰 정보 한 줄 · 색은 역할별로 */
+.lbk-trust{display:flex;align-items:center;gap:8px;margin:0 0 20px;padding:10px 14px;border-radius:12px;background:rgba(52,199,89,.14);color:#7EE29B;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;word-break:keep-all;max-width:520px}
+.lbk-trust svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.howc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.howc span{display:block;padding:12px 14px;border-radius:14px;background:#F2F2F7;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);color:#6E6E73;word-break:keep-all}
+.howc b{display:block;margin-bottom:2px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:700;color:var(--ink)}
+.sh>.no{display:none!important}
+.cbadge.so{background:#FFF4E5;color:#B25400}
+.thumb .so-tag,.rr-tag.so{background:#FFF4E5;color:#B25400}
+.pchk.stale{background:#FFF4E5;border:0;color:#7A3E00}
+@media (max-width:760px){
+  .lbk-trust{margin-bottom:16px}
+  .howc{gap:6px}
+  .howc span{padding:10px;font-size:var(--t-caption);line-height:var(--t-caption-lh)}
+  .howc b{font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
+}
