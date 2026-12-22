@@ -1756,3 +1756,49 @@ nav.menu .nav-cart .fc{display:inline-block;min-width:18px;margin-left:4px;paddi
 .dr-sec .sum{margin-top:0}
 .dr-sec .hid{margin-top:0}
 .dr-sec .chkbox{margin-top:0}
+
+/* v-ux1222 — UX 점검 5개 수정 */
+.tabbar button{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;justify-content:center;border:0;background:none;padding:0;font:700 var(--t-caption)/var(--t-caption-lh) var(--font-system);color:#4A4A4A;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tabbar button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tabbar button.on{color:var(--ink)}.tabbar button.on svg{stroke:var(--red)}
+.tabbar #moreTab svg circle{fill:currentColor;stroke:none}
+.tabbar a,.tabbar button{font-size:var(--t-caption)!important;line-height:var(--t-caption-lh)!important}
+.msheet{position:fixed;inset:0;z-index:80}
+.msheet[hidden]{display:none}
+.msheet-bg{position:absolute;inset:0;border:0;padding:0;background:rgba(0,0,0,.32);cursor:pointer}
+.msheet-in{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:20px 20px 0 0;padding:10px 16px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px -16px rgba(0,0,0,.35);word-break:keep-all}
+.msheet-hd{display:flex;align-items:center;justify-content:space-between;padding:6px 4px 8px}
+.msheet-hd b{font-size:var(--t-headline);line-height:var(--t-headline-lh);font-weight:800}
+.msheet-x{border:0;background:#F2F2F2;border-radius:999px;padding:6px 14px;font:700 var(--t-footnote)/var(--t-footnote-lh) var(--font-system);color:#111;cursor:pointer}
+.msheet-in a{display:flex;flex-direction:column;gap:2px;padding:13px 6px;border-top:1px solid #EFEFEF;text-decoration:none;color:var(--ink)}
+.msheet-in a span{font-size:var(--t-body);line-height:var(--t-body-lh);font-weight:700}
+.msheet-in a small{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);color:#595959}
+@media (min-width:761px){.msheet{display:none!important}}
+@media (max-width:760px){
+  .fab{display:none!important}
+}
+/* 3. 카드 가격 줄: 화면 크기와 관계없이 「한국가 / 일본가」 + 작은 출처 한 줄로 통일 */
+.grid .card .rl-pc{display:none}
+.grid .card .rl-mb{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.grid .card .rl-src,.card .rows .rl-src{display:block;font-size:var(--t-caption);line-height:1.25;color:#595959;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.band .card .rows .rl-src{color:#A8A8A8}
+.grid .card .rows .row{align-items:end}
+/* 배지가 있어도 가격 줄은 카드 아래쪽에 맞춤 */
+.grid .card .cb > .pct,.grid .card .cb > .bp-krlose{margin-top:auto}
+.grid .card .cb > .nm + .rows,.grid .card .cb > .cbadges + .rows{margin-top:auto}
+/* 4. 순위 위 품절 정렬 안내 */
+.rk-sortnote{margin:12px 0 0;padding:9px 12px;border-radius:12px;background:#F4F4F4;color:#444;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);word-break:keep-all}
+/* 5. 컴퓨터에서도 순위 필터를 「필터」 버튼 하나로 접기, 목록 사진의 「판매처 사진」 배지는 상세에만 */
+.rk-tb .rk-desk-t{display:none!important}
+.rk-fbtn{display:inline-flex;align-items:center;gap:4px;flex:none;border:1px solid #D4D4D4;background:#fff;color:#111;border-radius:999px;cursor:pointer;white-space:nowrap}
+@media (min-width:761px){.rk-fbtn{padding:7px 14px;font:700 var(--t-footnote)/var(--t-footnote-lh) var(--font-system)}.rk-fpanel{padding:14px 16px}}
+.rk-fbtn.on,.rk-fbtn.open{background:#111;border-color:#111;color:#fff}
+.rk-fbtn .rk-fcnt{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 5px;border-radius:999px;background:var(--red);color:#fff;font-size:11px;font-weight:800;line-height:1}
+.rk-fpanel{display:none;margin-top:10px;padding:12px;border-radius:14px;background:#F6F6F6}
+.rk-fpanel.open{display:block}
+.rk-mob-toggles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.rk-mob-toggles .toggle{background:#fff}
+.rk-mob-toggles .toggle.on{background:var(--red);color:#fff}
+.rk-fpanel .chip{background:#fff}
+.rk-fpanel .chip.on{background:#111;color:#fff}
+.thumb.shopph::before{content:none!important;display:none!important}
