@@ -1319,7 +1319,7 @@ function searchPage(q){
   }
   track('search', {search_term: q, result_count: r.length});
   var allJpOnly = r.every(function(d){ return d.official === 'jp'; });
-  h += '<p class="sr-line">상품 ' + r.length + '개' + (both.length ? ' · 한국가와 비교한 ' + both.length + '개 중 ' + (win.length === both.length ? '모두' : win.length + '개') + ' 일본이 저렴 · 평균 <em>' + Math.round(avg) + '%</em> 절약' : (allJpOnly ? ' · 국내 판매처 없음, 일본 면세 환급가만 안내' : ' · 한국 가격 확인 전이라 일본가만 안내')) + '</p>';
+  h += '<p class="sr-line">상품 ' + r.length + '개' + (both.length ? (both.length === r.length && win.length === both.length ? ' 모두 일본이 저렴' : ' · 한국가와 비교한 ' + both.length + '개 중 ' + win.length + '개 일본이 저렴') + ' · 평균 <em>' + Math.round(avg) + '%</em> 절약' : (allJpOnly ? ' · 국내 판매처 없음, 일본 면세 환급가만 안내' : ' · 한국 가격 확인 전이라 일본가만 안내')) + '</p>';
   if (!both.length && !allJpOnly) h += '<div class="nokr-note"><span>국내 판매가 확인 전이라 일본 면세 환급가와 일본 매장 위치만 먼저 안내합니다.</span><a href="/#/report">한국 가격 제보하기 →</a></div>';
   h += '<div class="toolbar" style="margin-bottom:4px">' + sortSeg() + '</div>' + filterBar(r0);
   h += '<div class="grid bp-grid">' + r.slice(0, S.srN).map(cardBrandItem).join('') + '</div>' + (r.length > S.srN ? '<button type="button" class="more" data-act="srMore">' + (r.length - S.srN) + '개 더 보기</button>' : '');

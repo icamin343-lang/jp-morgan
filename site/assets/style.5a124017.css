@@ -2109,3 +2109,6 @@ nav.menu a.on{color:var(--n-ink)!important;font-weight:700}
 nav.menu a.on::after{background:var(--n-ink)!important}
 .note a{color:var(--n-ink)!important;font-weight:600;text-decoration:none!important}
 .note a:hover{text-decoration:underline!important}
+main#app:has(> .guide-wrap:last-child) ~ footer{margin-top:0!important}
+.guide-wrap{padding-bottom:64px!important}
+.guide-wrap .gfoot{max-width:760px;font-size:14px!important;line-height:1.6!important;color:var(--n-3)!important;word-break:keep-all}
