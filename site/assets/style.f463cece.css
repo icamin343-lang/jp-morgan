@@ -1923,3 +1923,25 @@ details.fold>.note{margin:0 0 12px}
   .howc span{padding:10px;font-size:var(--t-caption);line-height:var(--t-caption-lh)}
   .howc b{font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
 }
+
+/* 디자인 개선 1222 · 4단계 화면 나누기 */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.msearch{display:flex;gap:8px;margin:18px 0 6px}
+.msearch label{flex:1;display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px;border-radius:14px;background:#F2F2F7}
+.msearch input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:600 var(--t-body)/var(--t-body-lh) var(--font-system);color:var(--ink);height:46px}
+.msearch button{border:0;border-radius:14px;padding:0 18px;background:var(--ink);color:#fff;font:800 var(--t-subhead)/1 var(--font-system);cursor:pointer}
+.hprev .rlist{margin-top:14px}
+.hprev .morebtn{margin-top:16px}
+.trip .lead{margin-top:6px}
+.trip-jump{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+.trip-jump button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font:700 var(--t-subhead)/var(--t-subhead-lh) var(--font-system);color:var(--ink);cursor:pointer}
+.trip-jump b{color:var(--red-txt);margin-left:2px}
+.tp-sec{margin-top:28px;scroll-margin-top:80px}
+.tp-sec .hcart{margin:0}
+.tp-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.tp-h h2{margin:0;font-size:var(--t-title2);line-height:var(--t-title2-lh)}
+.tp-h span{color:#595959;font-size:var(--t-subhead);word-break:keep-all}
+.tp-h em{font-style:normal;color:var(--red-txt);font-weight:800}
+#tpFav .chip{margin-bottom:12px}
+.trip .savebar{margin-top:32px}
+@media (max-width:760px){.tabbar a{font-size:var(--t-caption)}}
