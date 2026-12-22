@@ -2105,3 +2105,7 @@ body:has(.dtop) .blk h2,body:has(.bp-head) .blk h2,body:has(.sr-top) .blk h2{fon
 .nf-acts .pri{background:var(--n-ink)!important;color:#fff!important}
 .nf-wrap{box-shadow:none!important;background:transparent!important}
 main#app{min-height:calc(100vh - 220px)}
+nav.menu a.on{color:var(--n-ink)!important;font-weight:700}
+nav.menu a.on::after{background:var(--n-ink)!important}
+.note a{color:var(--n-ink)!important;font-weight:600;text-decoration:none!important}
+.note a:hover{text-decoration:underline!important}

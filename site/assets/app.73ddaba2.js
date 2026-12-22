@@ -1008,7 +1008,7 @@ function detail(id){
       h += '<div class="cus' + (c1.over ? ' over' : '') + '"><div class="ct">' + (c1.over ? '<span class="tag">면세 한도 초과</span><b>이 상품 하나만으로 입국 면세 한도($800)를 넘습니다</b>' : '<b>관세 없음 · 이 상품 하나는 입국 면세 한도($800) 안이에요</b>') + '</div>';
       if (c1.over) h += '<div class="row"><span>예상 세금 (자진신고 30% 감면)</span><span>' + fmt(c1.self) + '원</span></div><div class="row"><span>신고 안 하다 적발되면</span><span>' + fmt(c1.caught) + '원</span></div>';
       if (s.both && c1.over) h += '<div class="row tot"><span>관세까지 뺀 진짜 절약액</span><span id="dReal">' + realInner(s) + '</span></div>';
-      if (!c1.over) h += '<p class="ch">다른 상품과 합쳐 약 ' + fmt(LIMIT) + '원을 넘으면 세금이 붙어요. 쇼핑 리스트에 담으면 함께 계산해 드려요.</p>';
+      if (!c1.over) h += '<p class="ch">다른 상품과 합쳐 약 ' + fmt(LIMIT) + '원을 넘으면 세금이 붙어요.</p>';
       h += '<button type="button" class="addc' + (inC ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC ? '✓ 쇼핑 리스트에 담김 (빼기)' : '+ 쇼핑 리스트에 담기') + '</button></div>';
     }
   }
