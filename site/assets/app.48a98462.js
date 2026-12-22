@@ -593,7 +593,7 @@ function cardBrandItem(d){
 function brandIntroHtml(b){
   var n = b.intro; if (!n) return '';
   var cur = document.querySelector('.bi-more'), open = cur && cur.dataset.bi === b.key ? cur.open : window.innerWidth > 760; // 정렬·필터를 눌러도 펼친 상태 유지
-  var st = (SJ.stores || {})[b.key] || [], own = st.filter(function(x){ return /직영/.test(x.name); }), etc = st.length - own.length;
+  var st = storesOf('#' + b.key), own = st.filter(function(x){ return /직영/.test(x.name); }), etc = st.length - own.length;
   var cities = st.map(function(x){ return x.city; }).filter(function(c, i, a){ return c && a.indexOf(c) === i; }).join('·');
   var shop = [own.length ? '직영점 ' + own.length + '곳' : '', etc ? '취급 편집샵 ' + etc + '곳' : ''].filter(Boolean).join(', ');
   var rows = n.facts.map(function(f){ return '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('') +
@@ -671,7 +671,7 @@ function brandPage(b, keepScroll){
   var stKey = '#' + bkey, bStores = storesOf(stKey);
   if (bStores.length) {
     S.mapB = stKey;
-    h += '<section class="blk" id="buy"><div class="sh"><span class="no">STORE MAP</span><h2>일본에서 구할 수 있는 곳</h2></div><p class="lead">' + esc(b.ko) + ' 직영점과 취급 편집샵 ' + bStores.length + '곳입니다. 매장을 누르면 지도가 바뀝니다.</p><div id="mapsec">' + mapSection([stKey]) + '</div></section>';
+    h += '<section class="blk" id="buy"><div class="sh"><span class="no">STORE MAP</span><h2>일본에서 구할 수 있는 곳</h2></div><p class="lead">' + esc(b.ko) + ' 상품을 볼 수 있는 일본 매장 ' + bStores.length + '곳입니다. 매장을 누르면 지도가 바뀝니다.</p><div id="mapsec">' + mapSection([stKey]) + '</div></section>';
   }
   var otherBrands = PJ.brands.filter(function(x){ return x.key !== bkey && (x.official === 'jp' || ALL.some(function(d){ return d.brand === x.key && d.both; })); });
   h += '<section class="blk bp-others"><div class="sh"><span class="no">OTHER BRANDS</span><h2>다른 브랜드 바로가기</h2></div>' + brandStoriesHtml(otherBrands, '다른 브랜드 바로가기') + '</section>';

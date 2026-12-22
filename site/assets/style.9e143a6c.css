@@ -2084,7 +2084,7 @@ body:has(.dtop) .blk h2,body:has(.bp-head) .blk h2,body:has(.sr-top) .blk h2{fon
 .bp-meta{color:var(--n-3)!important}
 /* 브랜드 소개: 왼쪽 이름·절약률, 오른쪽 짧은 글과 정보 */
 .bp-intro{margin-top:18px;word-break:keep-all;color:var(--n-ink)}
-.bp-intro p{margin:0;font-size:16px;line-height:1.7}
+.bp-intro p{margin:0;font-size:16px;line-height:1.7;text-wrap:pretty}
 .bi-more>p:not(.bi-src){margin-top:10px}
 .bi-more>summary{display:flex;align-items:center;justify-content:space-between;min-height:46px;margin-top:10px;border-top:1px solid var(--n-line);border-bottom:1px solid var(--n-line);font-size:15px;font-weight:600;cursor:pointer;list-style:none}
 .bi-more>summary::-webkit-details-marker{display:none}
@@ -2102,6 +2102,16 @@ body:has(.dtop) .blk h2,body:has(.bp-head) .blk h2,body:has(.sr-top) .blk h2{fon
   .bi-more[open]>summary{display:none}
 }
 .bi-city{white-space:nowrap}
+@media (min-width:1100px){
+  .bp-intro dl{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+  .bp-intro dl>div{grid-template-columns:68px minmax(0,1fr)}
+}
+@media (max-width:960px){
+  .bp-fx{display:none}
+  .bp-logo{padding:8px 12px}
+  .bp-logo img{max-width:96px}
+  .bp-titles{flex-basis:170px}
+}
 @media (max-width:760px){
   .bp-fx,.bp-long{display:none}
   .bp-ctrl{gap:8px 6px!important}
