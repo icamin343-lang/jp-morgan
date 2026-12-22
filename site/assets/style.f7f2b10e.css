@@ -1985,3 +1985,123 @@ header.top,body.scrolled header.top{background:rgba(255,255,255,.94)!important;b
 @media (max-width:760px){.hprev .rrow:nth-child(6){display:none}}
 .wrap:has(> .msearch) + .blk,.wrap:has(> .msearch) + .band,.wrap:has(> .msearch) + .guide-wrap{padding-top:28px!important;margin-top:0!important}
 .wrap:has(> .msearch) + .band{margin-top:16px!important;padding-top:48px!important}
+/* 디자인 개선 1222 · 화면 디테일 정리 (컴퓨터 폭 기준) */
+/* 머리말: 환율은 조용한 글자, 로그인은 글자 버튼 */
+header.top .fx{background:transparent!important;color:var(--n-3)!important;padding:0 4px!important;font-weight:500!important;font-size:13px!important;border:0!important;box-shadow:none!important}
+header.top .fx i{display:none!important}
+header.top .fx strong{color:var(--n-2)!important;font-weight:600!important}
+.loginbtn{background:transparent!important;color:var(--n-ink)!important;padding:8px 12px!important;font-weight:600!important;border:1px solid var(--n-line)!important}
+.loginbtn svg,.loginbtn .lfull{display:none!important}
+.loginbtn:hover{background:var(--n-fill)!important}
+/* 바닥글: 흰 바탕, 같은 크기의 회색 글자 */
+footer{background:#fff!important;color:var(--n-3)!important;border-top:1px solid var(--n-line)!important;margin-top:72px!important;padding-top:32px!important;font-size:13px!important;line-height:1.7!important}
+footer .wrap{gap:2px!important}
+footer span,footer #footNote,footer .f-op{font-size:13px!important;line-height:1.7!important;color:var(--n-3)!important;margin-top:0!important}
+footer .f-brand strong{color:var(--n-ink)!important;margin-right:6px}
+footer a,footer .f-op a{color:var(--n-2)!important;text-decoration:underline;text-underline-offset:3px}
+footer .flinks{display:flex!important;flex-wrap:wrap;gap:6px 18px;margin-top:10px!important}
+footer .flinks a{color:var(--n-2)!important;text-decoration:none!important;font-size:13px!important}
+footer .flinks a:hover{color:var(--n-ink)!important;text-decoration:underline!important}
+/* 떠 있는 검은 알약 링크 → 글자 링크 */
+.st-cta,.txt-link{display:inline-flex!important;align-items:center;gap:4px;margin-top:14px;padding:0!important;border-radius:0!important;background:transparent!important;color:var(--n-ink)!important;font-weight:600!important;font-size:15px!important;text-decoration:none!important;border:0!important;box-shadow:none!important}
+.st-cta:hover,.txt-link:hover{text-decoration:underline!important;text-underline-offset:4px}
+/* 전체 보기 버튼 한 가지 모양 */
+.more,.morebtn{display:flex!important;width:max-content;max-width:100%;margin:28px auto 0!important;padding:12px 22px!important;border:0!important;border-radius:999px!important;background:var(--n-fill)!important;color:var(--n-ink)!important;font-size:15px!important;line-height:1.3!important;font-weight:600!important;text-decoration:none!important;justify-content:center}
+.more:hover,.morebtn:hover{background:var(--n-line)!important;color:var(--n-ink)!important}
+.band .more{background:rgba(255,255,255,.14)!important;color:#fff!important}
+/* 홈 면세 안내 숫자: 절약이 아니므로 검정 */
+.gd-num{color:var(--n-ink)!important}
+/* 섹션 화면(면세 안내): 회색 띠 대신 흰 바탕 */
+.wrap:has(> .msearch) + .guide-wrap{background:#fff!important}
+.wrap:has(> .msearch) + .guide-wrap .gd{background:var(--n-fill)!important;box-shadow:none!important}
+.wrap:has(> .msearch) + .guide-wrap .gfoot{color:var(--n-3)}
+/* 일본에서만 섹션 화면: 밝은 바탕 + 전부 보이는 격자 */
+.jp-pg .band-top{display:block}
+.jp-pg .chip.blue.on,.blk .chip.blue.on{background:var(--n-ink)!important;border-color:var(--n-ink)!important;color:#fff!important}
+#jponly .grid.jp-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px!important;overflow:visible!important;padding:0!important;margin:20px 0 0!important;scroll-snap-type:none}
+#jponly .grid.jp-grid .card{flex:none!important}
+@media (max-width:1024px){#jponly .grid.jp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){#jponly .grid.jp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px!important}}
+/* 내 여행 */
+.trip-jump{display:none!important}
+.trippg .tp-sec{margin-top:48px!important}
+.trippg .tp-h{margin-bottom:14px!important}
+.trippg .tp-h h2,.guide-chk .gc-h h3{margin:0!important;font-size:22px!important;line-height:1.3!important;font-weight:700!important;color:var(--n-ink)!important}
+.trippg .tp-h span{color:var(--n-3)!important;font-size:15px!important}
+.trippg .tp-h em{color:var(--red-txt)!important}
+.trippg .hcart{border:0!important;box-shadow:none!important;background:transparent!important;padding:0!important;border-radius:0!important}
+.trippg .hcart-ttl{font-size:17px!important;font-weight:700!important;color:var(--n-ink)!important}
+.trippg .hcart-save{color:var(--n-2)!important;font-size:17px!important}
+.trippg .hcart-save em{font-style:normal;color:var(--red-txt);font-weight:700}
+.trippg .hcart-desc{color:var(--n-3)!important;font-size:14px!important}
+.trippg .hcart-btn{background:var(--n-ink)!important;color:#fff!important;font-size:14px!important}
+.trippg .hcart-list{border-top:1px solid var(--n-line)!important;margin-top:14px!important;padding-top:14px!important}
+.tp-empty{padding:18px 0;border-top:1px solid var(--n-line);border-bottom:1px solid var(--n-line);word-break:keep-all}
+.tp-empty p{margin:0;color:var(--n-3);font-size:15px;line-height:1.6}
+.tp-empty a{display:inline-block;margin-top:8px;color:var(--n-ink);font-weight:600;font-size:15px;text-decoration:none}
+.tp-empty a:hover{text-decoration:underline;text-underline-offset:4px}
+.trippg [data-act="favAll"]{margin-bottom:6px}
+/* 체크리스트: 카드 안 카드를 걷어내고 한 겹으로 */
+.guide-chk{background:none!important;border:0!important;padding:0!important;box-shadow:none!important;margin-top:44px!important}
+.gc-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.gc-h .txt-link{margin-top:0!important}
+.guide-chk .chk-body{display:grid!important;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)!important;gap:40px!important;align-items:start!important}
+.guide-chk .chk-sec{background:none!important;border:0!important;padding:0!important;box-shadow:none!important;border-radius:0!important;margin:0!important}
+.guide-chk .chk-warn{background:var(--n-fill)!important;border-radius:16px!important;padding:20px 22px!important}
+.chk-todo .chk-prog{margin:0 0 6px!important}
+.chk-todo .chk-prog-n{color:var(--n-3)!important;font-weight:600!important;font-size:13px!important}
+.guide-chk .chk-todo ul{list-style:none;margin:0!important;padding:0!important;display:block!important}
+.guide-chk .chk-todo li{border-bottom:1px solid var(--n-line);padding:12px 0!important;margin:0!important}
+.guide-chk .chk-todo li::before,.warn-list li::before{content:none!important;display:none!important}
+.chk-txt b{display:block;font-weight:600;color:var(--n-ink);font-size:15px;line-height:1.45}
+.chk-txt small{display:block;margin-top:2px;font-size:14px;line-height:1.45;color:var(--n-3);font-weight:400}
+.chk-sec li.done .chk-txt b{color:var(--n-4);text-decoration:line-through;text-decoration-color:var(--n-4)}
+.chk-lbl input:checked ~ .chk-txt small{color:var(--n-4)}
+.chk-warn h4{margin:0 0 14px!important;font-size:15px!important;font-weight:700!important;color:var(--n-ink)!important}
+.chk-warn .warn-list{list-style:none;margin:0!important;padding:0!important;display:grid;gap:14px}
+.chk-warn .warn-list li{padding:0!important;margin:0!important;font-size:15px;line-height:1.45;word-break:keep-all}
+.chk-warn .warn-list li b{display:block;font-weight:600;color:var(--n-ink)}
+.chk-warn .warn-list li span{display:block;margin-top:2px;font-size:14px;color:var(--n-3)}
+@media (max-width:760px){.guide-chk .chk-body{grid-template-columns:1fr!important;gap:24px!important}}
+/* 절약 기록 배너: 밝은 회색 한 장, 바닥글과 간격 */
+.savebar{background:var(--n-fill)!important;color:var(--n-ink)!important;border:0!important;box-shadow:none!important;margin-top:56px!important}
+.savebar .sb-k{display:none!important}
+.savebar .sb-t{font-size:17px!important;line-height:1.4!important;font-weight:700!important;color:var(--n-ink)!important}
+.savebar .sb-t em{color:var(--red-txt)!important}
+.savebar .sb-s{color:var(--n-3)!important}
+.savebar .sb-a{background:#fff!important;color:var(--n-ink)!important;border:1px solid var(--n-line)!important;font-weight:600!important}
+.savebar .sb-a:hover{background:var(--n-ink)!important;color:#fff!important;border-color:var(--n-ink)!important}
+/* 상세: 결론 카드는 무채색, 공유는 보조 버튼, 아래 제목은 한 단계 작게 */
+.dec{background:var(--n-fill)!important}
+.sharebtn{background:#fff!important;color:var(--n-ink)!important;border:1px solid var(--n-line)!important}
+.sharebtn:hover{background:var(--n-fill)!important;border-color:var(--n-line)!important;color:var(--n-ink)!important}
+body:has(.dtop) .blk h2,body:has(.bp-head) .blk h2,body:has(.sr-top) .blk h2{font-size:clamp(22px,2vw,28px)!important;line-height:1.3!important}
+.cus .ct b{font-size:15px}
+/* 매장 목록: 도시 이름 회색, 고른 매장은 테두리로 */
+.sbtn{background:#fff!important;border:1px solid var(--n-line)!important;color:var(--n-ink)!important;box-shadow:none!important}
+.sbtn.on{background:#fff!important;border:2px solid var(--n-ink)!important;color:var(--n-ink)!important}
+.sbtn .c,.sbtn.on .c,.st .c{color:var(--n-3)!important;font-weight:600!important}
+.sbtn.on .a,.sbtn .a{color:var(--n-3)!important}
+.sbtn.on .st-brand{color:var(--n-3)!important}
+.pstag,.sbtn.on .pstag{background:var(--n-fill)!important;color:var(--n-2)!important;font-weight:600!important}
+.mapbox .mf a{background:var(--n-ink)!important;color:#fff!important}
+.mapbox .mf a.st-go{background:var(--n-fill)!important;color:var(--n-ink)!important}
+/* 브랜드 화면: 회색 상자 안 빨간 띠를 걷어내고 숫자만 빨강 */
+.bp-head{background:none!important;padding:8px 0 0!important;border-radius:0!important}
+.bp-ban,.bp-ban.win{background:none!important;color:var(--n-ink)!important;padding:0!important;margin-top:20px!important;justify-content:flex-start!important;align-items:baseline!important;gap:4px 12px!important;font-size:20px!important;line-height:1.35!important}
+.bp-ban em{font-style:normal;color:var(--red-txt)}
+.bp-ban span{background:none!important;padding:0!important;color:var(--n-3)!important;font-size:14px!important;font-weight:500!important}
+.bp-meta{color:var(--n-3)!important}
+/* 검색 결과: 제목 크기 맞추고 요약은 한 줄 */
+.sr-top{margin-top:28px!important}
+.sr-top h1{font-size:clamp(28px,2.6vw,40px)!important;line-height:1.2!important}
+.sr-top h1 em{color:var(--n-ink)!important}
+.sr-line{margin:10px 0 0;color:var(--n-3);font-size:15px;line-height:1.5;word-break:keep-all}
+.sr-line em{font-style:normal;color:var(--red-txt);font-weight:700}
+/* 사진 없음 표시: 검은 띠 대신 작은 회색 글자 */
+.thumb.exph::after,.dimg.exph::after{background:rgba(255,255,255,.9)!important;color:var(--n-3)!important;font-weight:500!important}
+/* 404 */
+.nf-code{color:var(--n-4)!important}
+.nf-acts .pri{background:var(--n-ink)!important;color:#fff!important}
+.nf-wrap{box-shadow:none!important;background:transparent!important}
+main#app{min-height:calc(100vh - 220px)}
