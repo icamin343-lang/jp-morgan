@@ -624,7 +624,8 @@ function brandPage(b, keepScroll){
   } else if (isJpOnly) {
     banHtml = '<div class="bp-ban"><b>국내 판매처가 없는 일본 전용 브랜드입니다</b><span>일본에서만</span></div>';
   } else if (validPcts.length) {
-    banHtml = '<div class="bp-ban"><b>비교 상품 ' + validPcts.length + '개 · 한국이 더 저렴한 상품이 있어요</b><span>비교 ' + validPcts.length + '개</span></div>';
+    var jpWin = compared.filter(function(d){ return d.pct > 0; }).length, krWin = validPcts.length - jpWin;
+    banHtml = '<div class="bp-ban"><b>' + (jpWin ? '비교한 ' + validPcts.length + '개 중 ' + jpWin + '개만 일본이 더 저렴해요' : '지금은 한국에서 사는 편이 저렴해요') + '</b><span>' + (jpWin ? '나머지 ' + krWin + '개는 한국 가격이 더 낮거나 비슷합니다' : '비교한 상품 ' + validPcts.length + '개 기준') + '</span></div>';
   }
   var baseItems = allItems.filter(function(d){ return !S.bpHideSo || !soldOut(d); });
   var presentCats = CG.filter(function(c){

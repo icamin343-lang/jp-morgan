@@ -431,9 +431,9 @@
       "name": "105 스탠다드 셀비지 데님 2 이어 워시",
       "code": "01-1050-84",
       "cat": "데님",
-      "yen": 32780,
+      "yen": 38500,
       "kr": 391000,
-      "js": "BEAMS 공식 온라인 스토어",
+      "js": "BEAMS 공식 온라인 정가 (세금 포함)",
       "ks": "KREAM 오어슬로우 브랜드 스토어 판매가",
       "ksrc": "KB",
       "mat": "13.5oz 셀비지 데님 (면 100%)",
@@ -449,20 +449,23 @@
       "it": "jeans",
       "km": {
         "id": 456218,
-        "p": 162400,
+        "p": 406000,
         "n": "오어슬로우 105 스탠다드 셀비지 데님 2 이어 워시 - 25SS",
-        "d": "2026-11-22",
-        "s": 1
-      }
+        "d": "2026-12-22",
+        "s": 0
+      },
+      "url": "https://www.beams.co.jp/item/beams/pants/11210174611/",
+      "urlShop": "BEAMS",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "orSlow",
       "name": "US 아미 퍼티그 팬츠 (레귤러 핏)",
       "code": "01-5002-16",
       "cat": "팬츠",
-      "yen": 21780,
+      "yen": 23980,
       "kr": 198000,
-      "js": "BEAMS 공식 온라인 스토어",
+      "js": "BEAMS 공식 온라인 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "it": "trousers",
@@ -472,7 +475,10 @@
         "n": "오어슬로우 5002 US 아미 퍼티그 팬츠 그린",
         "d": "2026-11-22",
         "s": 0
-      }
+      },
+      "url": "https://www.beams.co.jp/en/item/beams/pants/11243652611/",
+      "urlShop": "BEAMS",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "orSlow",
@@ -481,7 +487,7 @@
       "cat": "데님",
       "yen": 36300,
       "kr": null,
-      "js": "LOFTMAN 온라인 스토어",
+      "js": "O.L.D (일본 편집샵) 정가 (세금 포함)",
       "it": "jeans",
       "km": {
         "id": 634586,
@@ -489,19 +495,21 @@
         "n": "오어슬로우 105xx 더 1950s 셀비지 데님 원 워시 - 25FW",
         "d": "2026-11-22",
         "s": 1
-      }
+      },
+      "url": "https://pridestudy.com/SHOP/109475/158602/list.html",
+      "urlShop": "O.L.D",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "orSlow",
       "name": "105 스탠다드 셀비지 데님 원 워시",
       "code": "01-1050-81",
       "cat": "데님",
-      "yen": 26400,
+      "yen": 32780,
       "kr": 319000,
       "ks": "KREAM 오어슬로우 브랜드 스토어 판매가",
       "ksrc": "KB",
-      "js": "DENIMIO (일본 데님 전문 온라인숍) 세금 포함가",
-      "jsrc": "DN",
+      "js": "O.L.D (일본 편집샵) 정가 (세금 포함)",
       "mat": "13.5oz 셀비지 데님 (면 100%)",
       "sz": [
         "0",
@@ -519,7 +527,10 @@
         "n": "오어슬로우 105 스탠다드 진 원 워시",
         "d": "2026-11-22",
         "s": 0
-      }
+      },
+      "url": "https://pridestudy.com/SHOP/109475/158602/list.html",
+      "urlShop": "O.L.D",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "orSlow",
@@ -538,18 +549,19 @@
         "d": "2026-11-22",
         "s": 0
       },
-      "js": "O.L.D (일본 편집샵) 세금 포함가 (11/26 확인)",
+      "js": "O.L.D (일본 편집샵) 정가 (세금 포함)",
       "url": "https://pridestudy.com/SHOP/OR50.html",
-      "urlShop": "O.L.D"
+      "urlShop": "O.L.D",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
       "name": "올 뉴 탱커 숏 헬멧백",
       "code": "ALL NEW TANKER",
       "cat": "가방",
-      "yen": 60500,
+      "yen": 70400,
       "kr": 628000,
-      "js": "吉田カバン 발표 정가 (세금 포함, Impress Watch 보도)",
+      "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
       "ks": "KREAM 발매가 (국내 원화 표기)",
       "ksrc": "K",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
@@ -562,18 +574,18 @@
         "d": "2026-11-22",
         "s": 0
       },
-      "url": "https://www.watch.impress.co.jp/docs/news/1643850.html",
-      "urlShop": "Impress Watch"
+      "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
+      "urlShop": "st company",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
       "name": "올 뉴 탱커 럭색",
       "code": "622-01630",
       "cat": "가방",
-      "yen": 71500,
+      "yen": 88000,
       "kr": 636000,
-      "js": "吉田カバン 공식 온라인스토어 정가 (세금 포함, 11/26 확인)",
-      "jsrc": "KY",
+      "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-22 확인)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
@@ -586,18 +598,18 @@
         "d": "2026-11-22",
         "s": 0
       },
-      "url": "https://www.yoshidakaban.com/product/search.html?bid=0001&tid=194&pno=1",
-      "urlShop": "吉田カバン 공식"
+      "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
+      "urlShop": "st company",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
       "name": "올 뉴 탱커 데이팩 L",
       "code": "622-19842",
       "cat": "가방",
-      "yen": 115500,
+      "yen": 143000,
       "kr": 1065000,
-      "js": "吉田カバン 공식 온라인스토어 정가 (세금 포함, 11/26 확인)",
-      "jsrc": "KY",
+      "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-22 확인)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
@@ -610,18 +622,18 @@
         "d": "2026-11-22",
         "s": 0
       },
-      "url": "https://www.yoshidakaban.com/product/search.html?bid=0001&tid=194&pno=1",
-      "urlShop": "吉田カバン 공식"
+      "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
+      "urlShop": "st company",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
       "name": "올 뉴 탱커 롤백",
       "code": "622-15150",
       "cat": "가방",
-      "yen": 57200,
+      "yen": 70400,
       "kr": 542000,
-      "js": "KREAM 발매가 (엔화 표기, 공식가 미확인)",
-      "jsrc": "KY",
+      "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-22 확인)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
@@ -633,49 +645,53 @@
         "n": "포터 올 뉴 탱커 롤백 블랙",
         "d": "2026-11-22",
         "s": 0
-      }
+      },
+      "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
+      "urlShop": "st company",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
       "name": "올 뉴 탱커 투웨이 도큐먼트백 집",
       "code": "622-15151",
       "cat": "가방",
-      "yen": 91300,
+      "yen": 99000,
       "kr": 800000,
-      "js": "KREAM 발매가 (엔화 표기, 공식가 미확인)",
-      "jsrc": "KY",
+      "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
       "spSrc": "해외 판매처 상품 설명",
-      "it": "bag"
+      "it": "bag",
+      "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
+      "urlShop": "st company",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
       "name": "올 뉴 탱커 버티컬백",
       "code": "622-27845",
       "cat": "가방",
-      "yen": 44000,
+      "yen": 55000,
       "kr": 360000,
-      "js": "吉田カバン 공식 온라인스토어 정가 (세금 포함, 11/26 확인)",
-      "jsrc": "KY",
+      "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
       "spSrc": "해외 판매처 상품 설명",
       "it": "bag",
-      "url": "https://www.yoshidakaban.com/product/search.html?bid=0001&tid=194&pno=1",
-      "urlShop": "吉田カバン 공식"
+      "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
+      "urlShop": "st company",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "PORTER",
       "name": "올 뉴 탱커 슬링백",
       "code": "622-08634",
       "cat": "가방",
-      "yen": 38500,
+      "yen": 49500,
       "kr": 349000,
-      "js": "吉田カバン 공식 온라인스토어 정가 (세금 포함, 11/26 확인)",
-      "jsrc": "KY",
+      "js": "st company (포터 정식 취급점) 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-22 확인)",
       "ksrc": "KR",
       "mat": "겉감 식물 유래 나일론 (에코디어 N510)",
@@ -688,8 +704,9 @@
         "d": "2026-11-22",
         "s": 0
       },
-      "url": "https://www.yoshidakaban.com/product/search.html?bid=0001&tid=194&pno=1",
-      "urlShop": "吉田カバン 공식"
+      "url": "https://stcompany-onlinestore.com/?cbid=2795120&csid=2&mode=cate",
+      "urlShop": "st company",
+      "jpCheckedAt": "2026-12-22"
     },
     {
       "brand": "WAREHOUSE",
