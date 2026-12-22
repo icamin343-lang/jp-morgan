@@ -1519,11 +1519,6 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .guide-chk{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;word-break:keep-all}
 .guide-chk h3{margin:0 0 12px;font-size:var(--t-title3);line-height:var(--t-title3-lh);color:var(--ink)}
 .guide-chk .chk-body{margin-top:0;padding-top:0;border-top:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.st-bchips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px 14px;border-top:1px solid #EAEAEA;background:#FAFAFA;word-break:keep-all}
-.st-bchips[hidden]{display:none}
-.st-blbl{font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:800;color:#595959;margin-right:2px}
-.st-bchip{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:#fff;border:1px solid #D4D4D4;color:#111;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:700;text-decoration:none;white-space:nowrap}
-.st-bchip:hover{background:#111;border-color:#111;color:#fff}
 .szg{margin-top:12px;border:1px solid #E5E5E5;border-radius:14px;background:#FAFAFA;padding:12px 14px;word-break:keep-all}
 .szg summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:800;color:#111}
 .szg summary::-webkit-details-marker{display:none}
@@ -2076,6 +2071,45 @@ body:has(.dtop) .blk h2,body:has(.bp-head) .blk h2,body:has(.sr-top) .blk h2{fon
 .pstag,.sbtn.on .pstag{background:var(--n-fill)!important;color:var(--n-2)!important;font-weight:600!important}
 .mapbox .mf a{background:var(--n-ink)!important;color:#fff!important}
 .mapbox .mf a.st-go{background:var(--n-fill)!important;color:var(--n-ink)!important}
+/* 매장 지도: 고른 매장에서 찾아볼 상품 */
+.mapbox .mf button.st-go{border:0;cursor:pointer;font-family:inherit;font-weight:600;background:var(--n-fill)!important;color:var(--n-ink)!important}
+.mapbox .mf button.st-go[hidden]{display:none}
+.mapbox .mf .mf-btns>*{font-size:14px!important;line-height:20px!important;padding:8px 14px!important;font-weight:600!important}
+.si{margin-top:40px;scroll-margin-top:80px;word-break:keep-all}
+.si h2{margin:0;font-size:clamp(20px,2vw,26px);line-height:1.35;font-weight:700;color:var(--n-ink)}
+.si h2 span{color:var(--n-3);font-weight:600;white-space:nowrap}
+.si-lead{margin:8px 0 0;max-width:760px;font-size:15px;line-height:1.6;color:var(--n-2)}
+.si-lead .nb{white-space:nowrap}
+.si-chips{margin-top:14px}
+.si-list{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;grid-auto-flow:row dense}
+.si-it{min-width:0;border-bottom:1px solid var(--n-line)}
+.si-it.open{grid-column:1/-1}
+.si-row{display:flex;align-items:center;gap:12px;padding:14px 0}
+.si-a{flex:1;min-width:0;display:flex;align-items:flex-start;gap:14px;color:var(--n-ink);text-decoration:none}
+.si-a .rel-th{width:72px;height:72px}
+.si-tx{min-width:0;display:flex;flex-direction:column;gap:2px}
+.si-tx small{font-size:13px;line-height:1.4;color:var(--n-3)}
+.si-tx strong{font-size:16px;line-height:1.4;font-weight:600;overflow-wrap:anywhere}
+.si-a:hover strong{text-decoration:underline;text-underline-offset:3px}
+.si-p{font-size:15px;line-height:1.5}
+.si-p b{color:var(--red-txt);font-weight:700;white-space:nowrap}
+.si-p i{font-style:normal;color:var(--n-3);white-space:nowrap}
+.si-st{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:13px;line-height:1.5;color:var(--n-2)}
+.si-st em{font-style:normal;color:var(--n-3);margin-right:2px}
+.si-st i{font-style:normal;min-width:24px;padding:0 6px;border-radius:6px;border:1px solid var(--n-line);text-align:center;color:var(--n-ink)}
+.si-st i.ok{border-color:var(--n-ink);font-weight:600}
+.si-st i.out{color:var(--n-3);text-decoration:line-through;background:var(--n-fill)}
+.si-st i u{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.si-ask{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--n-line);border-radius:999px;background:#fff;color:var(--n-ink);font:600 14px/1 var(--font-system);cursor:pointer;white-space:nowrap}
+.si-ask:hover,.si-ask[aria-expanded=true]{border-color:var(--n-ink)}
+.si-it .jpask{margin:0 0 18px}
+.si-more{margin-top:18px}
+@media (max-width:860px){.si-list{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .si{margin-top:32px}
+  .si-row{flex-direction:column;align-items:stretch;gap:10px}
+  .si-ask{align-self:flex-start;margin-left:86px}
+}
 /* 브랜드 화면: 회색 상자 안 빨간 띠를 걷어내고 숫자만 빨강 */
 .bp-head{background:none!important;padding:8px 0 0!important;border-radius:0!important}
 .bp-ban,.bp-ban.win{background:none!important;color:var(--n-ink)!important;padding:0!important;margin-top:20px!important;justify-content:flex-start!important;align-items:baseline!important;gap:4px 12px!important;font-size:20px!important;line-height:1.35!important}
