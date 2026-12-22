@@ -13,9 +13,9 @@
 
 | 항목 | 값 |
 |---|---|
-| 실제 사이트 | https://kirakira-3f0c2.web.app (Firebase Hosting, 프로젝트 `kirakira-3f0c2`) |
-| 추가 주소 | https://kirakira-jp.shop (2026-12-22 같은 Hosting 에 연결, 같은 사이트가 열림) |
-| 기준 주소 | **`kirakira-3f0c2.web.app` 유지.** `src/build.py` 의 `SITE_URL`(canonical·사이트맵)을 운영자 요청 없이 바꾸지 말 것 |
+| 실제 사이트 (대표 주소) | **https://kirakira-jp.shop** (Firebase Hosting 맞춤 도메인, 프로젝트 `kirakira-3f0c2`) |
+| 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
+| 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
 | 데이터 규모 | 브랜드 47개, 상품 532개(비교 가능 468), 일본 매장 64곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |

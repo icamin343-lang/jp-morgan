@@ -84,7 +84,7 @@ jobs:
             echo "- 달러(1달러): ${{ steps.fx.outputs.usd }}원"
             echo "- 환율 변동 여부: ${{ steps.fx.outputs.changed }}"
             if [ "${{ steps.fx.outputs.changed }}" = "true" ] || [ "${{ inputs.force_deploy }}" = "true" ]; then
-              echo "- Firebase 배포: 완료 (https://kirakira-3f0c2.web.app)"
+              echo "- Firebase 배포: 완료 (https://kirakira-jp.shop)"
             else
               echo "- Firebase 배포: 변동 없어 건너뜀"
             fi

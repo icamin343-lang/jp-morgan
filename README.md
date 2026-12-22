@@ -2,7 +2,7 @@
 
 일본에서 사면 얼마나 아낄까? — 일본 편집샵 브랜드의 **한국 판매가**와 **일본 면세 환급가**를 비교하는 웹 서비스입니다.
 
-- 사이트: https://kirakira-3f0c2.web.app (추가 주소: https://kirakira-jp.shop)
+- 사이트: https://kirakira-jp.shop
 - 만든 사람: 이찬민
 
 ## 왜 만들었나
