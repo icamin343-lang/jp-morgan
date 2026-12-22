@@ -1519,7 +1519,10 @@ function route(ev){
   if (ev && (ev.type === 'hashchange' || ev.type === 'popstate') && S.lastRenderedKey === rk) return;
   if (S.curKey !== rk) {
     if (S.curKey && !isItemKey(S.curKey) && isItemKey(rk)) saveListState(S.curKey);
-    if (S.curKey != null) S.navDepth = (S.navDepth || 0) + 1;
+    /* 이 화면이 사이트 안에서 몇 번째인지 방문 기록에 적어 둔다. 0이면 처음 들어온 화면이라 뒤로 갈 곳이 없다 */
+    var nd = history.state && history.state.kkN;
+    if (nd == null) { nd = S.curKey == null ? 0 : (S.navDepth || 0) + 1; try { history.replaceState({kkN: nd}, ''); } catch (e) {} }
+    S.navDepth = nd;
     S.prevKey = S.curKey; S.curKey = rk;
   }
   S.lastRenderedKey = rk;
@@ -1625,7 +1628,7 @@ app.addEventListener('click', function(e){
   }
   var t = e.target.closest('button'); if (!t) return;
   var d = t.dataset;
-  if (d.back) { if (S.navDepth > 1 && history.length > 1) history.back(); else goHash('#/'); return; }
+  if (d.back) { if (S.navDepth > 0) history.back(); else goHash('#/'); return; }
   if (d.openms) { var ms = document.getElementById('msDet'); if (ms) { ms.open = true; ms.scrollIntoView({behavior:'smooth', block:'start'}); } return; }
   if (d.hs) {
     var box = t.parentNode && t.parentNode.querySelector('.stories, .chips, .frow, .grid');
@@ -2477,13 +2480,13 @@ function sbInit(){
   if (herr) {
     var hmsg = /email|KOE205/i.test(herr) ? '카카오 동의항목(이메일/프로필) 설정 확인이 필요합니다. (' + herr + ')' : /redirect|KOE006/i.test(herr) ? '카카오 로그인 리다이렉트 주소 설정을 확인해 주세요. (' + herr + ')' : herr;
     setTimeout(function(){ toast('<b>카카오 로그인 실패</b><span>' + esc(hmsg) + '</span>'); }, 600);
-    try { history.replaceState(null, '', location.pathname + (location.hash && /^#\//.test(location.hash) ? location.hash : '')); } catch (e) {}
+    try { history.replaceState(history.state, '', location.pathname + (location.hash && /^#\//.test(location.hash) ? location.hash : '')); } catch (e) {}
   }
   var timeout = new Promise(function(res){ setTimeout(function(){ res('T'); }, window.claude ? 2500 : 7000); });
   return Promise.race([sb.auth.getSession().then(function(s){ setUser(s.data && s.data.session); var wk = RV.uid ? sha256Hex16(RV.uid).then(function(k){ if (RV.uid) RV.authorKey = k; }) : Promise.resolve(); return Promise.all([wk, load()]); }), timeout]).then(function(v){
     if (v === 'T') throw {network:true};
     RV.offline = false;
-    if (q.get('code')) { try { history.replaceState(null, '', location.pathname + (location.hash || '#/')); } catch (e) {} }
+    if (q.get('code')) { try { history.replaceState(history.state, '', location.pathname + (location.hash || '#/')); } catch (e) {} }
     sb.auth.onAuthStateChange(function(ev, sess){
       if (ev === 'SIGNED_IN' || ev === 'SIGNED_OUT' || ev === 'USER_UPDATED') {
         var was = RV.uid; setUser(sess); rvRefresh();

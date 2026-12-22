@@ -181,7 +181,7 @@ footer .big{font-family:var(--font-system);font-size:clamp(var(--t-large),9vw,12
 .jpask .lead{margin:0 0 12px}
 .jpask .seg{margin-bottom:10px}
 .jpask .chips2{margin:0 0 12px}
-.jpt{font-size:var(--t-title3);line-height:1.6;font-weight:700;padding:14px 16px;border-radius:14px;background:#F4F4F4;color:#111;word-break:keep-all;overflow-wrap:anywhere}
+.jpt{font-size:var(--t-title3);line-height:1.6;font-weight:700;padding:14px 16px;border-radius:14px;background:#F4F4F4;color:#111;word-break:normal;word-break:auto-phrase;line-break:strict;overflow-wrap:break-word}
 .jpko{margin:8px 0 12px;color:#595959;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .sbtn{text-align:left;font-family:inherit;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:12px 14px;cursor:pointer}
 .sbtn.on{background:var(--ink);color:var(--cream)}
