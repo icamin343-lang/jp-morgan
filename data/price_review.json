@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "items": [
   {
    "i": 56,
@@ -14,10 +14,46 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
+   "i": 120,
+   "item": "OLD JOE PATINA HORSE-HIDE JEAN JACKET",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
+   "i": 121,
+   "item": "OLD JOE PATINA DEERSKIN HERCULES JACKET",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
+   "i": 122,
+   "item": "OLD JOE PATINA DEERSKIN AUTOMOBILE COAT",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
+   "i": 125,
+   "item": "OLD JOE NEP GABARDINE CLUB JACKET",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
+   "i": 147,
+   "item": "VISVIM DOUGLAS STADIUM DOWN JKT",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
    "i": 155,
    "item": "VISVIM BEUYS TREKKER-FOLK",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 165,
+   "item": "VISVIM COURT SWEAT L/S",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
   },
   {
    "i": 182,
@@ -26,6 +62,12 @@
    "reason": "가격이 44% 바뀜",
    "old": 99000,
    "new": 143000
+  },
+  {
+   "i": 183,
+   "item": "DESCENTE ALLTERRAIN L3L OVER SHELL JACKET",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
   },
   {
    "i": 194,
@@ -140,6 +182,84 @@
   {
    "i": 400,
    "item": "KAPTAIN SUNSHINE Wool Serge Hunter Jacket",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 425,
+   "item": "AURALEE WOOL HERRINGBONE DUFFLE COAT",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 426,
+   "item": "AURALEE HAIRY WOOL MOHAIR CHAMBRAY BLOUSON",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 427,
+   "item": "AURALEE LIGHT CASHMERE KNIT STOLE",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 428,
+   "item": "AURALEE HIGH-TWIST COMPACT SWEAT P/O",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 429,
+   "item": "AURALEE HIGH-TWIST COMPACT SWEAT ZIP PARKER",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 430,
+   "item": "AURALEE HOMESPUN TWEED SHIRT BLOUSON",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 431,
+   "item": "AURALEE GARMENT-DYED ORGANIC COTTON HEAVY MOLESKIN COAT",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 432,
+   "item": "AURALEE SUPER LIGHT WOOL CHECK SHIRT",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 433,
+   "item": "AURALEE SUPER FINE WOOL KNIT MOCK NECK P/O",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 434,
+   "item": "AURALEE SUPER FINE WOOL KNIT SHIRT CARDIGAN",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 436,
+   "item": "AURALEE CASHMERE MOLESKIN ZIP BLOUSON",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 439,
+   "item": "AURALEE HAIRY WOOL MOHAIR CHAMBRAY SOUTIEN COLLAR COAT",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 440,
+   "item": "AURALEE SHETLAND WOOL CASHMERE RIB KNIT P/O",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   }
