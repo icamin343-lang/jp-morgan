@@ -1743,6 +1743,10 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 @keyframes ptIn{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
 @keyframes ptHop{0%,100%{transform:none}45%{transform:translateY(-14px)}}
 @media (prefers-reduced-motion:reduce){.pt-c,.pt-c .hi-pic img{animation:none!important}}
+/* 첫 화면 상품 사진: 배경색이 제각각이라 떠 보이지 않게 이름 칸 위를 꽉 채운다 */
+section.lbk .lbk-t img{height:calc(100% - 55px);padding:0;object-fit:cover}
+section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
+@media (max-width:760px){section.lbk .lbk-t{flex:0 0 148px}section.lbk .lbk-t.big{flex:0 0 196px}section.lbk .lbk-t.big img{height:calc(100% - 55px)}}
 /* 첫 화면 상품이 하나씩 바뀌는 효과 · 멈춤 버튼 */
 .lbk-t>*{transition:opacity .35s ease}
 .lbk-t.sw>*{opacity:0}
