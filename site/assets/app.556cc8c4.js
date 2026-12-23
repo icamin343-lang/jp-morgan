@@ -2868,7 +2868,7 @@ function welcome(){
   var d = document.createElement('dialog'); if (!d.showModal) return;
   hiDone = true; d.className = 'pf hi'; d.id = 'hiDlg'; d.setAttribute('aria-labelledby', 'hiH');
   d.innerHTML = '<div class="hi-pic" aria-hidden="true">' + ['shoes', 'cat', 'bag'].map(function(k){ return '<img src="' + absAsset('img/avatar/' + k + '.webp') + '" alt="" width="240" height="240">'; }).join('') + '</div>' +
-    '<h2 id="hiH" tabindex="-1" autofocus>클릭해 주셔서 감사합니다</h2><p>일본에서 사면 얼마나 아낄 수 있는지, 여행 전에 편하게 비교해 보세요.</p>' +
+    '<h2 id="hiH" tabindex="-1" autofocus>클릭해 주셔서 감사합니다!</h2><p>매일매일 발전해 나가겠습니다!</p>' +
     '<div class="pf-a"><button type="button" data-hi="off">다시 보지 않기</button><button type="button" class="ok" data-hi="day">닫기</button></div>';
   var keep = hiToday();
   d.addEventListener('click', function(e){
