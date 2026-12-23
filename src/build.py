@@ -15,6 +15,7 @@ import json
 import math
 import re
 import shutil
+import struct
 import sys
 import urllib.parse
 from pathlib import Path
@@ -1085,6 +1086,15 @@ def build(skip_seo: bool = False) -> None:
         shutil.rmtree(assets_dir)
     assets_dir.mkdir(parents=True, exist_ok=True)
 
+    # 도시별 밤 지도: 그 도시를 볼 때만 내려받는다
+    for cid, c in smap["cities"].items():
+        c["img"] = write_hashed(assets_dir, f"map-{cid}", "svg", (DATA_DIR / "citymap" / f"{cid}.svg").read_text(encoding="utf-8"))
+    # 로고마다 가로세로 비율이 달라, 비슷한 크기로 보이게 화면에서 쓸 비율
+    logo_ratio = {}
+    for key, f in logos.items():
+        w, h = struct.unpack(">II", (SITE_DIR / f).read_bytes()[16:24])
+        logo_ratio[key] = round(w / h, 1)
+
     bundle_json = json.dumps(
         {
             "products": pj,
@@ -1092,6 +1102,7 @@ def build(skip_seo: bool = False) -> None:
             "storeMap": smap,
             "legal": legal,
             "logos": logos,
+            "logoRatio": logo_ratio,
             "catimg": catimg,
             "banners": merged_banners,
         },
