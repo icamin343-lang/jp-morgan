@@ -354,9 +354,15 @@ def main() -> int:
                 if "error" in r:
                     stats["err"] += 1
                     review.append({"i": i, "item": label, "side": side, "reason": r["error"]})
+                    # 판매 페이지가 없어진 상품: 순위에서 빼고 화면에 알린다. 다시 열리면 아래에서 지운다.
+                    if side == "jp" and a.apply and "HTTP 404" in r["error"]:
+                        it["jpGone"] = True
+                        it.setdefault("jpGoneAt", day)
                     continue
                 if side == "jp" and r.get("soldOut") is not None:
                     if a.apply:
+                        it.pop("jpGone", None)
+                        it.pop("jpGoneAt", None)
                         it["jpSoldOut"] = r["soldOut"]
                     if r["soldOut"]:
                         stats["soldout"] += 1

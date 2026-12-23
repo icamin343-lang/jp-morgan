@@ -743,6 +743,18 @@
     "st company": {
       "online": true,
       "label": "st company 온라인몰"
+    },
+    "웨어하우스 공식몰": {
+      "online": true,
+      "label": "웨어하우스 공식몰"
+    },
+    "토요 엔터프라이즈 공식몰": {
+      "online": true,
+      "label": "토요 엔터프라이즈 공식몰"
+    },
+    "아이언하트 공식몰": {
+      "online": true,
+      "label": "아이언하트 공식몰"
     }
   }
 }

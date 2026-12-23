@@ -588,7 +588,9 @@ def generate_seo_pages(
                 if (pct is not None and pct > 0)
                 else (f'<em style="color:#111">한국이 {abs(js_round(pct))}% 저렴</em>' if pct is not None else '<em style="color:#595959">일본가 확인</em>')
             )
-            if it.get("jpSoldOut") is True:
+            if it.get("jpGone") is True:
+                sub_txt += " · 일본 판매 페이지 없음"
+            elif it.get("jpSoldOut") is True:
                 sub_txt += " · 일본 온라인 품절"
             rows_html.append(
                 f'<a class="it" href="/p/{idx}/"><div><strong>{esc(it["name"])}</strong>'
@@ -679,7 +681,7 @@ def generate_seo_pages(
                     if (pct is not None and pct > 0)
                     else (f" (한국이 {abs(js_round(pct))}% 저렴)" if pct is not None else "")
                 )
-                + (" · 일본 온라인 품절" if it.get("jpSoldOut") is True else "")
+                + (" · 일본 판매 페이지 없음" if it.get("jpGone") is True else (" · 일본 온라인 품절" if it.get("jpSoldOut") is True else ""))
                 + "</li>"
                 for idx, it, jp, pct in both_list
             )
@@ -813,7 +815,7 @@ def generate_seo_pages(
         ph_url = it.get("ph")
         if ph_url:
             src_shop = str(it.get("phs") or it.get("urlShop") or "판매처")
-            src_href = str(it.get("url") or "")
+            src_href = str(it.get("phu") or it.get("url") or "")
             bg_cls = (
                 " bg-gray"
                 if re.search(r"아마노자쿠|amanojak", src_shop, re.I)
@@ -848,7 +850,7 @@ def generate_seo_pages(
 
         ext_btn = (
             f'<a class="btn out" href="{esc(it["url"])}" target="_blank" rel="noopener noreferrer">판매처 상품 페이지 보기 ↗</a>'
-            if it.get("url")
+            if it.get("url") and it.get("jpGone") is not True
             else ""
         )
 
@@ -867,7 +869,9 @@ def generate_seo_pages(
             f'<div class="cmp">{kr_box}{jp_box}</div>'
             f'<div class="pchk">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</div>'
             + (
-                f'<div class="pchk" style="word-break:keep-all"><strong>일본 온라인몰 품절:</strong> '
+                '<div class="pchk" style="word-break:keep-all">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값입니다.</div>"
+                if it.get("jpGone") is True
+                else f'<div class="pchk" style="word-break:keep-all"><strong>일본 온라인몰 품절:</strong> '
                 f'{esc(it.get("urlShop") or "일본 판매처")} 온라인몰에서 {esc(dot_date(str(it.get("jpCheckedAt") or "")) or "최근")} '
                 "확인했을 때 모든 사이즈가 품절이었습니다. 일본 매장 재고는 다를 수 있습니다.</div>"
                 if it.get("jpSoldOut") is True
@@ -897,7 +901,7 @@ def generate_seo_pages(
                 "@type": "Offer",
                 "priceCurrency": "KRW",
                 "price": str(js_round(jp)),
-                "availability": "https://schema.org/InStock",
+                "availability": "https://schema.org/" + ("OutOfStock" if it.get("jpSoldOut") is True or it.get("jpGone") is True else "InStock"),
                 "url": purl,
             }
         ld = [
@@ -954,7 +958,9 @@ def generate_seo_pages(
                 f'<ul style="padding-left:18px;line-height:1.8"><li>{kr_txt}</li><li>{jp_txt}</li></ul>'
                 f'<p style="font-size:13px;color:#595959">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</p>'
                 + (
-                    f'<p style="font-size:13px;color:#B20710"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(it.get("urlShop") or "일본 판매처")} 온라인몰 최근 확인 기준 품절).</p>'
+                    '<p style="font-size:13px;color:#B20710">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값입니다.</p>"
+                    if it.get("jpGone") is True
+                    else f'<p style="font-size:13px;color:#B20710"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(it.get("urlShop") or "일본 판매처")} 온라인몰 최근 확인 기준 품절).</p>'
                     if it.get("jpSoldOut") is True
                     else ""
                 )

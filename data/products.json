@@ -739,9 +739,9 @@
       "name": "DD-1001XX 1947 모델 원 워시",
       "code": "DD-1001XX",
       "cat": "데님",
-      "yen": 29700,
+      "yen": 31900,
       "kr": 469000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "웨어하우스 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
       "ksrc": "SP",
       "jsrc": "HN",
@@ -772,12 +772,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/dd-1001xx",
-      "urlShop": "HINOYA",
+      "url": "https://warehouse-shop.jp/collections/dd-xx-series",
+      "urlShop": "웨어하우스 공식몰",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/dd1001xx_aaa.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/dd-1001xx"
     },
     {
       "brand": "WAREHOUSE",
@@ -2178,7 +2179,8 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/br15414-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -2225,9 +2227,9 @@
       "name": "피코트",
       "code": "BR14146",
       "cat": "재킷",
-      "yen": 75900,
+      "yen": 79200,
       "kr": 789000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "jsrc": "HN",
@@ -2267,8 +2269,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br14146",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/buzzricksons",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "coat",
       "km": {
         "id": 852112,
@@ -2278,7 +2280,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/br14146-5.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/br14146",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -2754,7 +2758,9 @@
         "n": "오라리 라이트 울 맥스 개버딘 슬랙스 다크 올리브 브라운 - 26SS",
         "d": "2026-11-22",
         "s": 1
-      }
+      },
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -3228,7 +3234,9 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/01171624_63c64d37c0b1a_240ce118-4207-4b36-9a96-3fb453573be6.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-16",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -3884,7 +3892,7 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/denim-tracker-1p-jacket-1",
       "urlShop": "DIVERSE CITY",
-      "it": "jeans",
+      "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0166.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-23",
@@ -5251,7 +5259,7 @@
       "brand": "NEEDLES",
       "name": "Stadium Jacket - Poly Sateen",
       "code": "SX216",
-      "cat": "티셔츠",
+      "cat": "재킷",
       "yen": 64900,
       "kr": 930000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -6155,7 +6163,7 @@
       "brand": "NEEDLES",
       "name": "Coverall - Brushed Sateen",
       "code": "RW219",
-      "cat": "티셔츠",
+      "cat": "재킷",
       "yen": 35200,
       "kr": 480000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -7438,7 +7446,7 @@
       "brand": "VISVIM",
       "name": "SOCIAL SCULPTURE 01 WIDE DMGD-47",
       "code": "0126205005006",
-      "cat": "의류",
+      "cat": "데님",
       "yen": 156200,
       "kr": 2620000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -7688,7 +7696,7 @@
       "brand": "VISVIM",
       "name": "SOCIAL SCULPTURE 11 DRY-26",
       "code": "0125105005012",
-      "cat": "의류",
+      "cat": "데님",
       "yen": 149600,
       "kr": 2400000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -7971,7 +7979,7 @@
       "brand": "VISVIM",
       "name": "SOCIAL SCULPTURE 01 WIDE DMGD-44",
       "code": "0125205005010",
-      "cat": "의류",
+      "cat": "데님",
       "yen": 168300,
       "kr": 2530000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -8240,7 +8248,9 @@
         }
       ],
       "jpStockAt": "2026-12-21",
-      "jpSoldOut": true
+      "jpSoldOut": true,
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "VISVIM",
@@ -8583,7 +8593,7 @@
       "brand": "VISVIM",
       "name": "FLUXUS 01 WIDE G.CORDS",
       "code": "0126205008001",
-      "cat": "의류",
+      "cat": "팬츠",
       "yen": 115500,
       "kr": 1860000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -8781,7 +8791,7 @@
       "brand": "UNLIKELY",
       "name": "Grand Coach Corduroy",
       "code": "U26F-18-0009",
-      "cat": "의류",
+      "cat": "재킷",
       "yen": 77000,
       "kr": 1130000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -9944,7 +9954,7 @@
       "brand": "REFOMED",
       "name": "Castro FLEECE JAMPER",
       "code": "RECU-074",
-      "cat": "의류",
+      "cat": "재킷",
       "yen": 41800,
       "kr": 498000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -10648,7 +10658,7 @@
       "brand": "REFOMED",
       "name": "Castro JAMPER",
       "code": "REJK-044",
-      "cat": "의류",
+      "cat": "재킷",
       "yen": 63800,
       "kr": 748000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -10892,13 +10902,15 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM251-20168B_001.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27530",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
       "name": "Cotton CORDURA WINDSTOPPER Balmacaan Coat",
       "code": "S26FB041",
-      "cat": "가방",
+      "cat": "코트",
       "yen": 96800,
       "kr": 1286000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -11405,7 +11417,7 @@
       "brand": "FRESH SERVICE",
       "name": "WATERPROOF TACTICAL SHELL",
       "code": "FSC253-30075",
-      "cat": "의류",
+      "cat": "재킷",
       "yen": 28600,
       "kr": 388000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -11998,7 +12010,7 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/corporate-chino-jacket",
       "urlShop": "DIVERSE CITY",
-      "it": "trousers",
+      "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc_20082B_01.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24056",
@@ -12561,7 +12573,7 @@
       "brand": "FRESH SERVICE",
       "name": "PERTEX EQUILIBRIUM HOODED SHELL",
       "code": "FSW-23-PB-090",
-      "cat": "의류",
+      "cat": "재킷",
       "yen": 30800,
       "kr": 373000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -12618,7 +12630,7 @@
       "brand": "OUTIL",
       "name": "MANTEAU LOUEY",
       "code": "OV-T028",
-      "cat": "의류",
+      "cat": "코트",
       "yen": 61600,
       "kr": 788000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -12667,7 +12679,7 @@
       "brand": "NANAMICA",
       "name": "Denim Jacket",
       "code": "SUAS303",
-      "cat": "데님",
+      "cat": "재킷",
       "yen": 47300,
       "kr": 689000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -13603,7 +13615,7 @@
       "brand": "FRESH SERVICE",
       "name": "CLASSIC TERRY SWEAT SHIRT",
       "code": "FSC263-70011",
-      "cat": "셔츠",
+      "cat": "스웨트",
       "yen": 12100,
       "kr": 168000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -13801,7 +13813,7 @@
       "brand": "IS-NESS",
       "name": "Balloon Border Long-sleeve T-Shirt",
       "code": "1004AWCS93-D",
-      "cat": "셔츠",
+      "cat": "티셔츠",
       "yen": 19800,
       "kr": 278000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -13898,7 +13910,7 @@
       "brand": "GRAPHPAPER",
       "name": "Pique Velour Jersey Half Zip Sweatshirt",
       "code": "GM263-70254",
-      "cat": "셔츠",
+      "cat": "스웨트",
       "yen": 27500,
       "kr": 358000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -14212,13 +14224,15 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/LS_5.webp",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27369",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
       "name": "CASHMERE NEP KNIT POLO",
       "code": "A26AP02NE",
-      "cat": "의류",
+      "cat": "니트",
       "yen": 69300,
       "kr": 972000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -14288,7 +14302,7 @@
       "brand": "AURALEE",
       "name": "BABY SURI ALPACA SHEER KNIT P/O",
       "code": "A24AP02AK",
-      "cat": "의류",
+      "cat": "니트",
       "yen": 48400,
       "kr": 648000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -14338,7 +14352,7 @@
       "brand": "AURALEE",
       "name": "BABY SURI ALPACA SHEER KNIT SKIPPER POLO",
       "code": "A26AP02AK",
-      "cat": "의류",
+      "cat": "니트",
       "yen": 48400,
       "kr": 679000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -14899,7 +14913,7 @@
       "brand": "YOKO SAKAMOTO",
       "name": "WORK BLOUSE",
       "code": "YS-26SS-28",
-      "cat": "의류",
+      "cat": "셔츠",
       "yen": 46200,
       "kr": 688000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -15405,7 +15419,7 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/button-down-wind-s-s-shirt-2",
       "urlShop": "DIVERSE CITY",
-      "it": "down",
+      "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/672da6cf1bf5e.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-23",
@@ -15822,7 +15836,7 @@
       "brand": "FRESH SERVICE",
       "name": "DRY PIQUE JERSEY S/S POLO",
       "code": "FSC241-70119",
-      "cat": "의류",
+      "cat": "티셔츠",
       "yen": 11000,
       "kr": 158000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -15861,7 +15875,7 @@
       "brand": "GRAPHPAPER",
       "name": "Cotton Pique Jersey S/S Skipper Polo",
       "code": "GU261-70416",
-      "cat": "의류",
+      "cat": "티셔츠",
       "yen": 19800,
       "kr": 268000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -15958,7 +15972,7 @@
       "brand": "IS-NESS",
       "name": "Border Balloon T-Shirt",
       "code": "1008SST01-B",
-      "cat": "셔츠",
+      "cat": "티셔츠",
       "yen": 20900,
       "kr": 288000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -17248,7 +17262,7 @@
       "brand": "NANAMICA",
       "name": "S/S Polo Shirt",
       "code": "S26SH089",
-      "cat": "셔츠",
+      "cat": "티셔츠",
       "yen": 19800,
       "kr": 262000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -17357,13 +17371,15 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/A00T01ST_02_8cbf31a9-a0db-47a5-a1a5-afc31611eb63.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-16",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
       "name": "BRUSHED SUPER KID MOHAIR KNIT P/O",
       "code": "A26AP02KM",
-      "cat": "의류",
+      "cat": "니트",
       "yen": 44000,
       "kr": 617000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -17435,7 +17451,7 @@
       "brand": "AURALEE",
       "name": "BRUSHED SUPER KID MOHAIR KNIT POLO",
       "code": "A26AP01KM",
-      "cat": "의류",
+      "cat": "니트",
       "yen": 48400,
       "kr": 679000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -17507,7 +17523,7 @@
       "brand": "NANAMICA",
       "name": "Crew Neck Sweater",
       "code": "S25FJ014",
-      "cat": "스웨트",
+      "cat": "니트",
       "yen": 34100,
       "kr": 454000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -17587,7 +17603,7 @@
       "brand": "AURALEE",
       "name": "LOW-GAUGE HOMESPUN TWEED KNIT ZIP TURTLE",
       "code": "A26AP01HS",
-      "cat": "의류",
+      "cat": "니트",
       "yen": 59400,
       "kr": 833000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -17656,7 +17672,7 @@
       "brand": "NANAMICA",
       "name": "Polo Sweater",
       "code": "S25SH016",
-      "cat": "스웨트",
+      "cat": "니트",
       "yen": 31900,
       "kr": 422000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -17724,7 +17740,7 @@
       "brand": "AURALEE",
       "name": "SILK WOOL HAND KNIT COWICHAN",
       "code": "A24AC01CW",
-      "cat": "의류",
+      "cat": "니트",
       "yen": 121000,
       "kr": 1458000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -18823,7 +18839,7 @@
       "brand": "MFPEN",
       "name": "Classic Shorts",
       "code": "M124-77",
-      "cat": "의류",
+      "cat": "팬츠",
       "yen": 37400,
       "kr": 535000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -18872,7 +18888,7 @@
       "brand": "IS-NESS",
       "name": "Herringbone 6-Pocket Shorts",
       "code": "1005SSPT04-2",
-      "cat": "의류",
+      "cat": "팬츠",
       "yen": 35200,
       "kr": 498000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -19689,7 +19705,7 @@
       "brand": "NANAMICA",
       "name": "Deck Shorts",
       "code": "S25SD025",
-      "cat": "의류",
+      "cat": "팬츠",
       "yen": 26400,
       "kr": 362000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -20496,7 +20512,7 @@
       "brand": "FRESH SERVICE",
       "name": "ALL WEATHER SHORTS",
       "code": "FSP261-90246B",
-      "cat": "의류",
+      "cat": "팬츠",
       "yen": 9350,
       "kr": 118000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -20630,7 +20646,7 @@
       "brand": "GRAPHPAPER",
       "name": "PUMA for Graphpaper H-STREET",
       "code": "GU263-90500",
-      "cat": "의류",
+      "cat": "신발",
       "yen": 16500,
       "kr": 248000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -20687,7 +20703,7 @@
       "brand": "GRAPHPAPER",
       "name": "REPRODUCTION OF FOUND For GP RUSSIAN MILITARY TRAINER",
       "code": "GU251-90340",
-      "cat": "의류",
+      "cat": "신발",
       "yen": 35200,
       "kr": 438000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -20818,7 +20834,7 @@
       "brand": "FRESH SERVICE",
       "name": "AS x FS CORPORATE DAYPACK 28L ADDRESS",
       "code": "FSP251-90201",
-      "cat": "의류",
+      "cat": "가방",
       "yen": 12100,
       "kr": 168000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -20848,7 +20864,7 @@
       "brand": "YOKO SAKAMOTO",
       "name": "WOOL LONG SCARF",
       "code": "YS-26AW-SCARF-LONG-WO",
-      "cat": "의류",
+      "cat": "액세서리",
       "yen": 22000,
       "kr": 328000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -20882,7 +20898,7 @@
       "brand": "FRESH SERVICE",
       "name": "PERTEX QUANTUM AIR MINI RIPSTOP SCARF",
       "code": "FSP263-90312",
-      "cat": "티셔츠",
+      "cat": "액세서리",
       "yen": 6600,
       "kr": 93000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -20950,7 +20966,7 @@
       "brand": "AURALEE",
       "name": "CASHMERE CHECK LONG STOLE",
       "code": "A26AM02SL",
-      "cat": "의류",
+      "cat": "액세서리",
       "yen": 41800,
       "kr": 586000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -20985,7 +21001,7 @@
       "brand": "GRAPHPAPER",
       "name": "Scale Off Wool Necktie",
       "code": "GU261-90178B",
-      "cat": "의류",
+      "cat": "액세서리",
       "yen": 14300,
       "kr": 183000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -21023,7 +21039,7 @@
       "brand": "GRAPHPAPER",
       "name": "PERTEX QUANTUM AIR Neck Warmer",
       "code": "GU253-90438",
-      "cat": "의류",
+      "cat": "액세서리",
       "yen": 11000,
       "kr": 148000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -21062,7 +21078,7 @@
       "brand": "GRAPHPAPER",
       "name": "Mercerized Fine Wool Snood",
       "code": "GU253-90468",
-      "cat": "의류",
+      "cat": "액세서리",
       "yen": 13200,
       "kr": 178000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -21148,7 +21164,9 @@
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23867",
       "krSale": 110600,
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -21347,7 +21365,7 @@
       "brand": "NANAMICA",
       "name": "Down Muffler",
       "code": "S25FK056",
-      "cat": "재킷",
+      "cat": "액세서리",
       "yen": 12100,
       "kr": 159000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -21392,7 +21410,7 @@
       "brand": "AURALEE",
       "name": "SUPER LIGHT WOOL TIE",
       "code": "A26AT07OS",
-      "cat": "의류",
+      "cat": "액세서리",
       "yen": 26400,
       "kr": 303000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -21680,7 +21698,9 @@
       "phs": "CROUKA",
       "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63460",
       "krSale": 422000,
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -21713,7 +21733,9 @@
       "urlShop": "CROUKA",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/kaptainsunshine-wool-poplin-zip-blouson-ks26sjk09_1.jpg",
-      "phs": "CROUKA"
+      "phs": "CROUKA",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -21781,7 +21803,7 @@
       "brand": "KAPTAIN SUNSHINE",
       "name": "x Eyevol La Grande Plage (안경)",
       "code": "KSEY02",
-      "cat": "액세서리",
+      "cat": "안경",
       "yen": 38500,
       "kr": 560000,
       "js": "CROUKA (일본 편집샵) 세금 포함가",
@@ -21805,7 +21827,9 @@
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/kapta-ks23sey01_1.jpg",
       "phs": "CROUKA",
       "krUrl": "https://iamshop-online.com/product/detail.html?product_no=53707",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -21838,7 +21862,9 @@
       "urlShop": "CROUKA",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/kapta-ks25fjk06_1.jpg",
-      "phs": "CROUKA"
+      "phs": "CROUKA",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -22005,7 +22031,7 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/7_ab2aed76-367f-4e39-acff-bd64508e6879.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "WAREHOUSE",
@@ -22602,7 +22628,7 @@
       "spSrc": "HINOYA",
       "url": "https://hinoya.shop/products/dd-2001t",
       "urlShop": "HINOYA",
-      "it": "bag",
+      "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/dd-2001t-2.jpg",
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-16"
@@ -22677,7 +22703,7 @@
       "brand": "WAREHOUSE",
       "name": "Lot 2214 그린바움 1880 헤비 레더 바운드 브라우즈",
       "code": "2214-1880",
-      "cat": "액세서리",
+      "cat": "재킷",
       "yen": 38500,
       "kr": 689000,
       "js": "HINOYA (일본 편집샵) 세금 포함가",
@@ -22899,7 +22925,9 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28033",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -22933,13 +22961,15 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28031",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
       "name": "LIGHT CASHMERE KNIT STOLE",
       "code": "CC-LIGHT-CASHMERE-KNIT-STOLE",
-      "cat": "의류",
+      "cat": "액세서리",
       "yen": 37400,
       "kr": 525000,
       "js": "COVERCHORD (일본 편집샵) 세금 포함가",
@@ -22959,7 +22989,9 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27765",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -22992,7 +23024,9 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27756",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -23025,7 +23059,9 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27754",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -23051,7 +23087,9 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27750",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -23086,7 +23124,9 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27746",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -23122,13 +23162,15 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27727",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
       "name": "SUPER FINE WOOL KNIT MOCK NECK P/O",
       "code": "CC-SUPER-FINE-WOOL-KNIT-MOCK-NE",
-      "cat": "의류",
+      "cat": "니트",
       "yen": 55000,
       "kr": 772000,
       "js": "COVERCHORD (일본 편집샵) 세금 포함가",
@@ -23150,13 +23192,15 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27715",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
       "name": "SUPER FINE WOOL KNIT SHIRT CARDIGAN",
       "code": "CC-SUPER-FINE-WOOL-KNIT-SHIRT-C",
-      "cat": "셔츠",
+      "cat": "니트",
       "yen": 59400,
       "kr": 833000,
       "js": "COVERCHORD (일본 편집샵) 세금 포함가",
@@ -23185,7 +23229,9 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27713",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -23287,7 +23333,9 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27704",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -23412,13 +23460,15 @@
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-J4506_036_01_cfb24cc4-d76c-4eaa-85dc-823b24308922.jpg",
       "phs": "COVERCHORD",
       "jpSoldOut": true,
-      "jpCheckedAt": "2026-12-21"
+      "jpCheckedAt": "2026-12-21",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
       "name": "SHETLAND WOOL CASHMERE RIB KNIT P/O",
       "code": "CC-SHETLAND-WOOL-CASHMERE-RIB-K",
-      "cat": "의류",
+      "cat": "니트",
       "yen": 44000,
       "kr": 617000,
       "js": "COVERCHORD (일본 편집샵) 세금 포함가",
@@ -23446,7 +23496,9 @@
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-21",
       "krSale": 431900,
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "jpGone": true,
+      "jpGoneAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -24151,7 +24203,8 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/sc41947-421-0.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
@@ -24182,7 +24235,7 @@
       "spSrc": "HINOYA",
       "url": "https://hinoya.shop/products/sc11936t",
       "urlShop": "HINOYA",
-      "it": "bag",
+      "it": "denimjk",
       "km": {
         "id": 769570,
         "p": 309000,
@@ -24936,7 +24989,8 @@
       "urlShop": "HINOYA",
       "it": "aloha",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/7_e48e1543-b07e-4e4e-8cda-3a9d5e444029.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-09"
     },
     {
       "brand": "SUN SURF",
@@ -24982,7 +25036,8 @@
       "urlShop": "HINOYA",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/9_8d124a36-53fe-430c-bbee-386d819ee41a.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-09"
     },
     {
       "brand": "SUN SURF",
@@ -25023,7 +25078,8 @@
       "urlShop": "HINOYA",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ss29674-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-09"
     },
     {
       "brand": "SUN SURF",
@@ -25069,7 +25125,8 @@
       "urlShop": "HINOYA",
       "it": "aloha",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/8_cad7acd0-5404-4dd6-a414-88c3d45b54de.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-09"
     },
     {
       "brand": "SUN SURF",
@@ -25115,7 +25172,8 @@
       "urlShop": "HINOYA",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ss39743-3.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-09"
     },
     {
       "brand": "SUN SURF",
@@ -25207,7 +25265,8 @@
       "urlShop": "HINOYA",
       "it": "aloha",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/8_315babf1-b5d8-4fb0-a7a8-030d82bb48da.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-09"
     },
     {
       "brand": "TAILOR TOYO",
@@ -25596,7 +25655,8 @@
       "urlShop": "HINOYA",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/mmjb6402-1.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "MOMOTARO JEANS",
@@ -25632,7 +25692,8 @@
       "urlShop": "HINOYA",
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/mmgj6008-2_5c631a1a-8cab-4771-90e9-96eb3f1a456a.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "MOMOTARO JEANS",
@@ -25791,7 +25852,8 @@
       "urlShop": "HINOYA",
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_568cf91c-c2f3-4e66-b9c6-e8ae55a437ad.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "MOMOTARO JEANS",
@@ -25934,7 +25996,8 @@
       "urlShop": "HINOYA",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ccbe019_aa.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -25990,7 +26053,8 @@
       "urlShop": "HINOYA",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ccbe003_aa.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -26056,7 +26120,8 @@
       "urlShop": "HINOYA",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_3d0f74cd-502e-45ff-9a43-7eee784ff00f.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -26122,7 +26187,8 @@
       "urlShop": "HINOYA",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_c80c8972-210c-42da-a2c5-988709f5ea9e.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -26399,16 +26465,17 @@
       "urlShop": "HINOYA",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ihsh-457-1.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "IRON HEART",
       "name": "휩코드 N-1 덱 재킷 올리브",
       "code": "IHM-35",
       "cat": "재킷",
-      "yen": 70400,
+      "yen": 79200,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "아이언하트 공식몰 정가 (세금 포함)",
       "jsrc": "HN",
       "mat": "겉감 정글 클로스 (면 100%) / 안감 알파카 울 보아 (울 80%, 알파카 20%) / 소매 안감 폴리에스터 100% / 시보리 아크릴 70%, 울 30%",
       "sz": [
@@ -26436,11 +26503,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/ihm-35-ka",
-      "urlShop": "HINOYA",
+      "url": "https://www.ironheart.jp/collections/jackets",
+      "urlShop": "아이언하트 공식몰",
       "it": "flight",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ihm-35-ka-1_1ba36639-93c8-416b-a5a7-ed4e96b8525c.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/ihm-35-ka",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "IRON HEART",
@@ -26522,7 +26591,8 @@
       "urlShop": "HINOYA",
       "it": "flight",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ihm-53-1.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "IRON HEART",
@@ -26563,7 +26633,8 @@
       "urlShop": "HINOYA",
       "it": "flight",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ihm-52-1.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "IRON HEART",
