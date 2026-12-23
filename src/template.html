@@ -1849,6 +1849,7 @@ footer .flinks .flk{border:0;background:none;padding:0;margin:0;font-family:inhe
 .zb-y{flex:none;font-size:var(--t-footnote);font-weight:700;font-variant-numeric:tabular-nums}
 .zb-m{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#F6F6F6;font-size:var(--t-footnote);line-height:1.55;color:#444;word-break:keep-all}
 @media (max-width:760px){.zb-g{grid-template-columns:1fr}}
+footer .f-nt a{color:inherit!important;text-decoration:underline!important;text-underline-offset:3px;font-size:inherit!important}
 /* 최근 본 상품 */
 .rcs{margin-top:28px}
 .rcs-h{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
@@ -2497,7 +2498,7 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 <footer><div class="wrap">
 <span class="f-brand"><strong>키라키라 KIRAKIRA</strong> 일본 여행 쇼핑 가격 비교</span>
 <span id="footNote"></span>
-<span class="f-op">가격은 확인일 기준이며 매장 사정에 따라 달라질 수 있습니다.</span>
+<span class="f-op">가격은 확인일 기준이며 매장 사정에 따라 달라질 수 있습니다.</span><span class="f-op f-nt" id="ntc"><b>변경 예고</b> <a href="/#/privacy">개인정보처리방침</a>이 12월 31일과 1월 1일에, <a href="/#/terms">이용약관</a>이 1월 23일에 바뀝니다.</span>
 <span class="f-op">운영자·개인정보 보호책임자 이찬민 · 문의와 이미지 삭제 요청 <a href="mailto:icamin343@gmail.com">icamin343@gmail.com</a></span>
 <span class="flinks"><button type="button" class="flk" data-guide="1">사용 방법</button><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a><a id="rkCredit" href="https://developer.yahoo.co.jp/sitemap/" target="_blank" rel="noopener" hidden>Webサービス by Yahoo! JAPAN</a><a id="rakCredit" href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener" hidden>Supported by Rakuten Developers</a></span>
 </div></footer>
@@ -5612,6 +5613,8 @@ window.addEventListener('scroll', function(){ document.body.classList.toggle('sc
   var k = String(o.k || ''), u = /^\/(p\/\d+|b\/[^\/?#]+)\/$/.test(k) ? k + location.search : /^#\/[\w\/%.-]*$/.test(k) ? '/' + location.search + k : '';
   if (u) try { history.replaceState(null, '', u); } catch (e) {}
 })();
+/* 약관·방침 변경 예고는 마지막 시행일이 지나면 숨긴다. 새로 바꿀 때 글과 날짜를 함께 고친다 */
+if (Date.now() >= Date.parse('2027-01-23T00:00:00+09:00')) { var ntc = document.getElementById('ntc'); if (ntc) ntc.remove(); }
 favSync();
 route(); favDot();
 /* 첫 방문 감사 인사: 첫 화면에서만. 「닫기」는 오늘 하루, 「다시 보지 않기」는 계속 보이지 않는다 */
