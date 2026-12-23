@@ -39,56 +39,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Find Korean product pages (new items only)
-        run: python3 scripts/price_check.py --map --apply --summary map.md
-
-      - name: Check prices
-        run: python3 scripts/price_check.py --check --apply --summary check.md
-
-      - name: Rebuild site files
-        run: python3 src/build.py
-
-      - name: Safety check before publishing
-        id: guard
-        run: python3 scripts/deploy_guard.py
-
-      - name: Write summary
-        run: |
-          cat map.md check.md >> "$GITHUB_STEP_SUMMARY"
-          python3 scripts/review_issue.py --dry-run --held "${{ steps.guard.outputs.reason }}" >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Update the review list (GitHub issue)
-        if: github.event_name != 'push'
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/review_issue.py --held "${{ steps.guard.outputs.reason }}"
-
-      - name: Commit results to dev
-        id: commit
-        if: github.event_name != 'push' && steps.guard.outputs.ok == 'true' && steps.guard.outputs.changed == 'true'
-        run: |
-          rm -f map.md check.md
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/products.json data/price_review.json data/kr_url_candidates.json site/
-          git commit -m "chore: 매일 가격·재고 확인 ($(TZ=Asia/Seoul date +%F))"
-          if ! git push origin HEAD:dev; then
-            # 확인하는 동안 dev가 바뀌었으면 그 위에 다시 얹고 사이트를 새로 만든다
-            git fetch origin dev
-            git rebase -X theirs origin/dev
-            python3 src/build.py
-            git add site/
-            git commit --amend --no-edit
-            git push origin HEAD:dev
-          fi
-          echo "done=true" >> "$GITHUB_OUTPUT"
-
-      - name: Deploy to Firebase Hosting (live)
-        if: steps.commit.outputs.done == 'true'
-        uses: FirebaseExtended/action-hosting-deploy@v0
+      - name: TMP
+        run: python3 -u scripts/_osm.py
+      - uses: actions/upload-artifact@v4
         with:
-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
-          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_KIRAKIRA_3F0C2 }}'
-          channelId: live
-          projectId: kirakira-3f0c2
+          name: osm
+          path: osm
+          retention-days: 1
