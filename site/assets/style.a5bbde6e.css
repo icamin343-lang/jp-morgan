@@ -1747,16 +1747,10 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 section.lbk .lbk-t img{height:calc(100% - 55px);padding:0;object-fit:cover}
 section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
 @media (max-width:760px){section.lbk .lbk-t{flex:0 0 148px}section.lbk .lbk-t.big{flex:0 0 196px}section.lbk .lbk-t.big img{height:calc(100% - 55px)}}
-/* 첫 화면 상품이 하나씩 바뀌는 효과 · 멈춤 버튼 */
+/* 첫 화면 상품이 하나씩 바뀌는 효과 */
 .lbk-t>*{transition:opacity .35s ease}
 .lbk-t.sw>*{opacity:0}
-.lbk-act{display:flex;align-items:center;gap:10px;margin-top:24px}
-section.lbk .lbk-act .hbtn{margin-top:0!important}
-.lbk-ps{width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.38);border-radius:50%;background:none;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.lbk-ps:hover{background:#fff;color:#111}
-.lbk-ps svg{width:16px;height:16px;fill:currentColor}
-@media (max-width:760px){.lbk-act{margin-top:14px}}
-@media (prefers-reduced-motion:reduce){.lbk-ps{display:none}.lbk-t>*{transition:none}}
+@media (prefers-reduced-motion:reduce){.lbk-t>*{transition:none}}
 
 /* 첫 방문 감사 인사 창 */
 .hi{width:min(400px,calc(100vw - 32px));padding:28px 24px 24px;text-align:center}

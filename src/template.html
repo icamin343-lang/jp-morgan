@@ -1780,16 +1780,10 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 section.lbk .lbk-t img{height:calc(100% - 55px);padding:0;object-fit:cover}
 section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
 @media (max-width:760px){section.lbk .lbk-t{flex:0 0 148px}section.lbk .lbk-t.big{flex:0 0 196px}section.lbk .lbk-t.big img{height:calc(100% - 55px)}}
-/* 첫 화면 상품이 하나씩 바뀌는 효과 · 멈춤 버튼 */
+/* 첫 화면 상품이 하나씩 바뀌는 효과 */
 .lbk-t>*{transition:opacity .35s ease}
 .lbk-t.sw>*{opacity:0}
-.lbk-act{display:flex;align-items:center;gap:10px;margin-top:24px}
-section.lbk .lbk-act .hbtn{margin-top:0!important}
-.lbk-ps{width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.38);border-radius:50%;background:none;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.lbk-ps:hover{background:#fff;color:#111}
-.lbk-ps svg{width:16px;height:16px;fill:currentColor}
-@media (max-width:760px){.lbk-act{margin-top:14px}}
-@media (prefers-reduced-motion:reduce){.lbk-ps{display:none}.lbk-t>*{transition:none}}
+@media (prefers-reduced-motion:reduce){.lbk-t>*{transition:none}}
 
 /* 첫 방문 감사 인사 창 */
 .hi{width:min(400px,calc(100vw - 32px));padding:28px 24px 24px;text-align:center}
@@ -3141,23 +3135,33 @@ function brandPage(b, keepScroll){
   app.innerHTML = h;
   if (!keepScroll) window.scrollTo(0, 0);
 }
-var LB_N = 20, LB_MS = 5000;
-/* 후보: 한국·일본 가격을 최근에 확인했고 사진이 있으며 품절이 아닌 상품을 절약률순으로, 브랜드마다 하나씩 최대 20개 */
+var LB_N = 30, LB_MS = 4000;
+/* 후보: 한국·일본 가격을 최근에 확인했고 사진이 있으며 품절이 아닌 상품을 절약률순으로, 브랜드마다 2개까지 최대 30개 */
 function lbPool(){
   var seen = {};
-  return freshFirst(ALL.filter(function(d){ return d.both && d.save > 0 && d.ph && !soldOut(d) && !gone(d); }), 20).sort(function(a, b){ return b.pct - a.pct; }).filter(function(d){ if (seen[d.brand]) return false; seen[d.brand] = 1; return true; }).slice(0, LB_N);
+  return freshFirst(ALL.filter(function(d){ return d.both && d.save > 0 && d.ph && !soldOut(d) && !gone(d); }), 20).sort(function(a, b){ return b.pct - a.pct; }).filter(function(d){ seen[d.brand] = (seen[d.brand] || 0) + 1; return seen[d.brand] <= 2; }).slice(0, LB_N);
 }
+/* 후보를 섞어 놓고 차례로 꺼내므로 모든 상품이 고르게 나온다. 지금 보이는 상품·브랜드는 건너뛴다. at 은 바꿀 칸 */
+var lbDeck = [];
+function lbNext(at){
+  var on = (S.lb || []).filter(function(id, i){ return i !== at; }).map(function(id){ return ALL[id].brand; });
+  for (var k = 0; k < 2; k++) {
+    for (var i = 0; i < lbDeck.length; i++) if (S.lb.indexOf(lbDeck[i]) < 0 && on.indexOf(ALL[lbDeck[i]].brand) < 0) return ALL[lbDeck.splice(i, 1)[0]];
+    lbDeck = lbDeck.concat(lbPool().map(function(d){ return d.id; }).filter(function(id){ return lbDeck.indexOf(id) < 0; }).map(function(id){ return [Math.random(), id]; }).sort(function(a, b){ return a[0] - b[0]; }).map(function(x){ return x[1]; }));
+  }
+  return null;
+}
+/* 들어올 때마다 다른 상품 5개로 시작한다 */
 function lbNow(){
-  if (!S.lb) { var L = lbPool(), g = Math.max(1, Math.floor(L.length / 5)), k = Math.floor(Date.now() / 3600000) % g; S.lb = L.filter(function(d, i){ return i % g === k; }).slice(0, 5).map(function(d){ return d.id; }); }
+  if (!S.lb) { S.lb = []; for (var i = 0; i < 5; i++) { var d = lbNext(-1); if (d) S.lb.push(d.id); } }
   return S.lb.map(function(id){ return ALL[id]; }).filter(Boolean);
 }
 function lbInner(d, i){ return '<img src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"><span class="lbk-pct">' + Math.round(d.pct) + '% 절약</span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b></span>'; }
 function lbTile(d, i){ return '<a class="lbk-t' + (i === 0 ? ' big' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + lbInner(d, i) + '</a>'; }
-function lbPause(){ return '<button type="button" class="lbk-ps" data-lbps="1" aria-label="' + (S.lbStop ? '상품 자동으로 바꾸기' : '상품 자동 바꿈 멈추기') + '" title="' + (S.lbStop ? '상품 자동으로 바꾸기' : '상품 자동 바꿈 멈추기') + '"><svg viewBox="0 0 16 16" aria-hidden="true">' + (S.lbStop ? '<path d="M4 2.5v11l9-5.5z"/>' : '<path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/>') + '</svg></button>'; }
-var lbTimer = null, lbTouch = 0, lbStep = 0, lbLast = [];
+var lbTimer = null, lbTouch = 0, lbStep = 0;
 function lbSync(){
   var g = app.querySelector('.lbk-grid'); clearInterval(lbTimer); lbTimer = null;
-  if (!g || RM || S.lbStop) return;
+  if (!g || RM) return;
   if (!g.dataset.on) { g.dataset.on = '1'; ['touchstart', 'touchmove', 'scroll'].forEach(function(ev){ g.addEventListener(ev, function(){ lbTouch = Date.now(); }, {passive: true}); }); }
   lbTimer = setInterval(lbSwap, LB_MS);
 }
@@ -3166,27 +3170,25 @@ function lbSwap(){
   var g = app.querySelector('.lbk-grid'); if (!g || document.visibilityState !== 'visible' || document.querySelector('dialog[open]')) return;
   var bx = g.getBoundingClientRect(); if (bx.bottom < 80 || bx.top > window.innerHeight - 80) return;
   if ((window.matchMedia('(hover:hover)').matches && g.matches(':hover')) || g.contains(document.activeElement) || Date.now() - lbTouch < 6000) return;
-  var T = g.children, i = [1, 4, 2, 3, 0][lbStep % 5], el = T[i]; if (!el) return;
-  var A = lbPool(); if (i === 0) A = A.slice(0, Math.ceil(A.length / 2)); /* 큰 칸에는 많이 아끼는 쪽만 */
-  var L = A.filter(function(d){ return S.lb.indexOf(d.id) < 0 && lbLast.indexOf(d.id) < 0; }); if (!L.length) { lbLast = []; lbStep++; return; }
-  var d = L[Math.floor(Math.random() * L.length)], im = new Image();
-  lbLast.push(d.id); if (lbLast.length > 10) lbLast.shift(); /* 사진이 없거나 방금 나온 상품은 한동안 다시 고르지 않는다 */
+  /* 큰 칸부터 차례로. 휴대폰에서는 지금 보이는 칸만 */
+  var T = g.children, i = -1;
+  for (var n = 0; n < 5; n++) { var c = [0, 3, 1, 4, 2][lbStep++ % 5], q = T[c] && T[c].getBoundingClientRect(); if (q && Math.min(q.right, window.innerWidth) - Math.max(q.left, 0) > q.width / 2) { i = c; break; } }
+  if (i >= 0) lbPut(T[i], i, 3);
+}
+function lbPut(el, i, tries){
+  var d = lbNext(i), im = new Image(); if (!d) return;
+  im.onerror = function(){ if (tries > 1) lbPut(el, i, tries - 1); }; /* 사진이 안 열리면 다음 상품으로 */
   im.onload = function(){
-    if (!el.isConnected || S.lbStop || el.matches(':hover') || Date.now() - lbTouch < 1500) return;
-    lbStep++; el.classList.add('sw');
+    if (!el.isConnected || Date.now() - lbTouch < 1500) return;
+    el.classList.add('sw');
     setTimeout(function(){
       if (!el.isConnected) return;
-      var o = S.lb[i]; if (lbLast.indexOf(o) < 0) lbLast.push(o);
       S.lb[i] = d.id; el.href = itemHref(d.id); el.dataset.item = d.id; el.innerHTML = lbInner(d, i);
       requestAnimationFrame(function(){ requestAnimationFrame(function(){ el.classList.remove('sw'); }); });
     }, 360);
   };
   im.src = photoUrl(d.ph, i === 0 ? 900 : 500);
 }
-document.addEventListener('click', function(e){
-  var b = e.target.closest('[data-lbps]'); if (!b) return;
-  S.lbStop = !S.lbStop; b.outerHTML = lbPause(); var n = app.querySelector('[data-lbps]'); if (n) n.focus(); lbSync();
-});
 function home(scrollTo){
   if (scrollTo == null) { var hs0 = (location.hash.match(/^#\/(ranking|jponly|brands|guide)$/) || [])[1]; if (hs0) scrollTo = hs0; }
   var ct = dataCounts();
@@ -3218,7 +3220,7 @@ function home(scrollTo){
   var rkFoot = hasBannerRakuten() ? '<div class="hero-rk-credit"><a href="https://developers.rakuten.com/" target="_blank" rel="noopener noreferrer">Supported by Rakuten Developers</a></div>' : '';
   // 사진 중심 첫 화면 (룩북): 많이 아끼는 상품 5개. 들어온 시각마다 다른 묶음으로 시작하고, 보는 동안 하나씩 바뀐다
   var lbPicks = lbNow();
-  h += '<section class="lbk"><div class="wrap lbk-in"><div class="lbk-copy"><span class="lbk-kick">일본 편집샵 가격 비교</span><h1>일본에서 사면<br><em>얼마나 아낄까?</em></h1><p>일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 상품 ' + ct.total + '개의 한국 가격과 일본 면세 환급가를 비교합니다.</p><div class="lbk-trust">' + chkSvg() + '<span>환율 ' + dt(FX.date) + ' 하나은행 고시 · 상품마다 가격 출처와 확인일 표시</span></div><div class="lbk-act"><a class="hbtn" href="#/ranking">절약률 순위 보기</a>' + lbPause() + '</div></div>' +
+  h += '<section class="lbk"><div class="wrap lbk-in"><div class="lbk-copy"><span class="lbk-kick">일본 편집샵 가격 비교</span><h1>일본에서 사면<br><em>얼마나 아낄까?</em></h1><p>일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 상품 ' + ct.total + '개의 한국 가격과 일본 면세 환급가를 비교합니다.</p><div class="lbk-trust">' + chkSvg() + '<span>환율 ' + dt(FX.date) + ' 하나은행 고시 · 상품마다 가격 출처와 확인일 표시</span></div><a class="hbtn" href="#/ranking">절약률 순위 보기</a></div>' +
     '<div class="lbk-grid" aria-label="많이 아끼는 상품">' + lbPicks.map(lbTile).join('') + '</div></div></section>';
   var bothAll = ALL.filter(function(d){ return d.both && d.save > 0; });
   var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
