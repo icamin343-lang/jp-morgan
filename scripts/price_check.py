@@ -46,7 +46,7 @@ THRESHOLD = 0.20     # 이보다 크게 바뀌면 확인 필요
 KST = dt.timezone(dt.timedelta(hours=9))
 
 # 일본: 쇼피파이 매장 (공개 상품 정보 .js)
-JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com"}
+JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp"}
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부"}
@@ -151,6 +151,21 @@ def same_product(item: dict, title: str) -> bool:
 
 # ---------- 일본 ----------
 
+# 매장이 일본어로 적은 색상 이름 (긴 것부터 바꾼다)
+JA_LABELS = {
+    "ミッドナイトアイビー": "미드나이트 아이비", "ダークサーモン": "다크 살몬", "ボルドーライン": "보르도 라인", "グリーンライン": "그린 라인",
+    "ネイビーライン": "네이비 라인", "オートミール": "오트밀", "ブルーグレー": "블루 그레이", "杢グレー": "멜란지 그레이", "スミクロ": "먹색",
+    "ネイビー": "네이비", "ブラック": "블랙", "ストロー": "스트로", "ベージュ": "베이지", "グリーン": "그린", "ブラウン": "브라운",
+    "ホワイト": "화이트", "グレー": "그레이", "ワンサイズ": "FREE", "オフ": "오프화이트",
+}
+
+
+def _ko_label(s: str) -> str:
+    for ja, ko in JA_LABELS.items():
+        s = s.replace(ja, ko)
+    return s
+
+
 def _extract_stock(p: dict) -> list[dict]:
     """Shopify 상품 .js의 variants에서 사이즈별 재고 [{'s': 이름, 'ok': bool}] 추출."""
     variants = p.get("variants") or []
@@ -182,6 +197,7 @@ def _extract_stock(p: dict) -> list[dict]:
             label = o1 or raw_title
         if not label or label.lower() == "default title":
             continue
+        label = _ko_label(label)
         ok = bool(v.get("available"))
         if label in idx_by_s:
             out[idx_by_s[label]]["ok"] = out[idx_by_s[label]]["ok"] or ok

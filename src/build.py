@@ -187,6 +187,12 @@ footer .flinks a:hover{text-decoration:underline}
 """.strip()
 
 
+def online_name(it: dict) -> str:
+    """품절 안내에 쓰는 온라인몰 이름 ('공식몰 온라인몰'처럼 겹치지 않게)"""
+    n = str(it.get("urlShop") or "일본 판매처")
+    return n if n.endswith("공식몰") else f"{n} 온라인몰"
+
+
 def safe_inline(raw_json: str) -> str:
     """<script> 태그 안에 안전하게 넣기 위해 </ 시퀀스를 이스케이프합니다."""
     return raw_json.replace("</", "<\\/")
@@ -873,11 +879,12 @@ def generate_seo_pages(
             f"{ban}"
             f'<div class="cmp">{kr_box}{jp_box}</div>'
             f'<div class="pchk">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</div>'
+            + (f'<div class="pchk" style="word-break:keep-all"><strong>한정판</strong> · {esc(it["rare"])}</div>' if it.get("rare") else "")
             + (
                 '<div class="pchk" style="word-break:keep-all">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값입니다.</div>"
                 if it.get("jpGone") is True
                 else f'<div class="pchk" style="word-break:keep-all"><strong>일본 온라인몰 품절:</strong> '
-                f'{esc(it.get("urlShop") or "일본 판매처")} 온라인몰에서 {esc(dot_date(str(it.get("jpCheckedAt") or "")) or "최근")} '
+                f'{esc(online_name(it))}에서 {esc(dot_date(str(it.get("jpCheckedAt") or "")) or "최근")} '
                 "확인했을 때 모든 사이즈가 품절이었습니다. 일본 매장 재고는 다를 수 있습니다.</div>"
                 if it.get("jpSoldOut") is True
                 else ""
@@ -965,7 +972,7 @@ def generate_seo_pages(
                 + (
                     '<p style="font-size:13px;color:#B20710">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값입니다.</p>"
                     if it.get("jpGone") is True
-                    else f'<p style="font-size:13px;color:#B20710"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(it.get("urlShop") or "일본 판매처")} 온라인몰 최근 확인 기준 품절).</p>'
+                    else f'<p style="font-size:13px;color:#B20710"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(online_name(it))} 최근 확인 기준 품절).</p>'
                     if it.get("jpSoldOut") is True
                     else ""
                 )

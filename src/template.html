@@ -1716,6 +1716,7 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .bp-cbtn.on{background:#111;border-color:#111;color:#fff}
 .bp-others{padding-bottom:28px}
 .cbadge.part{background:#F4F4F4;color:#333;border:1px solid #DCDCDC}
+.stg+.stg{margin-top:10px}.spec .stg small{display:block;margin:0 0 5px;padding:0;border:0;color:var(--n-ink);font-weight:600}.spec .stg.out small{margin:0;color:var(--n-3);font-weight:500}
 .szc i.st-ok{background:#fff;border:1.5px solid #111;color:#111;font-weight:800}
 .szc i.st-out{background:#F4F4F4;border:1px solid #E5E5E5;color:#666;text-decoration:line-through;opacity:.75;font-weight:500}
 .sz-stock-note{margin:6px 0 0;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;word-break:keep-all}
@@ -2630,6 +2631,7 @@ function passF(d){
 function gone(d){ return !!(d && d.jpGone === true); }
 function soldOut(d){ return !!(d && (d.jpSoldOut === true || d.jpGone === true)); }
 function soLabel(d){ return gone(d) ? '일본 판매 페이지 없음' : '일본 온라인 품절'; }
+function onlineName(s){ var n = String(s.urlShop || '일본 판매처'); return /공식몰$/.test(n) ? n : n + ' 온라인몰'; }
 function soDate(d){ return d && d.jpCheckedAt ? dotDate(d.jpCheckedAt) : ''; }
 function soRank(a, b){ return (soldOut(a) ? 1 : 0) - (soldOut(b) ? 1 : 0); }
 function sortF(a, b){ return soRank(a, b) || sortF0(a, b); }
@@ -3154,6 +3156,21 @@ function sizeGuideHtml(s){
     '</ul>' +
   '</div></details>';
 }
+/* 사이즈 재고. '색상 / 사이즈'가 여러 색이면 색상별로 한 줄씩 묶는다 */
+function stockChips(L){
+  function chip(t, ok){ return '<i class="' + (ok ? 'st-ok' : 'st-out') + '" title="' + (ok ? '온라인 재고 있음' : '온라인 품절') + '">' + esc(t) + '</i>'; }
+  var g = [], by = {}, sz = {}, two = L.every(function(x){
+    var p = String(x.s).split(' / ');
+    if (p.length !== 2) return false;
+    if (!by['$' + p[0]]) { by['$' + p[0]] = []; sz['$' + p[0]] = []; g.push(p[0]); }
+    sz['$' + p[0]].push(esc(p[1]));
+    by['$' + p[0]].push(chip(p[1], x.ok));
+    return true;
+  });
+  if (!two || g.length < 2) return '<div class="szc">' + L.map(function(x){ return chip(x.s, x.ok); }).join('') + '</div>';
+  return g.map(function(c){ var out = by['$' + c].every(function(h){ return h.indexOf('st-out') > 0; });
+    return '<div class="stg' + (out ? ' out' : '') + '"><small>' + esc(c) + (out ? ' · 전부 품절 (' + sz['$' + c].join(', ') + ')' : '') + '</small>' + (out ? '' : '<div class="szc">' + by['$' + c].join('') + '</div>') + '</div>'; }).join('');
+}
 function specHtml(s){
   var hasStock = !gone(s) && Array.isArray(s.jpStock) && s.jpStock.length > 0;
   if (!s.mat && !s.sz && !s.ms && !hasStock) return '<div class="spec"><small>소재·사이즈 정보는 아직 확인 중입니다.</small></div>';
@@ -3161,9 +3178,7 @@ function specHtml(s){
   if (s.mat) h += '<div class="sr"><span>소재</span><b>' + esc(s.mat).replace(/ (\d+(\.\d+)?%)/g, '\u00a0$1') + '</b></div>';
   if (hasStock) {
     var stDt = mdDate(s.jpStockAt || s.jpCheckedAt);
-    h += '<div class="sr"><span>사이즈</span><div><div class="szc">' + s.jpStock.map(function(x){
-      return '<i class="' + (x.ok ? 'st-ok' : 'st-out') + '" title="' + (x.ok ? '온라인 재고 있음' : '온라인 품절') + '">' + esc(x.s) + '</i>';
-    }).join('') + '</div><p class="sz-stock-note">일본 온라인 재고' + (stDt ? ' · ' + esc(stDt) + ' 확인' : '') + ' · 매장 재고는 다를 수 있어요</p></div></div>' + sizeHelp(s);
+    h += '<div class="sr"><span>사이즈</span><div>' + stockChips(s.jpStock) + '<p class="sz-stock-note">일본 온라인 재고' + (stDt ? ' · ' + esc(stDt) + ' 확인' : '') + ' · 매장 재고는 다를 수 있어요</p></div></div>' + sizeHelp(s);
   } else if (s.sz && s.sz.length) {
     h += '<div class="sr"><span>사이즈</span><div class="szc">' + s.sz.map(function(z){ return '<i>' + esc(z) + '</i>'; }).join('') + '</div></div>' + sizeHelp(s);
   }
@@ -3298,8 +3313,9 @@ function detail(id){
   h += '<div class="box" style="border-color:' + (s.yen ? '#F3B6BF' : 'var(--line)') + '"><div class="klb">일본 실구매가 (환급 후)</div><div class="vl" style="color:' + (s.yen ? 'var(--red-txt)' : '#595959') + '">' + (s.yen ? fmt(s.jp) + '원' : '확인 중') + '</div><div class="src">' + esc(s.yen ? s.js : '일본 가격을 확인하고 있습니다') + '</div></div></div>';
   h += '<div class="pchk' + (pm.stale ? ' stale' : '') + '"><span>' + pmTxt + ' · 환율 기준 ' + esc(dotDate(FX.date)) + '</span>' + (pm.stale ? '<a class="pbadge" href="#/report" data-reportitem="' + s.id + '">가격 확인 필요 · 수정 제보</a>' : '') + '</div>';
   }
+  if (s.rare) h += '<div class="pchk stale so-note"><span><strong>한정판</strong> · ' + esc(s.rare) + '</span></div>';
   if (gone(s)) h += '<div class="pchk stale so-note"><span><strong>일본 온라인 판매 페이지가 없어졌어요</strong> (' + esc(s.jpGoneAt ? dotDate(s.jpGoneAt) : '최근') + ' 확인). 판매가 끝났을 수 있으니' + (s.code ? ' <a href="#jpAsk" data-jump="jpAsk" style="color:inherit;font-weight:800;text-decoration:underline">일본어 재고 문의 문구</a>로 매장에 먼저 물어보세요.' : ' 매장에 먼저 물어보세요.') + ' 위 가격은 페이지가 있을 때 확인한 값입니다.</span></div>';
-  else if (soldOut(s)) h += '<div class="pchk stale so-note"><span><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> → ' + (s.code ? '<a href="#jpAsk" data-jump="jpAsk" style="color:inherit;font-weight:800;text-decoration:underline">상품 상세의 일본어 재고 문의 문구로 확인하세요</a>' : '방문 전에 매장에 재고를 확인해 주세요') + ' (' + esc(s.urlShop || '일본 판매처') + ' 온라인몰 ' + esc(soDate(s) || '최근') + ' 확인 기준 품절)</span></div>';
+  else if (soldOut(s)) h += '<div class="pchk stale so-note"><span><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> → ' + (s.code ? '<a href="#jpAsk" data-jump="jpAsk" style="color:inherit;font-weight:800;text-decoration:underline">상품 상세의 일본어 재고 문의 문구로 확인하세요</a>' : '방문 전에 매장에 재고를 확인해 주세요') + ' (' + esc(onlineName(s)) + ' ' + esc(soDate(s) || '최근') + ' 확인 기준 품절)</span></div>';
   if (s.yen && s.yen < 5500) h += '<div class="pchk stale"><span><strong>단독 면세 불가 (세전 5,000엔 미만):</strong> 이 상품은 ¥' + s.yen.toLocaleString('ja-JP') + '으로 단독 구매 시 면세가 적용되지 않습니다. 같은 매장·같은 날 다른 상품과 합산해 세전 5,000엔 이상 구매해야 환급받을 수 있습니다.</span></div>';
   if (!s.both && s.jp && s.km && s.km.p && s.km.p < s.jp) h += '<div class="pchk" style="background:#E8F1FF;color:#0E4194"><span><strong>KREAM이 일본 환급가보다 ' + fmt(s.jp - s.km.p) + '원 더 저렴해요</strong> (KREAM 최저가 ' + fmt(s.km.p) + '원) · 이 상품은 한국에서 KREAM으로 사는 편이 쌉니다.</span></div>';
   h += '<details class="fold"><summary><span><b>' + (s.both ? '한국 다른 가격으로 계산하기' : '한국 가격 찾아보기') + '</b><small>KREAM · 네이버쇼핑 · 무신사' + (s.both ? ' · 할인 가정' : '') + '</small></span></summary>' + kCheck(s, jpOnly) + '</details>';
