@@ -1057,6 +1057,11 @@ def build(skip_seo: bool = False) -> None:
     # JSON 유효성 검증
     pj = json.loads(products_raw)
     sj = json.loads(stores_raw)
+    smap = json.loads((DATA_DIR / "store_map.json").read_text(encoding="utf-8"))
+    zones = {f"{c}:{z['n']}" for c, v in smap["cities"].items() for z in v["zones"]}
+    bad = [x["name"] for lst in sj["stores"].values() for x in lst if x.get("zone") not in zones]
+    if bad:
+        raise SystemExit(f"[build.py] 지도에 표시할 동네(zone)가 없는 매장: {bad} · data/stores.json의 zone을 data/store_map.json의 '도시:동네'로 적어 주세요.")
     fx = json.loads(fx_raw)
     legal = load_legal()
 
@@ -1084,6 +1089,7 @@ def build(skip_seo: bool = False) -> None:
         {
             "products": pj,
             "stores": sj,
+            "storeMap": smap,
             "legal": legal,
             "logos": logos,
             "catimg": catimg,
