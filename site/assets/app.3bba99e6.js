@@ -2210,7 +2210,10 @@ function avName(ic){ var a = AVATARS.filter(function(x){ return x[0] === ic; })[
 function avImg(ic){ return avName(ic) ? '<img class="pf-av" src="' + absAsset('img/avatar/' + ic + '.webp') + '" alt="" width="240" height="240">' : ''; }
 /* 개인정보처리방침을 바꾸면 7일 전부터 알리기로 했으므로 실제 사이트에서는 시행일부터 편집을 연다. 미리보기에서는 바로 열린다 */
 var PF_FROM = Date.parse('2026-12-31T00:00:00+09:00');
-function pfOpen(){ var live = /^(www\.)?kirakira-jp\.shop$|^kirakira-3f0c2\.(web\.app|firebaseapp\.com)$/.test(location.hostname); return !live || (Date.now() >= PF_FROM && RV.profOK === true); }
+/* 운영자가 먼저 시험할 때: 주소 뒤에 ?pf=1 을 붙여 한 번 들어온 브라우저에서는 시행일 전에도 편집 버튼이 보인다 */
+var PF_EARLY = false;
+try { if (/[?&]pf=1(&|$)/.test(location.search)) localStorage.setItem('jp_pf', '1'); PF_EARLY = localStorage.getItem('jp_pf') === '1'; } catch (e) {}
+function pfOpen(){ var live = /^(www\.)?kirakira-jp\.shop$|^kirakira-3f0c2\.(web\.app|firebaseapp\.com)$/.test(location.hostname); return !live || (RV.profOK === true && (PF_EARLY || Date.now() >= PF_FROM)); }
 function nickBad(n){
   if (Array.from(n).length > 16) return '닉네임은 16자까지 쓸 수 있습니다.';
   if (/[\u0000-\u001F\u007F-\u009F\u200B-\u200F\u2028-\u202E\u2060-\u2064\uFEFF]/.test(n)) return '보이지 않는 글자가 들어 있습니다. 다시 입력해 주세요.';
@@ -2854,6 +2857,29 @@ window.addEventListener('scroll', function(){ document.body.classList.toggle('sc
   new MutationObserver(watch).observe(app, {childList:true}); watch();
 })();
 route();
+/* 첫 방문 감사 인사: 첫 화면에서만. 「닫기」는 오늘 하루, 「다시 보지 않기」는 계속 보이지 않는다 */
+var hiDone = /[?&](code|error|error_description)=/.test(location.search); /* 로그인하고 돌아온 때에는 띄우지 않는다 */
+function hiToday(){ var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+function welcome(){
+  if (hiDone || routeKey() !== '#/' || document.querySelector('dialog[open], .drawer.open')) return;
+  var seen = ''; try { seen = localStorage.getItem('jp_hi') || ''; } catch (e) {}
+  if (seen === 'off' || seen === hiToday()) { hiDone = true; return; }
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return; /* 검색하는 중에는 끼어들지 않는다 */
+  var d = document.createElement('dialog'); if (!d.showModal) return;
+  hiDone = true; d.className = 'pf hi'; d.id = 'hiDlg'; d.setAttribute('aria-labelledby', 'hiH');
+  d.innerHTML = '<div class="hi-pic" aria-hidden="true">' + ['shoes', 'cat', 'bag'].map(function(k){ return '<img src="' + absAsset('img/avatar/' + k + '.webp') + '" alt="" width="240" height="240">'; }).join('') + '</div>' +
+    '<h2 id="hiH" tabindex="-1" autofocus>클릭해 주셔서 감사합니다</h2><p>일본에서 사면 얼마나 아낄 수 있는지, 여행 전에 편하게 비교해 보세요.</p>' +
+    '<div class="pf-a"><button type="button" data-hi="off">다시 보지 않기</button><button type="button" class="ok" data-hi="day">닫기</button></div>';
+  var keep = hiToday();
+  d.addEventListener('click', function(e){
+    var b = e.target.closest('[data-hi]');
+    if (b) { if (b.dataset.hi === 'off') keep = 'off'; d.close(); } else if (e.target === d) { var r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); }
+  });
+  d.addEventListener('close', function(){ try { localStorage.setItem('jp_hi', keep); } catch (e) {} d.remove(); });
+  document.body.appendChild(d); d.showModal();
+}
+setTimeout(welcome, 900);
+window.addEventListener('hashchange', function(){ setTimeout(welcome, 900); });
 window.__jpApplyFx = function(newFx){
   if (!newFx || !(Number(newFx.rate) >= 500 && Number(newFx.rate) <= 1500)) return;
   if (FX && String(FX.date) > String(newFx.date)) return;
