@@ -1382,7 +1382,7 @@ function siPrice(d){
   return '<span class="si-p"><i>일본 가격 확인 중</i></span>';
 }
 function siStock(d){
-  if (soldOut(d)) return '<span class="si-st"><em>' + (gone(d) ? '온라인 판매 페이지 없음' : '온라인 품절') + '</em></span>';
+  if (soldOut(d)) return '<span class="si-st"><em class="w">' + (gone(d) ? '온라인 판매 페이지 없음' : '온라인 품절') + '</em></span>';
   var L = (d.jpStock || []).filter(function(x){ return x && x.s; });
   if (!L.length) return '';
   var ok = L.filter(function(x){ return x.ok; }).length;

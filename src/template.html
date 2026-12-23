@@ -2491,7 +2491,7 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 .rr-tag.part,.cbadge.part{display:inline-flex;align-items:center;gap:5px;background:var(--n-fill)!important;border:0!important;color:var(--n-2)!important}
 .rr-tag.part::before,.cbadge.part::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--warn-dot)}
 .pstag,.sbtn.on .pstag{background:var(--ok-bg)!important;color:var(--ok-ink)!important}
-.si-st em:only-child{color:var(--warn-ink)}
+.si-st em.w{color:var(--warn-ink)}
 .pstag::before{content:"✓ "}
 .dec-chk svg{color:#2E9E4F}
 .dec-chk.stale,.dec-chk.stale svg{color:var(--warn-ink)!important}
@@ -3965,7 +3965,7 @@ function siPrice(d){
   return '<span class="si-p"><i>일본 가격 확인 중</i></span>';
 }
 function siStock(d){
-  if (soldOut(d)) return '<span class="si-st"><em>' + (gone(d) ? '온라인 판매 페이지 없음' : '온라인 품절') + '</em></span>';
+  if (soldOut(d)) return '<span class="si-st"><em class="w">' + (gone(d) ? '온라인 판매 페이지 없음' : '온라인 품절') + '</em></span>';
   var L = (d.jpStock || []).filter(function(x){ return x && x.s; });
   if (!L.length) return '';
   var ok = L.filter(function(x){ return x.ok; }).length;

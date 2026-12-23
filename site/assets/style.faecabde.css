@@ -2458,7 +2458,7 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 .rr-tag.part,.cbadge.part{display:inline-flex;align-items:center;gap:5px;background:var(--n-fill)!important;border:0!important;color:var(--n-2)!important}
 .rr-tag.part::before,.cbadge.part::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--warn-dot)}
 .pstag,.sbtn.on .pstag{background:var(--ok-bg)!important;color:var(--ok-ink)!important}
-.si-st em:only-child{color:var(--warn-ink)}
+.si-st em.w{color:var(--warn-ink)}
 .pstag::before{content:"✓ "}
 .dec-chk svg{color:#2E9E4F}
 .dec-chk.stale,.dec-chk.stale svg{color:var(--warn-ink)!important}
