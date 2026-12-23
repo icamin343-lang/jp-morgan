@@ -1727,6 +1727,23 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 @media (max-width:430px){.mybtn>span{display:none}}
 @media (max-width:760px){.me-av{width:56px;height:56px}.board li{grid-template-columns:28px 32px 1fr auto;gap:10px;padding:12px}.board small{display:none}.pf{padding:20px}.pf-g{gap:8px}}
 
+/* 관심 상품: 저장한 뒤 가격 변화 */
+.fp{display:block;margin-top:8px;padding:9px 11px;border-radius:12px;background:#F4F4F5;color:#444;font-size:var(--t-footnote);line-height:1.45;word-break:keep-all}
+.fp b{display:block;font-weight:700;color:#111}
+.fp span+b{margin-top:4px}
+.fp span{display:block;color:#595959}
+.fp.dn{background:#FFF0F0}
+.fp.dn b.d{color:var(--red-txt)}
+.dact+.fp{display:inline-block;margin-top:12px;padding:10px 14px}
+.fp-sum{margin:0 0 14px;padding:14px 16px;border-radius:14px;background:#FFF0F0;color:#111;font-size:var(--t-subhead);line-height:1.5;font-weight:600;word-break:keep-all}
+.fp-sum em{font-style:normal;font-weight:800;color:var(--red-txt)}
+.fp-al{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;padding:13px 16px;border-radius:14px;background:#FFF0F0;color:#111;font-size:var(--t-subhead);line-height:1.45;font-weight:600;text-decoration:none;word-break:keep-all}
+.fp-al em{font-style:normal;font-weight:800;color:var(--red-txt)}
+.fp-al i{font-style:normal;flex:none}
+.fp-al:hover{background:#FFE4E4}
+.has-new{position:relative}
+nav.menu a.has-new::after{content:"";position:absolute;top:0;right:-9px;width:7px;height:7px;border-radius:50%;background:var(--red)}
+.tabbar a.has-new::before{content:"";position:absolute;top:5px;left:calc(50% - 17px);width:8px;height:8px;border-radius:50%;background:var(--red);border:1.5px solid #fff}
 /* 체크리스트를 모두 끝냈을 때 축하 창 */
 .party{box-sizing:border-box;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:16px;border:0;background:none;overflow:hidden}
 .party[open]{display:grid;place-items:center}
