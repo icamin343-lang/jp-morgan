@@ -1816,6 +1816,7 @@ footer .flinks .flk{border:0;background:none;padding:0;margin:0;font-family:inhe
 .zb-y{flex:none;font-size:var(--t-footnote);font-weight:700;font-variant-numeric:tabular-nums}
 .zb-m{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#F6F6F6;font-size:var(--t-footnote);line-height:1.55;color:#444;word-break:keep-all}
 @media (max-width:760px){.zb-g{grid-template-columns:1fr}}
+footer .f-nt a{color:inherit!important;text-decoration:underline!important;text-underline-offset:3px;font-size:inherit!important}
 /* 최근 본 상품 */
 .rcs{margin-top:28px}
 .rcs-h{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}

@@ -3107,6 +3107,8 @@ window.addEventListener('scroll', function(){ document.body.classList.toggle('sc
   var k = String(o.k || ''), u = /^\/(p\/\d+|b\/[^\/?#]+)\/$/.test(k) ? k + location.search : /^#\/[\w\/%.-]*$/.test(k) ? '/' + location.search + k : '';
   if (u) try { history.replaceState(null, '', u); } catch (e) {}
 })();
+/* 약관·방침 변경 예고는 마지막 시행일이 지나면 숨긴다. 새로 바꿀 때 글과 날짜를 함께 고친다 */
+if (Date.now() >= Date.parse('2027-01-23T00:00:00+09:00')) { var ntc = document.getElementById('ntc'); if (ntc) ntc.remove(); }
 favSync();
 route(); favDot();
 /* 첫 방문 감사 인사: 첫 화면에서만. 「닫기」는 오늘 하루, 「다시 보지 않기」는 계속 보이지 않는다 */
