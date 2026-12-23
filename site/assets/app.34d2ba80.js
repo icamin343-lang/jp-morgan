@@ -522,6 +522,7 @@ function dataCounts(){
 function priceCheckMeta(s){
   var krD = (s && (s.priceCheckedAt || s.checkedAt)) || (PJ && PJ.updatedAt) || '';
   var jpD = (s && (s.jpCheckedAt || s.priceCheckedAt)) || krD;
+  if (s && s.kr && s.km && s.km.d && (s.kmLow || s.ksrc === 'KR')) krD = String(s.km.d); /* 보여 주는 한국가가 KREAM이면 KREAM을 확인한 날 */
   if (s && !s.kr) krD = jpD; /* 한국가가 없으면 한국가 확인일을 따로 보여 주지 않는다 */
   var ts = krD ? Date.parse(krD + 'T00:00:00+09:00') : NaN;
   var days = isNaN(ts) ? null : Math.floor((Date.now() - ts) / 864e5);

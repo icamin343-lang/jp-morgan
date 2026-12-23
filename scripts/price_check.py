@@ -216,7 +216,7 @@ def check_jp_meta(item: dict) -> dict:
         return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
     t = re.search(r'property="og:title"\s+content="([^"]*)"', body)
     code = norm(item.get("code") or "")
-    if not t or not code or not re.search(rf"(?<![0-9a-z]){re.escape(code)}(?![0-9])", htmlmod.unescape(t.group(1)).lower()):
+    if not t or not code or not re.search(rf"(?<![0-9a-z]){re.escape(code)}(?![0-9a-z])", htmlmod.unescape(t.group(1)).lower()):
         return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
     m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body)
     if not m or not _num(m.group(1)):

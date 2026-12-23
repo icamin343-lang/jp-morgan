@@ -1716,6 +1716,11 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .bp-cbtn.on{background:#111;border-color:#111;color:#fff}
 .bp-others{padding-bottom:28px}
 .cbadge.part{background:#F4F4F4;color:#333;border:1px solid #DCDCDC}
+/* 오래된 가격 표시: 글자는 한 줄을 다 쓰고 단추는 그 아래에 둔다 */
+div.dec-chk.stale{background:#fff!important}
+.dec-chk.stale span{flex:1 1 0;min-width:calc(100% - 26px)}
+.dec-chk.stale .pbadge{margin-left:24px}
+.pchk.stale>span{flex:1 1 100%}
 .nw{white-space:nowrap}
 .stg+.stg{margin-top:10px}.spec .stg small{display:block;margin:0 0 5px;padding:0;border:0;color:var(--n-ink);font-weight:600}.spec .stg.out small{margin:0;color:var(--n-3);font-weight:500}
 .szc i.st-ok{background:#fff;border:1.5px solid #111;color:#111;font-weight:800}
@@ -2803,6 +2808,7 @@ function dataCounts(){
 function priceCheckMeta(s){
   var krD = (s && (s.priceCheckedAt || s.checkedAt)) || (PJ && PJ.updatedAt) || '';
   var jpD = (s && (s.jpCheckedAt || s.priceCheckedAt)) || krD;
+  if (s && s.kr && s.km && s.km.d && (s.kmLow || s.ksrc === 'KR')) krD = String(s.km.d); /* 보여 주는 한국가가 KREAM이면 KREAM을 확인한 날 */
   if (s && !s.kr) krD = jpD; /* 한국가가 없으면 한국가 확인일을 따로 보여 주지 않는다 */
   var ts = krD ? Date.parse(krD + 'T00:00:00+09:00') : NaN;
   var days = isNaN(ts) ? null : Math.floor((Date.now() - ts) / 864e5);

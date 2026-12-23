@@ -24379,7 +24379,7 @@
       "yen": 91300,
       "kr": 1060000,
       "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "겉감 정글 클로스 (면 100%) / 안감 알파카·울 파일 (울 50%, 알파카 50%)",
       "sz": [
@@ -24440,7 +24440,7 @@
       "yen": 38500,
       "kr": 367000,
       "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "겉감 면 백새틴 (면 100%) / 안감 레이온 50%, 면 50%",
       "sz": [
@@ -24486,7 +24486,7 @@
       "yen": 53900,
       "kr": 504000,
       "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "겉감 헤비 면 백새틴 (면 100%) / 안감 면 포플린 (면 100%) / 가죽 부분 소가죽",
       "sz": [
@@ -24542,7 +24542,7 @@
       "yen": 19800,
       "kr": 201000,
       "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "면 100%",
       "sz": [
@@ -24756,7 +24756,7 @@
       "yen": 14300,
       "kr": 145000,
       "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "서멀 (면 100%)",
       "sz": [
@@ -24807,7 +24807,7 @@
       "yen": 10780,
       "kr": 124000,
       "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "면 100%",
       "sz": [
@@ -24862,9 +24862,8 @@
       "cat": "데님",
       "yen": 25300,
       "kr": 215000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "14.25oz 셀비지 데님 (면) / 패치 사슴가죽",
       "sz": [
@@ -24917,8 +24916,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc41947-a",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000036/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "jeans",
       "km": {
         "id": 296662,
@@ -24929,18 +24928,18 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/sc41947-421-0.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/sc41947-a"
     },
     {
       "brand": "SUGAR CANE",
-      "name": "13.5oz 1936 모델 데님 블라우스 T-백",
+      "name": "13oz 1936 모델 데님 블라우스 T-백",
       "code": "SC11936T",
       "cat": "재킷",
       "yen": 34100,
       "kr": 309000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "13oz 셀비지 데님 (면 100%) / 패치 사슴가죽",
       "sz": [
@@ -24958,8 +24957,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc11936t",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003250/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "denimjk",
       "km": {
         "id": 769570,
@@ -24969,7 +24968,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_8e0efb4d-9091-4576-97c7-e0dc1f5ad9b3.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc11936t",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
@@ -24978,9 +24979,8 @@
       "cat": "데님",
       "yen": 25300,
       "kr": 250000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "12oz 셀비지 데님 (면) / 패치 사슴가죽",
       "sz": [
@@ -25028,8 +25028,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc42009-a",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000037/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "jeans",
       "km": {
         "id": 296679,
@@ -25039,18 +25039,19 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/42009.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc42009-a",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
       "name": "14.25oz 1947 에이지드 모델",
       "code": "SC41947SW",
       "cat": "데님",
-      "yen": 30580,
+      "yen": 35200,
       "kr": 330000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "14.25oz 셀비지 데님 (면) / 패치 사슴가죽",
       "sz": [
@@ -25093,8 +25094,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc41947sw32",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001756/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "jeans",
       "km": {
         "id": 296730,
@@ -25104,7 +25105,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/1_0dfead09-30f9-4005-905e-35eee6919c34.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc41947sw32",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
@@ -25113,9 +25116,8 @@
       "cat": "데님",
       "yen": 27500,
       "kr": 400000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "14.25oz 셀비지 데님 (면) / 패치 사슴가죽",
       "sz": [
@@ -25158,8 +25160,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc40065",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000039/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "jeans",
       "km": {
         "id": 296687,
@@ -25170,7 +25172,8 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/sc40065-1_90882f16-9c92-4e6b-9902-5c025820bd6e.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/sc40065"
     },
     {
       "brand": "SUGAR CANE",
@@ -25179,9 +25182,8 @@
       "cat": "셔츠",
       "yen": 24200,
       "kr": 311000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "면 100%",
       "sz": [
@@ -25209,8 +25211,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc29775",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003859/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "shirt",
       "km": {
         "id": 1181590,
@@ -25220,7 +25222,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/7_db01905f-53e6-407f-98c4-c2536c3628dc.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc29775",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
@@ -25229,9 +25233,8 @@
       "cat": "데님",
       "yen": 75900,
       "kr": 884000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "13.5oz 블루 데님 (면 100%)",
       "sz": [
@@ -25279,8 +25282,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc49050",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003387/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "jeans",
       "km": {
         "id": 1171142,
@@ -25290,7 +25293,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/sc49050_aaa.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc49050",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
@@ -25299,9 +25304,8 @@
       "cat": "셔츠",
       "yen": 21780,
       "kr": 255000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "면 100%",
       "sz": [
@@ -25334,8 +25338,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc29585",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003206/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "shirt",
       "km": {
         "id": 860659,
@@ -25345,7 +25349,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_f41a4a63-8aea-473b-b8fb-96b8935ff051.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc29585",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
@@ -25354,9 +25360,8 @@
       "cat": "셔츠",
       "yen": 16280,
       "kr": 162000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "면 100% (히코리)",
       "sz": [
@@ -25389,8 +25394,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc27853",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000061/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "shirt",
       "km": {
         "id": 856942,
@@ -25400,7 +25405,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/8_19912fb0-73d5-4e9c-98ca-ce0e70aa8963.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc27853",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
@@ -25409,9 +25416,8 @@
       "cat": "재킷",
       "yen": 28600,
       "kr": 279000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "13oz 화이트 데님 (면 100%)",
       "sz": [
@@ -25444,8 +25450,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc15720",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002909/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "denimjk",
       "km": {
         "id": 856034,
@@ -25455,7 +25461,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/sc15720-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc15720",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
@@ -25464,9 +25472,8 @@
       "cat": "재킷",
       "yen": 22880,
       "kr": 229000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "9oz 워바시 스트라이프 / 11oz 데님 (면 100%)",
       "sz": [
@@ -25494,8 +25501,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc12654",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000048/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "vest",
       "km": {
         "id": 852036,
@@ -25505,7 +25512,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/3_86fe461e-1fc5-4312-a644-68ebdda523fb.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc12654",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
@@ -25514,9 +25523,8 @@
       "cat": "데님",
       "yen": 26400,
       "kr": 238000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "14oz 셀비지 데님 (면 100%)",
       "sz": [
@@ -25564,8 +25572,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc42966",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000040/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "jeans",
       "km": {
         "id": 296688,
@@ -25575,18 +25583,19 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/4_9c42a0f6-983f-4c8b-9b83-8be3a918d580.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc42966",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUGAR CANE",
       "name": "14.25oz 1953 에이지드 모델 데님 재킷",
       "code": "SC11953SW",
       "cat": "재킷",
-      "yen": 38500,
+      "yen": 42900,
       "kr": 367000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
       "mat": "14.25oz 셀비지 데님 (면 100%)",
       "sz": [
@@ -25611,8 +25620,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/sc11953sw",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001528/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "denimjk",
       "km": {
         "id": 296666,
@@ -25622,7 +25631,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/sc11953sw-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/sc11953sw",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUN SURF",
@@ -27436,7 +27447,7 @@
       "yen": 13200,
       "kr": 164000,
       "js": "KREAM 발매가 (엔화 표기)",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "jsrc": "KY",
       "ksrc": "KR",
       "it": "cap",
@@ -27496,7 +27507,7 @@
       "yen": 8800,
       "kr": 107000,
       "js": "KREAM 발매가 (엔화 표기)",
-      "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
+      "ks": "KREAM 판매가 (시세)",
       "jsrc": "KY",
       "ksrc": "KR",
       "it": "tee",

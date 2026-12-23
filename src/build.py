@@ -804,6 +804,9 @@ def generate_seo_pages(
         # 상품별 실제 저장된 가격 확인일 (SPA와 동일 기준 · updatedAt 없을 때 환율 날짜 대체 금지)
         kr_chk = str(it.get("priceCheckedAt") or it.get("checkedAt") or updated)
         jp_chk = str(it.get("jpCheckedAt") or it.get("priceCheckedAt") or kr_chk)
+        km_d = str((it.get("km") or {}).get("d") or "")
+        if it.get("kr") and km_d and (cv["km_low"] or it.get("ksrc") == "KR"):
+            kr_chk = km_d  # 보여 주는 한국가가 KREAM이면 KREAM을 확인한 날
         if not it.get("kr"):
             kr_chk = jp_chk  # 한국가가 없으면 한국가 확인일을 따로 보여 주지 않는다
         one_chk = kr_chk or jp_chk
