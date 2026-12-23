@@ -98,6 +98,10 @@ save = krb − jpc,   pct = save / krb
 - 후기 닉네임은 **본인이 직접 입력한 값만**, 비우면 "익명".
 - Supabase: 공개용 뷰 `public.reviews_public` (user_id 대신 `author_key` = sha256 앞 16자).
   `anon` 은 `reviews` 테이블 select 권한 없음, `authenticated` 는 본인 후기만 select. (SQL: `supabase/privacy-reviews-view.sql`, 실행 완료)
+- **회원 프로필(12/23)**: 닉네임·아이콘을 `#/me` 의 "프로필 편집"에서 바꾼다. SQL: `supabase/profiles.sql` (표 `profiles` 본인만 읽기·쓰기, 저장은 `save_my_profile`, 공개 뷰에는 `icon` 만 추가).
+  저장하면 내 후기의 `nick` 도 같은 이름으로 바뀐다. 사진 올리기는 넣지 않는다(운영자 결정). 아이콘 이름(`AVATARS`)은 DB 에 저장되므로 바꾸거나 지우지 말 것.
+  실제 사이트의 편집 버튼은 개인정보처리방침 시행일(`PF_FROM`, 12/31)부터 열린다. 미리보기에서는 바로 보인다.
+  명화 아이콘 4장은 Yan Liu 작품(CC BY 4.0)이라 편집 창의 출처 표시를 지우면 안 된다(`data/image-credits.json` 의 `avatars`).
 - 카카오 동의항목: 닉네임 **필수**, 프로필 사진·이메일 **선택**.
   **사진·이메일을 "사용 안 함"으로 바꾸면 로그인이 깨진다(KOE205)** — Supabase 가 기본으로 요청하기 때문.
   바꾸려면 ① 코드에서 scopes 를 닉네임만 요청하도록 수정 → ② 배포 → ③ 카카오 설정 변경 → ④ 즉시 시험 순서.

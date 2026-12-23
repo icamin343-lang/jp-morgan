@@ -59,5 +59,20 @@
       "height": 800,
       "addedAt": "2026-12-16"
     }
-  ]
+  ],
+  "avatars": {
+    "files": [
+      "site/img/avatar/pearl.webp",
+      "site/img/avatar/ermine.webp",
+      "site/img/avatar/veil.webp",
+      "site/img/avatar/mona.webp"
+    ],
+    "title": "Free Illustration - recreating famous painting",
+    "author": "Yan Liu (@Yanliu)",
+    "source": "https://www.figma.com/community/file/984211592210370699",
+    "license": "CC BY 4.0 (Figma Community 무료 파일)",
+    "changes": "얼굴 부분만 정사각형으로 잘라 240px로 줄임",
+    "addedAt": "2026-12-23",
+    "own": "나머지 6개(jacket, denim, shoes, bag, cap, cat)는 키라키라가 직접 그림"
+  }
 }

@@ -2130,7 +2130,7 @@ function reviewsHtml(s){
   if (RV.sort === 'low') V.sort(function(a, b){ return a.rating - b.rating || b.at - a.at; });
   h += V.length ? '<div class="rv-list k">' + V.map(function(r){
     var isMine = !!mk && r.uid === mk, canDel = RV.db && (isMine || (RV.owner && !RV.useView)), nm = r.nick || '익명';
-    return '<article class="rvi k"><div class="rh"><div class="who"><span class="av">' + esc(nm.charAt(0)) + '</span><b>' + esc(nm) + '</b></div>' + (r.receipt ? '<span class="vb">영수증 있음</span>' : '') + (r.save > 0 ? '<span class="sv">' + fmt(r.save) + '원 아낌</span>' : '') + (canDel ? '<button type="button" class="rv-del" data-rvact="del"' + (isMine ? ' data-mine="1"' : ' data-uid="' + esc(r.uid) + '"') + ' style="margin-left:auto">삭제</button>' : '') + '</div>' +
+    return '<article class="rvi k"><div class="rh"><div class="who"><span class="av" aria-hidden="true">' + (avImg((RV.all[r.uid] || {})._icon) || esc(nm.charAt(0))) + '</span><b>' + esc(nm) + '</b></div>' + (r.receipt ? '<span class="vb">영수증 있음</span>' : '') + (r.save > 0 ? '<span class="sv">' + fmt(r.save) + '원 아낌</span>' : '') + (canDel ? '<button type="button" class="rv-del" data-rvact="del"' + (isMine ? ' data-mine="1"' : ' data-uid="' + esc(r.uid) + '"') + ' style="margin-left:auto">삭제</button>' : '') + '</div>' +
       '<div class="kst">' + starBar(r.rating) + '<span>' + (r.month ? esc(r.month) + ' 구매' : rvDate(r)) + '</span></div>' +
       (r.photos && r.photos.length ? '<div class="ph">' + r.photos.map(function(p){ return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener"><img src="' + esc(p.url) + '" alt="사용자가 올린 상품 사진" loading="lazy"></a>'; }).join('') + '</div>' : '') +
       (r.text ? '<p>' + esc(r.text) + '</p>' : '') +
@@ -2158,7 +2158,7 @@ function formHtml(s, mine){
     '<div class="fg"><label for="rvYen">실제 낸 가격 (엔, 세금 포함 영수증 금액)</label><input id="rvYen" name="yen" type="number" min="0" max="5000000" inputmode="numeric" placeholder="예: ' + (s.yen || 10000) + '" value="' + (m.yen || '') + '"></div>' +
     '<div class="prev" id="rvPrev">' + previewHtml(s, m.yen || '') + '</div>' +
     '<div class="g2"><div class="fg"><label for="rvSize">구매 사이즈</label><input id="rvSize" name="size" maxlength="20" placeholder="예: 32, M, 2" value="' + esc(m.size || '') + '"></div><div class="fg"><label for="rvStore">구매 매장</label><input id="rvStore" name="store" maxlength="40" placeholder="예: BEAMS 하라주쿠" value="' + esc(m.store || '') + '"></div></div>' +
-    '<div class="g2"><div class="fg"><label for="rvMonth">구매 시기</label><input id="rvMonth" name="month" type="month" value="' + esc(m.month || '') + '"></div><div class="fg"><label for="rvNick">닉네임</label><input id="rvNick" name="nick" maxlength="16" placeholder="비워 두면 익명" value="' + esc(m.nick || myNick()) + '"><small class="rv-nick-note">카카오 이름은 공개되지 않아요</small></div></div>' +
+    '<div class="g2"><div class="fg"><label for="rvMonth">구매 시기</label><input id="rvMonth" name="month" type="month" value="' + esc(m.month || '') + '"></div><div class="fg"><label for="rvNick">닉네임</label><input id="rvNick" name="nick" maxlength="16" placeholder="비워 두면 익명" value="' + esc(RV.prof ? myNick() : (m.nick || myNick())) + '"><small class="rv-nick-note">' + (RV.profOK && pfOpen() ? '바꾸면 내 후기 모두에 적용돼요. ' : '') + '카카오 이름은 공개되지 않아요</small></div></div>' +
     '<label class="ck"><input type="checkbox" name="receipt"' + (m.receipt ? ' checked' : '') + '> 영수증을 가지고 있습니다 (카드번호·이름이 보이는 영수증 사진은 올리지 마세요)</label></details>' +
     '<label class="ck"><input type="checkbox" name="agree"' + (mine ? ' checked' : '') + '> 직접 산 상품이고, 내 후기가 키라키라에 게시되는 것에 동의합니다.</label><p class="k-err" id="rvErrAgree"></p>' +
     '<div class="fa"><button type="button" class="rv-cancel" data-rvact="cancel">취소</button><button type="submit" class="rv-submit">' + (mine ? '후기 수정하기' : '후기 올리기') + '</button></div><p class="rv-msg" id="rvMsg" role="status"></p></form>';
@@ -2204,7 +2204,75 @@ function previewHtml(s, v){
   var sv = s.kr - paidWon(y);
   return sv > 0 ? '면세 환급 기준 ' + fmt(paidWon(y)) + '원 → <b>+' + fmt(sv) + '원 적립 예정</b>' : '한국보다 ' + fmt(-sv) + '원 더 냈어요. 후기는 다른 사람에게 큰 도움이 돼요.';
 }
-function myNick(){ var mk = myAuthorKey(), m = mk && RV.all[mk]; return (m && m._profile && m._profile.nick) || ''; }
+/* 프로필 아이콘. 이름은 supabase profiles.icon 에 저장되므로 이미 쓰는 이름은 바꾸거나 지우지 말 것 */
+var AVATARS = [['pearl','진주 귀걸이를 한 소녀'],['ermine','흰 족제비를 안은 여인'],['veil','흰 베일을 쓴 여인'],['mona','모나리자'],['cat','고양이'],['jacket','재킷'],['denim','데님'],['shoes','신발'],['bag','가방'],['cap','모자']];
+function avName(ic){ var a = AVATARS.filter(function(x){ return x[0] === ic; })[0]; return a ? a[1] : ''; }
+function avImg(ic){ return avName(ic) ? '<img class="pf-av" src="' + absAsset('img/avatar/' + ic + '.webp') + '" alt="" width="240" height="240">' : ''; }
+/* 개인정보처리방침을 바꾸면 7일 전부터 알리기로 했으므로 실제 사이트에서는 시행일부터 편집을 연다. 미리보기에서는 바로 열린다 */
+var PF_FROM = Date.parse('2026-12-31T00:00:00+09:00');
+function pfOpen(){ var live = /^(www\.)?kirakira-jp\.shop$|^kirakira-3f0c2\.(web\.app|firebaseapp\.com)$/.test(location.hostname); return !live || (Date.now() >= PF_FROM && RV.profOK === true); }
+function nickBad(n){
+  if (Array.from(n).length > 16) return '닉네임은 16자까지 쓸 수 있습니다.';
+  if (/[\u0000-\u001F\u007F-\u009F\u200B-\u200F\u2028-\u202E\u2060-\u2064\uFEFF]/.test(n)) return '보이지 않는 글자가 들어 있습니다. 다시 입력해 주세요.';
+  if (/(운영자|관리자|키라키라|kirakira|^admin|admin$)/.test(n.toLowerCase().replace(/[^0-9a-z가-힣]/g, ''))) return '운영자로 오해할 수 있는 닉네임은 쓸 수 없습니다.';
+  return '';
+}
+function loadProf(id){
+  if (!BE || !BE.sb || !id) return;
+  BE.sb.from('profiles').select('nick,icon').eq('user_id', id).maybeSingle().then(function(x){
+    if (RV.uid !== id) return;
+    RV.profOK = !x.error; RV.prof = x.data ? {nick: x.data.nick || '', icon: x.data.icon || ''} : null; rvRefresh();
+  }, function(){});
+}
+function saveProf(nick, icon){
+  return BE.sb.rpc('save_my_profile', {p_nick: nick, p_icon: icon}).then(function(x){
+    if (x.error) throw x.error;
+    RV.profOK = true; RV.prof = {nick: nick, icon: icon};
+    return BE.load().catch(function(){});
+  });
+}
+function profDialog(){
+  var old = document.getElementById('pfDlg'); if (old) old.remove();
+  var st = {nick: myNick(), icon: myIcon()}, d = document.createElement('dialog');
+  d.id = 'pfDlg'; d.className = 'pf'; d.setAttribute('aria-labelledby', 'pfH');
+  d.innerHTML = '<form novalidate><div class="pf-top"><h2 id="pfH" tabindex="-1" autofocus>프로필 편집</h2><button type="button" class="pf-x" data-pfx="1" aria-label="닫기">✕</button></div>' +
+    '<div class="pf-now"><span id="pfAv"></span><div><b id="pfNm"></b><small id="pfIc"></small></div></div>' +
+    '<label class="lb0" for="pfNick">닉네임</label><input id="pfNick" type="text" maxlength="16" autocomplete="off" placeholder="비워 두면 익명" value="' + esc(st.nick) + '"><p class="pf-h">16자까지 쓸 수 있고, 내가 쓴 후기 모두에 보입니다. 카카오 이름은 공개되지 않습니다.</p>' +
+    '<span class="lb0" id="pfGl">아이콘</span><div class="pf-g" role="radiogroup" aria-labelledby="pfGl">' + AVATARS.map(function(a){ return '<label title="' + a[1] + '"><input type="radio" name="icon" value="' + a[0] + '" aria-label="' + a[1] + '"' + (st.icon === a[0] ? ' checked' : '') + '>' + avImg(a[0]) + '</label>'; }).join('') + '</div>' +
+    '<button type="button" class="pf-no" data-pfno="1">아이콘 없이 쓰기</button><p class="pf-msg" id="pfMsg" role="alert"></p>' +
+    '<div class="pf-a"><button type="button" data-pfx="1">취소</button><button type="submit" class="ok">저장</button></div>' +
+    '<p class="pf-cr">명화 그림 4장: <a href="https://www.figma.com/community/file/984211592210370699" target="_blank" rel="noopener">Yan Liu</a> 작품을 잘라서 사용 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</p></form>';
+  document.body.appendChild(d);
+  var f = d.querySelector('form'), inp = d.querySelector('#pfNick'), msg = d.querySelector('#pfMsg'), ok = d.querySelector('.ok'), busy = false;
+  function draw(){ d.querySelector('#pfAv').innerHTML = avImg(st.icon) || USER_SVG; d.querySelector('#pfNm').textContent = inp.value.trim() || '익명'; d.querySelector('#pfIc').textContent = avName(st.icon) || '아이콘 없음'; }
+  draw();
+  inp.addEventListener('input', function(){ msg.textContent = ''; draw(); });
+  d.addEventListener('change', function(e){ if (e.target.name === 'icon') { st.icon = e.target.value; draw(); } });
+  d.addEventListener('click', function(e){
+    if (e.target.closest('[data-pfx]') && !busy) return d.close();
+    if (e.target.closest('[data-pfno]')) { st.icon = ''; d.querySelectorAll('[name=icon]').forEach(function(x){ x.checked = false; }); draw(); }
+  });
+  d.addEventListener('cancel', function(e){ if (busy) e.preventDefault(); });
+  d.addEventListener('close', function(){ d.remove(); var b = app.querySelector('[data-pfopen]'); if (b) b.focus({preventScroll: true}); });
+  f.addEventListener('submit', function(e){
+    e.preventDefault(); if (busy) return;
+    var n = inp.value.trim().replace(/\s+/g, ' '), bad = nickBad(n);
+    if (bad) { msg.textContent = bad; inp.focus(); return; }
+    busy = true; ok.disabled = true; ok.textContent = '저장 중…'; msg.textContent = '';
+    saveProf(n, st.icon).then(function(){ busy = false; d.close(); rvRefresh(); toast('<b>프로필을 저장했어요</b><span>내가 쓴 후기와 절약 순위에도 바로 보입니다.</span>'); }, function(err){
+      busy = false; ok.disabled = false; ok.textContent = '저장'; console.warn('JP profile', err);
+      var t = String((err && err.code) || '') + ' ' + String((err && err.message) || '');
+      msg.textContent = /PGRST202|42883|42P01|PGRST205/.test(t) ? '프로필 저장 준비가 아직 끝나지 않았습니다. (Supabase 설정 필요)' : /23514/.test(t) ? '쓸 수 없는 닉네임입니다. 다르게 적어 주세요.' : /JWT|28000|42501|not signed/i.test(t) ? '로그인이 풀렸습니다. 다시 로그인해 주세요.' : '저장하지 못했습니다. 잠시 후 다시 시도해 주세요.';
+    });
+  });
+  if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+}
+function myIcon(){ if (RV.prof) return RV.prof.icon; var mk = myAuthorKey(), m = mk && RV.all[mk]; return (m && m._icon) || ''; }
+function myNick(){ if (RV.prof) return RV.prof.nick; var mk = myAuthorKey(), m = mk && RV.all[mk]; return (m && m._profile && m._profile.nick) || ''; }
+function meId(){
+  var n = myNick(), can = BE && BE.mode === 'sb' && pfOpen();
+  return '<div class="me-id"><span class="me-av" aria-hidden="true">' + (avImg(myIcon()) || USER_SVG) + '</span><div class="me-idt"><span class="kick">MY SAVINGS</span><b class="me-nm' + (n ? '' : ' none') + '">' + esc(n || (can ? '닉네임을 정해 주세요' : '내 계정')) + '</b></div>' + (can ? '<button type="button" class="me-ed" data-pfopen="1">프로필 편집</button>' : '') + '</div>';
+}
 var USER_SVG = '<svg class="uico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4.5 20c0-4.1 3.4-7 7.5-7s7.5 2.9 7.5 7" fill="currentColor"/></svg>';
 var KAKAO_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg>';
 function loginCta(label){ return '<button type="button" class="kakao-btn" data-login="1">' + KAKAO_SVG + esc(label) + '</button><p class="rv-note">로그인하면 후기를 남길 때마다 아낀 금액이 「내 절약 금액」에 쌓여요.</p>'; }
@@ -2222,7 +2290,7 @@ function drawMyBtn(){
   if (!RV.db || !RV.uid) { b.hidden = true; return; }
   var st = userStats(myAuthorKey()); b.hidden = false;
   b.setAttribute('aria-label', '내 절약 금액 ' + fmt(st.total) + '원');
-  b.innerHTML = USER_SVG + '<span>내 절약</span><b>' + fmt(st.total) + '원</b>';
+  b.innerHTML = (avImg(myIcon()) || USER_SVG) + '<span>내 절약</span><b>' + fmt(st.total) + '원</b>';
 }
 function toast(html){
   var t = document.createElement('div'); t.className = 'toast'; t.innerHTML = html; document.body.appendChild(t);
@@ -2235,9 +2303,9 @@ function mePage(){
   if (!RV.db || !RV.uid) { app.innerHTML = h + '<div class="me-hero"><span class="kick">MY SAVINGS</span><h1>내 절약 금액</h1>' + (RV.offline ? '<p>' + esc(RV.err || '로그인 서버에 연결하지 못했습니다.') + '</p><button type="button" class="rv-retry" data-retry="1">다시 연결하기</button>' : '<p>카카오로 로그인하고 후기를 남기면 아낀 금액이 계속 쌓입니다.</p>' + loginCta('카카오로 시작하기')) + '</div></div>'; return; }
   var mk = myAuthorKey(), st = userStats(mk), lv = levelOf(st.total), pct = lv.next ? Math.min(100, (st.total - lv.at) / (lv.next[0] - lv.at) * 100) : 100;
   if (st.n === 0) {
-    h += '<div class="me-hero me-hero-empty"><div class="me-id"><span class="me-av" aria-hidden="true">' + USER_SVG + '</span><span class="kick">MY SAVINGS · ' + esc(st.nick || '내 계정') + '</span></div><h1 class="me-empty-h">아직 기록이 없어요</h1><p class="me-empty-p">첫 후기를 남기면 여기에 절약 금액이 쌓여요</p></div>';
+    h += '<div class="me-hero me-hero-empty">' + meId() + '<h1 class="me-empty-h">아직 기록이 없어요</h1><p class="me-empty-p">첫 후기를 남기면 여기에 절약 금액이 쌓여요</p></div>';
   } else {
-    h += '<div class="me-hero"><div class="me-id"><span class="me-av" aria-hidden="true">' + USER_SVG + '</span><span class="kick">MY SAVINGS · ' + esc(st.nick || '내 계정') + '</span></div><h1>지금까지 <em>' + fmt(st.total) + '원</em> 아꼈어요</h1>' +
+    h += '<div class="me-hero">' + meId() + '<h1>지금까지 <em>' + fmt(st.total) + '원</em> 아꼈어요</h1>' +
       '<div class="lv"><span class="lvb">' + lv.name + '</span>' + (lv.next ? '<span>' + lv.next[1] + '까지 ' + fmt(lv.next[0] - st.total) + '원</span>' : '<span>최고 등급이에요</span>') + '</div><div class="lvbar"><i style="width:' + pct + '%"></i></div>' +
       '<div class="me-stat"><div><b>' + st.n + '</b><span>남긴 후기</span></div><div><b>' + st.list.filter(function(x){ return !x.d || !x.d.kr; }).length + '</b><span>일본 득템</span></div><div><b>' + fmt(st.total / st.n) + '원</b><span>한 개당 평균 절약</span></div></div></div>';
   }
@@ -2256,9 +2324,9 @@ function mePage(){
     h += '<section class="blk"><div class="sh"><span class="no">MY HAUL · 내가 산 것</span><h2>내가 산 것</h2></div><div class="haul">' + st.list.map(function(x){
       var d = x.d, r = x.r; return '<a class="hl" href="' + (d ? itemHref(d.id) : '#/me') + '"' + (d ? ' data-item="' + d.id + '"' : '') + '><div><small>' + esc(d ? d.ko : '') + (r.month ? ' · ' + esc(r.month) : '') + '</small><b>' + esc(d ? itemTitle(d) : '삭제된 상품') + '</b><span>' + (r.yen ? '¥' + Number(r.yen).toLocaleString('ja-JP') : '가격 미입력') + (r.store ? ' · ' + esc(r.store) : '') + '</span></div><em>' + (r.save > 0 ? '+' + fmt(r.save) + '원' : (d && !d.kr ? '일본 득템' : '0원')) + '</em></a>';
     }).join('') + '</div></section>';
-    var board = Object.keys(RV.all).map(function(uid){ var s2 = userStats(uid); return {uid: uid, nick: s2.nick, total: s2.total, n: s2.n}; }).filter(function(x){ return x.n; }).sort(function(a, b){ return b.total - a.total; }).slice(0, 10);
+    var board = Object.keys(RV.all).map(function(uid){ var s2 = userStats(uid); return {uid: uid, nick: s2.nick, icon: (RV.all[uid] || {})._icon, total: s2.total, n: s2.n}; }).filter(function(x){ return x.n; }).sort(function(a, b){ return b.total - a.total; }).slice(0, 10);
     if (board.length >= 3) {
-      h += '<section class="blk"><div class="sh"><span class="no">LEADERBOARD · 득템왕</span><h2>절약 순위</h2></div><ol class="board">' + board.map(function(x, i){ return '<li class="' + (mk && x.uid === mk ? 'me1' : '') + '"><span class="bk1">' + (i + 1) + '</span><b>' + esc(x.nick || '익명') + (mk && x.uid === mk ? ' (나)' : '') + '</b><small>후기 ' + x.n + '개</small><em>' + fmt(x.total) + '원</em></li>'; }).join('') + '</ol></section>';
+      h += '<section class="blk"><div class="sh"><span class="no">LEADERBOARD · 득템왕</span><h2>절약 순위</h2></div><ol class="board">' + board.map(function(x, i){ return '<li class="' + (mk && x.uid === mk ? 'me1' : '') + '"><span class="bk1">' + (i + 1) + '</span><span class="bk-av" aria-hidden="true">' + (avImg(x.icon) || USER_SVG) + '</span><b>' + esc(x.nick || '익명') + (mk && x.uid === mk ? ' (나)' : '') + '</b><small>후기 ' + x.n + '개</small><em>' + fmt(x.total) + '원</em></li>'; }).join('') + '</ol></section>';
     }
   }
   h += (BE && BE.mode === 'sb' ? '<section class="me-acct"><h3 class="me-acct-h">계정</h3><div class="me-acct-btns"><button type="button" class="logout" data-logout="1">로그아웃</button><button type="button" class="withdraw" data-withdraw="1">회원 탈퇴</button></div></section>' : '') + '</div>';
@@ -2501,6 +2569,7 @@ app.addEventListener('submit', function(e){
   if (!Number(f.rating.value)) { document.getElementById('rvErrRate').textContent = '별점을 선택해 주세요.'; bad = true; }
   if (f.text.value.trim().length < 5) { document.getElementById('rvErrText').textContent = '후기를 5자 이상 적어 주세요.'; bad = true; }
   if (!f.agree.checked) { document.getElementById('rvErrAgree').textContent = '게시 동의에 체크해 주세요.'; bad = true; } else document.getElementById('rvErrAgree').textContent = '';
+  var nb = nickBad(f.nick.value.trim()); if (nb) { var dt = f.nick.closest('details'); if (dt) dt.open = true; msg.textContent = nb; f.nick.focus(); return; }
   if (bad) { msg.textContent = ''; var first = f.querySelector('.k-err:not(:empty)'); if (first) first.scrollIntoView({behavior:'smooth', block:'center'}); return; }
   var files = (RV.files || []).slice(0, Math.max(0, 5 - (RV.keep || []).length));
   if (files.some(function(x){ return x.size > 25 * 1024 * 1024; })) { msg.textContent = '사진 한 장은 25MB 이하로 올려 주세요.'; return; }
@@ -2512,7 +2581,7 @@ app.addEventListener('submit', function(e){
     if (r.yen && d0) { r.paidWon = Math.round(paidWon(r.yen)); r.save = d0.kr ? Math.round(d0.kr - r.paidWon) : 0; r.krAt = d0.kr || 0; }
     var before = userStats(myAuthorKey()).total;
     RV.lastGain = {gain: Math.max(0, r.save || 0), total: before + Math.max(0, r.save || 0), jp: d0 && !d0.kr && r.yen};
-    return BE.save(k, r);
+    return BE.save(k, r).then(function(){ if (BE.mode === 'sb' && RV.profOK && pfOpen() && r.nick !== (RV.prof ? RV.prof.nick : '')) return saveProf(r.nick, myIcon()).catch(function(e){ console.warn('JP profile', e); }); });
   }).then(function(){ RV.open = false; RV.busy = false; RV.rate = 0; RV.files = []; RV.keep = []; rvRefresh(); var g = RV.lastGain || {}; var lv2 = levelOf(g.total || 0); toast(g.gain ? '<b>+' + fmt(g.gain) + '원 절약 저장!</b><span>내 절약 금액 ' + fmt(g.total) + '원 · ' + lv2.name + (lv2.next ? ' · ' + lv2.next[1] + '까지 ' + fmt(lv2.next[0] - g.total) + '원' : '') + '</span><a href="#/me">내 절약 금액 보기 →</a>' : (g.jp ? '<b>일본 득템 +1</b><span>후기가 등록됐어요.</span><a href="#/me">내 절약 금액 보기 →</a>' : '<b>후기가 등록됐어요</b><span>고맙습니다. 다른 여행자에게 큰 도움이 돼요.</span>')); var s2 = ALL.filter(function(d){ return ckey(d) === k; })[0]; if (s2) document.getElementById('rvBody').innerHTML = reviewsHtml(s2); }, function(err){
     RV.busy = false; f.querySelector('.rv-submit').disabled = false;
     if (err && BE.mode === 'sb') console.warn('JP save', err);
@@ -2562,10 +2631,10 @@ function sbInit(){
   }
   function setUser(sess){
     var u = sess && sess.user;
-    RV.uid = u ? u.id : null; RV.authorKey = ''; RV.db = u ? BE : null; RV.assets = u ? BE : null; RV.owner = false;
+    RV.uid = u ? u.id : null; RV.authorKey = ''; RV.db = u ? BE : null; RV.assets = u ? BE : null; RV.owner = false; if (!u) RV.prof = null;
     if (u) {
       sha256Hex16(u.id).then(function(k){ if (RV.uid === u.id) { RV.authorKey = k; rvRefresh(); } });
-      setTimeout(function(){ sb.from('admins').select('user_id').eq('user_id', u.id).maybeSingle().then(function(r){ RV.owner = !!(r && r.data); rvRefresh(); }); }, 0);
+      setTimeout(function(){ loadProf(u.id); sb.from('admins').select('user_id').eq('user_id', u.id).maybeSingle().then(function(r){ RV.owner = !!(r && r.data); rvRefresh(); }); }, 0);
     }
   }
   BE = {
@@ -2597,7 +2666,7 @@ function sbInit(){
       }).then(function(){ return sb.rpc('delete_my_account'); }).then(function(x){
         if (x && x.error) throw x.error;
         return sb.auth.signOut();
-      }).then(function(){ setUser(null); return load(); }).then(function(){ goHash('#/'); rvRefresh(); toast('<b>탈퇴가 끝났어요</b><span>후기와 사진이 모두 삭제됐습니다. 그동안 고마웠어요.</span>'); }, function(err){
+      }).then(function(){ setUser(null); return load(); }).then(function(){ goHash('#/'); rvRefresh(); toast('<b>탈퇴가 끝났어요</b><span>후기와 사진, 프로필이 모두 삭제됐습니다. 그동안 고마웠어요.</span>'); }, function(err){
         console.warn('JP withdraw', err); alert('탈퇴를 끝내지 못했습니다. 잠시 후 다시 시도하거나 icamin343@gmail.com으로 요청해 주세요.'); mePage();
       });
     },
@@ -2646,6 +2715,7 @@ function mapReviews(rows, fromView){
     var m = all[ak] || (all[ak] = {});
     m[x.item_key] = {rating:x.rating || 0, size:x.size || '', fit:x.fit || '', store:x.store || '', yen:x.yen || 0, month:x.month || '', nick:x.nick || '', text:x.body || '', receipt:!!x.receipt, photos:Array.isArray(x.photos) ? x.photos : [], at:Date.parse(x.created_at) || 0, paidWon:x.paid_won || 0, save:x.save_won || 0, krAt:x.kr_at || 0};
     if (x.nick && !m._profile) m._profile = {nick:x.nick};
+    if (x.icon) m._icon = x.icon;
   });
   return all;
 }
@@ -2696,10 +2766,11 @@ document.addEventListener('click', function(e){
     ensureSupabase().then(function(b){ if (b && b.login) b.login(); }, function(){ toast('<b>로그인 모듈을 불러오지 못했습니다</b><span>잠시 후 다시 시도해 주세요.</span>'); });
     return;
   }
+  if (e.target.closest('[data-pfopen]')) { e.preventDefault(); profDialog(); return; }
   if (e.target.closest('[data-logout]')) { e.preventDefault(); if (BE && BE.logout) BE.logout(); return; }
   var wd = e.target.closest('[data-withdraw]');
   if (wd && BE && BE.withdraw) {
-    if (!wd.dataset.sure) { wd.dataset.sure = '1'; wd.textContent = '정말 탈퇴할까요? 후기와 사진이 모두 삭제됩니다. 한 번 더 누르면 탈퇴합니다.'; setTimeout(function(){ delete wd.dataset.sure; wd.textContent = '회원 탈퇴'; }, 6000); return; }
+    if (!wd.dataset.sure) { wd.dataset.sure = '1'; wd.textContent = '정말 탈퇴할까요? 후기와 사진, 프로필이 모두 삭제됩니다. 한 번 더 누르면 탈퇴합니다.'; setTimeout(function(){ delete wd.dataset.sure; wd.textContent = '회원 탈퇴'; }, 6000); return; }
     wd.disabled = true; wd.textContent = '탈퇴 처리 중…'; BE.withdraw();
   }
 });
