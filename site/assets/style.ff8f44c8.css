@@ -2452,3 +2452,44 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 @media (max-width:760px){.lb .vv{flex-direction:column;align-items:flex-start;gap:2px;text-align:left}}
 /* 홈 첫 화면: 소개 문장과 환율 문장 간격 */
 .lbk-copy .lbk-trust{margin-top:16px!important}
+/* 1224 · 상품 화면: 가격이 첫 화면에 보이게, 왼쪽 줄 맞춤, 뜻이 있는 색(주의=호박색, 확인=초록)만 배지와 안내에 */
+:root{--warn-bg:#FFF3DE;--warn-ink:#7A4300;--warn-dot:#D98200;--ok-bg:#E7F5EB;--ok-ink:#1B6B34}
+.rr-tag.so,.cbadge.so,.thumb .so-tag,.rr-tag.old,.rr-tag.tax,.cbadge.tax,.cbadge.min{background:var(--warn-bg)!important;color:var(--warn-ink)!important}
+.rr-tag.part,.cbadge.part{display:inline-flex;align-items:center;gap:5px;background:var(--n-fill)!important;border:0!important;color:var(--n-2)!important}
+.rr-tag.part::before,.cbadge.part::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--warn-dot)}
+.pstag,.sbtn.on .pstag{background:var(--ok-bg)!important;color:var(--ok-ink)!important}
+.si-st em{color:var(--warn-ink)}
+.pstag::before{content:"✓ "}
+.dec-chk svg{color:#2E9E4F}
+.dec-chk.stale,.dec-chk.stale svg{color:var(--warn-ink)!important}
+.nbx{display:flex;gap:10px;margin-top:12px;padding:14px 16px;border-radius:14px;background:var(--n-fill);color:var(--n-2);word-break:keep-all}
+.nbx svg{flex:none;width:20px;height:20px;margin-top:1px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nbx>div{flex:1;min-width:0}
+.nbx b{display:block;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:700;color:var(--n-ink)}
+.nbx p{margin:3px 0 0;font-size:var(--t-footnote);line-height:1.5}
+.nbx.warn{background:var(--warn-bg);color:var(--warn-ink)}
+.nbx.warn b{color:#5C3200}
+.nbx-go{display:inline-flex;align-items:center;min-height:36px;margin-top:10px;padding:0 14px;border-radius:999px;background:#fff;color:var(--n-ink);font-size:var(--t-footnote);line-height:1;font-weight:700;text-decoration:none}
+.nbx-go:hover{background:var(--n-ink);color:#fff}
+.dec-chk .nw{font-style:normal}
+.dtop2{column-gap:48px}
+.dtop2>.panel{padding-left:0;padding-right:0}
+.dtop2>.dl-a,.dtop2>.dpanel{padding-top:0}
+.dbrand{margin-top:16px}
+.dcode{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.dcode .obadges{margin-top:0}
+@media (max-width:760px){
+  .dtop2>.dl-a{position:relative;padding-top:0}
+  .dtop2 .dimg{height:clamp(170px,calc(34vh - 35px),260px);height:clamp(170px,calc(34svh - 35px),260px);width:100%;margin:0;border-radius:18px}
+  .dtop2 .dimg .dgal-cnt{top:auto;bottom:12px}
+  body:has(.dtop2) .back{margin:10px 0 0}
+  .dtop2{margin-top:10px}
+  .dbrand{margin-top:12px}
+  .dtop2 .dname{margin:6px 0 4px;font-size:26px;line-height:32px}
+  .dtop2 .dact{position:absolute;top:10px;right:10px;z-index:5;margin:0;gap:8px}
+  .dtop2 .dact button{width:42px;height:42px;padding:0!important;justify-content:center;gap:0;border:0!important;background:rgba(255,255,255,.94)!important;box-shadow:0 1px 4px rgba(0,0,0,.14)}
+  .dtop2 .dact .favbtn.on{color:var(--red-txt)}
+  .dtop2 .dact button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .dtop2 .dact svg{flex:none;width:20px!important;height:20px!important}
+  .dtop2 .dact+.fp{display:block;margin-top:6px;padding:0;background:none}
+}
