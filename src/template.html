@@ -1760,6 +1760,33 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 @media (max-width:430px){.mybtn>span{display:none}}
 @media (max-width:760px){.me-av{width:56px;height:56px}.board li{grid-template-columns:28px 32px 1fr auto;gap:10px;padding:12px}.board small{display:none}.pf{padding:20px}.pf-g{gap:8px}}
 
+/* 체크리스트를 모두 끝냈을 때 축하 창 */
+.party{box-sizing:border-box;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:16px;border:0;background:none;overflow:hidden}
+.party[open]{display:grid;place-items:center}
+.party::backdrop{background:rgba(0,0,0,.6)}
+.party canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.pt-c{position:relative;box-sizing:border-box;width:min(380px,100%);padding:30px 24px 24px;border-radius:22px;background:#fff;color:#111;text-align:center;word-break:keep-all;animation:ptIn .55s cubic-bezier(.2,1.4,.4,1) both}
+.pt-c h2{margin:0;font-size:var(--t-title2);line-height:var(--t-title2-lh);font-weight:700;outline:none}
+.pt-c p{margin:8px 0 22px;font-size:var(--t-subhead);line-height:1.6;color:#444}
+.pt-c .hi-pic img{animation:ptHop .6s .35s cubic-bezier(.3,.7,.4,1) 3 both}
+.pt-c .hi-pic img:nth-child(2){animation-delay:.47s}
+.pt-c .hi-pic img:nth-child(3){animation-delay:.59s}
+.pt-ok{width:100%;min-height:48px;border:0;border-radius:12px;background:#111;color:#fff;font:700 var(--t-subhead)/var(--t-subhead-lh) var(--font-system);cursor:pointer}
+.pt-ok:hover{background:var(--red)}
+@keyframes ptIn{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
+@keyframes ptHop{0%,100%{transform:none}45%{transform:translateY(-14px)}}
+@media (prefers-reduced-motion:reduce){.pt-c,.pt-c .hi-pic img{animation:none!important}}
+/* 첫 화면 상품이 하나씩 바뀌는 효과 · 멈춤 버튼 */
+.lbk-t>*{transition:opacity .35s ease}
+.lbk-t.sw>*{opacity:0}
+.lbk-act{display:flex;align-items:center;gap:10px;margin-top:24px}
+section.lbk .lbk-act .hbtn{margin-top:0!important}
+.lbk-ps{width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.38);border-radius:50%;background:none;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.lbk-ps:hover{background:#fff;color:#111}
+.lbk-ps svg{width:16px;height:16px;fill:currentColor}
+@media (max-width:760px){.lbk-act{margin-top:14px}}
+@media (prefers-reduced-motion:reduce){.lbk-ps{display:none}.lbk-t>*{transition:none}}
+
 /* 첫 방문 감사 인사 창 */
 .hi{width:min(400px,calc(100vw - 32px));padding:28px 24px 24px;text-align:center}
 .hi[open]{animation:hiIn .35s var(--ease,ease-out) both}
@@ -3110,6 +3137,52 @@ function brandPage(b, keepScroll){
   app.innerHTML = h;
   if (!keepScroll) window.scrollTo(0, 0);
 }
+var LB_N = 20, LB_MS = 5000;
+/* 후보: 한국·일본 가격을 최근에 확인했고 사진이 있으며 품절이 아닌 상품을 절약률순으로, 브랜드마다 하나씩 최대 20개 */
+function lbPool(){
+  var seen = {};
+  return freshFirst(ALL.filter(function(d){ return d.both && d.save > 0 && d.ph && !soldOut(d) && !gone(d); }), 20).sort(function(a, b){ return b.pct - a.pct; }).filter(function(d){ if (seen[d.brand]) return false; seen[d.brand] = 1; return true; }).slice(0, LB_N);
+}
+function lbNow(){
+  if (!S.lb) { var L = lbPool(), g = Math.max(1, Math.floor(L.length / 5)), k = Math.floor(Date.now() / 3600000) % g; S.lb = L.filter(function(d, i){ return i % g === k; }).slice(0, 5).map(function(d){ return d.id; }); }
+  return S.lb.map(function(id){ return ALL[id]; }).filter(Boolean);
+}
+function lbInner(d, i){ return '<img src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"><span class="lbk-pct">' + Math.round(d.pct) + '% 절약</span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b></span>'; }
+function lbTile(d, i){ return '<a class="lbk-t' + (i === 0 ? ' big' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + lbInner(d, i) + '</a>'; }
+function lbPause(){ return '<button type="button" class="lbk-ps" data-lbps="1" aria-label="' + (S.lbStop ? '상품 자동으로 바꾸기' : '상품 자동 바꿈 멈추기') + '" title="' + (S.lbStop ? '상품 자동으로 바꾸기' : '상품 자동 바꿈 멈추기') + '"><svg viewBox="0 0 16 16" aria-hidden="true">' + (S.lbStop ? '<path d="M4 2.5v11l9-5.5z"/>' : '<path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/>') + '</svg></button>'; }
+var lbTimer = null, lbTouch = 0, lbStep = 0, lbLast = [];
+function lbSync(){
+  var g = app.querySelector('.lbk-grid'); clearInterval(lbTimer); lbTimer = null;
+  if (!g || RM || S.lbStop) return;
+  if (!g.dataset.on) { g.dataset.on = '1'; ['touchstart', 'touchmove', 'scroll'].forEach(function(ev){ g.addEventListener(ev, function(){ lbTouch = Date.now(); }, {passive: true}); }); }
+  lbTimer = setInterval(lbSwap, LB_MS);
+}
+/* 한 번에 한 칸만 바꾼다. 가리키거나 만지는 중, 화면 밖, 다른 창이 떠 있을 때는 쉰다 */
+function lbSwap(){
+  var g = app.querySelector('.lbk-grid'); if (!g || document.visibilityState !== 'visible' || document.querySelector('dialog[open]')) return;
+  var bx = g.getBoundingClientRect(); if (bx.bottom < 80 || bx.top > window.innerHeight - 80) return;
+  if ((window.matchMedia('(hover:hover)').matches && g.matches(':hover')) || g.contains(document.activeElement) || Date.now() - lbTouch < 6000) return;
+  var T = g.children, i = [1, 4, 2, 3, 0][lbStep % 5], el = T[i]; if (!el) return;
+  var A = lbPool(); if (i === 0) A = A.slice(0, Math.ceil(A.length / 2)); /* 큰 칸에는 많이 아끼는 쪽만 */
+  var L = A.filter(function(d){ return S.lb.indexOf(d.id) < 0 && lbLast.indexOf(d.id) < 0; }); if (!L.length) { lbLast = []; lbStep++; return; }
+  var d = L[Math.floor(Math.random() * L.length)], im = new Image();
+  lbLast.push(d.id); if (lbLast.length > 10) lbLast.shift(); /* 사진이 없거나 방금 나온 상품은 한동안 다시 고르지 않는다 */
+  im.onload = function(){
+    if (!el.isConnected || S.lbStop || el.matches(':hover') || Date.now() - lbTouch < 1500) return;
+    lbStep++; el.classList.add('sw');
+    setTimeout(function(){
+      if (!el.isConnected) return;
+      var o = S.lb[i]; if (lbLast.indexOf(o) < 0) lbLast.push(o);
+      S.lb[i] = d.id; el.href = itemHref(d.id); el.dataset.item = d.id; el.innerHTML = lbInner(d, i);
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ el.classList.remove('sw'); }); });
+    }, 360);
+  };
+  im.src = photoUrl(d.ph, i === 0 ? 900 : 500);
+}
+document.addEventListener('click', function(e){
+  var b = e.target.closest('[data-lbps]'); if (!b) return;
+  S.lbStop = !S.lbStop; b.outerHTML = lbPause(); var n = app.querySelector('[data-lbps]'); if (n) n.focus(); lbSync();
+});
 function home(scrollTo){
   if (scrollTo == null) { var hs0 = (location.hash.match(/^#\/(ranking|jponly|brands|guide)$/) || [])[1]; if (hs0) scrollTo = hs0; }
   var ct = dataCounts();
@@ -3139,12 +3212,10 @@ function home(scrollTo){
   if (totalSaved().n < 1) SL = SL.filter(function(x){ return x.k !== 'TOGETHER WE SAVED'; });
   var cur = (S.slide || 0) % SL.length;
   var rkFoot = hasBannerRakuten() ? '<div class="hero-rk-credit"><a href="https://developers.rakuten.com/" target="_blank" rel="noopener noreferrer">Supported by Rakuten Developers</a></div>' : '';
-  // 사진 중심 첫 화면 (룩북): 절약률 높은 상품 중 사진 있는 것, 브랜드 겹치지 않게 5개
-  var lbSeen = {}, lbPicks = freshFirst(ALL.filter(function(d){ return d.both && d.save > 0 && d.ph && !soldOut(d); }), 20).sort(function(a,b){ return b.pct - a.pct; }).filter(function(d){ if (lbSeen[d.brand]) return false; lbSeen[d.brand] = 1; return true; }).slice(0, 5);
-  h += '<section class="lbk"><div class="wrap lbk-in"><div class="lbk-copy"><span class="lbk-kick">일본 편집샵 가격 비교</span><h1>일본에서 사면<br><em>얼마나 아낄까?</em></h1><p>일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 상품 ' + ct.total + '개의 한국 가격과 일본 면세 환급가를 비교합니다.</p><div class="lbk-trust">' + chkSvg() + '<span>환율 ' + dt(FX.date) + ' 하나은행 고시 · 상품마다 가격 출처와 확인일 표시</span></div><a class="hbtn" href="#/ranking">절약률 순위 보기</a></div>' +
-    '<div class="lbk-grid" aria-label="많이 아끼는 상품">' + lbPicks.map(function(d, i){
-      return '<a class="lbk-t' + (i === 0 ? ' big' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><img src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"><span class="lbk-pct">' + Math.round(d.pct) + '% 절약</span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b></span></a>';
-    }).join('') + '</div></div></section>';
+  // 사진 중심 첫 화면 (룩북): 많이 아끼는 상품 5개. 들어온 시각마다 다른 묶음으로 시작하고, 보는 동안 하나씩 바뀐다
+  var lbPicks = lbNow();
+  h += '<section class="lbk"><div class="wrap lbk-in"><div class="lbk-copy"><span class="lbk-kick">일본 편집샵 가격 비교</span><h1>일본에서 사면<br><em>얼마나 아낄까?</em></h1><p>일본 편집샵 브랜드 ' + PJ.brands.length + '곳, 상품 ' + ct.total + '개의 한국 가격과 일본 면세 환급가를 비교합니다.</p><div class="lbk-trust">' + chkSvg() + '<span>환율 ' + dt(FX.date) + ' 하나은행 고시 · 상품마다 가격 출처와 확인일 표시</span></div><div class="lbk-act"><a class="hbtn" href="#/ranking">절약률 순위 보기</a>' + lbPause() + '</div></div>' +
+    '<div class="lbk-grid" aria-label="많이 아끼는 상품">' + lbPicks.map(lbTile).join('') + '</div></div></section>';
   var bothAll = ALL.filter(function(d){ return d.both && d.save > 0; });
   var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
   var isMobW = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
@@ -4343,11 +4414,42 @@ function syncTaxChkDom(o){
 document.addEventListener('change', function(e){
   var inp = e.target && e.target.matches && e.target.matches('input[data-taxchk]') ? e.target : null;
   if (!inp) return;
-  var o = loadTaxChk();
+  var o = loadTaxChk(), sec = inp.closest('.chk-todo'), was = !!sec && sec.classList.contains('all-done');
   if (inp.checked) o[inp.dataset.taxchk] = 1; else delete o[inp.dataset.taxchk];
   saveTaxChk(o);
   syncTaxChkDom(o);
+  if (sec && inp.checked && !was && sec.classList.contains('all-done')) setTimeout(function(){ party(inp); }, 350);
 });
+/* 할 일을 모두 체크한 순간의 축하. 움직임 줄이기를 켠 사람에게는 색종이 없이 창만 보인다 */
+function party(from){
+  var d = document.createElement('dialog'); if (!d.showModal || document.querySelector('dialog[open]')) return;
+  d.className = 'party'; d.setAttribute('aria-labelledby', 'ptH');
+  d.innerHTML = '<canvas aria-hidden="true"></canvas><div class="pt-c"><div class="hi-pic" aria-hidden="true">' + ['jacket', 'cat', 'bag'].map(function(k){ return '<img src="' + absAsset('img/avatar/' + k + '.webp') + '" alt="" width="240" height="240">'; }).join('') + '</div><h2 id="ptH" tabindex="-1" autofocus>축하합니다! 할 일은 끝!</h2><p>준비를 모두 마쳤어요. 즐거운 여행 되세요.</p><button type="button" class="pt-ok">닫기</button></div>';
+  d.addEventListener('click', function(e){ if (e.target === d || e.target.closest('.pt-ok')) d.close(); });
+  d.addEventListener('close', function(){ d.remove(); if (from && from.isConnected) from.focus({preventScroll: true}); });
+  document.body.appendChild(d); d.showModal();
+  if (!RM) confetti(d.querySelector('canvas'));
+}
+function confetti(cv){
+  var x = cv.getContext('2d'), k = Math.min(2, window.devicePixelRatio || 1), W = cv.clientWidth, H = cv.clientHeight, t0 = 0, last = 0;
+  cv.width = W * k; cv.height = H * k; x.scale(k, k);
+  var col = ['#E50914', '#FFC20E', '#14B3A4', '#2F66D8', '#FFFFFF', '#FF9F2E'], P = [];
+  for (var i = 0; i < (W < 600 ? 90 : 150); i++) {
+    var side = i % 2 ? 1 : -1, a = (50 + Math.random() * 35) * Math.PI / 180, v = H * (.95 + Math.random() * .75);
+    P.push({x: side > 0 ? -10 : W + 10, y: H * .78, vx: side * Math.cos(a) * v * Math.min(1, W / 700 + .25), vy: -Math.sin(a) * v, w: 6 + Math.random() * 6, h: 9 + Math.random() * 8, r: Math.random() * 6, vr: (Math.random() - .5) * 12, f: Math.random() * 6, c: col[i % col.length], d: Math.random() * .35});
+  }
+  requestAnimationFrame(function step(t){
+    if (!cv.isConnected) return; t0 = t0 || t; var dt = Math.min(.04, (t - (last || t)) / 1000), T = (t - t0) / 1000; last = t;
+    x.clearRect(0, 0, W, H);
+    P.forEach(function(p){
+      if (T < p.d) return;
+      p.vy += H * 1.25 * dt; p.vx *= 1 - .9 * dt; if (p.vy > H * .42) p.vy = H * .42; /* 종이처럼 천천히 떨어진다 */
+      p.x += p.vx * dt + Math.sin(T * 3 + p.f) * .6; p.y += p.vy * dt; p.r += p.vr * dt;
+      x.save(); x.translate(p.x, p.y); x.rotate(p.r); x.scale(1, Math.cos(T * 7 + p.f)); x.globalAlpha = Math.max(0, Math.min(1, 4.6 - T)); x.fillStyle = p.c; x.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); x.restore();
+    });
+    if (T < 4.6) requestAnimationFrame(step); else x.clearRect(0, 0, W, H);
+  });
+}
 document.addEventListener('click', function(e){
   var rb = e.target && e.target.closest && e.target.closest('[data-taxchk-reset]');
   if (!rb) return;
@@ -4373,7 +4475,7 @@ function checklistHtml(collapsible, guideLink){
     li('dep6', '출국 날 공항에 여유 있게 도착하기', '세관 확인은 탑승 수속 전에 끝내야 해요') +
     li('dep1', '짐 부치기 전에 세관부터 들르기', '여권과 산 물건이 필요해요') +
     li('kr1', '쇼핑 합계가 $800를 넘는지 확인하기', '넘으면 한국에 들어올 때 자진신고해요') +
-    '</ul><p class="chk-done"' + (ckAll ? '' : ' hidden') + '>할 일을 모두 확인했어요. 체크한 내용은 이 기기에 저장됩니다.</p><div class="chk-foot"><button type="button" class="chk-reset" data-taxchk-reset="1"' + (ckN ? '' : ' hidden') + '>체크 초기화</button></div></div>' +
+    '</ul><p class="chk-done"' + (ckAll ? '' : ' hidden') + '>축하합니다! 할 일은 끝! 체크한 내용은 이 기기에 저장됩니다.</p><div class="chk-foot"><button type="button" class="chk-reset" data-taxchk-reset="1"' + (ckN ? '' : ' hidden') + '>체크 초기화</button></div></div>' +
     '<div class="chk-sec chk-warn"><h4>세관·환급 주의</h4><ul class="warn-list">' +
     '<li><b>환급 수수료는 매장마다 달라요</b><span>결제할 때 받는 방법과 수수료를 물어보세요</span></li>' +
     '<li><b>한국 입국 면세 한도는 1인 $800</b><span>넘는 금액에는 세금이 붙어요</span></li>' +
@@ -5064,7 +5166,7 @@ function sbInit(){
     login:function(){
       if (!web) { alert('카카오 로그인은 인터넷 주소(http/https)로 사이트를 열었을 때만 됩니다.'); return; }
       if (RV.offline) { toast('<b>서버에 연결할 수 없습니다</b><span>잠시 후 다시 시도하거나, 운영자에게 서버 상태를 알려 주세요.</span>'); return; }
-      try { sessionStorage.setItem('jp_after', routeKey()); } catch (e) {}
+      try { sessionStorage.setItem('jp_after', JSON.stringify({k: routeKey(), t: Date.now()})); } catch (e) {}
       track('kakao_login_click', {});
       sb.auth.signInWithOAuth({provider:'kakao', options:{redirectTo:location.origin + '/'}}).then(function(r){ if (r && r.error) toast('<b>카카오 로그인 실패</b><span>' + esc(r.error.message) + '</span>'); });
     },
@@ -5092,18 +5194,15 @@ function sbInit(){
   return Promise.race([sb.auth.getSession().then(function(s){ setUser(s.data && s.data.session); var wk = RV.uid ? sha256Hex16(RV.uid).then(function(k){ if (RV.uid) RV.authorKey = k; }) : Promise.resolve(); return Promise.all([wk, load()]); }), timeout]).then(function(v){
     if (v === 'T') throw {network:true};
     RV.offline = false;
-    if (q.get('code')) { try { history.replaceState(history.state, '', location.pathname + (location.hash || '#/')); } catch (e) {} }
+    if (q.get('code')) { try { history.replaceState(history.state, '', location.pathname + (location.hash || (location.pathname === '/' ? '#/' : ''))); } catch (e) {} }
     sb.auth.onAuthStateChange(function(ev, sess){
       if (ev === 'SIGNED_IN' || ev === 'SIGNED_OUT' || ev === 'USER_UPDATED') {
         var was = RV.uid; setUser(sess); rvRefresh();
         if (ev === 'SIGNED_IN' && !was) {
-          var back = ''; try { back = sessionStorage.getItem('jp_after') || ''; sessionStorage.removeItem('jp_after'); } catch (e) {}
-          if (back && back !== routeKey()) goRoute(back);
           toast('<b>환영해요</b><span>이제 후기를 남기면 절약 금액이 쌓여요.</span><a href="/#/me">내 절약 금액 보기 →</a>');
         }
       }
     });
-    try { var back0 = sessionStorage.getItem('jp_after'); if (back0 && RV.uid) { sessionStorage.removeItem('jp_after'); if (back0 !== routeKey()) goRoute(back0); } } catch (e) {}
     document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'visible') load().then(rvRefresh, function(){}); });
     rkLoadAll();
     rvRefresh();
@@ -5253,7 +5352,7 @@ function syncPlaceholders(){
   var stQ = document.getElementById('stQ');
   if (stQ) stQ.placeholder = mob ? '도시·브랜드·매장명 검색' : '도시·지역·브랜드·매장명 검색 (예: 시부야, 오사카, 오라리)';
 }
-new MutationObserver(function(){ syncPlaceholders(); if (app.querySelector('.hero .slide')) slideTo(S.slide || 0); else clearInterval(slTimer); }).observe(app, {childList:true});
+new MutationObserver(function(){ syncPlaceholders(); lbSync(); if (app.querySelector('.hero .slide')) slideTo(S.slide || 0); else clearInterval(slTimer); }).observe(app, {childList:true});
 window.addEventListener('resize', syncPlaceholders, {passive:true});
 
 window.addEventListener('scroll', function(){ document.body.classList.toggle('scrolled', window.scrollY > 24); }, {passive:true});
@@ -5262,6 +5361,15 @@ window.addEventListener('scroll', function(){ document.body.classList.toggle('sc
   var io = new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.classList.toggle('offscreen', !e.isIntersecting); }); });
   function watch(){ app.querySelectorAll('.hero.hc').forEach(function(el){ if (!el.dataset.io) { el.dataset.io = 1; io.observe(el); } }); var mq = document.querySelector('.marq'); if (mq && !mq.dataset.io) { mq.dataset.io = 1; io.observe(mq); } }
   new MutationObserver(watch).observe(app, {childList:true}); watch();
+})();
+/* 로그인하고 막 돌아온 때(주소에 code·error 가 있음)에만, 첫 화면을 그리기 전에 보던 화면으로 바꾼다.
+   그 밖에는 기억을 지운다. 로그인을 누르다 만 기억이 남아 있다가 보던 화면이 저절로 바뀌는 일을 막는다 */
+(function(){
+  var raw = '', o = null;
+  try { raw = sessionStorage.getItem('jp_after') || ''; sessionStorage.removeItem('jp_after'); o = JSON.parse(raw); } catch (e) {}
+  if (!o || !/[?&](code|error)=/.test(location.search) || Date.now() - o.t > 30 * 60 * 1000 || (location.pathname !== '/' || /^#\/./.test(location.hash))) return;
+  var k = String(o.k || ''), u = /^\/(p\/\d+|b\/[^\/?#]+)\/$/.test(k) ? k + location.search : /^#\/[\w\/%.-]*$/.test(k) ? '/' + location.search + k : '';
+  if (u) try { history.replaceState(null, '', u); } catch (e) {}
 })();
 route();
 /* 첫 방문 감사 인사: 첫 화면에서만. 「닫기」는 오늘 하루, 「다시 보지 않기」는 계속 보이지 않는다 */
