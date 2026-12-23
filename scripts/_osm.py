@@ -20,8 +20,9 @@ way["leisure"="park"]({b});relation["leisure"="park"]({b});way["leisure"="garden
 import zlib,base64
 def cls(t):
     h=t.get("highway"); r=t.get("railway")
-    if h: return {"motorway":"m","trunk":"a","primary":"a","secondary":"b","tertiary":"c"}[h]
-    if r: return "u" if r=="subway" or t.get("tunnel")=="yes" else "r"
+    H={"motorway":"m","trunk":"a","primary":"a","secondary":"b","tertiary":"c"}
+    if h in H and not t.get("natural") and not t.get("leisure"): return H[h]
+    if r in ("rail","subway"): return "u" if r=="subway" or t.get("tunnel")=="yes" else "r"
     if t.get("natural")=="coastline": return "k"
     if t.get("natural")=="water": return "w"
     if t.get("waterway"): return "l"

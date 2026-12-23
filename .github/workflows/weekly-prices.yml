@@ -39,5 +39,5 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: TMP
+      - name: TMP b
         run: python3 -u scripts/_osm.py
