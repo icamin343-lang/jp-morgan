@@ -41,8 +41,3 @@ jobs:
 
       - name: TMP
         run: python3 -u scripts/_osm.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: osm
-          path: osm
-          retention-days: 1
