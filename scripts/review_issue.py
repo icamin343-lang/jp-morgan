@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """매일 가격 확인 뒤 "확인 필요" 목록을 GitHub 이슈 한 개에 정리한다.
 
-- 이슈는 하나만 두고 본문을 매일 바꾼다. 새로 걸린 상품이 있거나 월요일이면 댓글을 남겨 알림이 가게 한다.
+- 이슈는 하나만 두고 본문을 매일 바꾼다. 새로 걸린 상품이 있거나 매달 1일이면 댓글을 남겨 알림이 가게 한다.
 - --dry-run 이면 GitHub에 쓰지 않고 내용만 출력한다.
 - 저장소가 공개이므로 상품·가격 정보만 적는다.
 """
@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TITLE = "가격 확인 필요 목록 (매일 자동 갱신)"
 SITE = "https://kirakira-jp.shop"
-AUTO_JP = {"DIVERSE CITY", "COVERCHORD", "CROUKA", "FULLCOUNT"}
+DEFAULT_DAY = json.loads((ROOT / "data/products.json").read_text(encoding="utf-8"))["updatedAt"]  # 확인일이 없는 상품
 KST = dt.timezone(dt.timedelta(hours=9))
 
 
@@ -49,25 +49,28 @@ def won(v, side: str) -> str:
     return f"{v:,}엔" if side == "jp" else f"{v:,}원"
 
 
-def manual_list(items: list[dict], n: int = 10) -> list[str]:
-    """자동으로 볼 수 없는 가격 중 확인한 지 가장 오래된 것부터."""
+def manual_list(items: list[dict], today: dt.date, rate: float, n: int = 30) -> list[str]:
+    """자동으로 볼 수 없는 한국 가격 중, 확인한 지 20일이 지났고 절약 금액이 큰 것부터.
+    30일이 지나면 순위에서 빠지므로 그 전에 다시 볼 수 있게 20일부터 올린다. 확인일을 바꾸면 목록에서 빠지고 다음 상품이 올라온다."""
     pool = []
     for i, it in enumerate(items):
-        if not (it.get("yen") and it.get("kr")) or it.get("jpSoldOut") or it.get("jpGone"):
+        if not (it.get("yen") and it.get("kr")) or it.get("jpGone"):
             continue
         km = it.get("km") or {}
-        if km.get("id") and km.get("p"):
-            pool.append((str(km.get("d") or ""), i, "KREAM 즉시구매가", f"https://kream.co.kr/products/{km['id']}", won(km["p"], "kr")))
-        elif not it.get("krUrl"):
-            pool.append((str(it.get("checkedAt") or ""), i, "한국 가격", "", won(it["kr"], "kr") + f" · {it.get('ks') or ''}"))
-        if it.get("urlShop") not in AUTO_JP:
-            pool.append((str(it.get("jpCheckedAt") or it.get("checkedAt") or ""), i, "일본 가격", it.get("url") or "", won(it["yen"], "jp")))
-    pool.sort(key=lambda x: (x[0], x[1]))
-    out = []
-    for day, i, what, url, now in pool[:n]:
-        it = items[i]
-        out.append(f"| [{it['brand']} {it['name']}]({SITE}/p/{i}/) | {('[' + what + '](' + url + ')') if url else what} | {now} | {day or '기록 없음'} |")
-    return out
+        shop = min(it["kr"], it.get("krSale") or it["kr"])
+        by_km = bool(km.get("id") and km.get("p") and (km["p"] < shop or it.get("ksrc") == "KR"))
+        if not by_km and it.get("krUrl"):
+            continue
+        low = min(shop, km.get("p") or shop)
+        save = low - it["yen"] * rate / 100 / 1.1
+        day = str((km.get("d") if by_km else it.get("checkedAt")) or DEFAULT_DAY)
+        if save <= 0 or (today - dt.date.fromisoformat(day)).days < 20:
+            continue
+        what = f"[KREAM 최저가](https://kream.co.kr/products/{km['id']})" if by_km else str(it.get("ks") or "한국 가격")
+        pool.append((bool(it.get("jpSoldOut")), -save, i, what, won(low, "kr"), day))
+    pool.sort(key=lambda x: x[:3])
+    return [f"| [{items[i]['brand']} {items[i]['name']}]({SITE}/p/{i}/) | {what} | {now} | {won(round(-neg), 'kr')} | {day} |"
+            for _, neg, i, what, now, day in pool[:n]]
 
 
 def build(review: dict, items: list[dict], new: set[tuple], held: str) -> str:
@@ -92,8 +95,10 @@ def build(review: dict, items: list[dict], new: set[tuple], held: str) -> str:
     fresh = [r for r in g["gone"] if key(r) in new]
     L += ["", f"### 3. 판매 페이지가 없어진 상품 (모두 {len(g['gone'])}개)"]
     L += [f"- 🆕 [{r['item']}]({SITE}/p/{r['i']}/) ({'일본' if r['side'] == 'jp' else '한국'})" for r in fresh] or ["오늘 새로 없어진 상품은 없습니다."]
-    L += ["", "### 4. 직접 봐야 하는 가격 10개", "자동으로 확인할 수 없는 상품 중 가장 오래된 것부터입니다.", "", "| 상품 | 볼 것 | 지금 값 | 마지막 확인 |", "|---|---|---|---|"]
-    L += manual_list(items)
+    rate = json.loads((ROOT / "data/fx.json").read_text(encoding="utf-8"))["rate"]
+    ml = manual_list(items, dt.date.fromisoformat(review["date"]), rate)
+    L += ["", f"### 4. 직접 봐야 하는 한국 가격 ({len(ml)}개)", "자동으로 확인할 수 없는 상품 중 절약 금액이 큰 것부터 30개까지입니다. 확인한 지 30일이 지나면 순위에서 빠집니다.", ""]
+    L += (["| 상품 | 볼 것 | 지금 값 | 관세 전 절약 | 마지막 확인 |", "|---|---|---|---|---|"] + ml) if ml else ["없습니다."]
     L += ["", f"<sub>잠깐 접속이 안 된 상품 {len(g[''])}개는 내일 다시 확인합니다.</sub>"]
     return "\n".join(L)
 
@@ -116,9 +121,9 @@ def main() -> None:
     items = json.loads((ROOT / "data/products.json").read_text(encoding="utf-8"))["items"]
     new = {key(r) for r in review["items"] if kind(r)} - load_prev()
     body = build(review, items, new, a.held)
-    monday = dt.datetime.now(KST).weekday() == 0
+    first = dt.datetime.now(KST).day == 1
     if a.dry_run:
-        print(body, f"\n\n(새로 걸린 상품 {len(new)}개 · 월요일 {monday})")
+        print(body, f"\n\n(새로 걸린 상품 {len(new)}개 · 매달 1일 {first})")
         return
     found = [x for x in api("GET", "/issues?state=open&per_page=100") if x["title"] == TITLE and "pull_request" not in x]
     if not found:
@@ -131,8 +136,8 @@ def main() -> None:
         msg.append(f"오늘은 실제 사이트에 자동으로 올리지 않았습니다. {a.held}")
     if new:
         msg.append(f"새로 확인할 상품이 {len(new)}개 있습니다.")
-    if monday:
-        msg.append("이번 주에 직접 봐 주실 가격 10개를 위 목록 4번에 정리했습니다.")
+    if first:
+        msg.append("이번 달에 직접 봐 주실 한국 가격을 위 목록 4번에 정리했습니다.")
     if msg:
         api("POST", f"/issues/{no}/comments", {"body": "\n".join(msg)})
     print("이슈 갱신:", found[0]["html_url"], "댓글" if msg else "댓글 없음")

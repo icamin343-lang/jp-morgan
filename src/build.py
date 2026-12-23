@@ -426,6 +426,15 @@ def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
     return {"jp": jp, "krb": krb, "km_low": km_low, "sale_low": sale_low, "duty": duty, "jpc": jpc, "both": both, "save": save, "pct": pct}
 
 
+def kr_color(it: dict) -> str:
+    """한국 매장에서 가격을 확인한 색상 (상품명 끝 괄호). SPA의 krColor와 같은 규칙."""
+    if not it.get("krUrl"):
+        return ""
+    t = re.sub(r"\s+-\s+[^|()]*\|.*$", "", str(it.get("krTitle") or ""))
+    m = re.search(r"\(([^()]*)\)\s*$", t)
+    return m.group(1) if m else ""
+
+
 def item_spa_shell(
     title: str,
     desc: str,
@@ -778,7 +787,7 @@ def generate_seo_pages(
 
         is_jp_only_item = (b.get("official") == "jp") and not kr
         kr_lbl = "한국 KREAM 최저가" if cv["km_low"] else kr_short_label(it)
-        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"한국 편집샵 할인 중 · 정가 {fmt_won(kr)}원" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준")) + (" · 국내 품절" if it.get("krSoldOut") and not cv["km_low"] else "")
+        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"한국 편집샵 할인 중 · 정가 {fmt_won(kr)}원" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준")) + (f" · {kr_color(it)} 색상 기준" if kr_color(it) and not cv["km_low"] else "") + (" · 국내 품절" if it.get("krSoldOut") and not cv["km_low"] else "")
         kr_box = (
             f'<div class="box"><div class="lb">{esc(kr_lbl)}</div><div class="vl">{fmt_won(krb or 0)}원</div>'
             f'<div class="src">{esc(kr_src)}</div></div>'

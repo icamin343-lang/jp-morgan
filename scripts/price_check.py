@@ -430,16 +430,26 @@ def main() -> int:
                     stats["skip"] += 1
                     continue
                 # 접속이 몰려 거절됐거나 잠깐 끊긴 것은 마지막에 한 번만 다시 본다
-                if "error" in r and turn == 1 and re.search(r"HTTP (0|429|5\d\d)\)", r["error"]):
+                if "error" in r and turn == 1 and re.search(r"HTTP (0|404|429|5\d\d)\)", r["error"]):
                     later.append((i, it, (side, fn, key, datekey)))
                     continue
                 if "error" in r:
                     stats["err"] += 1
-                    review.append({"i": i, "item": label, "side": side, "reason": r["error"]})
+                    reason = r["error"]
                     # 판매 페이지가 없어진 상품: 순위에서 빼고 화면에 알린다. 다시 열리면 아래에서 지운다.
-                    if side == "jp" and a.apply and "HTTP 404" in r["error"]:
-                        it["jpGone"] = True
-                        it.setdefault("jpGoneAt", day)
+                    # 매장 서버가 멀쩡한 페이지에 잠깐 404를 줄 때가 있어(12/23 DIVERSE 확인) 다른 날에도 404일 때만 없어진 것으로 본다.
+                    if side == "jp" and "HTTP 404" in reason and not it.get("jpGone"):
+                        since = str(it.get("jp404At") or day)
+                        if since < day:
+                            if a.apply:
+                                it["jpGone"] = True
+                                it["jpGoneAt"] = day
+                                it.pop("jp404At", None)
+                        else:
+                            reason = "일본 페이지 읽기 실패 (내일 다시 확인)"
+                            if a.apply:
+                                it["jp404At"] = day
+                    review.append({"i": i, "item": label, "side": side, "reason": reason})
                     continue
                 # 비슷한 이름의 다른 상품을 읽은 경우: 가격을 반영하지 않고 확인 목록에 올린다
                 if side == "kr" and r.get("title"):
@@ -457,6 +467,7 @@ def main() -> int:
                 if side == "jp" and a.apply:
                     it.pop("jpGone", None)
                     it.pop("jpGoneAt", None)
+                    it.pop("jp404At", None)
                 if side == "jp" and r.get("soldOut") is not None:
                     if a.apply:
                         it["jpSoldOut"] = r["soldOut"]

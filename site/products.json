@@ -1527,7 +1527,8 @@
         "46"
       ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
-      "it": "denimjk"
+      "it": "denimjk",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "FULLCOUNT",
@@ -1679,7 +1680,8 @@
         "n": "풀카운트 1101SSW 슈퍼 스무스 스트레이트 데님 팬츠 인디고",
         "d": "2026-11-22",
         "s": 1
-      }
+      },
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "FULLCOUNT",
@@ -1708,7 +1710,8 @@
         "40"
       ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
-      "it": "jeans"
+      "it": "jeans",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "FULLCOUNT",
@@ -1915,7 +1918,10 @@
         "40"
       ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
-      "it": "jeans"
+      "it": "jeans",
+      "url": "https://fullcount-online.com/products/1108w",
+      "urlShop": "FULLCOUNT",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "FULLCOUNT",
@@ -1944,7 +1950,10 @@
         "40"
       ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
-      "it": "jeans"
+      "it": "jeans",
+      "url": "https://fullcount-online.com/products/1101w",
+      "urlShop": "FULLCOUNT",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "FULLCOUNT",
@@ -1980,7 +1989,10 @@
         "n": "풀카운트 0105W 와이드 데님 원 워시 인디고 블루",
         "d": "2026-11-22",
         "s": 0
-      }
+      },
+      "url": "https://fullcount-online.com/products/0105w",
+      "urlShop": "FULLCOUNT",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "FULLCOUNT",
@@ -2087,7 +2099,10 @@
         "46"
       ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
-      "it": "denimjk"
+      "it": "denimjk",
+      "url": "https://fullcount-online.com/products/2102w-20",
+      "urlShop": "FULLCOUNT",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "FULLCOUNT",
@@ -2117,7 +2132,10 @@
         "n": "풀카운트 2107W-20 타입 1 데님 자켓 원 워시 인디고 블루",
         "d": "2026-11-22",
         "s": 0
-      }
+      },
+      "url": "https://fullcount-online.com/products/2107w-20",
+      "urlShop": "FULLCOUNT",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "FULLCOUNT",
@@ -2544,7 +2562,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=54921",
+      "krTitle": "AURALEE 오라리 BABY CAMEL FLANNEL DOWN BLOUSON (DARK OLIVE) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 1364000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2595,7 +2619,12 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64069",
+      "krTitle": "AURALEE 오라리 GARMENT-DYED BABY ALPACA FUR KNIT CREW-NECK CARDIGAN (DARK GRAY) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 966000,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -2709,7 +2738,12 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64066",
+      "krTitle": "AURALEE 오라리 WASHED FINX TWILL BIG SHIRT (BEIGE) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 446000,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -2792,7 +2826,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64064",
+      "krTitle": "AURALEE 오라리 COTTON SILK STRIPE SHIRT (LIGHT GRAY STRIPE) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 542000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2866,7 +2906,12 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64062",
+      "krTitle": "AURALEE 오라리 FINX LIGHT WEATHER CHAMBRAY SHIRT (OLIVE BROWN CHAMBRAY) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 446000,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -2911,7 +2956,13 @@
         "s": 1
       },
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64061",
+      "krTitle": "AURALEE 오라리 LIGHT WOOL MAX GABARDINE SLACKS (TOP BLACK) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 574000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -2966,7 +3017,12 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64801",
+      "krTitle": "AURALEE 오라리 BRUSHED SILK LINEN SATIN PADDED MILITARY BLOUSON (OLIVE) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 1830000,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -3028,7 +3084,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64802",
+      "krTitle": "AURALEE 오라리 REVERSIBLE WOOL TWISTED TWILL SHEEP LEATHER HALF COAT (KHAKI BEIGE CHAMBRAY × BLACK) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 2864000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -3100,7 +3162,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "note": "국내 편집샵 가격은 같은 이름의 지난 시즌 상품 정가예요. 이번 시즌 상품의 국내 가격은 아직 확인하지 못했어요."
     },
     {
       "brand": "AURALEE",
@@ -3143,7 +3206,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64795",
+      "krTitle": "AURALEE 오라리 BACKPACK MADE BY AETA (IVORY × BEIGE) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 734000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -3257,7 +3326,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "note": "국내 편집샵 가격은 같은 이름의 지난 시즌 상품 정가예요. 이번 시즌 상품의 국내 가격은 아직 확인하지 못했어요."
     },
     {
       "brand": "AURALEE",
@@ -3333,7 +3403,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "note": "국내 편집샵 가격은 같은 이름의 지난 시즌 상품 정가예요. 이번 시즌 상품의 국내 가격은 아직 확인하지 못했어요."
     },
     {
       "brand": "AURALEE",
@@ -3387,7 +3458,11 @@
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-16",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=66900",
+      "krTitle": "AURALEE 오라리 HARD TWIST DENIM 5P PANTS (INDIGO) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -3470,7 +3545,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "note": "국내 편집샵 가격은 같은 이름의 지난 시즌 상품 정가예요. 이번 시즌 상품의 국내 가격은 아직 확인하지 못했어요."
     },
     {
       "brand": "AURALEE",
@@ -3511,7 +3587,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=57446",
+      "krTitle": "AURALEE 오라리 CASHMERE HARD TWIST KNIT CARDIGAN (BLACK) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 599000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -3563,7 +3645,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "note": "국내 편집샵 가격은 같은 이름의 지난 시즌 상품 정가예요. 이번 시즌 상품의 국내 가격은 아직 확인하지 못했어요."
     },
     {
       "brand": "AURALEE",
@@ -3615,7 +3698,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=57836",
+      "krTitle": "AURALEE 오라리 SILKY GRAIN SUEDE BLOUSON (DARK BROWN) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 2170000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -3645,7 +3734,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=58181",
+      "krTitle": "AURALEE 오라리 LEATHER SHOULDER BAG MADE BY AETA (BLACK) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 529000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -3692,7 +3787,7 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_7218_98daf622-245a-43ac-a49f-e2cd100c4bd7.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-23",
       "jpSoldOut": true,
       "jpStock": [
         {
@@ -3732,7 +3827,12 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=60331",
+      "krTitle": "AURALEE 오라리 BRUSHED ORGANIC COTTON JERSEY TEE (INK BLACK) - AURALEE | IAMSHOP-ONLINE",
+      "krSale": 159000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -3830,7 +3930,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=59532",
+      "krTitle": "AURALEE 오라리 WASHED FINX TWILL BIG HALF SLEEVED SHIRT (WHITE) - AURALEE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 282000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -3897,7 +4003,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65543",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 STAND COLLAR COAT (CHARCOAL) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -3961,7 +4070,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65652",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 TRAVELLER COAT (TOP GREEN) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -4007,7 +4119,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=55003",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 FLIGHT JACKET (GUN CLUB) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 973000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -4062,7 +4180,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64023",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 DENIM TRACKER 1P JACKET (INDIGO ONE WASH) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -4141,7 +4262,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64935",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 FRONT ZIP HOODIE (FADED BLUE) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -4208,7 +4332,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64930",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 COTTON CORDUROY SHOECUT SLACKS (BROWN) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -4216,7 +4343,7 @@
       "code": "KSBS203DZ",
       "cat": "데님",
       "yen": 60500,
-      "kr": 515000,
+      "kr": 880000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
       "jsrc": "DV",
@@ -4272,7 +4399,11 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=62278",
+      "krTitle": "KAPTAIN SUNSHINE 1930 STRAIGHT DENIM PANTS (INDIGO VINTAGE WASH) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -4336,7 +4467,13 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=62262",
+      "krTitle": "KAPTAIN SUNSHINE SKATE SHOECUT DENIM PANTS (BLACK VINTAGE WASH) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 335000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -4403,7 +4540,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=59785",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 SAFARI SHIRT JACKET (INK BLACK) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 749000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -4450,7 +4593,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=55000",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 COTTON HEMP PAINTER PANTS (SUMI) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 500500,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "HENDER SCHEME",
@@ -4491,7 +4640,12 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=41531",
+      "krTitle": "HENDER SCHEME 핸더스킴 KLEIN (WHITE) - HENDER SCHEME | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 329000,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "HENDER SCHEME",
@@ -4514,7 +4668,7 @@
       ],
       "spSrc": "아마노자쿠",
       "checkedAt": "2026-12-23",
-      "jpCheckedAt": "2026-12-16",
+      "jpCheckedAt": "2026-12-23",
       "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63262",
       "krTitle": "HENDER SCHEME 핸더스킴 OL-RB-ZAC ZACC BAG (BLACK) - HENDER SCHEME | IAMSHOP-ONLINE"
     },
@@ -4542,7 +4696,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63540",
+      "krTitle": "TEATORA 테아토라 AQUAKINESIS CARTRIDGE CAP (BLACK) - TEATORA | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 262000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "TEATORA",
@@ -4578,7 +4738,13 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63539",
+      "krTitle": "TEATORA 테아토라 AQUAKINESIS CARTRIDGE HAT (BLACK) - TEATORA | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 294000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "REMI RELIEF",
@@ -4618,7 +4784,7 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/remi_9249_01.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-23",
       "jpSoldOut": true,
       "jpStock": [
         {
@@ -4626,7 +4792,11 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=66406",
+      "krTitle": "REMI RELIEF 레미 릴리프 13OZ 1954XX DENIM PANTS (USED BLUE) - REMI RELIEF | IAMSHOP-ONLINE",
+      "krSale": 462000,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "DIGAWEL",
@@ -10100,7 +10270,11 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28107",
+      "krTitle": "BW BAL COLLAR COAT (BLACK)",
+      "checkedAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "REFOMED",
@@ -10984,7 +11158,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27569",
+      "krTitle": "CORPORATE TRACK SUIT - SET (BLACK)",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11870,7 +12047,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25797",
+      "krTitle": "COACH JKT (BLACK)",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "IS-NESS",
@@ -12123,7 +12303,12 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24820",
+      "krTitle": "UTILITY PACKABLE SUIT - SET (BLACK)",
+      "checkedAt": "2026-12-23",
+      "krSale": 128100,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -12418,7 +12603,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23217",
+      "krTitle": "PERTEX SHIELD REVERSIBLE HOODED DOWN (GRAY)",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -14750,7 +14938,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27133",
+      "krTitle": "ARMÉE 88/12 PRINT TEE WIDE (NIGHTBLACK×BLACK-PT)",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -17323,7 +17514,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=19290",
+      "krTitle": "OXFORD OVERSIZED S/S B.D PULLOVER SHIRT (GRAY)",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS",
@@ -20310,7 +20504,12 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21186",
+      "krTitle": "EASY PANTS (SAX)",
+      "checkedAt": "2026-12-23",
+      "krSale": 368200,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "CIOTA",
@@ -21218,7 +21417,12 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24304",
+      "krTitle": "AS×FS CORPORATE DAYPACK-28L ADDRESS (GRAY)",
+      "checkedAt": "2026-12-23",
+      "krSale": 117600,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -22131,7 +22335,12 @@
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/kaptainsunshine-wool-poplin-zip-blouson-ks26sjk09_1.jpg",
       "phs": "CROUKA",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=59781",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 WOOL POPLIN ZIP BLOUSON (NAVY) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 805000,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -22193,7 +22402,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64932",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 WOOL LIGHT GABARDINE SHOECUT SLACKS (NAVY) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -22262,7 +22474,13 @@
       "ph": "https://cdn.shopify.com/s/files/1/0361/6119/1980/files/kapta-ks25fjk06_1.jpg",
       "phs": "CROUKA",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=55378",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 WOOL SERGE HUNTER JACKET (TOP CAB BROWN) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 1323000,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -22316,7 +22534,13 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=57933",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 WORK SHIRT (LIGHT BLUE) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 472500,
+      "krSaleAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -22380,7 +22604,11 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64020",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 1930 STRAIGHT DENIM PANTS (INDIGO ONE WASH) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSoldOut": true
     },
     {
       "brand": "WAREHOUSE",
@@ -23469,7 +23697,12 @@
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_6249be9b-e79f-4edb-a718-0aa565879eb4.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-16"
+      "jpCheckedAt": "2026-12-16",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=66407",
+      "krTitle": "REMI RELIEF 레미 릴리프 BIG FLOWER STUDS MILITARY SHIRT (KHAKI) - REMI RELIEF | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-23",
+      "krSale": 366000,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -25642,8 +25875,7 @@
       "cat": "셔츠",
       "yen": 39600,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "레이온 100%",
       "sz": [
         "S",
@@ -25675,11 +25907,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/ss39655",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003514/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "aloha",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ss39655-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/ss39655",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUN SURF",
@@ -25688,8 +25922,7 @@
       "cat": "셔츠",
       "yen": 35200,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "면 포플린 (면 100%)",
       "sz": [
         "S",
@@ -25721,12 +25954,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/ss39676",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003343/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "aloha",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/7_e48e1543-b07e-4e4e-8cda-3a9d5e444029.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-09"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/ss39676"
     },
     {
       "brand": "SUN SURF",
@@ -25735,8 +25969,7 @@
       "cat": "셔츠",
       "yen": 35200,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "레이온 하부타에 (레이온 100%)",
       "sz": [
         "S",
@@ -25768,12 +26001,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/ss39673",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003337/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/9_8d124a36-53fe-430c-bbee-386d819ee41a.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-09"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/ss39673"
     },
     {
       "brand": "SUN SURF",
@@ -25782,8 +26016,7 @@
       "cat": "셔츠",
       "yen": 38500,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "레이온 하부타에 (레이온 100%)",
       "sz": [
         "M",
@@ -25810,12 +26043,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/ss29674",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003334/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ss29674-2.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-09"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/ss29674"
     },
     {
       "brand": "SUN SURF",
@@ -25824,8 +26058,7 @@
       "cat": "셔츠",
       "yen": 18480,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "필라멘트 레이온 (레이온 100%)",
       "sz": [
         "S",
@@ -25857,12 +26090,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/ss39613",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003280/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "aloha",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/8_cad7acd0-5404-4dd6-a414-88c3d45b54de.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-09"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/ss39613"
     },
     {
       "brand": "SUN SURF",
@@ -25871,8 +26105,7 @@
       "cat": "셔츠",
       "yen": 37400,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "레이온 크레이프 (레이온 100%)",
       "sz": [
         "S",
@@ -25904,12 +26137,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/ss39743",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003585/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ss39743-3.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-09"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/ss39743"
     },
     {
       "brand": "SUN SURF",
@@ -25918,8 +26152,7 @@
       "cat": "셔츠",
       "yen": 20680,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "필라멘트 레이온 (레이온 100%)",
       "sz": [
         "S",
@@ -25951,11 +26184,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/ss39629",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003328/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "aloha",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/8_1bd8cd9e-54ec-4f34-b9b1-00406b6a8172.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/ss39629",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SUN SURF",
@@ -25964,8 +26199,7 @@
       "cat": "셔츠",
       "yen": 18480,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "필라멘트 레이온 (레이온 100%)",
       "sz": [
         "S",
@@ -25997,12 +26231,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/ss39620",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003301/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "aloha",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/8_315babf1-b5d8-4fb0-a7a8-030d82bb48da.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-09"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/ss39620"
     },
     {
       "brand": "TAILOR TOYO",
@@ -26011,8 +26246,7 @@
       "cat": "재킷",
       "yen": 66000,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "아세테이트 100%",
       "sz": [
         "XL",
@@ -26029,11 +26263,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/tt15914",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003771/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "souvenir",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_e3c65d3b-8151-4724-b306-c8bf96664e58.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/tt15914",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "TAILOR TOYO",
@@ -26042,8 +26278,7 @@
       "cat": "재킷",
       "yen": 102300,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "겉감 면 벨벳 100% / 안감 아세테이트 100% / 충전재 면 80%, 폴리에스터 20% / 자수 레이온 100% / 시보리 아크릴 100%",
       "sz": [
         "S",
@@ -26080,11 +26315,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/tt15974-119",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003756/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "souvenir",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_c6b2fabe-d62a-416c-bdb9-d3cbde513d11.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/tt15974-119",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "TAILOR TOYO",
@@ -26093,8 +26330,7 @@
       "cat": "재킷",
       "yen": 101200,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "겉감·안감 아세테이트 100% / 자수 레이온 100% / 시보리 아크릴 100%",
       "sz": [
         "M",
@@ -26126,11 +26362,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/tt15976-119",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003767/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "souvenir",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_1f0edd4d-0ec5-4c44-aea7-90dad633e496.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/tt15976-119",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "TAILOR TOYO",
@@ -26139,8 +26377,7 @@
       "cat": "재킷",
       "yen": 86900,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "겉감·안감 아세테이트 100% / 충전재 면 80%, 폴리에스터 20% / 자수 레이온 100% / 시보리 아크릴 100%",
       "sz": [
         "M",
@@ -26172,11 +26409,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/tt15973-219",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003754/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "souvenir",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_92971b78-601e-40a6-9343-e4d0d626864d.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/tt15973-219",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "TAILOR TOYO",
@@ -26185,8 +26424,7 @@
       "cat": "재킷",
       "yen": 101200,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "겉감·안감 아세테이트 100% / 자수 레이온 100% / 시보리 아크릴 100%",
       "sz": [
         "M",
@@ -26218,11 +26456,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/tt15982-145",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003769/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "souvenir",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_efb8c998-f144-4f52-b86a-9deadbe625a7.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/tt15982-145",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "TAILOR TOYO",
@@ -26231,8 +26471,7 @@
       "cat": "재킷",
       "yen": 97900,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "겉감 면 벨벳 100% / 안감 아세테이트 100% / 자수 레이온 100% / 시보리 아크릴 100%",
       "sz": [
         "S",
@@ -26269,11 +26508,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/tt15975-128",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003765/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "souvenir",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_f715d86b-9b2e-4579-a18f-64226df3b24b.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/tt15975-128",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "TAILOR TOYO",
@@ -26282,8 +26523,7 @@
       "cat": "스웨트",
       "yen": 25300,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "면 100% / 자수 부분 레이온 100%",
       "sz": [
         "M",
@@ -26305,11 +26545,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/tt69814",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003790/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_d64096fc-dc1e-4c49-b1ce-fbc0ed56e5c8.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/tt69814",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "TAILOR TOYO",
@@ -26318,8 +26560,7 @@
       "cat": "스웨트",
       "yen": 25300,
       "kr": null,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
-      "jsrc": "HN",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "면 100% / 자수 부분 레이온 100%",
       "sz": [
         "M",
@@ -26341,11 +26582,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/tt69815",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003791/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_ccf87e7b-0bae-4b95-ace6-f55740d8b9de.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "phu": "https://hinoya.shop/products/tt69815",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "MOMOTARO JEANS",
@@ -26475,7 +26718,8 @@
       "urlShop": "HINOYA",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_ba8d0cf3-2f20-462c-8770-dba0ad3ea6b6.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "MOMOTARO JEANS",
@@ -26516,7 +26760,8 @@
       "urlShop": "HINOYA",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_b845e840-20a4-41ee-8ec0-d1d009b24f55.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "MOMOTARO JEANS",
@@ -26552,7 +26797,8 @@
       "urlShop": "HINOYA",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/mmpt6008-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "MOMOTARO JEANS",
@@ -26630,7 +26876,8 @@
       "urlShop": "HINOYA",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/mmls6013-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "MOMOTARO JEANS",
@@ -26671,7 +26918,8 @@
       "urlShop": "HINOYA",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/mmls6018-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -26966,7 +27214,8 @@
       "urlShop": "HINOYA",
       "it": "denimjk",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/6225-d-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -27032,7 +27281,8 @@
       "urlShop": "HINOYA",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/xx-002-_aaa.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -27093,7 +27343,8 @@
       "urlShop": "HINOYA",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_083d022d-ae04-4c3b-81a8-4bd359189480.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -27149,7 +27400,8 @@
       "urlShop": "HINOYA",
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/XX-019-BK_aaaa.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "IRON HEART",
@@ -27160,7 +27412,8 @@
       "kr": null,
       "js": "HINOYA (일본 편집샵) 세금 포함가",
       "jsrc": "HN",
-      "it": "jeans"
+      "it": "jeans",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "IRON HEART",
@@ -27286,7 +27539,8 @@
       "urlShop": "HINOYA",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ihsh-448-1.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "IRON HEART",
@@ -27406,7 +27660,8 @@
       "urlShop": "HINOYA",
       "it": "vest",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ihv-53-1.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "IRON HEART",
@@ -27417,18 +27672,18 @@
       "kr": null,
       "js": "HINOYA (일본 편집샵) 세금 포함가",
       "jsrc": "HN",
-      "it": "jeans"
+      "it": "jeans",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "THE REAL McCOY'S",
       "name": "로고 베이스볼 캡 네이비",
       "code": "MA23001-NV",
       "cat": "모자",
-      "yen": 13200,
+      "yen": 15400,
       "kr": 160000,
-      "js": "KREAM 발매가 (엔화 표기)",
+      "js": "더 리얼 맥코이 일본 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "KY",
       "ksrc": "KR",
       "it": "cap",
       "km": {
@@ -27437,18 +27692,18 @@
         "n": "더 리얼 맥코이 로고 베이스볼 캡 네이비",
         "d": "2026-11-23",
         "s": 0
-      }
+      },
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "THE REAL McCOY'S",
       "name": "로고 베이스볼 캡 레드",
       "code": "MA23001-RD",
       "cat": "모자",
-      "yen": 13200,
+      "yen": 15400,
       "kr": 164000,
-      "js": "KREAM 발매가 (엔화 표기)",
+      "js": "더 리얼 맥코이 일본 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "KY",
       "ksrc": "KR",
       "it": "cap",
       "km": {
@@ -27457,18 +27712,18 @@
         "n": "더 리얼 맥코이 로고 베이스볼 캡 레드",
         "d": "2026-11-23",
         "s": 0
-      }
+      },
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "THE REAL McCOY'S",
       "name": "로고 베이스볼 캡 카키",
       "code": "MA23001-KH",
       "cat": "모자",
-      "yen": 13200,
+      "yen": 15400,
       "kr": 142000,
-      "js": "KREAM 발매가 (엔화 표기)",
+      "js": "더 리얼 맥코이 일본 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "KY",
       "ksrc": "KR",
       "it": "cap",
       "km": {
@@ -27477,7 +27732,8 @@
         "n": "더 리얼 맥코이 로고 베이스볼 캡 카키",
         "d": "2026-11-23",
         "s": 0
-      }
+      },
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -27497,7 +27753,8 @@
         "n": "더 리얼 맥코이 로고 숏슬리브 티셔츠 블랙",
         "d": "2026-11-23",
         "s": 0
-      }
+      },
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -27517,7 +27774,8 @@
         "n": "더 리얼 맥코이 로고 숏슬리브 티셔츠 네이비",
         "d": "2026-11-23",
         "s": 0
-      }
+      },
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -27537,7 +27795,8 @@
         "n": "더 리얼 맥코이 로고 숏슬리브 티셔츠 화이트",
         "d": "2026-11-23",
         "s": 0
-      }
+      },
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "MOONSTAR",
@@ -27557,20 +27816,23 @@
         "n": "문스타 파인 발카나이즈 짐 클래식 다크 그린",
         "d": "2026-11-23",
         "s": 0
-      }
+      },
+      "jpCheckedAt": "2026-12-23",
+      "note": "색상에 따라 가격이 다릅니다. 위 가격은 다크 블루·다크 그린·베이지 멀티 기준이고, 화이트·다크 네이비는 12,100엔입니다."
     },
     {
       "brand": "MOONSTAR",
       "name": "810s 벨트에듀 (ET038)",
       "code": "ET038",
       "cat": "신발",
-      "yen": 7150,
+      "yen": 7700,
       "kr": 96000,
-      "js": "ムーンスター 정식 취급점 세금 포함가",
+      "js": "문스타 810s 공식 안내 정가 (2026년 9월 인상, 세금 포함)",
       "ks": "KREAM 문스타 공식 브랜드샵 판매가",
       "jsrc": "MS",
       "ksrc": "KM",
-      "it": "sneaker"
+      "it": "sneaker",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "G-SHOCK",
@@ -27590,7 +27852,9 @@
         "n": "카시오 지샥 GA-2100-1A1DR",
         "d": "2026-11-25",
         "s": 1
-      }
+      },
+      "jpCheckedAt": "2026-12-23",
+      "note": "제조사 희망가는 17,600엔이고, 일본 매장마다 할인 가격이 다릅니다. 위 가격은 일본 매장 판매가 기준입니다."
     },
     {
       "brand": "G-SHOCK",
@@ -27610,7 +27874,8 @@
         "n": "카시오 지샥 DW-5600UBB-1DR",
         "d": "2026-11-25",
         "s": 1
-      }
+      },
+      "note": "일본 매장마다 할인 가격이 달라 더 싸게 살 수도 있습니다."
     },
     {
       "brand": "G-SHOCK",
@@ -27629,7 +27894,8 @@
         "d": "2026-11-25",
         "s": 1
       },
-      "ks": "KREAM 지샥 공식 스토어 판매가 (2026-11-25 확인)"
+      "ks": "KREAM 지샥 공식 스토어 판매가 (2026-11-25 확인)",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "GRAND SEIKO",
@@ -27640,7 +27906,8 @@
       "kr": null,
       "js": "gressive 정가 (세금 포함)",
       "jsrc": null,
-      "it": "watch"
+      "it": "watch",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "GRAND SEIKO",
@@ -27651,7 +27918,8 @@
       "kr": null,
       "js": "gressive 정가 (세금 포함)",
       "jsrc": null,
-      "it": "watch"
+      "it": "watch",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "GRAND SEIKO",
@@ -27662,7 +27930,8 @@
       "kr": null,
       "js": "gressive 정가 (세금 포함)",
       "jsrc": null,
-      "it": "watch"
+      "it": "watch",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "SEIKO",
@@ -27673,7 +27942,8 @@
       "kr": null,
       "js": "The Watch Company 판매가 (세금 포함)",
       "jsrc": null,
-      "it": "watch"
+      "it": "watch",
+      "note": "해외용 모델이라 일본 정가가 없고, 매장마다 가격이 다릅니다. 위 가격은 일본 병행 매장 판매가 기준입니다."
     },
     {
       "brand": "999.9",
@@ -27684,7 +27954,8 @@
       "kr": null,
       "js": "POKER FACE 라라포트 후지미 공지가 (세금 포함)",
       "jsrc": null,
-      "it": "glasses"
+      "it": "glasses",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "999.9",
@@ -27695,18 +27966,20 @@
       "kr": null,
       "js": "POKER FACE 라라포트 후지미 공지가 (세금 포함)",
       "jsrc": null,
-      "it": "glasses"
+      "it": "glasses",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "999.9",
       "name": "M-95 써몬트 플립업 프레임",
       "code": "M-95",
       "cat": "안경",
-      "yen": 56100,
+      "yen": 58300,
       "kr": null,
-      "js": "POKER FACE 라라포트 후지미 공지가 (세금 포함)",
+      "js": "999.9 취급점 공지가 (2026년 5월 인상, 세금 포함)",
       "jsrc": null,
-      "it": "glasses"
+      "it": "glasses",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "GANZO",
@@ -27717,7 +27990,8 @@
       "kr": null,
       "js": "아지오카 라쿠텐점 판매가 (세금 포함)",
       "jsrc": null,
-      "it": "wallet"
+      "it": "wallet",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "GANZO",
@@ -27728,7 +28002,8 @@
       "kr": null,
       "js": "아지오카 라쿠텐점 판매가 (세금 포함)",
       "jsrc": null,
-      "it": "wallet"
+      "it": "wallet",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "GANZO",
@@ -27739,7 +28014,8 @@
       "kr": null,
       "js": "아지오카 라쿠텐점 판매가 (세금 포함)",
       "jsrc": null,
-      "it": "wallet"
+      "it": "wallet",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "GANZO",
@@ -27750,7 +28026,8 @@
       "kr": null,
       "js": "아지오카 라쿠텐점 판매가 (세금 포함)",
       "jsrc": null,
-      "it": "wallet"
+      "it": "wallet",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "NORTH WORKS",
@@ -27764,7 +28041,8 @@
       "it": "jewelry",
       "js": "ARCH (일본 정규 취급점) 세금 포함가 (11/26 확인)",
       "url": "https://shop.archstyle.tv/c/brand/ngrp/northworks",
-      "urlShop": "ARCH"
+      "urlShop": "ARCH",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "NORTH WORKS",
@@ -27778,7 +28056,8 @@
       "it": "jewelry",
       "js": "레이더스 라쿠텐점 (일본 정규 대리점) 세금 포함가, 컬러 버전 기준 (11/26 확인)",
       "url": "https://item.rakuten.co.jp/rds/c/0000001415/",
-      "urlShop": "Rakuten RDS"
+      "urlShop": "Rakuten RDS",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "NORTH WORKS",
@@ -27792,7 +28071,8 @@
       "it": "jewelry",
       "js": "GOTHIC TOKYO (일본 정규 취급점) 세금 포함가 (11/26 확인)",
       "url": "https://gothic-tokyo.com/products/list.php?category_id=127",
-      "urlShop": "GOTHIC TOKYO"
+      "urlShop": "GOTHIC TOKYO",
+      "jpCheckedAt": "2026-12-23"
     }
   ],
   "checkedFrom": "2026-11-18"
