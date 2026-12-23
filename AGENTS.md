@@ -33,7 +33,7 @@
    dev 에는 **매일 자동 커밋**(가격·재고, 환율)이 들어온다. 병합 직전에 `git fetch` 후 최신 dev 를 합치고,
    `site/` 충돌은 손으로 고치지 말고 `python3 src/build.py` 로 다시 만든다. `data/` 는 dev 것을 유지한다.
 6. **실제 사이트 배포 금지.** `firebase deploy` 명령 사용 금지. 배포는 운영자가 GitHub Actions의
-   `Manual Live Deploy (tag)` 를 dev 로 실행하거나, 평일 환율 자동 배포가 한다.
+   `Manual Live Deploy (tag)` 를 dev 로 실행하거나, 매일 가격 확인·평일 환율 자동 배포가 한다.
 7. 한국어는 단어 중간에서 줄이 바뀌지 않게 `word-break: keep-all`.
 8. 두 AI가 **같은 브랜치를 동시에 작업하지 않는다.** `src/template.html` 을 고치는 작업은 한 번에 한 AI만 한다.
 9. 비밀값 출력·커밋 금지: Supabase service_role 키, DB 비밀번호, 카카오 Client Secret, Yahoo Client ID(Supabase secrets 에만).
@@ -53,6 +53,8 @@ data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
 site/               빌드 결과(배포 대상). 직접 고치지 말고 build.py 로 만든다.
 scripts/price_check.py   일본(Shopify .js)·한국 가격 자동 확인 → products.json
+scripts/review_issue.py  이슈 "가격 확인 필요 목록" 하나를 매일 새로 씀 (`--dry-run` 으로 미리 보기)
+scripts/deploy_guard.py  하루 변동이 너무 크면 커밋·배포를 멈춤
 scripts/update_fx.py     환율 갱신 (하나은행 매매기준율) → site/fx.json
 supabase/           DB 설정 SQL, Edge Function(product-photo)
 ```
@@ -68,7 +70,7 @@ supabase/           DB 설정 SQL, Edge Function(product-photo)
 |---|---|
 | `deploy-live-manual.yml` | 수동 실제 배포. **dev 커밋만** 허용 |
 | `daily-fx-firebase.yml` | 매일 02:30 UTC(11:30 KST) 환율 갱신. **환율이 바뀐 날에만** 실제 배포(주말엔 건너뜀). 몇 시간 늦게 돌 수 있음 |
-| `weekly-prices.yml` | **매일** 19:20 UTC(04:20 KST) 가격·사이즈별 재고 확인 후 dev 에 커밋 (몇 시간 늦게 돌 수 있음) |
+| `weekly-prices.yml` | **매일** 19:20 UTC(04:20 KST) 가격·재고·한국 할인·품절 확인 → 안전 검사(`deploy_guard.py`) → GitHub 이슈 갱신(`review_issue.py`) → dev 커밋 → **실제 배포**(12/23 운영자 승인). 몇 시간 늦게 돌 수 있음. 시험은 `test/price-check` 브랜치에 push(반영·배포·이슈 없음) |
 | `preview-*.yml` | 브랜치별 미리보기 |
 
 ---
@@ -141,9 +143,9 @@ save = krb − jpc,   pct = save / krb
   매장별 실제 재고는 자료가 없다. 온라인 재고를 매장 재고처럼 쓰지 말 것.
 - **일본 가격 점검(12/23)**: 히노야는 약관상 자동 수집 금지라 사이트를 읽지 않는다. 브랜드 공식몰(store.toyo-enterprise.co.jp, warehouse-shop.jp, pbj-denim.jp, ironheart.jp)과 취급점으로 대조한다. 133개 중 40개 대조 완료, 3개 수정.
 - [ ] **슈가케인 `/p/457/`**: 공식몰 SC41947SW-429가 35,200엔이다. 같은 상품인지 확인.
-- [ ] **HTTP 0 오류 6개**: 주소의 특수문자(®, 일본어) 처리.
 - 상품 필드: `jpGone`(판매 페이지 404, 순위 제외, 다시 열리면 자동 해제), `phu`(사진 출처 링크. 가격 출처 `url`과 다를 때만).
-- [ ] **krUrl 상품명 대조**: 슬로우스테디클럽 181개 중 색상·가공이 다른 상품에 연결된 것이 있는지 확인 (`/p/358/`에서 발견).
+- **한국 상품 연결(12/23 전수 대조 완료)**: `krTitle`은 확인해 둔 한국 상품 이름이다. 매일 브랜드·이름이 이것과 다르면 가격을 반영하지 않고 이슈에 올린다. 이름이 같아도 **소재·시즌이 다르면 다른 상품**이다(5개 연결 해제: `/p/276/` `/p/324/` `/p/339/` `/p/341/` `/p/377/`).
+- 상품 필드: `krSoldOut`(한국 매장 모든 사이즈 품절. 카페24 `is_soldout_icon`).
 - 상품 필드: `krSale`·`krSaleAt`(한국 할인가와 확인일. 7일 넘게 재확인이 안 되면 자동 삭제).
 - [ ] **새 주소 확인**: `kirakira-jp.shop` 이 HTTPS 로 열리는지, Supabase Redirect URLs 에 넣은 뒤 카카오 로그인이 되는지
 

@@ -2194,7 +2194,11 @@ body:has(.dtop) .blk h2,body:has(.bp-head) .blk h2,body:has(.sr-top) .blk h2{fon
 .sr-line{margin:10px 0 0;color:var(--n-3);font-size:15px;line-height:1.5;word-break:keep-all}
 .sr-line em{font-style:normal;color:var(--red-txt);font-weight:700}
 /* 사진 없음 표시: 검은 띠 대신 작은 회색 글자 */
-.thumb.exph::after,.dimg.exph::after{background:rgba(255,255,255,.9)!important;color:var(--n-3)!important;font-weight:500!important}
+.thumb.exph::after,.dimg.exph::after{background:none!important;color:var(--n-3)!important;font-weight:500!important}
+/* 예시 그림이 브랜드 이름·하트·설명 글자와 겹치거나 잘리지 않게 안쪽에만 그린다 */
+.card .thumb.exph,.dimg.exph{background-size:contain!important;background-origin:content-box!important;background-repeat:no-repeat!important;background-position:center!important}
+.card .thumb.exph{padding:44px 10px 34px!important}
+.dimg.exph{padding:18px 16px 42px!important;border-radius:18px!important}
 /* 404 */
 .nf-code{color:var(--n-4)!important}
 .nf-acts .pri{background:var(--n-ink)!important;color:#fff!important}
@@ -2792,6 +2796,7 @@ function dataCounts(){
 function priceCheckMeta(s){
   var krD = (s && (s.priceCheckedAt || s.checkedAt)) || (PJ && PJ.updatedAt) || '';
   var jpD = (s && (s.jpCheckedAt || s.priceCheckedAt)) || krD;
+  if (s && !s.kr) krD = jpD; /* 한국가가 없으면 한국가 확인일을 따로 보여 주지 않는다 */
   var ts = krD ? Date.parse(krD + 'T00:00:00+09:00') : NaN;
   var days = isNaN(ts) ? null : Math.floor((Date.now() - ts) / 864e5);
   var jpTs = jpD ? Date.parse(jpD + 'T00:00:00+09:00') : NaN;
@@ -3188,7 +3193,8 @@ function krShort(d){
 }
 function krLabel(d){ if (KRD === -1 && d.km && d.km.p) return '한국가 (KREAM 최저가)'; if (KRD > 0) return '한국가 (할인 가정)'; return '한국가'; }
 function krOf(d){ if (!d.kr) return 0; if (KRD === -1) return d.km && d.km.p ? d.km.p : d.kr; if (KRD === -2) return d.kr; if (!KRD) return d.krb || d.kr; return Math.round(d.kr * (1 - KRD / 100)); }
-function krSub(d){ if (KRD === -1) return d.km && d.km.p ? 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원' : 'KREAM 가격이 없어 정가로 계산 · ' + esc(d.ks); if (KRD === -2) return '정가 그대로 · ' + esc(d.ks); if (!KRD && d.kmLow) return 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원보다 쌈'; if (!KRD && d.slLow) return krShopName(d) + ' 할인 중' + (d.krSaleAt ? ' (' + dt(d.krSaleAt) + ' 확인)' : '') + ' · 정가 ' + fmt(d.kr) + '원'; return KRD ? '정가 ' + fmt(d.kr) + '원에서 ' + KRD + '% 할인 가정 · ' + esc(d.ks) : esc(d.ks); }
+function krSub(d){ return krSub0(d) + (d.krSoldOut && KRD !== -1 && !(KRD === 0 && d.kmLow) ? ' · 국내 품절' : ''); }
+function krSub0(d){ if (KRD === -1) return d.km && d.km.p ? 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원' : 'KREAM 가격이 없어 정가로 계산 · ' + esc(d.ks); if (KRD === -2) return '정가 그대로 · ' + esc(d.ks); if (!KRD && d.kmLow) return 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원보다 쌈'; if (!KRD && d.slLow) return krShopName(d) + ' 할인 중' + (d.krSaleAt ? ' (' + dt(d.krSaleAt) + ' 확인)' : '') + ' · 정가 ' + fmt(d.kr) + '원'; return KRD ? '정가 ' + fmt(d.kr) + '원에서 ' + KRD + '% 할인 가정 · ' + esc(d.ks) : esc(d.ks); }
 function kreamRow(s){
   if (s.km && s.km.p) { var lo = s.kr && s.km.p < s.kr; return '<div class="kr2"><span class="k1">KREAM 최저 구매가<small>' + esc(s.km.n) + (s.km.s ? ' · 스토어 할인가' : '') + '</small></span><span class="k2">' + fmt(s.km.p) + '원<small>' + (lo ? '정가보다 ' + fmt(s.kr - s.km.p) + '원 쌈 · ' : '') + dt(s.km.d) + ' 확인</small></span><a href="https://kream.co.kr/products/' + s.km.id + '" target="_blank" rel="noopener">보기 ↗</a></div>'; }
   if (s.km && s.km.id) return '<div class="kr2"><span class="k1">KREAM · 지금은 판매 입찰 없음<small>' + esc(s.km.n) + ' · ' + dt(s.km.d) + ' 확인</small></span><a href="https://kream.co.kr/products/' + s.km.id + '" target="_blank" rel="noopener">보기 ↗</a></div>';

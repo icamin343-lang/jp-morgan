@@ -772,7 +772,7 @@ def generate_seo_pages(
 
         is_jp_only_item = (b.get("official") == "jp") and not kr
         kr_lbl = "한국 KREAM 최저가" if cv["km_low"] else kr_short_label(it)
-        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"한국 편집샵 할인 중 · 정가 {fmt_won(kr)}원" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준"))
+        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"한국 편집샵 할인 중 · 정가 {fmt_won(kr)}원" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준")) + (" · 국내 품절" if it.get("krSoldOut") and not cv["km_low"] else "")
         kr_box = (
             f'<div class="box"><div class="lb">{esc(kr_lbl)}</div><div class="vl">{fmt_won(krb or 0)}원</div>'
             f'<div class="src">{esc(kr_src)}</div></div>'
@@ -798,6 +798,8 @@ def generate_seo_pages(
         # 상품별 실제 저장된 가격 확인일 (SPA와 동일 기준 · updatedAt 없을 때 환율 날짜 대체 금지)
         kr_chk = str(it.get("priceCheckedAt") or it.get("checkedAt") or updated)
         jp_chk = str(it.get("jpCheckedAt") or it.get("priceCheckedAt") or kr_chk)
+        if not it.get("kr"):
+            kr_chk = jp_chk  # 한국가가 없으면 한국가 확인일을 따로 보여 주지 않는다
         one_chk = kr_chk or jp_chk
         if kr_chk and jp_chk and jp_chk != kr_chk:
             chk_html = f"가격 확인일 한국가 {esc(dot_date(kr_chk))} · 일본가 {esc(dot_date(jp_chk))}"

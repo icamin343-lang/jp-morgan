@@ -2161,7 +2161,11 @@ body:has(.dtop) .blk h2,body:has(.bp-head) .blk h2,body:has(.sr-top) .blk h2{fon
 .sr-line{margin:10px 0 0;color:var(--n-3);font-size:15px;line-height:1.5;word-break:keep-all}
 .sr-line em{font-style:normal;color:var(--red-txt);font-weight:700}
 /* 사진 없음 표시: 검은 띠 대신 작은 회색 글자 */
-.thumb.exph::after,.dimg.exph::after{background:rgba(255,255,255,.9)!important;color:var(--n-3)!important;font-weight:500!important}
+.thumb.exph::after,.dimg.exph::after{background:none!important;color:var(--n-3)!important;font-weight:500!important}
+/* 예시 그림이 브랜드 이름·하트·설명 글자와 겹치거나 잘리지 않게 안쪽에만 그린다 */
+.card .thumb.exph,.dimg.exph{background-size:contain!important;background-origin:content-box!important;background-repeat:no-repeat!important;background-position:center!important}
+.card .thumb.exph{padding:44px 10px 34px!important}
+.dimg.exph{padding:18px 16px 42px!important;border-radius:18px!important}
 /* 404 */
 .nf-code{color:var(--n-4)!important}
 .nf-acts .pri{background:var(--n-ink)!important;color:#fff!important}

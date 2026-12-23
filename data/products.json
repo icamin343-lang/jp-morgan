@@ -4364,7 +4364,8 @@
       "spSrc": "아마노자쿠",
       "checkedAt": "2026-12-23",
       "jpCheckedAt": "2026-12-16",
-      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63262"
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63262",
+      "krTitle": "HENDER SCHEME 핸더스킴 OL-RB-ZAC ZACC BAG (BLACK) - HENDER SCHEME | IAMSHOP-ONLINE"
     },
     {
       "brand": "TEATORA",
@@ -10001,7 +10002,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "CASTRO FLEECE JAMPER (GRAY)"
     },
     {
       "brand": "AURALEE",
@@ -10077,7 +10079,9 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SUPER FINE WOOL MOSSER SOUTIEN COLLAR COAT (BLACK)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -10130,7 +10134,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL HERRINGBONE SHAWL COLLAR COAT (DARK CHARCOAL)"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -10183,7 +10188,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BC WORK JACKET (CHARCOAL GRAY)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -10235,7 +10241,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "GARMENT DYED DOWN JACKET (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -10291,7 +10298,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "FULLED WOOL TWILL FLIGHT JACKET (BLACK)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -10359,7 +10367,8 @@
         }
       ],
       "jpStockAt": "2026-12-21",
-      "jpSoldOut": true
+      "jpSoldOut": true,
+      "krTitle": "PERTEX® QUANTUM AIR MINI RIPSTOP SNAP JACKET (BLACK)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -10427,7 +10436,8 @@
         }
       ],
       "jpStockAt": "2026-12-21",
-      "jpSoldOut": true
+      "jpSoldOut": true,
+      "krTitle": "PERTEX® QUANTUM AIR MINI RIPSTOP ZIP-UP BLOUSON (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -10485,7 +10495,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "HOMESPUN TWEED ZIP BLOUSON (MIX GRAY)"
     },
     {
       "brand": "AURALEE",
@@ -10540,7 +10551,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL CASHMERE CORDUROY ZIP BLOUSON (SMOKY BROWN)"
     },
     {
       "brand": "IS-NESS",
@@ -10596,7 +10608,8 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "DUFFLE SMOCK COAT (BLACK)"
     },
     {
       "brand": "IS-NESS",
@@ -10652,7 +10665,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL TRACK JACKET (BLACK)"
     },
     {
       "brand": "REFOMED",
@@ -10716,7 +10730,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CASTRO JAMPER (BLACK)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -10864,7 +10879,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "COW LEATHER RAGLAN BLOUSON (BLACK)",
+      "krSoldOut": true
     },
     {
       "brand": "GRAPHPAPER",
@@ -10906,7 +10923,8 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27530",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "SCALE OFF WOOL JACKET (BLACK)"
     },
     {
       "brand": "NANAMICA",
@@ -10971,7 +10989,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "COTTON CORDURA WINDSTOPPER BALMACAAN COAT (BLACK)"
     },
     {
       "brand": "NANAMICA",
@@ -11052,7 +11071,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "2L GORE-TEX DOWN JACKET (BLACK)"
     },
     {
       "brand": "NANAMICA",
@@ -11105,7 +11125,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "2L GORE-TEX DOWN COAT (BLACK)"
     },
     {
       "brand": "NANAMICA",
@@ -11179,7 +11200,8 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WINDSTOPPER SHORT JACKET (BLACK)"
     },
     {
       "brand": "NANAMICA",
@@ -11234,7 +11256,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "OOAL ZIP UP MOHAIR JACKET (MIX CHARCOAL)"
     },
     {
       "brand": "AURALEE",
@@ -11299,7 +11322,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "SUPER HIGH GAUGE SWEAT ZIP BLOUSON (DARK BROWN)"
     },
     {
       "brand": "BLURHMS",
@@ -11370,7 +11394,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "SILK-CO VOILE MILITARY SHIRT (IVORY)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11416,7 +11441,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "LAMB LEATHER TRACK JACKET (TAUPE)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -11461,7 +11487,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "WATERPROOF TACTICAL SHELL (KHAKI)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -11505,7 +11532,8 @@
       ],
       "jpStockAt": "2026-12-21",
       "jpSoldOut": true,
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PERTEX EQUILIBRIUM COACH JACKET (STEEL BLUE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11544,7 +11572,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL SMOOTH FLANNEL TRACK BLOUSON (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11594,7 +11623,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PERTEX UNLIMITED QUILTED LINER JACKET (GREGE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11640,7 +11670,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "WOOL BOA ZIP-UP BLOUSON (GREGE)",
+      "krSoldOut": true
     },
     {
       "brand": "CCU",
@@ -11733,7 +11765,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL ZIP BLOUSON (BLACK)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -11794,7 +11827,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CORPORATE BLOUSON (H.GRAY)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11844,7 +11878,8 @@
       ],
       "jpStockAt": "2026-12-23",
       "checkedAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "SHEEP LEATHER TRACK BLOUSON (GREGE)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -11986,7 +12021,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "LIGHTWEIGHT JACKET (SMOKE BLACK)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12045,7 +12081,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CORPORATE CHINO JACKET (BEIGE)"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -12138,7 +12175,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "REVERSIBLE COACH JACKET (BEIGE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12182,7 +12220,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SCALE OFF WOOL BALMACAAN COAT (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12274,7 +12313,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "STORMFLEECE TRACK BLOUSON (KHAKI)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12324,7 +12364,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "WARM CLOTH TRACK BLOUSON w/Octa (H.GRAY)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12365,7 +12406,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CORPORATE DOWN VEST (BROWN)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12418,7 +12460,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CORPORATE DOWN JACKET (BEIGE)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12476,7 +12519,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "VELOUR JERSEY BLOUSON (GRAY)"
     },
     {
       "brand": "BLURHMS",
@@ -12530,7 +12574,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PTX 69 AWARD JACKET (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12587,7 +12632,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOLY COTTON TWILL SINGLE JACKET (C.GRAY)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12645,7 +12691,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PERTEX EQUILIBRIUM HOODED SHELL (KHAKI)"
     },
     {
       "brand": "OUTIL",
@@ -12695,7 +12742,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "MANTEAU LOUEY (PINK)"
     },
     {
       "brand": "NANAMICA",
@@ -12751,7 +12799,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "DENIM JACKET (NATURAL)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -13018,7 +13067,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "FORMAN WOOL JACKET (BEIGE)"
     },
     {
       "brand": "AURALEE",
@@ -13552,7 +13602,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "PE/SILK FLEECE TRACK JACKET (HEATHER BLACK)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -13633,7 +13684,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "CLASSIC TERRY SWEAT HOODIE (BLACK)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -13714,7 +13766,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "CLASSIC TERRY SWEAT SHIRT (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -13783,7 +13836,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SMOOTH SOFT SWEAT P/O (BLACK)"
     },
     {
       "brand": "IS-NESS",
@@ -13831,7 +13885,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL CPO SHIRT JACKET (BROWN X BLACK)"
     },
     {
       "brand": "IS-NESS",
@@ -13887,7 +13942,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BALLOON BORDER LONG-SLEEVE T-SHIRT (BLUE X WINE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -13986,7 +14042,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PIQUE VELOUR JERSEY HALF ZIP SWEATSHIRT (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -14050,7 +14107,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "TRI SPUN BORDER L/S TEE (BLK×WHT)"
     },
     {
       "brand": "AURALEE",
@@ -14128,7 +14186,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "SOFT SMOOTH WOOL STRIPE JERSEY L/S TEE (RED STRIPE)"
     },
     {
       "brand": "NANAMICA",
@@ -14252,7 +14311,9 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27369",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "SEAMLESS L/S TEE (TOP GRAY)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -14323,7 +14384,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CASHMERE NEP KNIT POLO (MIX GRAY)"
     },
     {
       "brand": "AURALEE",
@@ -14440,7 +14502,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "BABY SURI ALPACA SHEER KNIT SKIPPER POLO (RED)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -14488,7 +14551,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CORPORATE PRINTED S/S TEE ALL DAY ALL NIGHT (BLACK)"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -14584,7 +14648,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "RAREGROOVE PRINT TEE WIDE (INKBLACK×BLACK-PT)"
     },
     {
       "brand": "AURALEE",
@@ -14641,7 +14706,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PRINTED AIRY SILK HALF-SLEEVED SHIRT (DARK BROWN)"
     },
     {
       "brand": "REFOMED",
@@ -14749,7 +14815,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "2-PACK CORPORATE S/S TEE (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -14820,7 +14887,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "GRADIENT STRIPE JERSEY TEE (FADE MINT STRIPE)"
     },
     {
       "brand": "NANAMICA",
@@ -14871,7 +14939,8 @@
       ],
       "jpStockAt": "2026-12-23",
       "checkedAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "REGULAR COLLAR WIND SHIRT (BROWN)"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -14942,7 +15011,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "OPEN COLLAR S/S SHIRT (BLACK)"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -14950,11 +15020,9 @@
       "code": "YS-26SS-28",
       "cat": "셔츠",
       "yen": 46200,
-      "kr": 688000,
+      "kr": null,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
-      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
-      "ksrc": "SS",
       "mat": "헴프 100%",
       "sz": [
         "S",
@@ -14977,10 +15045,7 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_1456.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-23",
-      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26488",
       "jpSoldOut": true,
-      "krSale": 481600,
       "jpStock": [
         {
           "s": "BROWN / S",
@@ -15007,8 +15072,7 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "jpStockAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -15063,7 +15127,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "OXFORD L/S OVERSIZED B.D SHIRT (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -15114,7 +15179,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "HIGH COUNT REGULAR COLLAR ROUND CUT OVERSIZED SHIRT (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -15183,7 +15249,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SMOOTH SOFT BD SWEAT P/O PARKA (DUSTY PINK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -15230,7 +15297,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL SMOOTH FLANNEL OVERSIZED REGULAR COLLAR SHIRT (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -15309,7 +15377,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "HIGH COUNT REGULAR COLLAR ROUND CUT SHIRT (BLACK STRIPE)"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -15385,7 +15454,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "ROUGH&SMOOTH THERMAL P/O (BLACK)"
     },
     {
       "brand": "NANAMICA",
@@ -15435,7 +15505,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "HEAVY FLANNEL SHIRT (GRAY)"
     },
     {
       "brand": "NANAMICA",
@@ -15565,7 +15636,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CORPORATE PRINTED S/S TEE \"MS\" (WHITE)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -15672,7 +15744,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "UTILITY PILE SET-UP (NAVY)"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -15777,7 +15850,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BRITPOP PRINT TEE WIDE (INKBLACK×RED-PT)"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -15826,7 +15900,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "DADAISME PRINT TEE WIDE (WHITE×BLACK-PT)"
     },
     {
       "brand": "URU",
@@ -15871,7 +15946,8 @@
       ],
       "jpStockAt": "2026-12-21",
       "jpSoldOut": true,
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CREW NECK S/S TEE (L.GRAY)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -15911,7 +15987,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "DRY PIQUE JERSEY S/S POLO (WHITE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -15961,7 +16038,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "COTTON PIQUE JERSEY S/S SKIPPER POLO (BEIGE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16009,7 +16087,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "NARROW BORDER L/S TEE (NAVY×WHITE)"
     },
     {
       "brand": "IS-NESS",
@@ -16143,7 +16222,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BROAD REGULAR COLLAR SHIRT (WHITE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16192,7 +16272,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "ULTRA COMPACT TERRY CREW NECK SWEATER (BEIGE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16272,7 +16353,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BROAD L/S OVERSIZED REGULAR COLLAR SHIRT (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -16331,7 +16413,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "WASHED FINX TYPEWRITER CHECK P/O SHIRT (AMBER CHECK)"
     },
     {
       "brand": "NANAMICA",
@@ -16339,7 +16422,7 @@
       "code": "S25SG019",
       "cat": "셔츠",
       "yen": 29700,
-      "kr": 423000,
+      "kr": 407000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -16370,10 +16453,10 @@
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/673187e50e81a.jpg",
       "phs": "DIVERSE CITY",
-      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26492",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23934",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-23",
-      "krSale": 296100,
+      "krSale": 284900,
       "checkedAt": "2026-12-23",
       "jpStock": [
         {
@@ -16382,7 +16465,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "OPEN COLLAR S/S SHIRT (CORAL GREEN)"
     },
     {
       "brand": "REFOMED",
@@ -16436,7 +16520,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "KINCHAKU ZIPUP HOODIE (PINK)"
     },
     {
       "brand": "IS-NESS",
@@ -16480,7 +16565,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BALLOON LONG SLEEVE T SHIRT (GREEN)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -16563,7 +16649,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PIN BORDER L/S TEE (GRAY)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16625,7 +16712,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BROAD L/S OVERSIZED BAND COLLAR SHIRT (BLUE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16700,7 +16788,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "OXFORD L/S B.D BOX SHIRT (WHITE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16746,7 +16835,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "LINEN L/S OVERSIZED BAND COLLAR SHIRT (WHITE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16780,7 +16870,8 @@
       ],
       "jpStockAt": "2026-12-21",
       "jpSoldOut": true,
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PERTEX® QUANTUM AIR RIPSTOP REGULAR COLLAR PULLOVER (BLACK)"
     },
     {
       "brand": "MFPEN",
@@ -16826,7 +16917,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "GENEROUS SHIRT (BUTTER)"
     },
     {
       "brand": "NANAMICA",
@@ -16910,7 +17002,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "HALF ZIP-UP SWEAT (ECRU)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -16975,7 +17068,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "LIGHT OZ MOCK NECK SWEAT (WHITE)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -17024,7 +17118,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "UTILITY S/S B.D SHIRT (GRAY)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -17181,7 +17276,9 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "PURE SILK COMFORT FLEECE ZIP BLOUSON (RED)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -17498,7 +17595,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BRUSHED SUPER KID MOHAIR KNIT P/O (INK BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -17570,7 +17668,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BRUSHED SUPER KID MOHAIR KNIT POLO (LIGHT NAVY)"
     },
     {
       "brand": "NANAMICA",
@@ -17650,7 +17749,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "CREW NECK SWEATER (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -17720,7 +17820,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "LOW-GAUGE HOMESPUN TWEED KNIT ZIP TURTLE (TOP CHARCOAL)"
     },
     {
       "brand": "NANAMICA",
@@ -17789,7 +17890,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "POLO SWEATER (SAX)"
     },
     {
       "brand": "AURALEE",
@@ -17848,7 +17950,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "SILK WOOL HAND KNIT COWICHAN (AQUA BLUE)"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -17897,7 +18000,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SOFT&HARD SWEAT SNAP CARDIGAN (HEATHER WHITE)"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -17905,11 +18009,9 @@
       "code": "YS-26AW-63",
       "cat": "팬츠",
       "yen": 49500,
-      "kr": 653000,
+      "kr": null,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
-      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
-      "ksrc": "SS",
       "mat": "면 42%, 실크 40%, 린넨 18%",
       "sz": [
         "S",
@@ -17932,11 +18034,8 @@
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0919_0b4cb8fe-bef4-40e8-a807-cc9a09886633.jpg",
       "phs": "DIVERSE CITY",
-      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26489",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-23",
-      "krSale": 457100,
-      "checkedAt": "2026-12-23",
       "jpStock": [
         {
           "s": "BLACK / S",
@@ -17963,8 +18062,7 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "jpStockAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -17972,7 +18070,7 @@
       "code": "BROOTS25S8S26USD",
       "cat": "데님",
       "yen": 44000,
-      "kr": 463000,
+      "kr": 598000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -17998,7 +18096,7 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0618.jpg",
       "phs": "DIVERSE CITY",
-      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28076",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27125",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-23",
       "checkedAt": "2026-12-23",
@@ -18016,7 +18114,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "13.5OZ DENIM PANTS WIDE (USED INDIGO)"
     },
     {
       "brand": "BLURHMS",
@@ -18069,7 +18168,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "PE/SILK FLEECE PANTS (HEATHER BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -18171,7 +18271,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "FADED HEAVY DENIM CENTER-PLEATED PANTS (FADED BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -18227,7 +18328,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL SMOOTH FLANNEL EASY WIDE PANTS (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -18280,7 +18382,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SMOOTH SOFT SWEAT PANTS (DARK BROWN)"
     },
     {
       "brand": "AURALEE",
@@ -18358,7 +18461,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "GARMENT-DYED FINX CHINO ONE-TUCK WIDE PANTS (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -18417,7 +18521,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "COTTON DOUBLE SERGE TWO TUCK PANTS (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -18486,7 +18591,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SCALE OFF WOOL TAPERED TROUSERS (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -18534,7 +18640,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SCALE OFF WOOL WIDE SLACKS (BLACK)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -18598,7 +18705,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WESTPOINT CHINO WIDE TAPERED TROUSERS (BEIGE)"
     },
     {
       "brand": "NANAMICA",
@@ -18641,7 +18749,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL NYLON MELTON PANTS (CHARCOAL)"
     },
     {
       "brand": "NANAMICA",
@@ -18755,7 +18864,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "CARGO PANTS (OLIVE DRAB)"
     },
     {
       "brand": "NANAMICA",
@@ -18806,7 +18916,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "WIDE CHINO PANTS (LIGHT GRAY)"
     },
     {
       "brand": "OUTIL",
@@ -18893,7 +19004,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-23",
+      "krTitle": "PANTALON BLESLE (GRAY)"
     },
     {
       "brand": "MFPEN",
@@ -18901,11 +19013,9 @@
       "code": "M124-77",
       "cat": "팬츠",
       "yen": 37400,
-      "kr": 535000,
+      "kr": null,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
-      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
-      "ksrc": "SS",
       "mat": "울 97%, 라이크라 3%",
       "sz": [
         "S",
@@ -18927,11 +19037,8 @@
       "it": "shorts",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/mfpen_M124-77_01.jpg",
       "phs": "DIVERSE CITY",
-      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26934",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-23",
-      "krSale": 374500,
-      "checkedAt": "2026-12-23",
       "jpStock": [
         {
           "s": "S",
@@ -18942,8 +19049,7 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "jpStockAt": "2026-12-23"
     },
     {
       "brand": "IS-NESS",
@@ -19015,7 +19121,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "HERRINGBONE 6-POCKET SHORTS (BLACK)"
     },
     {
       "brand": "MFPEN",
@@ -19023,11 +19130,9 @@
       "code": "AW22-49A",
       "cat": "팬츠",
       "yen": 37400,
-      "kr": 610000,
+      "kr": null,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
-      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
-      "ksrc": "SS",
       "mat": "오가닉 면 51%, 면 49%",
       "sz": [
         "S",
@@ -19050,18 +19155,14 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/mfpen_AW22-49A_0q1.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-23",
-      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26696",
       "jpSoldOut": true,
-      "krSale": 427000,
       "jpStock": [
         {
           "s": "S",
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "jpStockAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -19127,7 +19228,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "WIDE DENIM PANTS (LIGHT INDIGO)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19177,7 +19279,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "COTTON CORDUROY UTILITY PANTS (BROWN)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19235,7 +19338,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "UTILITY OVER PANTS (GRAY)"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -19284,7 +19388,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "13.5OZ DENIM PANTS CLASSIC (USED-INDIGO)"
     },
     {
       "brand": "NANAMICA",
@@ -19347,7 +19452,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CORDUROY DOCK PANTS (NAVY)"
     },
     {
       "brand": "AURALEE",
@@ -19404,7 +19510,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "ORGANIC COTTON DUCK PANTS (LIGHT BEIGE)"
     },
     {
       "brand": "BLURHMS",
@@ -19453,7 +19560,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "12.9OZ DENIM NARROW BELTED PANTS (INDIGO OVER-DYE)"
     },
     {
       "brand": "REFOMED",
@@ -19508,7 +19616,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "FRESH MAN DENIM WIDE PANTS USED (USED)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19574,7 +19683,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CORPORATE EASY PANTS (H.GRAY)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19633,7 +19743,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CORPORATE EASY CHINO PANTS (BEIGE)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19690,7 +19801,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "UTILITY BAKER PANTS (GREEN TAN)",
+      "krSoldOut": true
     },
     {
       "brand": "NANAMICA",
@@ -19772,7 +19885,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CARGO DECK PANTS (GRAY BEIGE)"
     },
     {
       "brand": "NANAMICA",
@@ -19829,7 +19943,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "DECK SHORTS (CORAL GREEN)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19874,7 +19989,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "VELOUR JERSEY PANTS (GRAY)"
     },
     {
       "brand": "NANAMICA",
@@ -19969,7 +20085,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOLY COTTON TWILL WIDE TAPERED SLACKS (C.GRAY)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -20010,7 +20127,8 @@
       "jpStockAt": "2026-12-23",
       "krSale": 226100,
       "checkedAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "SELVAGE DENIM TWO TUCK WIDE PANTS (RIGID)"
     },
     {
       "brand": "NANAMICA",
@@ -20111,7 +20229,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "JUNGLE FATIGUE PANTS (BLACK)"
     },
     {
       "brand": "REFOMED",
@@ -20165,7 +20284,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "KATSURAGI DENIM KNICKERBOCKERS (BLACK)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -20231,7 +20351,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "LIGHT OZ SWEAT JOGGERS (WHITE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -20288,7 +20409,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "COLORFAST DENIM TWO TUCK TAPERED PANTS (NAVY)"
     },
     {
       "brand": "NANAMICA",
@@ -20372,7 +20494,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "5POCKETS STRAIGHT DENIM PANTS (NATURAL)"
     },
     {
       "brand": "AURALEE",
@@ -20779,7 +20902,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "PUMA FOR GRAPHPAPER H-STREET (BROWN)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -20842,7 +20966,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "REPRODUCTION OF FOUND FOR GP RUSSIAN MILITARY TRAINER (GRAY)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -20876,7 +21001,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BLANKOF FOR GP MEDIUM CRESCENT BAG (BROWN)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -20910,7 +21036,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "BLANKOF FOR GP LARGE CRESCENT BAG (BROWN)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -20948,11 +21075,9 @@
       "code": "YS-26AW-SCARF-LONG-WO",
       "cat": "액세서리",
       "yen": 22000,
-      "kr": 328000,
+      "kr": null,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
-      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
-      "ksrc": "SS",
       "mat": "실크 61%, 울 39%",
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/wool-long-scarf-1",
@@ -20961,8 +21086,6 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/YS-26AW-SCARF-LONG-WO_01.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-23",
-      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27922",
       "jpSoldOut": true,
       "jpStock": [
         {
@@ -21007,7 +21130,8 @@
         }
       ],
       "jpStockAt": "2026-12-21",
-      "jpSoldOut": true
+      "jpSoldOut": true,
+      "krTitle": "PERTEX® QUANTUM AIR MINI RIPSTOP SCARF (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -21043,7 +21167,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CASHMERE NEP KNIT CAP (MIX GRAY)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -21079,7 +21205,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CASHMERE CHECK LONG STOLE (MOSS GREEN CHECK)",
+      "krSoldOut": true
     },
     {
       "brand": "GRAPHPAPER",
@@ -21117,7 +21245,9 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SCALE OFF WOOL NECKTIE (BLACK)",
+      "krSoldOut": true
     },
     {
       "brand": "GRAPHPAPER",
@@ -21157,7 +21287,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PERTEX QUANTUM AIR NECK WARMER (GREGE)"
     },
     {
       "brand": "GRAPHPAPER",
@@ -21189,7 +21320,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "MERCERIZED FINE WOOL SNOOD (GREGE)"
     },
     {
       "brand": "NANAMICA",
@@ -21229,7 +21361,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "OOAL KNIT CAP (HEATHER GRAY)"
     },
     {
       "brand": "CIOTA",
@@ -21254,7 +21387,8 @@
       "checkedAt": "2026-12-23",
       "jpGone": true,
       "jpGoneAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "CHINO CLOTH CAP (BEIGE)"
     },
     {
       "brand": "AURALEE",
@@ -21286,7 +21420,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "BABY CASHMERE KNIT CAP (PURPLE)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -21325,7 +21461,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "BRUSHED SUPER KID MOHAIR KNIT CAP (JADE GREEN)"
     },
     {
       "brand": "NANAMICA",
@@ -21370,7 +21507,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "GORE-TEX CAP (BEIGE)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -21412,7 +21550,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "PERTEX LIGHTWEIGHT CAP (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -21536,7 +21675,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "SUPER LIGHT WOOL TIE (LIGHT KHAKI)",
+      "krSoldOut": true
     },
     {
       "brand": "STILL BY HAND",
@@ -21592,7 +21733,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "STILL BY HAND 스틸 바이 핸드 BL06263OS - WOOL MIXED 4B JACKET (GREY) - STILL BY HAND | IAMSHOP-ONLINE",
+      "krSoldOut": true
     },
     {
       "brand": "STILL BY HAND",
@@ -21675,7 +21818,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "STILL BY HAND 스틸 바이 핸드 PT03263OS - CORDUROY STRAIGHT PANTS (BLACK) - STILL BY HAND | IAMSHOP-ONLINE",
+      "krSoldOut": true
     },
     {
       "brand": "STILL BY HAND",
@@ -21758,7 +21903,9 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "STILL BY HAND 스틸 바이 핸드 PT08263OS - W/N WIDE PANTS (GREY) - STILL BY HAND | IAMSHOP-ONLINE",
+      "krSoldOut": true
     },
     {
       "brand": "OUTIL",
@@ -21797,7 +21944,8 @@
       "checkedAt": "2026-12-23",
       "jpGone": true,
       "jpGoneAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "OUTIL 우티 OV-C006 CHEMISIER WISSANT (FLORIDA KEYS) - OUTIL | IAMSHOP-ONLINE"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -21926,7 +22074,9 @@
       "krUrl": "https://iamshop-online.com/product/detail.html?product_no=53707",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 KAPTAIN SUNSHINE X EYEVOL KSEY02 LA GRANDE PLAGE (AMBER) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "krSoldOut": true
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -22932,7 +23082,8 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SUPER FINE WOOL MOSSER DOUBLE-BREASTED COAT (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -22987,7 +23138,8 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "SUPER FINE WOOL MOSSER SHAWL COLLAR COAT (BLACK)"
     },
     {
       "brand": "AURALEE",
@@ -23024,7 +23176,9 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "WOOL HERRINGBONE DUFFLE COAT (DARK CHARCOAL)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -23060,7 +23214,8 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "HAIRY WOOL MOHAIR CHAMBRAY BLOUSON (DARK GRAY)"
     },
     {
       "brand": "AURALEE",
@@ -23088,7 +23243,9 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "LIGHT CASHMERE KNIT STOLE (PURPLE)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -23123,7 +23280,8 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "HIGH-TWIST COMPACT SWEAT P/O (TOP BLUE)"
     },
     {
       "brand": "AURALEE",
@@ -23158,7 +23316,8 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "HIGH-TWIST COMPACT SWEAT ZIP PARKER (TOP BLUE)"
     },
     {
       "brand": "AURALEE",
@@ -23186,7 +23345,8 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "HOMESPUN TWEED SHIRT BLOUSON (DUSTY BLUE)"
     },
     {
       "brand": "AURALEE",
@@ -23223,7 +23383,9 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "GARMENT-DYED ORGANIC COTTON HEAVY MOLESKIN COAT (FADED BLACK)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -23261,7 +23423,8 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "SUPER LIGHT WOOL CHECK SHIRT (BROWN CHARCOAL CHECK)"
     },
     {
       "brand": "AURALEE",
@@ -23291,7 +23454,9 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "SUPER FINE WOOL KNIT MOCK NECK P/O (TOP BROWN)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -23328,7 +23493,8 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "SUPER FINE WOOL KNIT SHIRT CARDIGAN (TOP BROWN)"
     },
     {
       "brand": "AURALEE",
@@ -23395,7 +23561,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "HOMESPUN TWEED PAINTER PANTS (MIX BROWN)"
     },
     {
       "brand": "AURALEE",
@@ -23432,7 +23599,9 @@
       "jpCheckedAt": "2026-12-21",
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krTitle": "CASHMERE MOLESKIN ZIP BLOUSON (TOP CHARCOAL)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -23478,7 +23647,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL CASHMERE CORDUROY 5P PANTS (SMOKY BROWN)"
     },
     {
       "brand": "AURALEE",
@@ -23532,7 +23702,8 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "WOOL CASHMERE CORDUROY SOUTIEN COLLAR COAT (SMOKY BROWN)"
     },
     {
       "brand": "AURALEE",
@@ -23596,7 +23767,9 @@
       "checkedAt": "2026-12-23",
       "jpGone": true,
       "jpGoneAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "SHETLAND WOOL CASHMERE RIB KNIT P/O (LIME PURPLE STRIPE)",
+      "krSoldOut": true
     },
     {
       "brand": "AURALEE",
@@ -23639,7 +23812,8 @@
         }
       ],
       "jpStockAt": "2026-12-23",
-      "krSaleAt": "2026-12-23"
+      "krSaleAt": "2026-12-23",
+      "krTitle": "WOOL FULLING FLANNEL SHIRT (TOP IVORY)"
     },
     {
       "brand": "BLURHMS",
@@ -23708,7 +23882,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krTitle": "LIGHT MELTON OVERSIZED COAT (BROWN)"
     },
     {
       "brand": "NEEDLES",

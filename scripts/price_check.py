@@ -64,6 +64,8 @@ _MAC_CURL_HOSTS = {"www.diverse-web.com", "crouka.store"}
 
 def fetch(url: str) -> tuple[int, str, str]:
     """(상태코드, 최종주소, 본문). 같은 호스트는 DELAY 간격, 실패 시 재요청하지 않음."""
+    # 주소에 ®나 일본어가 있으면 그대로는 요청할 수 없다
+    url = urllib.parse.quote(url, safe="%/:=&?~#+!$,;'@()*[]")
     host = urllib.parse.urlparse(url).netloc
     wait = DELAY - (time.time() - _last_hit.get(host, 0))
     if wait > 0:
@@ -113,6 +115,38 @@ def blocked(final_url: str, body: str) -> bool:
 
 def norm(s: str) -> str:
     return re.sub(r"[^0-9a-z가-힣]", "", (s or "").lower())
+
+
+# 이름이 같아도 가격이 다른 상품을 가르는 낱말 (물 빠짐, 무늬, 소매 길이 등)
+VARIANT_WORDS = ("light fade", "dark fade", "fade", "rigid", "washed", "wash", "damaged", "dmgd", "used", "vintage", "bleach",
+                 "stripe", "border", "check", "plaid", "printed", "s/s", "l/s", "short sleeve", "long sleeve", "half sleeve",
+                 "leather", "suede", "corduroy", "denim", "fleece", "down", "wool", "cashmere", "linen", "silk", "nylon")
+
+
+def _variants(s: str) -> set[str]:
+    s = " " + re.sub(r"[^0-9a-z/]+", " ", (s or "").lower()) + " "
+    out = set()
+    for w in VARIANT_WORDS:
+        if f" {w} " in s:
+            out.add(w)
+            s = s.replace(f" {w} ", "  ")
+    return out
+
+
+def same_brand(item: dict, brand: str) -> bool:
+    """이름이 같은 다른 브랜드 상품을 거른다. 'GRAPHPAPER COLLECTION'처럼 줄 이름이 붙은 것은 같은 브랜드로 본다."""
+    a, b = norm(item["brand"]), norm(brand)
+    return not a or not b or a in b or b in a or b in norm(item["name"])  # 협업 상품은 상품명에 상대 브랜드가 있다
+
+
+def same_product(item: dict, title: str) -> bool:
+    """매장 상품명이 우리 상품과 같은지. 확인해 둔 이름(krTitle)이 있으면 그것과만 비교한다."""
+    if item.get("krTitle"):
+        return norm(item["krTitle"]) == norm(title)
+    code = norm(item.get("code") or "")
+    if len(code) >= 5 and code in norm(title):
+        return True
+    return norm(_clean_name(title)) == norm(_clean_name(item["name"])) and _variants(title) == _variants(item["name"])
 
 
 # ---------- 일본 ----------
@@ -224,10 +258,16 @@ def check_kr(item: dict) -> dict:
     if not price:
         return {"error": "한국 가격을 찾지 못함"}
     sold = None
-    m = re.search(r'property="product:availability"\s+content="([^"]+)"', body)
+    m = re.search(r"is_soldout_icon\s*=\s*'([TF])'", body)  # 카페24: 모든 사이즈가 품절이면 T
     if m:
-        sold = m.group(1).lower() in ("oos", "out of stock", "outofstock")
+        sold = m.group(1) == "T"
     out = {"price": price, "soldOut": sold}
+    m = re.search(r'property="og:title"\s+content="([^"]*)"', body) or re.search(r'content="([^"]*)"\s+property="og:title"', body)
+    if m:
+        out["title"] = re.sub(r"\s+", " ", htmlmod.unescape(m.group(1))).strip()
+    m = re.search(r'"brand"\s*:\s*\{\s*"@type"\s*:\s*"Brand"\s*,\s*"name"\s*:\s*"([^"]*)"', body)
+    if m:
+        out["brand"] = htmlmod.unescape(m.group(1)).strip()
     if sale and sale < price:
         out["sale"] = sale
     return out
@@ -319,7 +359,8 @@ def main() -> int:
                 continue
             hits = [c for c in cands if c.get("codeMatch")] or [c for c in cands if c.get("nameMatch")]
             # 같은 품번의 색상별 상품이 여럿이면 첫 번째를 씁니다(가격이 같음). 짧은 품번은 하나일 때만.
-            if len(hits) == 1 or (hits and (hits[0].get("nameMatch") or len(norm(it.get("code") or "")) >= 5)):
+            kinds = {tuple(sorted(_variants(c["title"]))) for c in hits}
+            if len(kinds) <= 1 and (len(hits) == 1 or (hits and (hits[0].get("nameMatch") or len(norm(it.get("code") or "")) >= 5))):
                 mapped += 1
                 if a.apply:
                     it["krUrl"] = hits[0]["url"]
@@ -334,14 +375,16 @@ def main() -> int:
                   f"- 검색 실패: {failed}개", ""]
 
     if a.check:
-        review, stats = [], {"jp_ok": 0, "jp_upd": 0, "kr_ok": 0, "kr_upd": 0, "soldout": 0, "stock_ok": 0, "stock_upd": 0, "err": 0, "skip": 0}
+        review, stats = [], {"jp_ok": 0, "jp_upd": 0, "kr_ok": 0, "kr_upd": 0, "soldout": 0, "stock_ok": 0, "stock_upd": 0, "err": 0, "skip": 0, "name": 0}
         rng = list(enumerate(items))
         if a.limit:
             rng = rng[: a.limit]
         sides = (("jp", check_jp, "yen", "jpCheckedAt"),) if a.jp_only else (("jp", check_jp, "yen", "jpCheckedAt"), ("kr", check_kr, "kr", "checkedAt"))
-        for i, it in rng:
-            label = f'{it["brand"]} {it["name"]}'
-            for side, fn, key, datekey in sides:
+        jobs = [(i, it, s) for i, it in rng for s in sides]
+        for turn in (1, 2):
+            later = []
+            for i, it, (side, fn, key, datekey) in jobs:
+                label = f'{it["brand"]} {it["name"]}'
                 if side == "jp" and not it.get("url"):
                     continue
                 if side == "kr" and not it.get("krUrl"):
@@ -351,6 +394,10 @@ def main() -> int:
                 if "skip" in r:
                     stats["skip"] += 1
                     continue
+                # 접속이 몰려 거절됐거나 잠깐 끊긴 것은 마지막에 한 번만 다시 본다
+                if "error" in r and turn == 1 and re.search(r"HTTP (0|429|5\d\d)\)", r["error"]):
+                    later.append((i, it, (side, fn, key, datekey)))
+                    continue
                 if "error" in r:
                     stats["err"] += 1
                     review.append({"i": i, "item": label, "side": side, "reason": r["error"]})
@@ -358,13 +405,20 @@ def main() -> int:
                     if side == "jp" and a.apply and "HTTP 404" in r["error"]:
                         it["jpGone"] = True
                         it.setdefault("jpGoneAt", day)
-                    # 한국 할인가를 7일 넘게 다시 확인하지 못했으면 지우고 정가로 돌아간다.
-                    if side == "kr" and a.apply and it.get("krSale"):
-                        old_day = dt.date.fromisoformat(str(it.get("krSaleAt") or "2000-01-01"))
-                        if (dt.date.fromisoformat(day) - old_day).days > 7:
-                            it.pop("krSale", None)
-                            it.pop("krSaleAt", None)
                     continue
+                # 비슷한 이름의 다른 상품을 읽은 경우: 가격을 반영하지 않고 확인 목록에 올린다
+                if side == "kr" and r.get("title"):
+                    if not (same_brand(it, r.get("brand", "")) and same_product(it, r["title"])):
+                        stats["name"] += 1
+                        review.append({"i": i, "item": label, "side": side, "reason": "한국 상품 이름이 다름", "title": f'{r.get("brand", "")} {r["title"]}'.strip()})
+                        continue
+                    if a.apply and not it.get("krTitle"):
+                        it["krTitle"] = r["title"]
+                if side == "kr" and r.get("soldOut") is not None and a.apply:
+                    if r["soldOut"]:
+                        it["krSoldOut"] = True
+                    else:
+                        it.pop("krSoldOut", None)
                 if side == "jp" and r.get("soldOut") is not None:
                     if a.apply:
                         it.pop("jpGone", None)
@@ -407,12 +461,22 @@ def main() -> int:
                 if a.apply:
                     it[key] = new
                     it[datekey] = day
+            if not later:
+                break
+            time.sleep(60)
+            jobs = later
+        # 7일 넘게 다시 확인되지 않은 한국 할인가는 지우고 정가로 돌아간다 (읽기 실패·이름 불일치가 이어질 때)
+        if a.apply:
+            for _, it in rng:
+                if it.get("krSale") and (dt.date.fromisoformat(day) - dt.date.fromisoformat(str(it.get("krSaleAt") or "2000-01-01"))).days > 7:
+                    it.pop("krSale", None)
+                    it.pop("krSaleAt", None)
         if not a.jp_only:
             REVIEW.write_text(json.dumps({"date": day, "items": review}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         lines += ["### 가격 확인",
                   f"- 일본 확인 {stats['jp_ok']}개 (가격 바뀜 {stats['jp_upd']}개, 일본 품절 {stats['soldout']}개, 사이즈별 재고 {stats['stock_ok']}개)",
                   f"- 한국 확인 {stats['kr_ok']}개 (가격 바뀜 {stats['kr_upd']}개)",
-                  f"- 확인 필요 {len(review)}개 (20% 넘는 변동 또는 읽기 실패)",
+                  f"- 확인 필요 {len(review)}개 (20% 넘는 변동, 이름이 다름 {stats['name']}개, 읽기 실패)",
                   f"- 자동 대상 아님 {stats['skip']}개", ""]
         if review:
             lines += ["| 상품 | 쪽 | 이유 |", "|---|---|---|"]
