@@ -2218,10 +2218,9 @@
       "cat": "재킷",
       "yen": 94600,
       "kr": 989000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
-      "jsrc": "HN",
       "mat": "겉감 헤비 나일론 트윌 (나일론 100%) / 중간 안감 울 58%, 면 42% 파일 / 시보리 울 100% / 가죽 부분 말가죽",
       "sz": [
         "S",
@@ -2258,11 +2257,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br14900",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000535/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "flight",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/br14900-6.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br14900"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -2271,10 +2272,9 @@
       "cat": "재킷",
       "yen": 107800,
       "kr": 1098000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
-      "jsrc": "HN",
       "mat": "겉감 헤비 나일론 트윌 (나일론 100%) / 중간 안감 울 58%, 면 42% 파일 / 주머니 울 50%, 나일론 50%",
       "sz": [
         "S",
@@ -2311,8 +2311,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br15414",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001825/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "flight",
       "km": {
         "id": 852054,
@@ -2323,7 +2323,8 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/br15414-2.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br15414"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -2332,10 +2333,9 @@
       "cat": "재킷",
       "yen": 72600,
       "kr": 810000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
-      "jsrc": "HN",
       "mat": "겉감 헤비 나일론 트윌 (나일론 100%) / 안감 나일론 50%, 울 50% / 시보리 울 100%",
       "sz": [
         "36(S)",
@@ -2359,11 +2359,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br15125",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001111/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "flight",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/br15125-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br15125"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -2375,7 +2377,6 @@
       "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
       "ksrc": "KR",
-      "jsrc": "HN",
       "mat": "겉감 36oz 멜톤 (울 90%, 나일론 10%) / 안감 울 플란넬 / 주머니 면 코듀로이",
       "sz": [
         "36",
@@ -2412,7 +2413,7 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://store.toyo-enterprise.co.jp/buzzricksons",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000581/",
       "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "coat",
       "km": {
@@ -2432,20 +2433,22 @@
       "name": "Type DECK A-2 올리브",
       "code": "BR14956",
       "cat": "재킷",
-      "yen": 46200,
+      "yen": 55000,
       "kr": null,
-      "js": "버즈릭슨 공식 사이트",
-      "it": "flight"
+      "js": "일본 취급점 판매가 (세금 포함)",
+      "it": "flight",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "BUZZ RICKSON'S",
       "name": "Type DECK A-2 네이비",
       "code": "BR14957",
       "cat": "재킷",
-      "yen": 46200,
+      "yen": 55000,
       "kr": null,
-      "js": "버즈릭슨 공식 사이트",
-      "it": "flight"
+      "js": "일본 취급점 판매가 (세금 포함)",
+      "it": "flight",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -2454,27 +2457,30 @@
       "cat": "재킷",
       "yen": 60500,
       "kr": null,
-      "js": "버즈릭슨 공식 사이트",
-      "it": "flight"
+      "js": "일본 취급점 판매가 (세금 포함)",
+      "it": "flight",
+      "jpCheckedAt": "2026-12-23"
     },
     {
       "brand": "BUZZ RICKSON'S",
       "name": "Type A-2 가죽 재킷 (에어로)",
       "code": "BR80594",
       "cat": "재킷",
-      "yen": 184800,
+      "yen": 198000,
       "kr": null,
-      "js": "버즈릭슨 공식 사이트",
-      "it": "leatherjk"
+      "js": "일본 취급점 판매가 (세금 포함)",
+      "it": "jacket",
+      "jpCheckedAt": "2026-12-23",
+      "note": "공식몰에서는 더 이상 팔지 않아요. 취급점마다 가격이 184,800엔에서 198,000엔까지 다를 수 있어요."
     },
     {
       "brand": "BUZZ RICKSON'S",
       "name": "Type A-2 가죽 재킷 (러프웨어)",
       "code": "BR80593",
       "cat": "재킷",
-      "yen": 184800,
+      "yen": 264000,
       "kr": null,
-      "js": "버즈릭슨 공식 사이트",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "mat": "겉감 브롱코 하이드 (말가죽, 베지터블 태닝) / 안감 면 100% / 시보리 울 100%",
       "sz": [
         "36(S)",
@@ -2484,11 +2490,13 @@
         "44(XXL)"
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br80593",
-      "urlShop": "HINOYA",
-      "it": "leatherjk",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000541/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
+      "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/5_03795669-02dd-4fba-a566-b9855e97bf4d.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br80593"
     },
     {
       "brand": "AURALEE",
@@ -24370,9 +24378,8 @@
       "cat": "재킷",
       "yen": 91300,
       "kr": 1060000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "겉감 정글 클로스 (면 100%) / 안감 알파카·울 파일 (울 50%, 알파카 50%)",
       "sz": [
@@ -24410,8 +24417,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br15340",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001815/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "flight",
       "km": {
         "id": 1174320,
@@ -24421,7 +24428,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/br15340-2.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br15340"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -24430,9 +24439,8 @@
       "cat": "재킷",
       "yen": 38500,
       "kr": 367000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "겉감 면 백새틴 (면 100%) / 안감 레이온 50%, 면 50%",
       "sz": [
@@ -24455,8 +24463,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br15693",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002839/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "vest",
       "km": {
         "id": 858205,
@@ -24466,7 +24474,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_6d8d00ba-3e13-41cb-8bee-ad7010c2c10b.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br15693"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -24475,9 +24485,8 @@
       "cat": "재킷",
       "yen": 53900,
       "kr": 504000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "겉감 헤비 면 백새틴 (면 100%) / 안감 면 포플린 (면 100%) / 가죽 부분 소가죽",
       "sz": [
@@ -24510,8 +24519,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br15410",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001835/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "jacket",
       "km": {
         "id": 770271,
@@ -24521,7 +24530,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_573ae89f-d355-461a-a36e-2cc6d8eafd0a.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br15410"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -24530,9 +24541,8 @@
       "cat": "스웨트",
       "yen": 19800,
       "kr": 201000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "면 100%",
       "sz": [
@@ -24560,8 +24570,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br68913",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000838/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "sweat",
       "km": {
         "id": 853253,
@@ -24571,7 +24581,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/4_6c407355-1a12-4da6-9e11-14c8ced3b581.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br68913"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -24580,9 +24592,8 @@
       "cat": "재킷",
       "yen": 66000,
       "kr": 712000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "겉감 헤비 면 백새틴 / 안감 면·나일론",
       "sz": [
@@ -24625,11 +24636,13 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br11702",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000555/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/br11702-6.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br11702"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -24638,9 +24651,8 @@
       "cat": "재킷",
       "yen": 28600,
       "kr": 280000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "면 포플린 (면 100%)",
       "sz": [
@@ -24673,8 +24685,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br12247",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000615/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "coat",
       "km": {
         "id": 293394,
@@ -24684,7 +24696,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/br12247-8.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br12247"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -24693,9 +24707,8 @@
       "cat": "셔츠",
       "yen": 16280,
       "kr": 160000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "면 100% (샴브레이)",
       "sz": [
@@ -24720,8 +24733,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br25996",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000624/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "shirt",
       "km": {
         "id": 293408,
@@ -24731,7 +24744,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/br25996-5.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br25996"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -24740,9 +24755,8 @@
       "cat": "티셔츠",
       "yen": 14300,
       "kr": 145000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "서멀 (면 100%)",
       "sz": [
@@ -24770,8 +24784,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br68130",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001848/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "tee",
       "km": {
         "id": 858194,
@@ -24781,7 +24795,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_5c36c47e-6305-46d3-b905-18589239f1f9.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br68130"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -24790,9 +24806,8 @@
       "cat": "티셔츠",
       "yen": 10780,
       "kr": 124000,
-      "js": "HINOYA (일본 편집샵) 세금 포함가",
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
       "ks": "KREAM 판매가 (시세, 2026-11-23 확인)",
-      "jsrc": "HN",
       "ksrc": "KR",
       "mat": "면 100%",
       "sz": [
@@ -24825,8 +24840,8 @@
         ]
       ],
       "spSrc": "HINOYA",
-      "url": "https://hinoya.shop/products/br79192",
-      "urlShop": "HINOYA",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001712/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
       "it": "tee",
       "km": {
         "id": 852042,
@@ -24836,7 +24851,9 @@
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/7_46e091f4-2c10-4816-8861-4b45276b9954.jpg",
-      "phs": "HINOYA"
+      "phs": "HINOYA",
+      "jpCheckedAt": "2026-12-23",
+      "phu": "https://hinoya.shop/products/br79192"
     },
     {
       "brand": "SUGAR CANE",

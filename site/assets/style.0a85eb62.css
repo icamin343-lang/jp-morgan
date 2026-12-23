@@ -1683,6 +1683,7 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .bp-cbtn.on{background:#111;border-color:#111;color:#fff}
 .bp-others{padding-bottom:28px}
 .cbadge.part{background:#F4F4F4;color:#333;border:1px solid #DCDCDC}
+.nw{white-space:nowrap}
 .stg+.stg{margin-top:10px}.spec .stg small{display:block;margin:0 0 5px;padding:0;border:0;color:var(--n-ink);font-weight:600}.spec .stg.out small{margin:0;color:var(--n-3);font-weight:500}
 .szc i.st-ok{background:#fff;border:1.5px solid #111;color:#111;font-weight:800}
 .szc i.st-out{background:#F4F4F4;border:1px solid #E5E5E5;color:#666;text-decoration:line-through;opacity:.75;font-weight:500}

@@ -1716,6 +1716,7 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .bp-cbtn.on{background:#111;border-color:#111;color:#fff}
 .bp-others{padding-bottom:28px}
 .cbadge.part{background:#F4F4F4;color:#333;border:1px solid #DCDCDC}
+.nw{white-space:nowrap}
 .stg+.stg{margin-top:10px}.spec .stg small{display:block;margin:0 0 5px;padding:0;border:0;color:var(--n-ink);font-weight:600}.spec .stg.out small{margin:0;color:var(--n-3);font-weight:500}
 .szc i.st-ok{background:#fff;border:1.5px solid #111;color:#111;font-weight:800}
 .szc i.st-out{background:#F4F4F4;border:1px solid #E5E5E5;color:#666;text-decoration:line-through;opacity:.75;font-weight:500}
@@ -2716,8 +2717,12 @@ function itemOrig(d){
   if (d.name_ko && d.name && d.name !== d.name_ko) return String(d.name);
   return '';
 }
+/* 'MA-1', 'A-2'처럼 짧은 이름이 붙임표에서 끊겨 다음 줄로 가지 않게 한다 */
+function titleHtml(d){
+  return esc(itemTitle(d)).replace(/[A-Za-z0-9]+(?:-[A-Za-z0-9]+)+/g, function(w){ return w.length <= 10 ? '<span class="nw">' + w + '</span>' : w; });
+}
 function itemNameHtml(d){
-  var main = esc(itemTitle(d)), orig = itemOrig(d);
+  var main = titleHtml(d), orig = itemOrig(d);
   return main + (orig ? '<span class="nm-orig">' + esc(orig) + '</span>' : '');
 }
 function partialStock(d){
@@ -2758,7 +2763,7 @@ function rowRank(d, i){
   return '<a class="rrow' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' +
     '<div class="thumb rr-th" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + brandMark(d.brand, 30) + '</div>' +
     '<div class="rr-b"><div class="rr-meta"><span class="rank-pill' + rc + '">' + (i+1) + '위</span><span class="rr-br">' + esc(d.ko) + '</span>' + st + tax + '</div>' +
-    '<span class="rr-nm">' + esc(itemTitle(d)) + '</span>' +
+    '<span class="rr-nm">' + titleHtml(d) + '</span>' +
     '<span class="rr-kr">한국 <s>' + fmt(d.krb) + '원</s> · ' + esc(krShopShort(d)) + '</span>' +
     '<span class="rr-jp">일본 ' + fmt(d.jpc) + '원</span></div>' +
     '<div class="rr-s"><b>' + Math.round(d.pct) + '<i>%</i></b><small>' + fmt(d.save) + '원<br>절약</small></div></a>';
@@ -3290,7 +3295,7 @@ function detail(id){
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button><div class="dtop dtop2"><div class="panel dl-a"><div class="dimg" data-rk="' + esc(ckey(s)) + '" data-cat="' + esc(s.it || '') + '" style="background:' + tileColor(s.brand) + ';color:' + tileFg(s.brand) + '">' + brandMark(s.brand, Math.round(tileSize(s.brand) * 1.5)) + '<span class="bk">' + esc(s.ko) + '</span><span class="ci">' + iconSvg(s.cat, 26) + '</span></div>';
   h += '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px"><a class="meta dbrand-link" href="' + brandHref(s.brand) + '" data-brandgo="' + esc(s.brand) + '">' + esc(s.brandLine) + '</a>' + offBadges(s.official) + '</div>';
   var nSt = storesOf('@' + s.id).length;
-  h += '<h1 class="dname">' + esc(itemTitle(s)) + '</h1>' + (itemOrig(s) ? '<div class="meta" style="margin-bottom:2px">' + esc(itemOrig(s)) + '</div>' : '') + '<div class="meta">품번 ' + esc(String(s.code || '').toUpperCase()) + ' · ' + esc(s.cat) + '</div><div class="dact"><button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button><button type="button" class="sharebtn" data-shareitem="' + s.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>공유하기</button></div>';
+  h += '<h1 class="dname">' + titleHtml(s) + '</h1>' + (itemOrig(s) ? '<div class="meta" style="margin-bottom:2px">' + esc(itemOrig(s)) + '</div>' : '') + '<div class="meta">품번 ' + esc(String(s.code || '').toUpperCase()) + ' · ' + esc(s.cat) + '</div><div class="dact"><button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button><button type="button" class="sharebtn" data-shareitem="' + s.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>공유하기</button></div>';
   h += '</div>';
   var dlB = '<div class="panel dl-b"><div class="jump">' + (nSt ? '<a href="#buy" data-jump="buy">일본 매장 ' + nSt + '곳 · 지도</a>' : '') + '<a href="#reviews" data-jump="reviews">구매 후기</a>' + (simOf(s).length ? '<a href="#sim" data-jump="sim">비슷한 상품 비교</a>' : '') + '</div>' + specHtml(s) + sizeGuideHtml(s) + realLink(s) + '</div>';
   h += '<div class="panel dpanel">';
@@ -3313,6 +3318,7 @@ function detail(id){
   h += '<div class="box" style="border-color:' + (s.yen ? '#F3B6BF' : 'var(--line)') + '"><div class="klb">일본 실구매가 (환급 후)</div><div class="vl" style="color:' + (s.yen ? 'var(--red-txt)' : '#595959') + '">' + (s.yen ? fmt(s.jp) + '원' : '확인 중') + '</div><div class="src">' + esc(s.yen ? s.js : '일본 가격을 확인하고 있습니다') + '</div></div></div>';
   h += '<div class="pchk' + (pm.stale ? ' stale' : '') + '"><span>' + pmTxt + ' · 환율 기준 ' + esc(dotDate(FX.date)) + '</span>' + (pm.stale ? '<a class="pbadge" href="#/report" data-reportitem="' + s.id + '">가격 확인 필요 · 수정 제보</a>' : '') + '</div>';
   }
+  if (s.note) h += '<div class="pchk stale so-note"><span><strong>가격 안내</strong> · ' + esc(s.note) + '</span></div>';
   if (s.rare) h += '<div class="pchk stale so-note"><span><strong>한정판</strong> · ' + esc(s.rare) + '</span></div>';
   if (gone(s)) h += '<div class="pchk stale so-note"><span><strong>일본 온라인 판매 페이지가 없어졌어요</strong> (' + esc(s.jpGoneAt ? dotDate(s.jpGoneAt) : '최근') + ' 확인). 판매가 끝났을 수 있으니' + (s.code ? ' <a href="#jpAsk" data-jump="jpAsk" style="color:inherit;font-weight:800;text-decoration:underline">일본어 재고 문의 문구</a>로 매장에 먼저 물어보세요.' : ' 매장에 먼저 물어보세요.') + ' 위 가격은 페이지가 있을 때 확인한 값입니다.</span></div>';
   else if (soldOut(s)) h += '<div class="pchk stale so-note"><span><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> → ' + (s.code ? '<a href="#jpAsk" data-jump="jpAsk" style="color:inherit;font-weight:800;text-decoration:underline">상품 상세의 일본어 재고 문의 문구로 확인하세요</a>' : '방문 전에 매장에 재고를 확인해 주세요') + ' (' + esc(onlineName(s)) + ' ' + esc(soDate(s) || '최근') + ' 확인 기준 품절)</span></div>';

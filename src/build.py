@@ -879,6 +879,7 @@ def generate_seo_pages(
             f"{ban}"
             f'<div class="cmp">{kr_box}{jp_box}</div>'
             f'<div class="pchk">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</div>'
+            + (f'<div class="pchk" style="word-break:keep-all"><strong>가격 안내</strong> · {esc(it["note"])}</div>' if it.get("note") else "")
             + (f'<div class="pchk" style="word-break:keep-all"><strong>한정판</strong> · {esc(it["rare"])}</div>' if it.get("rare") else "")
             + (
                 '<div class="pchk" style="word-break:keep-all">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값입니다.</div>"

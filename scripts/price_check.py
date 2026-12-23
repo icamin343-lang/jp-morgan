@@ -47,6 +47,8 @@ KST = dt.timezone(dt.timedelta(hours=9))
 
 # 일본: 쇼피파이 매장 (공개 상품 정보 .js)
 JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp"}
+# 일본: 상품 페이지의 가격 메타 태그만 읽는 매장. 같은 상품이 색상별 페이지로 나뉘어 재고는 읽지 않는다
+JP_META_HOSTS = {"store.toyo-enterprise.co.jp"}
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부"}
@@ -207,9 +209,26 @@ def _extract_stock(p: dict) -> list[dict]:
     return out
 
 
+def check_jp_meta(item: dict) -> dict:
+    """가격 메타 태그로 일본가를 읽는다. 페이지 제목에 우리 품번이 있을 때만 믿는다."""
+    st, final, body = fetch(item["url"])
+    if st != 200:
+        return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
+    t = re.search(r'property="og:title"\s+content="([^"]*)"', body)
+    code = norm(item.get("code") or "")
+    if not t or not code or not re.search(rf"(?<![0-9a-z]){re.escape(code)}(?![0-9])", htmlmod.unescape(t.group(1)).lower()):
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body)
+    if not m or not _num(m.group(1)):
+        return {"error": "일본 가격을 찾지 못함"}
+    return {"price": _num(m.group(1)), "soldOut": None}
+
+
 def check_jp(item: dict) -> dict:
     url = item.get("url") or ""
     host = urllib.parse.urlparse(url).netloc
+    if host in JP_META_HOSTS and "/shopdetail/" in url:
+        return check_jp_meta(item)
     if host not in JP_HOSTS:
         return {"skip": EXCLUDED.get(host, "자동 대상 아님")}
     base = url.split("?")[0].rstrip("/")
@@ -435,10 +454,11 @@ def main() -> int:
                         it["krSoldOut"] = True
                     else:
                         it.pop("krSoldOut", None)
+                if side == "jp" and a.apply:
+                    it.pop("jpGone", None)
+                    it.pop("jpGoneAt", None)
                 if side == "jp" and r.get("soldOut") is not None:
                     if a.apply:
-                        it.pop("jpGone", None)
-                        it.pop("jpGoneAt", None)
                         it["jpSoldOut"] = r["soldOut"]
                     if r["soldOut"]:
                         stats["soldout"] += 1
