@@ -357,13 +357,82 @@ function favDrops(fresh){ return FAV.map(favItem).filter(function(d){ var c = d 
 function favSeen(){ FAV.forEach(function(k){ var p = FAVP[k], d = favItem(k); if (p && d) { p.sj = favWon(d); p.sk = Math.round(d.krb || 0); } }); favSave(); favDot(); }
 function favDot(){ var on = favDrops(true).length > 0; document.querySelectorAll('#tripNav, #tripTab, .tabbar a[data-tab="trip"]').forEach(function(a){ a.classList.toggle('has-new', on); }); }
 function favAlert(){ var n = favDrops(true).length; return n ? '<a class="fp-al" href="/#/saved"><span>관심 상품 <em>' + n + '개</em>의 가격이 내려갔어요</span><i aria-hidden="true">→</i></a>' : ''; }
+/* 기기 연동: 로그인한 회원의 관심 상품·쇼핑 리스트를 supabase user_lists 와 맞춘다.
+   jp_sync = {u:회원, f:관심 상품, c:쇼핑 리스트} 는 마지막으로 맞춘 목록. 이것과 비교해 이 기기와 서버에서 각각 담고 뺀 것을 모두 살린다.
+   개인정보처리방침을 바꾸면 7일 전부터 알리기로 했으므로 실제 사이트에서는 시행일부터 켠다(?pf=1 로 먼저 시험) */
+var SY_FROM = Date.parse('2027-01-01T00:00:00+09:00'), SY = {ok: null, none: false, busy: false, again: false, timer: null, at: 0};
+function syOn(){ return (!LIVE || PF_EARLY || Date.now() >= SY_FROM) && !(LIVE && SY.none); }
+function syKeys(a){ var o = {}; return (Array.isArray(a) ? a : []).filter(function(k){ return typeof k === 'string' && k && k.length < 200 && !o[k] && (o[k] = 1); }).slice(0, 500); }
+function syMerge(L, R, B){ var has = function(a, k){ return a.indexOf(k) >= 0; }; return R.filter(function(k){ return has(L, k) || !has(B, k); }).concat(L.filter(function(k){ return !has(R, k) && !has(B, k); })); }
+function sySame(a, b){ return a.length === b.length && a.slice().sort().join('\n') === b.slice().sort().join('\n'); }
+function sySoon(){ if (!RV.uid || !syOn()) return; clearTimeout(SY.timer); SY.timer = setTimeout(syNow, 900); }
+function syNow(tries){
+  clearTimeout(SY.timer); SY.timer = null;
+  var uid = RV.uid; tries = tries > 0 ? tries : 0;
+  if (!uid || !BE || !BE.sb || !syOn()) return;
+  if (SY.busy && !tries) { SY.again = true; return; }
+  SY.busy = true; SY.at = Date.now();
+  var tb = function(){ return BE.sb.from('user_lists'); };
+  tb().select('fav,cart,rev').eq('user_id', uid).maybeSingle().then(function(x){
+    if (x.error) throw x.error;
+    if (RV.uid !== uid) return true;
+    var b = {}; try { b = JSON.parse(localStorage.getItem('jp_sync') || '{}') || {}; } catch (e) {}
+    var other = !!(b.u && b.u !== uid), row = x.data, rec = {}, seen = {}; /* 다른 회원이 쓰던 기기면 그 사람의 목록을 섞지 않는다 */
+    ((row && Array.isArray(row.fav)) ? row.fav : []).forEach(function(o){ if (o && typeof o.c === 'string') rec[o.c] = o; });
+    var rf = syKeys(Object.keys(rec).length ? row.fav.map(function(o){ return o && o.c; }) : []), rc = syKeys(row && row.cart);
+    var lf = other ? [] : syKeys(FAV), lc = other ? [] : syKeys(CART), bf = other || !b.u ? [] : syKeys(b.f), bc = other || !b.u ? [] : syKeys(b.c);
+    var mf = syMerge(lf, rf, bf), mc = syMerge(lc, rc, bc), got = mf.concat(mc).filter(function(k){ return lf.indexOf(k) < 0 && lc.indexOf(k) < 0 && !seen[k] && (seen[k] = 1); }).length;
+    var chF = !sySame(mf, FAV), chC = !sySame(mc, CART);
+    mf.forEach(function(k){ /* 비교 기준은 먼저 저장한 날의 가격 */
+      var o = rec[k], q = other ? null : FAVP[k]; if (!o || !(o.j > 0) || !/^\d{4}-\d\d-\d\d$/.test(o.t)) return;
+      if (!q || o.t < q.t) { FAVP[k] = {j: +o.j, y: +o.y || 0, k: +o.k || 0, t: o.t, sj: q ? q.sj : +o.j, sk: q ? q.sk : +o.k || 0}; chF = true; }
+    });
+    if (chF) { FAV = mf; try { localStorage.setItem('jp_fav', JSON.stringify(FAV)); } catch (e) {} favSync(); favSave(); }
+    if (chC) { CART = mc; try { localStorage.setItem('jp_cart', JSON.stringify(CART)); } catch (e) {} }
+    var out = mf.map(function(k){ var q = FAVP[k]; return q ? {c: k, j: q.j, y: q.y, k: q.k, t: q.t} : (rec[k] || {c: k}); });
+    var sig = function(a){ return a.map(function(o){ return [o.c, o.j || 0, o.y || 0, o.k || 0, o.t || ''].join('|'); }); };
+    var done = function(){
+      try { localStorage.setItem('jp_sync', JSON.stringify({u: uid, f: mf, c: mc})); } catch (e) {}
+      var was = SY.ok; SY.ok = true;
+      if (chF || chC || was !== true) syPaint(chF, chC);
+      if (got && (chF || chC)) toast('<b>다른 기기에서 담은 상품을 불러왔어요</b><span>' + got + '개를 이 기기에도 담았습니다.</span>');
+      return true;
+    };
+    if (row && sySame(rc, mc) && sySame(sig(rf.map(function(k){ return rec[k]; })), sig(out))) return done();
+    var now = new Date().toISOString();
+    return (row ? tb().update({fav: out, cart: mc, rev: (row.rev || 0) + 1, updated_at: now}).eq('user_id', uid).eq('rev', row.rev).select('rev') : tb().insert({user_id: uid, fav: out, cart: mc, rev: 1}).select('rev')).then(function(w){
+      if (w.error && w.error.code !== '23505') throw w.error;
+      if (w.error || !w.data || !w.data.length) { if (tries >= 3) throw new Error('sync conflict'); return false; } /* 그 사이 다른 기기가 저장함: 다시 읽고 합친다 */
+      return done();
+    });
+  }).then(function(ok){
+    if (ok === false) return syNow(tries + 1);
+    SY.busy = false; if (SY.again) { SY.again = false; sySoon(); }
+  }, function(err){
+    SY.busy = false; SY.again = false; SY.ok = false; SY.none = /PGRST205|42P01/.test(String(err && err.code)); console.warn('JP sync', err); syPaint();
+  });
+}
+function syPaint(f, c){
+  if (f) { document.querySelectorAll('[data-fav]').forEach(function(el){ var on = FAV.indexOf(el.dataset.fav) >= 0; el.classList.toggle('on', on); el.setAttribute('aria-pressed', on); if (el.classList.contains('favbtn')) el.lastChild.textContent = on ? ' 관심 상품에 저장됨' : ' 관심 상품 저장'; }); drawFavNav(); favDot(); }
+  if (c) drawCartBtn();
+  if (/^#\/(saved|trip)/.test(location.hash) && pathItemId() == null && pathBrandSlug() == null) { if (f) { var y = window.scrollY; tripPage(); window.scrollTo(0, y); } else { var l = document.getElementById('syLine'); if (l) l.outerHTML = syLine(); } }
+}
+function syLine(){
+  if (!syOn() || (BE && BE.mode !== 'sb') || (!BE && needsAuthNow())) return '<div id="syLine" hidden></div>'; /* 로그인 확인 전에는 비워 둔다 */
+  if (!RV.uid) return '<div class="sy" id="syLine"><span>카카오로 로그인하면 휴대폰과 컴퓨터에서 같은 목록이 보여요.</span><button type="button" data-login="1">로그인</button></div>';
+  return '<div class="sy' + (SY.ok ? ' ok' : '') + '" id="syLine" role="status"><span>' + (SY.ok ? '카카오 계정에 저장했어요. 다른 기기에서 로그인해도 같은 목록이 보여요.' : SY.ok === false ? '지금은 이 기기에만 저장돼 있어요. 잠시 뒤 다시 맞춰 볼게요.' : '목록을 맞추고 있어요…') + '</span></div>';
+}
+document.addEventListener('visibilitychange', function(){
+  if (document.visibilityState === 'hidden') { if (SY.timer) syNow(); }
+  else if (Date.now() - SY.at > 20000) syNow();
+});
 function drawFavNav(){ var a = document.getElementById('favNav'); if (a) a.innerHTML = '관심 상품' + (FAV.length ? '<span class="fc">' + FAV.length + '</span>' : ''); }
 function toggleFav(k){
   var i = FAV.indexOf(k); if (i >= 0) FAV.splice(i, 1); else FAV.push(k);
   try { localStorage.setItem('jp_fav', JSON.stringify(FAV)); } catch (e) {}
   var on = FAV.indexOf(k) >= 0;
   document.querySelectorAll('[data-fav]').forEach(function(el){ if (el.dataset.fav === k) { el.classList.toggle('on', on); el.setAttribute('aria-pressed', on); if (el.classList.contains('favbtn')) el.lastChild.textContent = on ? ' 관심 상품에 저장됨' : ' 관심 상품 저장'; } });
-  favSync(); favDot(); drawFavNav(); if (pathItemId() != null) { var fb = document.querySelector('.dact'), fo = fb && fb.nextElementSibling; if (fo && fo.classList.contains('fp')) fo.remove(); if (fb && on && favItem(k)) fb.insertAdjacentHTML('afterend', favNote(favItem(k))); }
+  favSync(); sySoon(); favDot(); drawFavNav(); if (pathItemId() != null) { var fb = document.querySelector('.dact'), fo = fb && fb.nextElementSibling; if (fo && fo.classList.contains('fp')) fo.remove(); if (fb && on && favItem(k)) fb.insertAdjacentHTML('afterend', favNote(favItem(k))); }
   toast(on ? '관심 상품에 저장했습니다' : '관심 상품에서 뺐습니다');
   if (/^#\/(saved|trip)/.test(location.hash)) { var yF = window.scrollY; tripPage(); window.scrollTo(0, yF); }
 }
@@ -912,13 +981,13 @@ function miniSearch(){
 function tripPage(){
   var L = FAV.map(function(k){ return ALL.filter(function(d){ return ckey(d) === k; })[0]; }).filter(Boolean);
   var sv = L.filter(function(d){ return d.both && d.save > 0; }).reduce(function(a, d){ return a + d.save; }, 0);
-  var h = '<div class="wrap trippg">' + miniSearch() + '<div class="sr-top"><h1>내 여행</h1></div><p class="lead">담은 상품, 관심 상품, 출국 전 할 일을 한곳에 모았어요.</p>';
+  var h = '<div class="wrap trippg">' + miniSearch() + '<div class="sr-top"><h1>내 여행</h1></div><p class="lead">담은 상품, 관심 상품, 출국 전 할 일을 한곳에 모았어요.</p>' + syLine();
   h += '<section class="tp-sec" id="tpCart"><div class="tp-h"><h2>쇼핑 리스트</h2></div><div class="hcart" id="homeCartBox">' + homeCartInner() + '</div></section>';
   h += '<section class="tp-sec" id="tpFav"><div class="tp-h"><h2>관심 상품</h2>' + (L.length ? '<span>저장 ' + L.length + '개' + (sv ? ' · 모두 일본에서 사면 <em>' + fmt(sv) + '원</em> 절약' : '') + '</span>' : '') + '</div>';
   var dr = favDrops(), jd = dr.reduce(function(a, d){ return a - Math.min(0, favChg(d).jp); }, 0);
   L = dr.concat(L.filter(function(d){ return dr.indexOf(d) < 0; })); /* 내려간 상품을 앞에 */
   if (dr.length) h += '<p class="fp-sum">저장한 뒤 <em>' + dr.length + '개</em>의 가격이 내려갔어요.' + (jd ? ' 내려간 일본 가격을 모두 더하면 <em>' + fmt(jd) + '원</em>이에요.' : '') + '</p>';
-  h += L.length ? '<button type="button" class="chip" data-act="favAll">모두 쇼핑 리스트에 담기</button><div class="grid bp-grid">' + L.map(function(d){ return cardBrandItem(d, favNote(d)); }).join('') + '</div><p class="note">관심 상품은 이 기기의 브라우저에 저장됩니다. 가격을 다시 확인할 때마다 저장한 날과 비교해 보여 드려요. 환율만 바뀐 때는 2% 이상 움직였을 때 알려 드려요.</p>'
+  h += L.length ? '<button type="button" class="chip" data-act="favAll">모두 쇼핑 리스트에 담기</button><div class="grid bp-grid">' + L.map(function(d){ return cardBrandItem(d, favNote(d)); }).join('') + '</div><p class="note">' + (RV.uid && SY.ok ? '' : '관심 상품은 이 기기의 브라우저에 저장됩니다. ') + '가격을 다시 확인할 때마다 저장한 날과 비교해 보여 드려요. 환율만 바뀐 때는 2% 이상 움직였을 때 알려 드려요.</p>'
     : '<div class="tp-empty"><p>아직 저장한 상품이 없어요. 상품 사진 오른쪽 위의 하트를 누르면 여기에 모여요.</p><a href="#/brands">브랜드에서 찾아보기 →</a></div>';
   h += '</section>';
   h += '<section class="tp-sec" id="tpChk">' + checklistHtml(false, true) + '</section>';
@@ -1931,7 +2000,7 @@ function customs(list){
 }
 var CART = []; try { CART = JSON.parse(localStorage.getItem('jp_cart') || '[]'); } catch (e) { CART = []; }
 function ckey(d){ return d.brand + '|' + d.code; }
-function saveCart(){ try { localStorage.setItem('jp_cart', JSON.stringify(CART)); } catch (e) {} drawCartBtn(); }
+function saveCart(){ try { localStorage.setItem('jp_cart', JSON.stringify(CART)); } catch (e) {} drawCartBtn(); sySoon(); }
 function cartItems(){ return CART.map(function(k){ return ALL.filter(function(d){ return ckey(d) === k; })[0]; }).filter(function(d){ return d && d.yen; }); }
 function toggleCart(id){
   var d = ALL[id]; if (!d) return; var k = ckey(d), i = CART.indexOf(k);
@@ -2330,7 +2399,8 @@ var PF_FROM = Date.parse('2026-12-31T00:00:00+09:00');
 /* 운영자가 먼저 시험할 때: 주소 뒤에 ?pf=1 을 붙여 한 번 들어온 브라우저에서는 시행일 전에도 편집 버튼이 보인다 */
 var PF_EARLY = false;
 try { if (/[?&]pf=1(&|$)/.test(location.search)) localStorage.setItem('jp_pf', '1'); PF_EARLY = localStorage.getItem('jp_pf') === '1'; } catch (e) {}
-function pfOpen(){ var live = /^(www\.)?kirakira-jp\.shop$|^kirakira-3f0c2\.(web\.app|firebaseapp\.com)$/.test(location.hostname); return !live || (RV.profOK === true && (PF_EARLY || Date.now() >= PF_FROM)); }
+var LIVE = /^(www\.)?kirakira-jp\.shop$|^kirakira-3f0c2\.(web\.app|firebaseapp\.com)$/.test(location.hostname);
+function pfOpen(){ return !LIVE || (RV.profOK === true && (PF_EARLY || Date.now() >= PF_FROM)); }
 function nickBad(n){
   if (Array.from(n).length > 16) return '닉네임은 16자까지 쓸 수 있습니다.';
   if (/[\u0000-\u001F\u007F-\u009F\u200B-\u200F\u2028-\u202E\u2060-\u2064\uFEFF]/.test(n)) return '보이지 않는 글자가 들어 있습니다. 다시 입력해 주세요.';
@@ -2751,10 +2821,10 @@ function sbInit(){
   }
   function setUser(sess){
     var u = sess && sess.user;
-    RV.uid = u ? u.id : null; RV.authorKey = ''; RV.db = u ? BE : null; RV.assets = u ? BE : null; RV.owner = false; if (!u) RV.prof = null;
+    RV.uid = u ? u.id : null; RV.authorKey = ''; RV.db = u ? BE : null; RV.assets = u ? BE : null; RV.owner = false; if (!u) { RV.prof = null; SY.ok = null; syPaint(); }
     if (u) {
       sha256Hex16(u.id).then(function(k){ if (RV.uid === u.id) { RV.authorKey = k; rvRefresh(); } });
-      setTimeout(function(){ loadProf(u.id); sb.from('admins').select('user_id').eq('user_id', u.id).maybeSingle().then(function(r){ RV.owner = !!(r && r.data); rvRefresh(); }); }, 0);
+      setTimeout(function(){ loadProf(u.id); syPaint(); syNow(); sb.from('admins').select('user_id').eq('user_id', u.id).maybeSingle().then(function(r){ RV.owner = !!(r && r.data); rvRefresh(); }); }, 0);
     }
   }
   BE = {
@@ -2786,7 +2856,7 @@ function sbInit(){
       }).then(function(){ return sb.rpc('delete_my_account'); }).then(function(x){
         if (x && x.error) throw x.error;
         return sb.auth.signOut();
-      }).then(function(){ setUser(null); return load(); }).then(function(){ goHash('#/'); rvRefresh(); toast('<b>탈퇴가 끝났어요</b><span>후기와 사진, 프로필이 모두 삭제됐습니다. 그동안 고마웠어요.</span>'); }, function(err){
+      }).then(function(){ try { localStorage.removeItem('jp_sync'); } catch (e) {} setUser(null); return load(); }).then(function(){ goHash('#/'); rvRefresh(); toast('<b>탈퇴가 끝났어요</b><span>후기와 사진, 프로필이 모두 삭제됐습니다. 그동안 고마웠어요.</span>'); }, function(err){
         console.warn('JP withdraw', err); alert('탈퇴를 끝내지 못했습니다. 잠시 후 다시 시도하거나 icamin343@gmail.com으로 요청해 주세요.'); mePage();
       });
     },
@@ -2887,7 +2957,7 @@ document.addEventListener('click', function(e){
   if (e.target.closest('[data-logout]')) { e.preventDefault(); if (BE && BE.logout) BE.logout(); return; }
   var wd = e.target.closest('[data-withdraw]');
   if (wd && BE && BE.withdraw) {
-    if (!wd.dataset.sure) { wd.dataset.sure = '1'; wd.textContent = '정말 탈퇴할까요? 후기와 사진, 프로필이 모두 삭제됩니다. 한 번 더 누르면 탈퇴합니다.'; setTimeout(function(){ delete wd.dataset.sure; wd.textContent = '회원 탈퇴'; }, 6000); return; }
+    if (!wd.dataset.sure) { wd.dataset.sure = '1'; wd.textContent = '정말 탈퇴할까요? 후기와 사진, 프로필, 계정에 저장한 목록이 모두 삭제됩니다. 한 번 더 누르면 탈퇴합니다.'; setTimeout(function(){ delete wd.dataset.sure; wd.textContent = '회원 탈퇴'; }, 6000); return; }
     wd.disabled = true; wd.textContent = '탈퇴 처리 중…'; BE.withdraw();
   }
 });
@@ -2989,19 +3059,27 @@ function welcome(){
   var seen = ''; try { seen = localStorage.getItem('jp_hi') || ''; } catch (e) {}
   if (seen === 'off' || seen === hiToday()) { hiDone = true; return; }
   if (/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return; /* 검색하는 중에는 끼어들지 않는다 */
-  var d = document.createElement('dialog'); if (!d.showModal) return;
+  guideDlg(true);
+}
+/* 인사와 사용 방법. first=false 는 화면 아래 「사용 방법」을 눌러 연 때 */
+function guideDlg(first){
+  var d = document.createElement('dialog'); if (!d.showModal || document.querySelector('dialog[open]')) return;
   hiDone = true; d.className = 'pf hi'; d.id = 'hiDlg'; d.setAttribute('aria-labelledby', 'hiH');
+  var ST = [['찾아보기', '브랜드나 품번을 검색하거나, 절약률 순위에서 골라 보세요.'], ['비교하기', '상품을 누르면 한국 가격과 세금을 돌려받은 일본 가격이 나란히 나와요.'], ['담아 두기', '쇼핑 리스트에 담으면 면세 한도 $800와 세금까지 계산해 드려요.'], ['일본에서 쓰기', '매장 지도로 찾아가서, 재고를 묻는 일본어 문장을 직원에게 보여 주세요.']];
   d.innerHTML = '<div class="hi-pic" aria-hidden="true">' + ['shoes', 'cat', 'bag'].map(function(k){ return '<img src="' + absAsset('img/avatar/' + k + '.webp') + '" alt="" width="240" height="240">'; }).join('') + '</div>' +
-    '<h2 id="hiH" tabindex="-1" autofocus>클릭해 주셔서 감사합니다!</h2><p>매일매일 발전해 나가겠습니다!</p>' +
-    '<div class="pf-a"><button type="button" data-hi="off">다시 보지 않기</button><button type="button" class="ok" data-hi="day">닫기</button></div>';
+    (first ? '<h2 id="hiH" tabindex="-1" autofocus>클릭해 주셔서 감사합니다!</h2><p>매일매일 발전해 나가겠습니다!</p>' : '<h2 id="hiH" tabindex="-1" autofocus>키라키라 사용 방법</h2>') +
+    '<div class="hi-what"><b>키라키라는 이런 사이트예요</b><span>일본 브랜드 옷과 가방을 일본에서 사면 한국보다 얼마나 아끼는지 비교해 드려요. 물건을 팔지는 않아요.</span></div>' +
+    '<ol class="hi-how">' + ST.map(function(x, i){ return '<li><i aria-hidden="true">' + (i + 1) + '</i><div><b>' + x[0] + '</b><span>' + x[1] + '</span></div></li>'; }).join('') + '</ol>' +
+    '<div class="pf-a' + (first ? '' : ' one') + '">' + (first ? '<button type="button" data-hi="off">다시 보지 않기</button>' : '') + '<button type="button" class="ok" data-hi="day">닫기</button></div>';
   var keep = hiToday();
   d.addEventListener('click', function(e){
     var b = e.target.closest('[data-hi]');
     if (b) { if (b.dataset.hi === 'off') keep = 'off'; d.close(); } else if (e.target === d) { var r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); }
   });
-  d.addEventListener('close', function(){ try { localStorage.setItem('jp_hi', keep); } catch (e) {} d.remove(); });
+  d.addEventListener('close', function(){ if (first) try { localStorage.setItem('jp_hi', keep); } catch (e) {} d.remove(); });
   document.body.appendChild(d); d.showModal();
 }
+document.addEventListener('click', function(e){ if (e.target.closest('[data-guide]')) { e.preventDefault(); guideDlg(false); } });
 setTimeout(welcome, 900);
 window.addEventListener('hashchange', function(){ setTimeout(welcome, 900); });
 window.__jpApplyFx = function(newFx){
