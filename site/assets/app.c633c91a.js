@@ -487,7 +487,7 @@ function miniThumb(d){
   return '<span class="mi" style="background:' + iconBg(d.cat) + '">' + iconSvg(d.cat, 30) + '</span>';
 }
 function badgeOf(d){
-  if (d.both) return d.save > 0 ? ['<span class="badge" style="background:#E50914;color:#fff">' + Math.round(d.pct) + '% 절약</span>'] : ['<span class="badge" style="background:#F6F6F6;color:#111111">한국이 저렴</span>'];
+  if (d.both) return d.save > 0 ? ['<span class="svp"><b>' + Math.round(d.pct) + '%</b><small>절약</small></span>'] : ['<span class="badge" style="background:#F6F6F6;color:#111111">한국이 저렴</span>'];
   if (d.yen) return ['<span class="badge" style="background:' + (d.official==='jp'?'#F4F4F4;color:#111111':'#F6F6F6;color:#262421') + '">일본 ' + fmt(d.jp) + '원</span>'];
   return ['<span class="badge" style="background:#F6F6F6;color:#262421">한국 ' + fmt(d.kr) + '원</span>'];
 }
@@ -574,7 +574,7 @@ function cardRank(d, i){
   return '<a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><div class="rank-row"><span class="rank-pill' + rc + '">' + (i+1) + '위</span><span class="rank-br">' + esc(d.ko) + '</span></div><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + '<span class="pct">' + Math.round(d.pct) + '<span class="pct-sym">%</span><small>절약</small></span><div class="rows">' +
     '<div class="row r-kr"><span class="rl"><span class="rl-pc">' + krbLabel(d) + '</span><span class="rl-mb">한국가<small class="rl-src">' + esc(krShopShort(d)) + '</small></span></span><span class="strike rv-p">' + fmt(d.krb) + '원</span></div>' +
     '<div class="row r-jp"><span class="rl"><span class="rl-pc">' + jpcLabel(d) + '</span><span class="rl-mb">일본가' + (jpSub ? '<small class="rl-src">' + esc(jpSub) + '</small>' : '') + '</span></span><strong class="rv-p">' + fmt(d.jpc) + '원</strong></div>' +
-    '<div class="row r-sv"><span class="rl red-t" style="font-weight:700"><span class="rl-pc">절약 금액</span><span class="rl-mb">절약</span></span><strong class="red-t rv-p" style="font-weight:900">' + fmt(d.save) + '원</strong></div>' +
+    '<div class="row r-sv"><span class="rl red-t" style="font-weight:600"><span class="rl-pc">절약 금액</span><span class="rl-mb">절약</span></span><strong class="red-t rv-p" style="font-weight:600">' + fmt(d.save) + '원</strong></div>' +
     '</div></div></a>';
 }
 function rowRank(d, i){
@@ -590,7 +590,7 @@ function rowRank(d, i){
     '<div class="rr-s"><b>' + Math.round(d.pct) + '<i>%</i></b><small>' + fmt(d.save) + '원<br>절약</small></div></a>';
 }
 function cardJp(d){
-  return '<a class="card" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span><div class="rows"><div class="row"><span>일본 정가</span><span>¥' + d.yen.toLocaleString('ja-JP') + '</span></div><div class="row" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh)"><span style="font-weight:700">일본가 <small class="rl-src">면세 환급 후</small></span><strong style="font-weight:900">' + fmt(d.jp) + '원</strong></div></div></div></a>';
+  return '<a class="card" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span><div class="rows"><div class="row"><span>일본 정가</span><span>¥' + d.yen.toLocaleString('ja-JP') + '</span></div><div class="row" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh)"><span style="font-weight:600">일본가 <small class="rl-src">면세 환급 후</small></span><strong style="font-weight:600">' + fmt(d.jp) + '원</strong></div></div></div></a>';
 }
 function brandStats(){
   var out = [];
@@ -693,21 +693,21 @@ function cardBrandItem(d, note){
     body = '<span class="pct">' + Math.round(d.pct) + '<span class="pct-sym">%</span><small>절약</small></span><div class="rows">' +
       '<div class="row r-kr"><span class="rl"><span class="rl-pc">' + krbLabel(d) + '</span><span class="rl-mb">한국가<small class="rl-src">' + esc(krShopShort(d)) + '</small></span></span><span class="strike rv-p">' + fmt(d.krb) + '원</span></div>' +
       '<div class="row r-jp"><span class="rl"><span class="rl-pc">' + jpcLabel(d) + '</span><span class="rl-mb">일본가' + (jpSub ? '<small class="rl-src">' + esc(jpSub) + '</small>' : '') + '</span></span><strong class="rv-p">' + fmt(d.jpc) + '원</strong></div>' +
-      '<div class="row r-sv"><span class="rl red-t" style="font-weight:700"><span class="rl-pc">절약 금액</span><span class="rl-mb">절약</span></span><strong class="red-t rv-p" style="font-weight:900">' + fmt(d.save) + '원</strong></div>' +
+      '<div class="row r-sv"><span class="rl red-t" style="font-weight:600"><span class="rl-pc">절약 금액</span><span class="rl-mb">절약</span></span><strong class="red-t rv-p" style="font-weight:600">' + fmt(d.save) + '원</strong></div>' +
       '</div>';
   } else if (d.both) {
     var diff = Math.round(d.jpc - d.krb);
     body = '<span class="bp-krlose">한국이 저렴</span><div class="rows">' +
       '<div class="row r-kr"><span class="rl"><span class="rl-pc">' + krbLabel(d) + '</span><span class="rl-mb">한국가<small class="rl-src">' + esc(krShopShort(d)) + '</small></span></span><strong class="rv-p">' + fmt(d.krb) + '원</strong></div>' +
       '<div class="row r-jp"><span class="rl"><span class="rl-pc">' + jpcLabel(d) + '</span><span class="rl-mb">일본가' + (jpSub ? '<small class="rl-src">' + esc(jpSub) + '</small>' : '') + '</span></span><span class="rv-p">' + fmt(d.jpc) + '원</span></div>' +
-      '<div class="row r-sv"><span class="rl" style="font-weight:700;color:#595959"><span class="rl-pc">한국이 저렴</span><span class="rl-mb">차이</span></span><strong class="rv-p" style="color:#111">' + (diff > 0 ? '+' + fmt(diff) + '원' : '동일') + '</strong></div>' +
+      '<div class="row r-sv"><span class="rl" style="font-weight:600;color:#595959"><span class="rl-pc">한국이 저렴</span><span class="rl-mb">차이</span></span><strong class="rv-p" style="color:#111">' + (diff > 0 ? '+' + fmt(diff) + '원' : '동일') + '</strong></div>' +
       '</div>';
   } else {
     var krTxt = d.official === 'jp' ? '판매처 없음' : '확인 중';
     body = '<div class="rows">' +
       '<div class="row r-kr"><span class="rl"><span class="rl-pc">한국가</span><span class="rl-mb">한국가</span></span><strong class="rv-p" style="color:' + (d.official === 'jp' ? 'var(--blue)' : '#595959') + '">' + krTxt + '</strong></div>' +
       (d.yen ? '<div class="row"><span class="rl"><span class="rl-pc">일본 정가</span><span class="rl-mb">일본 정가</span></span><span class="rv-p">¥' + d.yen.toLocaleString('ja-JP') + '</span></div>' : '') +
-      (d.jp ? '<div class="row r-sv"><span class="rl" style="font-weight:700"><span class="rl-pc">' + jpcLabel(d) + '</span><span class="rl-mb">일본가' + (jpSub ? '<small class="rl-src">' + esc(jpSub) + '</small>' : '') + '</span></span><strong class="rv-p" style="font-weight:900">' + fmt(d.jp) + '원</strong></div>' : '') +
+      (d.jp ? '<div class="row r-sv"><span class="rl" style="font-weight:600"><span class="rl-pc">' + jpcLabel(d) + '</span><span class="rl-mb">일본가' + (jpSub ? '<small class="rl-src">' + esc(jpSub) + '</small>' : '') + '</span></span><strong class="rv-p" style="font-weight:600">' + fmt(d.jp) + '원</strong></div>' : '') +
       '</div>';
   }
   var cbtn = d.yen ? '<button type="button" class="bp-cbtn' + (inC ? ' on' : '') + '" data-cart="' + d.id + '">' + (inC ? '✓ 쇼핑 리스트 담김' : '+ 쇼핑 리스트') + '</button>' : '';
@@ -948,7 +948,7 @@ function home(scrollTo){
     var hasCmp = mine.some(function(d){ return d.both; });
     var best = rk.length ? '최대 ' + Math.round(rk[0].pct) + '% 절약' : (hasCmp ? '한국이 더 저렴' : (b.official === 'jp' ? '일본 전용 가격' : '일본가만 안내 · 한국가 확인 중'));
     var bestColor = rk.length ? 'var(--red-txt)' : (b.official === 'jp' ? 'var(--blue)' : '#595959');
-    return '<a class="bt" href="' + brandHref(b.key) + '" data-bt="' + esc(b.key) + '">' + (logoOf(b.key) ? '<span class="blogo"><img src="' + logoOf(b.key) + '" alt="' + esc(b.key) + ' 로고" loading="lazy"></span>' : '<span class="en">' + esc(b.key) + '</span>') + '<span class="ko">' + esc(b.ko) + '</span><span class="ct">상품 ' + mine.length + '개 · ' + (hasCmp ? '비교 ' + mine.filter(function(d){ return d.both; }).length + '개' : '일본가 안내') + '</span>' + offBadges(b.official) + '<span style="margin-top:6px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:800;color:' + bestColor + '">' + best + '</span></a>';
+    return '<a class="bt" href="' + brandHref(b.key) + '" data-bt="' + esc(b.key) + '">' + (logoOf(b.key) ? '<span class="blogo"><img src="' + logoOf(b.key) + '" alt="' + esc(b.key) + ' 로고" loading="lazy"></span>' : '<span class="en">' + esc(b.key) + '</span>') + '<span class="ko">' + esc(b.ko) + '</span><span class="ct">상품 ' + mine.length + '개 · ' + (hasCmp ? '비교 ' + mine.filter(function(d){ return d.both; }).length + '개' : '일본가 안내') + '</span>' + offBadges(b.official) + '<span style="margin-top:6px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:600;color:' + bestColor + '">' + best + '</span></a>';
   }
   var bSummary = '브랜드 ' + PJ.brands.length + '곳, 상품 ' + ct.total + '개를 비교합니다. 일본 매장 ' + allStores().length + '곳은 매장 지도에서 볼 수 있어요.';
   h += '<section class="blk" id="brands"><div class="wrap"><div class="sh"><span class="no">03 · BRANDS</span><h2>등록된 브랜드</h2></div><p class="lead">' + bSummary + '</p><div class="brands">' + (scrollTo === 'brands' ? mainBrands : mainBrands.slice(0, 10)).map(brandCardHtml).join('') + '</div>' +
@@ -1223,7 +1223,7 @@ function detail(id){
   if (s.note) h += noteBox('info', '가격 안내', esc(s.note));
   if (s.rare) h += noteBox('info', '한정판', esc(s.rare));
   h += '<details class="fold"><summary><span><b>' + (s.both ? '한국 다른 가격으로 계산하기' : '한국 가격 찾아보기') + '</b><small>KREAM · 네이버쇼핑 · 무신사' + (s.both ? ' · 할인 가정' : '') + '</small></span></summary>' + kCheck(s, jpOnly) + '</details>';
-  if (s.yen) h += '<details class="fold"><summary><span><b>계산 자세히 보기</b><small>결제 ' + fmt(won) + '원 − 환급 ' + fmt(won - s.jp) + '원</small></span></summary><div class="calc"><div class="row"><span>① 매장에서 결제 (세금 포함 ¥' + s.yen.toLocaleString('ja-JP') + ')</span><span>' + fmt(won) + '원</span></div><div class="row"><span>② 출국 때 세관 확인 후 돌려받는 소비세' + (s.yen < 5500 ? ' (합산 5,000엔↑ 조건)' : '') + '</span><span style="color:var(--ink);font-weight:700">−' + fmt(won - s.jp) + '원</span></div><div class="row tot"><span>일본 실구매가 (환급 후)</span><span>' + fmt(s.jp) + '원</span></div><div class="row fee"><span>일반 신용카드로 내면 해외 결제 수수료 약 1.35%가 더 붙습니다. 트래블카드는 0%입니다.</span><span>+' + fmt(won * 0.0135) + '원</span></div><div class="row fee" style="border-top:0;margin-top:0;padding-top:0"><span>환율 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원 (' + dt(FX.date) + ')</span><span></span></div></div></details>';
+  if (s.yen) h += '<details class="fold"><summary><span><b>계산 자세히 보기</b><small>결제 ' + fmt(won) + '원 − 환급 ' + fmt(won - s.jp) + '원</small></span></summary><div class="calc"><div class="row"><span>① 매장에서 결제 (세금 포함 ¥' + s.yen.toLocaleString('ja-JP') + ')</span><span>' + fmt(won) + '원</span></div><div class="row"><span>② 출국 때 세관 확인 후 돌려받는 소비세' + (s.yen < 5500 ? ' (합산 5,000엔↑ 조건)' : '') + '</span><span style="color:var(--ink);font-weight:600">−' + fmt(won - s.jp) + '원</span></div><div class="row tot"><span>일본 실구매가 (환급 후)</span><span>' + fmt(s.jp) + '원</span></div><div class="row fee"><span>일반 신용카드로 내면 해외 결제 수수료 약 1.35%가 더 붙습니다. 트래블카드는 0%입니다.</span><span>+' + fmt(won * 0.0135) + '원</span></div><div class="row fee" style="border-top:0;margin-top:0;padding-top:0"><span>환율 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원 (' + dt(FX.date) + ')</span><span></span></div></div></details>';
   if (s.yen) {
     var c1 = customs([{v: s.jp, cat: s.cat}]), inC = CART.indexOf(ckey(s)) >= 0;
     if (c1.noUsd) {
@@ -1382,7 +1382,7 @@ function siPrice(d){
   return '<span class="si-p"><i>일본 가격 확인 중</i></span>';
 }
 function siStock(d){
-  if (soldOut(d)) return '<span class="si-st"><em>' + (gone(d) ? '온라인 판매 페이지 없음' : '온라인 품절') + '</em></span>';
+  if (soldOut(d)) return '<span class="si-st"><em class="w">' + (gone(d) ? '온라인 판매 페이지 없음' : '온라인 품절') + '</em></span>';
   var L = (d.jpStock || []).filter(function(x){ return x && x.s; });
   if (!L.length) return '';
   var ok = L.filter(function(x){ return x.ok; }).length;
@@ -1693,7 +1693,7 @@ function openReport(init){
 function reportPage(){
   var kinds = [['missing_item','없는 상품 추가 요청'],['price_fix','가격·환급가 수정'],['store_fix','일본 매장 정보 수정'],['other','기타 의견']];
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button>';
-  h += '<div class="st-top"><div><span class="no" style="display:block;font-family:var(--font-system);font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:700;letter-spacing:.16em;color:#595959">REPORT · 상품·가격 제보</span><h1 class="disp">없는 상품 · 가격 제보하기</h1></div></div>';
+  h += '<div class="st-top"><div><span class="no" style="display:block;font-family:var(--font-system);font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;letter-spacing:.16em;color:#595959">REPORT · 상품·가격 제보</span><h1 class="disp">없는 상품 · 가격 제보하기</h1></div></div>';
   h += '<p class="lead">찾는 일본 브랜드나 모델명이 없거나, 가격이 달라졌다면 알려 주세요. 로그인 없이도 10초 만에 제보할 수 있고, 공식 출처 확인 후 사이트에 반영합니다.</p>';
   if (RP.done) {
     h += '<div class="rp-box"><div class="rp-done"><h2>제보가 접수되었습니다!</h2><p>알려 주신 브랜드·상품의 공식 일본가와 한국가를 확인한 뒤 빠르게 반영할게요. 고맙습니다.</p><button type="button" class="st-cta" style="border:0;cursor:pointer" data-rpnew="1">다른 상품 또 제보하기</button></div></div></div>';
