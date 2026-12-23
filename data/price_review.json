@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "items": [
   {
    "i": 56,
@@ -14,26 +14,26 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
-   "i": 120,
-   "item": "OLD JOE PATINA HORSE-HIDE JEAN JACKET",
+   "i": 139,
+   "item": "VISVIM CORDURA 22L",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 429)"
   },
   {
-   "i": 121,
-   "item": "OLD JOE PATINA DEERSKIN HERCULES JACKET",
+   "i": 142,
+   "item": "VISVIM WHYMPER BOOTS-FOLK",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 429)"
   },
   {
-   "i": 122,
-   "item": "OLD JOE PATINA DEERSKIN AUTOMOBILE COAT",
+   "i": 143,
+   "item": "VISVIM JUDD SHIRT S/S",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 429)"
   },
   {
-   "i": 125,
-   "item": "OLD JOE NEP GABARDINE CLUB JACKET",
+   "i": 145,
+   "item": "VISVIM SS 101X JKT DMGD-1010",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 429)"
   },
@@ -44,14 +44,44 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 429)"
   },
   {
+   "i": 149,
+   "item": "VISVIM IRIS DOWN JKT",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
+   "i": 150,
+   "item": "VISVIM SOCIAL SCULPTURE 01 WIDE DMGD-44",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
+   "i": 152,
+   "item": "VISVIM SKAGWAY LO",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
    "i": 155,
    "item": "VISVIM BEUYS TREKKER-FOLK",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
-   "i": 165,
-   "item": "VISVIM COURT SWEAT L/S",
+   "i": 159,
+   "item": "VISVIM COPLESTON FIELD PARKA 3L DMGD",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
+   "i": 169,
+   "item": "UNLIKELY Guide 2P Trousers Twill",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
+  },
+  {
+   "i": 181,
+   "item": "BEAUTIFUL PEOPLE lamb leather coach jacket",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 429)"
   },
@@ -62,12 +92,6 @@
    "reason": "가격이 44% 바뀜",
    "old": 99000,
    "new": 143000
-  },
-  {
-   "i": 183,
-   "item": "DESCENTE ALLTERRAIN L3L OVER SHELL JACKET",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
   },
   {
    "i": 194,
