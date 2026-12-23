@@ -1794,6 +1794,42 @@ section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
 .hi-how i{flex:none;width:26px;height:26px;border-radius:50%;background:#111;color:#fff;font:700 var(--t-footnote)/26px var(--font-system);font-style:normal;text-align:center}
 .hi-what span,.hi-how span{text-wrap:pretty}
 footer .flinks .flk{border:0;background:none;padding:0;margin:0;font-family:inherit;font-weight:inherit;font-size:13px;line-height:inherit;color:var(--n-2);text-decoration:none;cursor:pointer}
+/* 쇼핑 리스트: 동네별로 묶기 */
+.zb{margin-top:26px;padding-top:20px;border-top:1px solid #E6E6E6}
+.zb h3{margin:0;font-size:var(--t-title3);line-height:var(--t-title3-lh);font-weight:700}
+.zb-c{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.zb-c .chip[aria-pressed=true]{background:#111 !important;color:#fff !important}
+.zb-s{margin:14px 0 0;font-size:var(--t-subhead);line-height:1.5;color:#333;word-break:keep-all}
+.zb-s em{font-style:normal;font-weight:800;color:var(--red-txt)}
+.zb-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px;align-items:start}
+.zb-z{border:1px solid #E6E6E6;border-radius:16px;padding:16px;background:#fff}
+.zb-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.zb-h b{font-size:var(--t-body);line-height:1.4;font-weight:700;word-break:keep-all}
+.zb-h b small{display:block;font-size:var(--t-footnote);line-height:1.5;font-weight:500;color:#595959}
+.zb-h a{flex:none;font-size:var(--t-footnote);line-height:1.5;font-weight:700;color:#111;text-decoration:underline;text-underline-offset:3px}
+.zb-z ul{list-style:none;margin:10px 0 0;padding:0}
+.zb-z li{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #F0F0F0}
+.zb-z li>a{display:flex;gap:12px;align-items:center;min-width:0;color:#111;text-decoration:none;width:100%}
+.zb-t{min-width:0;flex:1}
+.zb-t strong{display:block;font-size:var(--t-subhead);line-height:1.4;font-weight:700;overflow-wrap:anywhere}
+.zb-t span{display:block;margin-top:2px;font-size:var(--t-footnote);line-height:1.45;color:#595959;word-break:keep-all}
+.zb-y{flex:none;font-size:var(--t-footnote);font-weight:700;font-variant-numeric:tabular-nums}
+.zb-m{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#F6F6F6;font-size:var(--t-footnote);line-height:1.55;color:#444;word-break:keep-all}
+@media (max-width:760px){.zb-g{grid-template-columns:1fr}}
+/* 최근 본 상품 */
+.rcs{margin-top:28px}
+.rcs-h{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.rcs-h h2{margin:0;font-size:var(--t-title3);line-height:var(--t-title3-lh);font-weight:700}
+.rcs-h button{border:0;background:none;min-height:36px;padding:4px 0;color:#595959;font:600 var(--t-footnote)/var(--t-footnote-lh) var(--font-system);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.rcs-l{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px;scrollbar-width:none}
+.rcs-l::-webkit-scrollbar{display:none}
+.rc{flex:0 0 136px;scroll-snap-align:start;color:#111;text-decoration:none;min-width:0}
+.rc-p{display:flex;align-items:center;justify-content:center;height:136px;border-radius:14px;overflow:hidden;background:#F4F4F4}
+.rc-p>*{width:100% !important;height:100% !important;margin:0 !important;border-radius:0 !important}
+.rc small{display:block;margin-top:8px;font-size:var(--t-caption);line-height:1.4;color:#595959;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rc b{display:block;font-size:var(--t-footnote);line-height:1.4;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rc em{display:block;margin-top:2px;font-style:normal;font-size:var(--t-footnote);line-height:1.4;font-weight:700;color:var(--red-txt)}
+.rc em.g{color:#595959;font-weight:600}
 /* 기기 연동 안내 줄 */
 .sy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:12px 16px;border-radius:14px;background:#F6F6F6;color:#444;font-size:var(--t-footnote);line-height:1.5;word-break:keep-all}
 .sy[hidden]{display:none}
