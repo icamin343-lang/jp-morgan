@@ -327,13 +327,44 @@ var FAV = []; try { FAV = JSON.parse(localStorage.getItem('jp_fav') || '[]'); } 
 var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.4-9.3-9.2C1.5 8 3.6 4.5 7.2 4.5c2 0 3.6 1.1 4.8 2.8 1.2-1.7 2.8-2.8 4.8-2.8 3.6 0 5.7 3.5 4.5 6.8-1.8 4.8-9.3 9.2-9.3 9.2z"/></svg>';
 function isFav(d){ return FAV.indexOf(ckey(d)) >= 0; }
 function favTag(d){ return '<span class="fav' + (isFav(d) ? ' on' : '') + '" role="button" tabindex="0" aria-pressed="' + isFav(d) + '" aria-label="관심 상품 ' + (isFav(d) ? '해제' : '저장') + '" data-fav="' + esc(ckey(d)) + '">' + HEART + '</span>'; }
+/* 관심 상품 가격 변화. jp_favp: 상품마다 저장한 날의 {j:일본 환급가(원), y:엔 정가, k:한국 최저가, t:날짜, sj·sk:마지막으로 「내 여행」에서 본 값} */
+var FAVP = {}; try { FAVP = JSON.parse(localStorage.getItem('jp_favp') || '{}') || {}; } catch (e) { FAVP = {}; }
+function favItem(k){ if (!favItem.m) { favItem.m = {}; ALL.forEach(function(d){ favItem.m[ckey(d)] = d; }); } return favItem.m[k]; }
+function favWon(d){ return Math.round(d.jpc || d.jp || 0); }
+function favDay(){ var d = new Date(), z = function(n){ return ('0' + n).slice(-2); }; return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()); }
+function favSync(){
+  var ch = false;
+  FAV.forEach(function(k){ var d = favItem(k), w = d && favWon(d); if (w && !FAVP[k]) { FAVP[k] = {j: w, y: d.yen || 0, k: Math.round(d.krb || 0), t: favDay(), sj: w, sk: Math.round(d.krb || 0)}; ch = true; } });
+  Object.keys(FAVP).forEach(function(k){ if (FAV.indexOf(k) < 0) { delete FAVP[k]; ch = true; } });
+  if (ch) favSave();
+}
+function favSave(){ try { localStorage.setItem('jp_favp', JSON.stringify(FAVP)); } catch (e) {} }
+/* 의미 있는 변화만 센다: 1,000원 이상. 엔 정가가 그대로인 환율 변화는 매일 조금씩 움직이므로 2% 이상일 때만 */
+function favDiff(now, was, sameYen){ var x = now - was; return was && now && Math.abs(x) >= Math.max(1000, sameYen ? was * .02 : 0) ? x : 0; }
+function favChg(d){
+  var p = FAVP[ckey(d)]; if (!p) return null;
+  var w = favWon(d), k = Math.round(d.krb || 0), same = (d.yen || 0) === p.y;
+  return {jp: favDiff(w, p.j, same), kr: favDiff(k, p.k), yen: (d.yen || 0) - p.y, t: p.t, fresh: favDiff(w, p.sj, same) < 0 || favDiff(k, p.sk) < 0};
+}
+function favNote(d){
+  var c = favChg(d); if (!c) return '';
+  var h = '';
+  if (c.jp) h += '<b class="' + (c.jp < 0 ? 'd' : '') + '">일본가 ' + fmt(Math.abs(c.jp)) + '원 ' + (c.jp < 0 ? '내려감' : '올라감') + '</b><span>' + (c.yen * c.jp > 0 ? '판매가 ¥' + Math.abs(c.yen).toLocaleString('ja-JP') + (c.yen < 0 ? ' 인하' : ' 인상') : '환율 변화') + '</span>';
+  if (c.kr) h += '<b class="' + (c.kr < 0 ? 'd' : '') + '">한국가 ' + fmt(Math.abs(c.kr)) + '원 ' + (c.kr < 0 ? '내려감' : '올라감') + '</b>';
+  return '<div class="fp' + (c.jp < 0 || c.kr < 0 ? ' dn' : '') + '">' + h + '<span>' + dt(c.t) + ' 저장' + (h ? '했을 때와 비교' : ' · 가격 그대로') + '</span></div>';
+}
+function favDrops(fresh){ return FAV.map(favItem).filter(function(d){ var c = d && favChg(d); return c && (c.jp < 0 || c.kr < 0) && (!fresh || c.fresh); }); }
+function favSeen(){ FAV.forEach(function(k){ var p = FAVP[k], d = favItem(k); if (p && d) { p.sj = favWon(d); p.sk = Math.round(d.krb || 0); } }); favSave(); favDot(); }
+function favDot(){ var on = favDrops(true).length > 0; document.querySelectorAll('#tripNav, #tripTab, .tabbar a[data-tab="trip"]').forEach(function(a){ a.classList.toggle('has-new', on); }); }
+function favAlert(){ var n = favDrops(true).length; return n ? '<a class="fp-al" href="/#/saved"><span>관심 상품 <em>' + n + '개</em>의 가격이 내려갔어요</span><i aria-hidden="true">→</i></a>' : ''; }
 function drawFavNav(){ var a = document.getElementById('favNav'); if (a) a.innerHTML = '관심 상품' + (FAV.length ? '<span class="fc">' + FAV.length + '</span>' : ''); }
 function toggleFav(k){
   var i = FAV.indexOf(k); if (i >= 0) FAV.splice(i, 1); else FAV.push(k);
   try { localStorage.setItem('jp_fav', JSON.stringify(FAV)); } catch (e) {}
   var on = FAV.indexOf(k) >= 0;
   document.querySelectorAll('[data-fav]').forEach(function(el){ if (el.dataset.fav === k) { el.classList.toggle('on', on); el.setAttribute('aria-pressed', on); if (el.classList.contains('favbtn')) el.lastChild.textContent = on ? ' 관심 상품에 저장됨' : ' 관심 상품 저장'; } });
-  drawFavNav(); toast(on ? '관심 상품에 저장했습니다' : '관심 상품에서 뺐습니다');
+  favSync(); favDot(); drawFavNav(); if (pathItemId() != null) { var fb = document.querySelector('.dact'), fo = fb && fb.nextElementSibling; if (fo && fo.classList.contains('fp')) fo.remove(); if (fb && on && favItem(k)) fb.insertAdjacentHTML('afterend', favNote(favItem(k))); }
+  toast(on ? '관심 상품에 저장했습니다' : '관심 상품에서 뺐습니다');
   if (/^#\/(saved|trip)/.test(location.hash)) { var yF = window.scrollY; tripPage(); window.scrollTo(0, yF); }
 }
 document.addEventListener('click', function(e){
@@ -585,7 +616,7 @@ function storyAvatar(b){
 function brandStoriesHtml(list, label){
   return hwrap('<div class="stories" aria-label="' + esc(label || '브랜드 바로가기') + '">' + list.map(function(b){ return '<a class="story" href="' + brandHref(b.key) + '" data-brandlink="' + esc(b.key) + '"><span class="ring">' + storyAvatar(b) + '</span><span class="sn">' + esc(b.ko) + '</span></a>'; }).join('') + '</div>');
 }
-function cardBrandItem(d){
+function cardBrandItem(d, note){
   var inC = CART.indexOf(ckey(d)) >= 0;
   var jpSub = jpSubShort(d);
   var body = '';
@@ -611,7 +642,7 @@ function cardBrandItem(d){
       '</div>';
   }
   var cbtn = d.yen ? '<button type="button" class="bp-cbtn' + (inC ? ' on' : '') + '" data-cart="' + d.id + '">' + (inC ? '✓ 쇼핑 리스트 담김' : '+ 쇼핑 리스트') + '</button>' : '';
-  return '<div class="bp-cell"><a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + body + '</div></a>' + cbtn + '</div>';
+  return '<div class="bp-cell"><a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + body + '</div></a>' + (typeof note === 'string' ? note : '') + cbtn + '</div>';
 }
 function brandIntroHtml(b){
   var n = b.intro; if (!n) return '';
@@ -793,7 +824,7 @@ function home(scrollTo){
   var bothAll = ALL.filter(function(d){ return d.both && d.save > 0; });
   var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
   var isMobW = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
-  h += '<div class="wrap"><div class="searchbox"><label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (isMobW ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label>';
+  h += '<div class="wrap"><div class="searchbox">' + favAlert() + '<label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (isMobW ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label>';
   h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','오라리 셔츠'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
   h += '<div class="howc" aria-label="계산 방법"><span><b>한국 최저가</b>편집샵 판매가(할인 포함)와 KREAM 중 싼 쪽</span><span><b>일본 환급가</b>소비세 10%를 돌려받은 값</span><span><b>진짜 절약</b>$800 넘으면 관세까지 뺀 값</span></div>';
   h += '<p class="trust-line">평균 <b>' + avgAll + '% 절약</b> · 구매대행가 제외</p>';
@@ -884,18 +915,21 @@ function tripPage(){
   var h = '<div class="wrap trippg">' + miniSearch() + '<div class="sr-top"><h1>내 여행</h1></div><p class="lead">담은 상품, 관심 상품, 출국 전 할 일을 한곳에 모았어요.</p>';
   h += '<section class="tp-sec" id="tpCart"><div class="tp-h"><h2>쇼핑 리스트</h2></div><div class="hcart" id="homeCartBox">' + homeCartInner() + '</div></section>';
   h += '<section class="tp-sec" id="tpFav"><div class="tp-h"><h2>관심 상품</h2>' + (L.length ? '<span>저장 ' + L.length + '개' + (sv ? ' · 모두 일본에서 사면 <em>' + fmt(sv) + '원</em> 절약' : '') + '</span>' : '') + '</div>';
-  h += L.length ? '<button type="button" class="chip" data-act="favAll">모두 쇼핑 리스트에 담기</button><div class="grid bp-grid">' + L.map(cardBrandItem).join('') + '</div><p class="note">관심 상품은 이 기기의 브라우저에 저장됩니다.</p>'
+  var dr = favDrops(), jd = dr.reduce(function(a, d){ return a - Math.min(0, favChg(d).jp); }, 0);
+  L = dr.concat(L.filter(function(d){ return dr.indexOf(d) < 0; })); /* 내려간 상품을 앞에 */
+  if (dr.length) h += '<p class="fp-sum">저장한 뒤 <em>' + dr.length + '개</em>의 가격이 내려갔어요.' + (jd ? ' 내려간 일본 가격을 모두 더하면 <em>' + fmt(jd) + '원</em>이에요.' : '') + '</p>';
+  h += L.length ? '<button type="button" class="chip" data-act="favAll">모두 쇼핑 리스트에 담기</button><div class="grid bp-grid">' + L.map(function(d){ return cardBrandItem(d, favNote(d)); }).join('') + '</div><p class="note">관심 상품은 이 기기의 브라우저에 저장됩니다. 가격을 다시 확인할 때마다 저장한 날과 비교해 보여 드려요. 환율만 바뀐 때는 2% 이상 움직였을 때 알려 드려요.</p>'
     : '<div class="tp-empty"><p>아직 저장한 상품이 없어요. 상품 사진 오른쪽 위의 하트를 누르면 여기에 모여요.</p><a href="#/brands">브랜드에서 찾아보기 →</a></div>';
   h += '</section>';
   h += '<section class="tp-sec" id="tpChk">' + checklistHtml(false, true) + '</section>';
   h += '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
-  app.innerHTML = h;
+  app.innerHTML = h; favSeen();
 }
 function realLink(s){
   if (!s.url || gone(s)) return '';
   return '<a class="reallink" href="' + esc(s.url) + '" target="_blank" rel="noopener"><span>실제 제품 사진 보기<small>' + esc(s.urlShop || '일본 판매처') + ' 상품 페이지에서 색상·디테일을 확인하세요</small></span><span aria-hidden="true">↗</span></a>';
 }
-function simOf(s){ return ALL.filter(function(d){ return d.cat === s.cat && d.brand !== s.brand && d.both && d.save > 0; }).sort(function(a, b){ return soRank(a, b) || b.pct - a.pct; }).slice(0, 4); }
+function simOf(s){ return ALL.filter(function(d){ return d.cat === s.cat && d.brand !== s.brand && d.both && d.save > 0; }).sort(function(a, b){ return soRank(a, b) || b.pct - a.pct; }).reduce(function(o, d){ (o[0].length < 4 && !o[0].some(function(x){ return x.brand === d.brand; }) ? o[0] : o[1]).push(d); return o; }, [[], []]).reduce(function(a, x){ return a.concat(x); }, []).slice(0, 4); } /* 브랜드마다 하나씩 먼저, 모자라면 채운다 */
 document.addEventListener('click', function(e){ var t = e.target.closest('[data-jump]'); if (!t) return; e.preventDefault(); var el = document.getElementById(t.dataset.jump); if (el) el.scrollIntoView({behavior:'smooth', block:'start'}); });
 var KRSZ = {XXS:'80', XS:'85', S:'90', M:'95', L:'100', XL:'105', XXL:'110', '2XL':'110', XXXL:'115', '3XL':'115'};
 function sizeHelp(s){
@@ -1080,7 +1114,7 @@ function detail(id){
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button><div class="dtop dtop2"><div class="panel dl-a"><div class="dimg" data-rk="' + esc(ckey(s)) + '" data-cat="' + esc(s.it || '') + '" style="background:' + tileColor(s.brand) + ';color:' + tileFg(s.brand) + '">' + brandMark(s.brand, Math.round(tileSize(s.brand) * 1.5)) + '<span class="bk">' + esc(s.ko) + '</span><span class="ci">' + iconSvg(s.cat, 26) + '</span></div>';
   h += '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px"><a class="meta dbrand-link" href="' + brandHref(s.brand) + '" data-brandgo="' + esc(s.brand) + '">' + esc(s.brandLine) + '</a>' + offBadges(s.official) + '</div>';
   var nSt = storesOf('@' + s.id).length;
-  h += '<h1 class="dname">' + titleHtml(s) + '</h1>' + (itemOrig(s) ? '<div class="meta" style="margin-bottom:2px">' + esc(itemOrig(s)) + '</div>' : '') + '<div class="meta">품번 ' + esc(String(s.code || '').toUpperCase()) + ' · ' + esc(s.cat) + '</div><div class="dact"><button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button><button type="button" class="sharebtn" data-shareitem="' + s.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>공유하기</button></div>';
+  h += '<h1 class="dname">' + titleHtml(s) + '</h1>' + (itemOrig(s) ? '<div class="meta" style="margin-bottom:2px">' + esc(itemOrig(s)) + '</div>' : '') + '<div class="meta">품번 ' + esc(String(s.code || '').toUpperCase()) + ' · ' + esc(s.cat) + '</div><div class="dact"><button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button><button type="button" class="sharebtn" data-shareitem="' + s.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>공유하기</button></div>' + (isFav(s) ? favNote(s) : '');
   h += '</div>';
   var dlB = '<div class="panel dl-b"><div class="jump">' + (nSt ? '<a href="#buy" data-jump="buy">일본 매장 ' + nSt + '곳 · 지도</a>' : '') + '<a href="#reviews" data-jump="reviews">구매 후기</a>' + (simOf(s).length ? '<a href="#sim" data-jump="sim">비슷한 상품 비교</a>' : '') + '</div>' + specHtml(s) + sizeGuideHtml(s) + realLink(s) + '</div>';
   h += '<div class="panel dpanel">';
@@ -2045,9 +2079,9 @@ function checklistHtml(collapsible, guideLink){
     li('dep3', '화장품·식품은 일본에서 쓰지 않기', '쓰면 그 물건은 환급을 받을 수 없어요') +
     li('dep4', '영수증별로 산 물건 모두 챙기기', '하나라도 빠지면 그 영수증 전체가 환급되지 않아요') +
     li('dep2', '산 날부터 90일 안에 출국하기', '물건은 직접 가지고 나가야 해요') +
-    li('dep5', '면세로 산 물건은 들고 타기', '부친 짐은 세관에서 꺼내 보여 줄 수 없어요') +
-    li('dep6', '출국 날 공항에 여유 있게 도착하기', '세관 확인은 탑승 수속 전에 끝내야 해요') +
-    li('dep1', '짐 부치기 전에 세관부터 들르기', '여권과 산 물건이 필요해요') +
+    li('dep5', '산 물건을 꺼내기 쉽게 담기', '세관에서 물건을 보여 달라고 할 수 있어요') +
+    li('dep6', '출국 날 공항에 여유 있게 도착하기', '세관 확인을 받는 시간이 더 필요해요') +
+    li('dep1', '짐 부치기 전에 세관 확인부터 받기', '확인이 끝난 뒤에는 짐을 부쳐도 돼요') +
     li('kr1', '쇼핑 합계가 $800를 넘는지 확인하기', '넘으면 한국에 들어올 때 자진신고해요') +
     '</ul><p class="chk-done"' + (ckAll ? '' : ' hidden') + '>축하합니다! 할 일은 끝! 체크한 내용은 이 기기에 저장됩니다.</p><div class="chk-foot"><button type="button" class="chk-reset" data-taxchk-reset="1"' + (ckN ? '' : ' hidden') + '>체크 초기화</button></div></div>' +
     '<div class="chk-sec chk-warn"><h4>세관·환급 주의</h4><ul class="warn-list">' +
@@ -2945,7 +2979,8 @@ window.addEventListener('scroll', function(){ document.body.classList.toggle('sc
   var k = String(o.k || ''), u = /^\/(p\/\d+|b\/[^\/?#]+)\/$/.test(k) ? k + location.search : /^#\/[\w\/%.-]*$/.test(k) ? '/' + location.search + k : '';
   if (u) try { history.replaceState(null, '', u); } catch (e) {}
 })();
-route();
+favSync();
+route(); favDot();
 /* 첫 방문 감사 인사: 첫 화면에서만. 「닫기」는 오늘 하루, 「다시 보지 않기」는 계속 보이지 않는다 */
 var hiDone = /[?&](code|error|error_description)=/.test(location.search); /* 로그인하고 돌아온 때에는 띄우지 않는다 */
 function hiToday(){ var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
