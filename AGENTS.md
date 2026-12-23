@@ -110,7 +110,7 @@ save = krb − jpc,   pct = save / krb
   **사진·이메일을 "사용 안 함"으로 바꾸면 로그인이 깨진다(KOE205)** — Supabase 가 기본으로 요청하기 때문.
   바꾸려면 ① 코드에서 scopes 를 닉네임만 요청하도록 수정 → ② 배포 → ③ 카카오 설정 변경 → ④ 즉시 시험 순서.
 - Supabase Auth Kakao 설정 "Allow users without an email" 켜져 있음.
-- 상품 사진: 일본 판매처 6곳(DIVERSE CITY, HINOYA, COVERCHORD, FULLCOUNT 공식, CROUKA, 아마노자쿠) **사용 허락 받음**(운영자 확인). **국내 업체 사진은 쓰지 않는다.**
+- 상품 사진: 일본 판매처 6곳(DIVERSE CITY, HINOYA, COVERCHORD, FULLCOUNT 공식, CROUKA, 아마노자쿠)의 상품 사진. 사용은 **각 판매처에 문의하는 중**이며, 답을 받기 전에는 "허락받음"이라고 적지 않는다. 안 된다고 답한 곳의 사진은 바로 내린다. **국내 업체 사진은 쓰지 않는다.**
 
 ---
 
