@@ -9627,7 +9627,7 @@
       "name": "vintage leather riders jacket",
       "code": "1000402025",
       "cat": "재킷",
-      "yen": 99000,
+      "yen": 143000,
       "kr": 1700000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
@@ -9659,7 +9659,7 @@
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/bp_1000402025_01.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
+      "jpCheckedAt": "2026-12-23",
       "jpSoldOut": true,
       "jpSale": 99000,
       "jpStock": [
@@ -10715,7 +10715,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -10862,7 +10863,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11296,7 +11298,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS",
@@ -11366,7 +11369,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11411,7 +11415,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -11455,7 +11460,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -11498,7 +11504,8 @@
         }
       ],
       "jpStockAt": "2026-12-21",
-      "jpSoldOut": true
+      "jpSoldOut": true,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11586,7 +11593,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11631,7 +11639,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "CCU",
@@ -11784,7 +11793,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -11792,7 +11802,7 @@
       "code": "GM253-30445",
       "cat": "재킷",
       "yen": 132000,
-      "kr": 1288000,
+      "kr": 1648000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -11832,7 +11842,9 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "checkedAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12032,7 +12044,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -12124,7 +12137,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12259,7 +12273,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12308,7 +12323,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12348,7 +12364,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12400,7 +12417,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -12457,7 +12475,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS",
@@ -12510,7 +12529,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12624,7 +12644,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "OUTIL",
@@ -12673,7 +12694,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -12728,7 +12750,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -12994,7 +13017,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -13961,7 +13985,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -14102,7 +14127,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -14296,7 +14322,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -14412,7 +14439,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -14459,7 +14487,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -14611,7 +14640,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "REFOMED",
@@ -14718,7 +14748,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -14788,7 +14819,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -14796,7 +14828,7 @@
       "code": "S26SG059",
       "cat": "셔츠",
       "yen": 36300,
-      "kr": 335000,
+      "kr": 452000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -14837,7 +14869,9 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "checkedAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -14907,7 +14941,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -14972,7 +15007,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -15272,7 +15308,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -15397,7 +15434,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -15526,7 +15564,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -15632,7 +15671,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -15830,7 +15870,8 @@
         }
       ],
       "jpStockAt": "2026-12-21",
-      "jpSoldOut": true
+      "jpSoldOut": true,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -15869,7 +15910,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -15918,7 +15960,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16148,7 +16191,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16286,7 +16330,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -16336,7 +16381,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "REFOMED",
@@ -16389,7 +16435,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "IS-NESS",
@@ -16515,7 +16562,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -16731,7 +16779,8 @@
         }
       ],
       "jpStockAt": "2026-12-21",
-      "jpSoldOut": true
+      "jpSoldOut": true,
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "MFPEN",
@@ -16776,7 +16825,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -16859,7 +16909,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -16923,7 +16974,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -16971,7 +17023,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -17666,7 +17719,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -17734,7 +17788,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -17792,7 +17847,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -17907,7 +17963,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -18359,7 +18416,8 @@
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -18747,7 +18805,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "OUTIL",
@@ -18755,7 +18814,7 @@
       "code": "OU-P037",
       "cat": "팬츠",
       "yen": 48400,
-      "kr": 528000,
+      "kr": 683000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
@@ -18833,7 +18892,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "checkedAt": "2026-12-23"
     },
     {
       "brand": "MFPEN",
@@ -18882,7 +18942,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "IS-NESS",
@@ -18999,7 +19060,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -19064,7 +19126,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19113,7 +19176,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19170,7 +19234,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -19281,7 +19346,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -19337,7 +19403,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS",
@@ -19385,7 +19452,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "REFOMED",
@@ -19439,7 +19507,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19504,7 +19573,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19562,7 +19632,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19618,7 +19689,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -19699,7 +19771,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -19755,7 +19828,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19799,7 +19873,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -19923,7 +19998,7 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/01241446_61ee3d1d9c1f3_c81fe6c6-8ff5-45cf-b547-1d04c9c4ed68.jpg",
       "phs": "DIVERSE CITY",
-      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=21428",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=16008",
       "jpSoldOut": true,
       "jpCheckedAt": "2026-12-23",
       "jpStock": [
@@ -19932,7 +20007,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSale": 226100,
+      "checkedAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -20032,7 +20110,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "REFOMED",
@@ -20085,7 +20164,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -20150,7 +20230,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -20290,7 +20371,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -20960,7 +21042,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -20995,7 +21078,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -21072,7 +21156,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "GRAPHPAPER",
@@ -21103,7 +21188,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -21142,7 +21228,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "CIOTA",
@@ -21166,7 +21253,8 @@
       "krSale": 110600,
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -21197,7 +21285,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -21235,7 +21324,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "NANAMICA",
@@ -21279,7 +21369,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "FRESH SERVICE",
@@ -21320,7 +21411,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -21443,7 +21535,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "STILL BY HAND",
@@ -21498,7 +21591,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "STILL BY HAND",
@@ -21580,7 +21674,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "STILL BY HAND",
@@ -21662,7 +21757,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "OUTIL",
@@ -21700,7 +21796,8 @@
       "krSale": 422000,
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -23498,7 +23595,8 @@
       "krSale": 431900,
       "checkedAt": "2026-12-23",
       "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpGoneAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "AURALEE",
@@ -23540,7 +23638,8 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-23"
+      "jpStockAt": "2026-12-23",
+      "krSaleAt": "2026-12-23"
     },
     {
       "brand": "BLURHMS",

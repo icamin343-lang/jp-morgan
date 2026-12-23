@@ -387,14 +387,17 @@ def seo_shell(
 
 
 def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
-    """화면(template.html buildAll)과 같은 기준: 한국은 정가와 KREAM 최저가 중 낮은 값,
+    """화면(template.html buildAll)과 같은 기준: 한국은 판매가(할인 중이면 할인가)와 KREAM 최저가 중 낮은 값,
     일본은 환급가 + (한 상품만으로 $800 초과 시) 자진신고 예상 세금."""
     yen = it.get("yen")
     kr = it.get("kr")
     jp = yen * rate / 100 / 1.1 if yen else None
     km = (it.get("km") or {}).get("p")
-    km_low = bool(kr and km and km < kr)
-    krb = (km if km_low else kr) if kr else None
+    sale = it.get("krSale")
+    kr_now = sale if (kr and sale and sale < kr) else kr
+    km_low = bool(kr and km and km < kr_now)
+    krb = (km if km_low else kr_now) if kr else None
+    sale_low = bool(kr and not km_low and kr_now < kr)
     duty = 0.0
     if jp and usd and 800 <= usd <= 2500:
         lim = 800 * usd
@@ -414,7 +417,7 @@ def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
     both = bool(jp and kr)
     save = (krb - jpc) if both else None
     pct = (save / krb * 100) if both else None
-    return {"jp": jp, "krb": krb, "km_low": km_low, "duty": duty, "jpc": jpc, "both": both, "save": save, "pct": pct}
+    return {"jp": jp, "krb": krb, "km_low": km_low, "sale_low": sale_low, "duty": duty, "jpc": jpc, "both": both, "save": save, "pct": pct}
 
 
 def item_spa_shell(
@@ -579,7 +582,7 @@ def generate_seo_pages(
         rows_html = []
         for idx, it, jp, pct in both_list:
             sub_txt = (
-                f"한국 {fmt_won(it['kr'])}원 → 일본 환급 후 {fmt_won(jp)}원"
+                f"한국 {fmt_won(compare_vals(it, rate, usd)['krb'])}원 → 일본 환급 후 {fmt_won(jp)}원"
                 if (jp and it.get("kr"))
                 else (f"일본 환급 후 {fmt_won(jp)}원" if jp else f"한국 {fmt_won(it.get('kr', 0))}원")
             )
@@ -672,7 +675,7 @@ def generate_seo_pages(
             ssr_rows = "".join(
                 f'<li><a href="/p/{idx}/">{esc(it["name"])}</a> — 품번 {esc(it.get("code", ""))} · '
                 + (
-                    f"한국 {fmt_won(it['kr'])}원 → 일본 환급 후 {fmt_won(jp)}원"
+                    f"한국 {fmt_won(compare_vals(it, rate, usd)['krb'])}원 → 일본 환급 후 {fmt_won(jp)}원"
                     if (jp and it.get("kr"))
                     else (f"일본 환급 후 {fmt_won(jp)}원" if jp else f"한국 {fmt_won(it.get('kr', 0))}원")
                 )
@@ -769,7 +772,7 @@ def generate_seo_pages(
 
         is_jp_only_item = (b.get("official") == "jp") and not kr
         kr_lbl = "한국 KREAM 최저가" if cv["km_low"] else kr_short_label(it)
-        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else (it.get("ks") or "국내 판매처 기준"))
+        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"한국 편집샵 할인 중 · 정가 {fmt_won(kr)}원" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준"))
         kr_box = (
             f'<div class="box"><div class="lb">{esc(kr_lbl)}</div><div class="vl">{fmt_won(krb or 0)}원</div>'
             f'<div class="src">{esc(kr_src)}</div></div>'

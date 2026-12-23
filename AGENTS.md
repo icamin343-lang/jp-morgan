@@ -79,7 +79,7 @@ supabase/           DB 설정 SQL, Edge Function(product-photo)
 
 ```
 jp   = yen × rate / 100 / 1.1            # 일본 세금 포함가에서 소비세 10% 환급
-krb  = min(kr, KREAM km.p)               # 한국은 정가와 KREAM 최저가 중 싼 값
+krb  = min(kr, krSale, KREAM km.p)       # 한국은 정가·지금 할인가·KREAM 최저가 중 싼 값 (12/23 운영자 결정)
 duty = 한 상품이 $800 초과면 (jp − 800×usd) × 0.20 − 자진신고 감면 min(30%, 200,000원)
        (200만 원 이상 시계·가방은 개별소비세 포함 별도 식)
 jpc  = jp + duty
@@ -141,9 +141,10 @@ save = krb − jpc,   pct = save / krb
   매장별 실제 재고는 자료가 없다. 온라인 재고를 매장 재고처럼 쓰지 말 것.
 - **일본 가격 점검(12/23)**: 히노야는 약관상 자동 수집 금지라 사이트를 읽지 않는다. 브랜드 공식몰(store.toyo-enterprise.co.jp, warehouse-shop.jp, pbj-denim.jp, ironheart.jp)과 취급점으로 대조한다. 133개 중 40개 대조 완료, 3개 수정.
 - [ ] **슈가케인 `/p/457/`**: 공식몰 SC41947SW-429가 35,200엔이다. 같은 상품인지 확인.
-- [ ] **20% 넘게 바뀌어 보류된 5개 확인**: `/p/182/` `/p/220/` `/p/274/` `/p/338/` `/p/358/` (`data/price_review.json`).
 - [ ] **HTTP 0 오류 6개**: 주소의 특수문자(®, 일본어) 처리.
 - 상품 필드: `jpGone`(판매 페이지 404, 순위 제외, 다시 열리면 자동 해제), `phu`(사진 출처 링크. 가격 출처 `url`과 다를 때만).
+- [ ] **krUrl 상품명 대조**: 슬로우스테디클럽 181개 중 색상·가공이 다른 상품에 연결된 것이 있는지 확인 (`/p/358/`에서 발견).
+- 상품 필드: `krSale`·`krSaleAt`(한국 할인가와 확인일. 7일 넘게 재확인이 안 되면 자동 삭제).
 - [ ] **새 주소 확인**: `kirakira-jp.shop` 이 HTTPS 로 열리는지, Supabase Redirect URLs 에 넣은 뒤 카카오 로그인이 되는지
 
 ### 다음 작업

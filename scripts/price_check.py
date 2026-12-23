@@ -358,6 +358,12 @@ def main() -> int:
                     if side == "jp" and a.apply and "HTTP 404" in r["error"]:
                         it["jpGone"] = True
                         it.setdefault("jpGoneAt", day)
+                    # 한국 할인가를 7일 넘게 다시 확인하지 못했으면 지우고 정가로 돌아간다.
+                    if side == "kr" and a.apply and it.get("krSale"):
+                        old_day = dt.date.fromisoformat(str(it.get("krSaleAt") or "2000-01-01"))
+                        if (dt.date.fromisoformat(day) - old_day).days > 7:
+                            it.pop("krSale", None)
+                            it.pop("krSaleAt", None)
                     continue
                 if side == "jp" and r.get("soldOut") is not None:
                     if a.apply:
@@ -381,8 +387,10 @@ def main() -> int:
                 if side == "kr" and a.apply:
                     if r.get("sale"):
                         it["krSale"] = r["sale"]
+                        it["krSaleAt"] = day
                     else:
                         it.pop("krSale", None)
+                        it.pop("krSaleAt", None)
                 old, new = it.get(key) or 0, r["price"]
                 if side == "jp" and old and abs(new * 1.1 - old) / old < 0.005:
                     # 해외 IP(한국 등) 접속 시 Shopify가 소비세 10%를 뺀 금액을 내려주는 경우 기존 세금 포함 정가 유지
