@@ -103,7 +103,7 @@ save = krb − jpc,   pct = save / krb
   실제 사이트의 편집 버튼은 개인정보처리방침 시행일(`PF_FROM`, 12/31)부터 열린다. 미리보기에서는 바로 보인다.
   시행일 전에 시험할 때는 `/?pf=1#/me` 로 한 번 들어온다(그 브라우저에서만 열림).
 - **감사 인사 창(12/23, 운영자 요청)**: 첫 화면에서만 뜬다(`welcome`, 저장 이름 `jp_hi`). 상품·브랜드 화면에는 띄우지 않는다.
-  그림은 고개 숙여 인사하는 여행자 하나(`site/img/hi/bow.svg`, 움직임 줄이기 기기는 `bow-still.svg`). Treetop의 Surface Pack을 고친 것(CC BY 4.0)이라 창 아래 출처 한 줄을 지우면 안 된다(`image-credits.json` 의 `greeting`).
+  그림은 고개 숙여 인사하는 여행자 하나(`site/img/hi/greet.svg`, 움직임 줄이기 기기는 `greet-still.svg`). Treetop의 Surface Pack을 고친 것(CC BY 4.0)이라 창 아래 출처 한 줄을 지우면 안 된다(`image-credits.json` 의 `greeting`).
   명화 아이콘 4장은 Yan Liu 작품(CC BY 4.0)이라 편집 창의 출처 표시를 지우면 안 된다(`data/image-credits.json` 의 `avatars`).
 - **로그인 뒤 돌아갈 화면(12/23)**: `jp_after` 는 주소에 `code`·`error` 가 있을 때만, 첫 화면을 그리기 전에 쓴다. 로그인 이벤트에서 화면을 옮기지 말 것(보던 화면이 「내 여행」으로 저절로 바뀌던 원인).
 - **첫 화면 상품(12/23)**: `lbPool` 후보 30개를 섞어 4초마다 한 칸씩(큰 칸 포함) 바꾼다. 멈춤 버튼은 운영자 요청으로 없앴고, 가리키거나 만지면 쉰다. 체크리스트를 모두 끝내면 축하 창(`party`).

@@ -1776,19 +1776,22 @@ section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
 /* 첫 방문 감사 인사 창 */
 .hi{width:min(400px,calc(100vw - 32px));padding:22px 24px 24px;text-align:center}
 .hi[open]{animation:hiIn .35s var(--ease,ease-out) both}
-@keyframes hiIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes hiIn{from{opacity:0}}
 @media (prefers-reduced-motion:reduce){.hi[open]{animation:none}}
 .hi-pic{display:flex;justify-content:center;align-items:center;margin-bottom:20px}
 .hi-pic img{box-sizing:border-box;width:76px;height:76px;border-radius:50%;border:4px solid #fff;margin:0 -7px}
 .hi-pic img:nth-child(2){width:100px;height:100px;position:relative;z-index:1}
 .hi p{margin:10px 0 24px;font-size:var(--t-subhead);line-height:1.6;color:#444;text-wrap:balance}
 .hi{padding-bottom:0}
-.hi .pf-a{grid-template-columns:1fr 1fr;position:sticky;bottom:0;margin:0 -24px;padding:14px 24px 22px;background:#fff}
+.hi .pf-a{grid-template-columns:1fr 1fr;position:sticky;bottom:0;margin:0 -24px;padding:4px 24px 22px;background:#fff}
 .hi .pf-a.one{grid-template-columns:1fr}
 .hi p{margin-bottom:18px}
-.hi-bow{display:block;margin:0 0 12px}
-.hi-bow img{display:block;width:auto;height:clamp(124px,19svh,168px);margin:0 auto}
-.hi .pf-cr{margin:16px 0 0;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#666;text-wrap:pretty}
+.hi-bow{display:block;height:140px;height:clamp(116px,18svh,164px);margin:0 0 12px;overflow:hidden} /* 그림이 늦게 와도 글자가 밀리지 않게 자리를 먼저 잡는다 */
+.hi-bow img{display:block;width:auto;height:100%;aspect-ratio:52/59;margin:0 auto}
+.hi .pf-a::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:14px;background:linear-gradient(rgba(255,255,255,0),#fff);pointer-events:none}
+@media (min-width:760px){.hi{width:480px}.hi-bow{height:clamp(116px,calc(60svh - 308px),172px)}}
+@media (min-width:760px) and (max-height:700px){.hi{padding-top:18px}.hi-bow{height:92px;margin-bottom:8px}.hi .hi-how{gap:9px;margin-top:12px}.hi .hi-what{padding:11px 16px}.hi .pf-cr{margin-top:10px}}
+.hi .pf-cr{margin:14px 0 14px;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#666;text-wrap:pretty}
 .hi .pf-cr a{white-space:nowrap}
 .hi-what{padding:14px 16px;border-radius:14px;background:#F6F6F6;text-align:left}
 .hi h2+.hi-what{margin-top:16px}
@@ -5749,13 +5752,14 @@ function welcome(){
   if (/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return; /* 검색하는 중에는 끼어들지 않는다 */
   guideDlg(true);
 }
+/* 움직임을 줄인 기기에는 이미 숙인 멈춘 그림을 준다. 그림을 고치면 파일 이름도 바꾼다(img 는 1년 저장된다) */
+function hiPic(){ return absAsset('img/hi/greet' + (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? '-still' : '') + '.svg'); }
 /* 인사와 사용 방법. first=false 는 화면 아래 「사용 방법」을 눌러 연 때 */
 function guideDlg(first){
   var d = document.createElement('dialog'); if (!d.showModal || document.querySelector('dialog[open]')) return;
   hiDone = true; d.className = 'pf hi'; d.id = 'hiDlg'; d.setAttribute('aria-labelledby', 'hiH');
   var ST = [['찾아보기', '브랜드나 품번을 검색하거나, 절약률 순위에서 골라 보세요.'], ['비교하기', '상품을 누르면 한국 가격과 세금을 돌려받은 일본 가격이 나란히 나와요.'], ['담아 두기', '쇼핑 리스트에 담으면 면세 한도 $800와 세금까지 계산해 드려요.'], ['일본에서 쓰기', '매장 지도로 찾아가서, 재고를 묻는 일본어 문장을 직원에게 보여 주세요.']];
-  /* 고개 숙여 인사하는 여행자. 움직임을 줄인 기기에는 이미 숙인 멈춘 그림을 준다 */
-  d.innerHTML = '<picture class="hi-bow"><source media="(prefers-reduced-motion: reduce)" srcset="' + absAsset('img/hi/bow-still.svg') + '"><img src="' + absAsset('img/hi/bow.svg') + '" alt="여행 가방을 든 사람이 고개 숙여 인사하는 그림" width="260" height="295"></picture>' +
+  d.innerHTML = '<div class="hi-bow"><img src="' + hiPic() + '" alt="여행 가방을 든 사람이 고개 숙여 인사하는 그림" width="260" height="295"></div>' +
     (first ? '<h2 id="hiH" tabindex="-1" autofocus>클릭해 주셔서 감사합니다!</h2><p>매일매일 발전해 나가겠습니다!</p>' : '<h2 id="hiH" tabindex="-1" autofocus>키라키라 사용 방법</h2>') +
     '<div class="hi-what"><b>키라키라는 이런 사이트예요</b><span>일본 브랜드 옷과 가방을 일본에서 사면 한국보다 얼마나 아끼는지 비교해 드려요. 물건을 팔지는 않아요.</span></div>' +
     '<ol class="hi-how">' + ST.map(function(x, i){ return '<li><i aria-hidden="true">' + (i + 1) + '</i><div><b>' + x[0] + '</b><span>' + x[1] + '</span></div></li>'; }).join('') + '</ol>' +
@@ -5770,7 +5774,13 @@ function guideDlg(first){
   document.body.appendChild(d); d.showModal();
 }
 document.addEventListener('click', function(e){ if (e.target.closest('[data-guide]')) { e.preventDefault(); guideDlg(false); } });
-setTimeout(welcome, 900);
+/* 그림을 먼저 받아 두고 창을 연다. 2.5초 안에 오지 않으면 그림 없이라도 연다 */
+var hiReady = (function(){
+  var seen = ''; try { seen = localStorage.getItem('jp_hi') || ''; } catch (e) {}
+  if (hiDone || seen === 'off' || seen === hiToday() || !window.fetch || routeKey() !== '#/') return Promise.resolve();
+  return Promise.race([fetch(hiPic()).then(function(r){ return r.blob(); }).catch(function(){}), new Promise(function(ok){ setTimeout(ok, 2500); })]);
+})();
+setTimeout(function(){ hiReady.then(welcome); }, 900);
 window.addEventListener('hashchange', function(){ setTimeout(welcome, 900); });
 window.__jpApplyFx = function(newFx){
   if (!newFx || !(Number(newFx.rate) >= 500 && Number(newFx.rate) <= 1500)) return;
