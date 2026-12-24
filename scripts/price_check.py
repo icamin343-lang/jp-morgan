@@ -526,6 +526,7 @@ def main() -> int:
                     else:
                         it.pop("krSale", None)
                         it.pop("krSaleAt", None)
+                        it.pop("krSaleNote", None)
                 old, new = it.get(key) or 0, r["price"]
                 if side == "jp" and old and abs(new * 1.1 - old) / old < 0.005:
                     # 해외 IP(한국 등) 접속 시 Shopify가 소비세 10%를 뺀 금액을 내려주는 경우 기존 세금 포함 정가 유지
@@ -553,6 +554,7 @@ def main() -> int:
                 if it.get("krSale") and (dt.date.fromisoformat(day) - dt.date.fromisoformat(str(it.get("krSaleAt") or "2000-01-01"))).days > 7:
                     it.pop("krSale", None)
                     it.pop("krSaleAt", None)
+                    it.pop("krSaleNote", None)
         if not a.jp_only:
             REVIEW.write_text(json.dumps({"date": day, "items": review}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         lines += ["### 가격 확인",

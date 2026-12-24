@@ -1298,7 +1298,8 @@
       "jpFrom": "2026-12-24",
       "krSale": 405000,
       "krSaleAt": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSaleNote": "10% 쿠폰을 받은 가격"
     },
     {
       "brand": "FULLCOUNT",
@@ -1459,7 +1460,8 @@
       "jpFrom": "2026-12-24",
       "krSale": 558450,
       "krSaleAt": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSaleNote": "10% 쿠폰을 받은 가격"
     },
     {
       "brand": "FULLCOUNT",
@@ -1668,7 +1670,8 @@
       "jpFrom": "2026-12-24",
       "krSale": 160650,
       "krSaleAt": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSaleNote": "10% 쿠폰을 받은 가격"
     },
     {
       "brand": "FULLCOUNT",
@@ -1738,7 +1741,8 @@
       "jpCheckedAt": "2026-12-23",
       "krSale": 382500,
       "krSaleAt": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSoldOut": true
     },
     {
       "brand": "FULLCOUNT",
