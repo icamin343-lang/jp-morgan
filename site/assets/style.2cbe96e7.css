@@ -2002,7 +2002,8 @@ div.dec-chk.stale{background:#fff!important}
 .cbadge.tax .tx-mb{display:none}
 @media (max-width:760px){
   .cbadge{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .cbadge .tx-pc{display:none}
+  .cbadge .tx-pc,.bp-sep{display:none}
+  .bp-chk2{display:block} /* 한국가·일본가 확인일이 한 줄에 모이게 */
   .cbadge.tax .tx-mb{display:inline}
   .bp-head{padding:20px 18px;border-radius:18px}
   .bp-logo{height:44px;padding:6px 12px}

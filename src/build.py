@@ -394,18 +394,27 @@ def seo_shell(
     )
 
 
+def check_dates(it: dict, cv: dict, updated: str) -> tuple[str, str]:
+    """화면(template.html priceCheckMeta)과 같은 기준의 (한국가 확인일, 일본가 확인일)."""
+    kr_chk = str(it.get("priceCheckedAt") or it.get("checkedAt") or updated)
+    jp_chk = str(it.get("jpCheckedAt") or it.get("priceCheckedAt") or kr_chk)
+    km_d = str((it.get("km") or {}).get("d") or "")
+    if it.get("kr") and km_d and (cv["km_low"] or it.get("ksrc") == "KR"):
+        kr_chk = km_d  # 보여 주는 한국가가 KREAM이면 KREAM을 확인한 날
+    if cv["sale_low"] and it.get("krSaleAt"):
+        kr_chk = str(it["krSaleAt"])  # 보여 주는 한국가가 할인가면 할인가를 확인한 날
+    if not it.get("kr"):
+        kr_chk = jp_chk  # 한국가가 없으면 한국가 확인일을 따로 보여 주지 않는다
+    return kr_chk, jp_chk
+
+
 def is_fair(it: dict, cv: dict, today: str, updated: str) -> bool:
     """화면(template.html fairCmp)과 같은 기준: 브랜드 평균에는 일본 판매 페이지가 있고
     한국 가격을 최근(30일, 할인가는 7일)에 확인한 상품만 넣는다."""
     if not cv["both"] or it.get("jpGone") is True:
         return False
-    seen = str(it.get("priceCheckedAt") or it.get("checkedAt") or updated or "")
-    km = it.get("km") or {}
-    if km.get("d") and (cv["km_low"] or it.get("ksrc") == "KR"):
-        seen = str(km["d"])
+    seen, _ = check_dates(it, cv, updated)
     on_sale = bool(cv["sale_low"] and it.get("krSaleAt"))
-    if on_sale:
-        seen = str(it["krSaleAt"])
     try:
         days = (date.fromisoformat(today) - date.fromisoformat(seen)).days
     except ValueError:
@@ -588,6 +597,7 @@ def generate_seo_pages(
         b_items = by_brand.get(bkey, [])
         both_list = []
         valid_pcts = []
+        kr_max = jp_max = ""  # 한국가·일본가마다 가장 최근 확인일
         for idx, it in b_items:
             yen = it.get("yen")
             kr = it.get("kr")
@@ -597,6 +607,11 @@ def generate_seo_pages(
             both_list.append((idx, it, jp, pct))
             if is_fair(it, cv, max(fx_date, updated), updated):
                 valid_pcts.append(pct)
+            kr_d, jp_d = check_dates(it, cv, updated)
+            if kr:
+                kr_max = max(kr_max, kr_d)
+            if yen:
+                jp_max = max(jp_max, jp_d)
         both_list.sort(key=lambda x: (x[3] is None, -(x[3] or -999)))
 
         has_cmp = any(x[3] is not None for x in both_list)
@@ -652,13 +667,10 @@ def generate_seo_pages(
             )
             stores_html = f'<section class="card"><h2 style="margin:0 0 10px">일본 매장 ({len(b_stores)}곳)</h2><div class="list">{st_cards}</div></section>'
 
-        b_max = updated
-        for _, bit in b_items:
-            for k in ("priceCheckedAt", "checkedAt", "jpCheckedAt"):
-                v = bit.get(k)
-                if v and (not b_max or str(v) > b_max):
-                    b_max = str(v)
-        b_chk_meta = f" · 가격 확인 {esc(dot_date(b_max))}" if b_max else ""
+        if kr_max and jp_max and kr_max != jp_max:
+            b_chk_meta = f" · 가격 확인 한국가 {esc(dot_date(kr_max))} · 일본가 {esc(dot_date(jp_max))}"
+        else:
+            b_chk_meta = f" · 가격 확인 {esc(dot_date(kr_max or jp_max))}" if (kr_max or jp_max) else ""
         b_h1 = (
             f"{esc(bko)} ({esc(bkey)}) 일본 면세가 · 매장 안내"
             if is_jp_guide_brand
@@ -838,15 +850,7 @@ def generate_seo_pages(
         )
 
         # 상품별 실제 저장된 가격 확인일 (SPA와 동일 기준 · updatedAt 없을 때 환율 날짜 대체 금지)
-        kr_chk = str(it.get("priceCheckedAt") or it.get("checkedAt") or updated)
-        jp_chk = str(it.get("jpCheckedAt") or it.get("priceCheckedAt") or kr_chk)
-        km_d = str((it.get("km") or {}).get("d") or "")
-        if it.get("kr") and km_d and (cv["km_low"] or it.get("ksrc") == "KR"):
-            kr_chk = km_d  # 보여 주는 한국가가 KREAM이면 KREAM을 확인한 날
-        if cv["sale_low"] and it.get("krSaleAt"):
-            kr_chk = str(it["krSaleAt"])  # 보여 주는 한국가가 할인가면 할인가를 확인한 날
-        if not it.get("kr"):
-            kr_chk = jp_chk  # 한국가가 없으면 한국가 확인일을 따로 보여 주지 않는다
+        kr_chk, jp_chk = check_dates(it, cv, updated)
         one_chk = kr_chk or jp_chk
         if kr_chk and jp_chk and jp_chk != kr_chk:
             chk_html = f"가격 확인일 한국가 {esc(dot_date(kr_chk))} · 일본가 {esc(dot_date(jp_chk))}"
