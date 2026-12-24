@@ -18,6 +18,7 @@ import shutil
 import struct
 import sys
 import urllib.parse
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -393,6 +394,25 @@ def seo_shell(
     )
 
 
+def is_fair(it: dict, cv: dict, today: str, updated: str) -> bool:
+    """화면(template.html fairCmp)과 같은 기준: 브랜드 평균에는 일본 판매 페이지가 있고
+    한국 가격을 최근(30일, 할인가는 7일)에 확인한 상품만 넣는다."""
+    if not cv["both"] or it.get("jpGone") is True:
+        return False
+    seen = str(it.get("priceCheckedAt") or it.get("checkedAt") or updated or "")
+    km = it.get("km") or {}
+    if km.get("d") and (cv["km_low"] or it.get("ksrc") == "KR"):
+        seen = str(km["d"])
+    on_sale = bool(cv["sale_low"] and it.get("krSaleAt"))
+    if on_sale:
+        seen = str(it["krSaleAt"])
+    try:
+        days = (date.fromisoformat(today) - date.fromisoformat(seen)).days
+    except ValueError:
+        return True
+    return not (days >= 30 or (on_sale and days > 7))
+
+
 def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
     """화면(template.html buildAll)과 같은 기준: 한국은 판매가(할인 중이면 할인가)와 KREAM 최저가 중 낮은 값,
     일본은 환급가 + (한 상품만으로 $800 초과 시) 자진신고 예상 세금."""
@@ -567,6 +587,7 @@ def generate_seo_pages(
         burl = f"{SITE_URL}/b/{bslug}/"
         b_items = by_brand.get(bkey, [])
         both_list = []
+        valid_pcts = []
         for idx, it in b_items:
             yen = it.get("yen")
             kr = it.get("kr")
@@ -574,15 +595,17 @@ def generate_seo_pages(
             jp = cv["jp"]
             pct = cv["pct"]
             both_list.append((idx, it, jp, pct))
+            if is_fair(it, cv, max(fx_date, updated), updated):
+                valid_pcts.append(pct)
         both_list.sort(key=lambda x: (x[3] is None, -(x[3] or -999)))
 
-        valid_pcts = [x[3] for x in both_list if x[3] is not None]
+        has_cmp = any(x[3] is not None for x in both_list)
         avg_pct = js_round(sum(valid_pcts) / len(valid_pcts)) if valid_pcts else None
         logo_path = logos.get(bslug)
         b_stores = brand_stores(bkey)
 
         is_jp_only_brand = b.get("official") == "jp"
-        is_jp_guide_brand = (not valid_pcts) and (not is_jp_only_brand)
+        is_jp_guide_brand = (not has_cmp) and (not is_jp_only_brand)
         title = (
             f"{bko} ({bkey}) 일본 면세가 비교 · 평균 {avg_pct}% 절약 — 키라키라"
             if avg_pct is not None and avg_pct > 0
