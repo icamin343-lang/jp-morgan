@@ -182,7 +182,11 @@ footer .big{font-family:var(--font-system);font-size:clamp(var(--t-large),9vw,12
 .jpask .seg{margin-bottom:10px}
 .jpask .chips2{margin:0 0 12px}
 .jpt{font-size:var(--t-title3);line-height:1.6;font-weight:600;padding:14px 16px;border-radius:14px;background:#F4F4F4;color:#111;word-break:normal;word-break:auto-phrase;line-break:strict;overflow-wrap:break-word}
-.jpko{margin:8px 0 12px;color:#595959;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
+.jprd{margin:14px 0 16px;word-break:keep-all;overflow-wrap:break-word}
+.jprd dt{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;color:var(--n-3)}
+.jprd dd{margin:4px 0 0}.jprd dd+dt{margin-top:14px}
+.jpyo{font-size:var(--t-body);line-height:1.6;font-weight:600;color:var(--n-ink)}
+.jpko{color:#595959;font-size:var(--t-subhead);line-height:1.5}
 .sbtn{text-align:left;font-family:inherit;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:12px 14px;cursor:pointer}
 .sbtn.on{background:var(--ink);color:var(--cream)}
 .sbtn.on .a,.sbtn.on .c{color:var(--sky)}
