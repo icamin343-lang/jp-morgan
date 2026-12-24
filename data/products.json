@@ -858,7 +858,9 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpSoldOut": true,
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -899,7 +901,8 @@
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
       "ksrc": "SP",
       "it": "tee",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -912,7 +915,8 @@
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
       "ksrc": "SP",
       "it": "tee",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -951,7 +955,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_95ea8436-84d1-4278-a8de-076c2bc75a57.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -5164,7 +5169,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 720000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "DIGAWEL",
@@ -5232,7 +5240,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "DIGAWEL",
@@ -5280,7 +5289,9 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSale": 400000,
+      "krSaleAt": "2026-12-24"
     },
     {
       "brand": "KAMIYA",
@@ -5398,7 +5409,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 287000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "KAMIYA",
@@ -5449,7 +5463,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "KAMIYA",
@@ -5500,7 +5515,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "KAMIYA",
@@ -5606,7 +5622,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 483000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "KAMIYA",
@@ -5643,7 +5662,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 399000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "KAMIYA",
@@ -5681,7 +5703,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -5855,7 +5879,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -5963,7 +5988,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6011,7 +6037,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 464000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6108,7 +6137,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 120000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6176,7 +6208,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 224000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6229,7 +6264,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 245000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6329,7 +6367,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 301000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6426,8 +6467,7 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "jpFrom": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6572,7 +6612,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6739,7 +6780,8 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSoldOut": true
     },
     {
       "brand": "NEEDLES",
@@ -6831,7 +6873,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6891,7 +6935,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6929,7 +6975,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6980,7 +7028,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -7083,7 +7133,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 320000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7208,7 +7261,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7256,7 +7310,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7314,7 +7369,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7352,7 +7408,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7398,7 +7455,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7445,7 +7503,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7492,7 +7551,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7530,7 +7590,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 378000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7572,7 +7635,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7623,7 +7688,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7666,7 +7733,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -7719,7 +7788,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -7766,7 +7837,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -7871,7 +7943,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 119000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -7923,7 +7998,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 343000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -7971,7 +8049,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 224000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -8027,7 +8108,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 214200,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -8059,7 +8143,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8102,7 +8188,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8110,7 +8197,7 @@
       "code": "0126203003030",
       "cat": "가방",
       "yen": 101200,
-      "kr": 1480000,
+      "kr": 1550000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
       "jsrc": "DV",
@@ -8142,7 +8229,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8199,7 +8287,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8291,7 +8380,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8338,7 +8428,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8396,7 +8487,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8437,7 +8529,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8445,7 +8538,7 @@
       "code": "0126105006003",
       "cat": "재킷",
       "yen": 121000,
-      "kr": 1750000,
+      "kr": 2100000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
       "jsrc": "DV",
@@ -8491,7 +8584,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8542,7 +8636,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8589,7 +8684,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8639,7 +8735,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8685,7 +8782,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8727,7 +8825,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8816,7 +8915,7 @@
       "code": "0125201001002",
       "cat": "신발",
       "yen": 92400,
-      "kr": 1180000,
+      "kr": 1280000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
       "jsrc": "DV",
@@ -8847,7 +8946,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -8925,7 +9025,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -9009,7 +9110,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 2104000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -9104,7 +9208,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 376000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -9157,7 +9264,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 4080000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -9198,7 +9308,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -9240,7 +9352,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 3760000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -9311,7 +9426,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 880000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -9358,7 +9476,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -9398,7 +9518,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "VISVIM",
@@ -9513,7 +9634,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 584000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -9573,7 +9697,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 904000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -9635,7 +9762,9 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSale": 600000,
+      "krSaleAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -9700,7 +9829,9 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSale": 632000,
+      "krSaleAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -9835,7 +9966,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 168000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -9888,7 +10022,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 539000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -9944,7 +10081,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -9952,7 +10090,7 @@
       "code": "U26F-15-0001",
       "cat": "니트",
       "yen": 52800,
-      "kr": 760000,
+      "kr": 800000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
       "jsrc": "DV",
@@ -10008,7 +10146,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -10076,7 +10215,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 832000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -10134,7 +10276,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 1112000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -10190,7 +10335,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 392000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -10246,7 +10394,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 714000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -10275,7 +10426,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "BEAUTIFUL PEOPLE",
@@ -10318,7 +10471,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 735000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "BEAUTIFUL PEOPLE",
@@ -10463,7 +10619,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 440000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -10527,8 +10686,7 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "jpFrom": "2026-12-24"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -10607,8 +10765,7 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "jpFrom": "2026-12-24"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -10650,7 +10807,9 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -23623,7 +23782,8 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpSoldOut": false,
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -23662,7 +23822,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/8_d6fffe8c-1dc0-4619-8a50-8531b138aa14.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -23701,7 +23862,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/6_dc9d6fbc-db5e-419e-994d-77b88fd66b47.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -23740,7 +23902,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/7_5622f519-a615-41b5-9916-fae7eeeafeba.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -23779,7 +23942,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_305af017-df06-4d13-9d2c-d0bdf161ad81.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -23818,7 +23982,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_ffca1017-fafd-425f-9134-27c3f97aa673.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -23857,7 +24022,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_e4125c7e-2184-43ef-b322-8f0964f9f10d.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -23896,7 +24062,8 @@
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4601hil-26-2.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -23925,7 +24092,8 @@
       "it": "hat",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/5200wh-1b.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -24034,7 +24202,8 @@
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/6_7af2713a-5d2d-4f27-bfe6-e0d588e2127c.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -24113,7 +24282,8 @@
       "it": "belt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/3_cf4f8fe9-58f7-4ebc-828c-25d572a72c77.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -24251,7 +24421,8 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpSoldOut": false,
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -24295,7 +24466,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/products/1100-uwl-6.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -24340,7 +24512,8 @@
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/dd-2001t-2.jpg",
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSoldOut": true
     },
     {
       "brand": "WAREHOUSE",
@@ -24409,7 +24582,8 @@
       "it": "socks",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/8_c1838b13-e2ae-4714-b26c-6927028a8b1d.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -25461,7 +25635,9 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "krSale": 474400,
+      "krSaleAt": "2026-12-24"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -28942,7 +29118,8 @@
       "js": "ARCH (일본 정규 취급점) 세금 포함가 (11/26 확인)",
       "url": "https://shop.archstyle.tv/c/brand/ngrp/northworks",
       "urlShop": "ARCH",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NORTH WORKS",
@@ -28957,7 +29134,8 @@
       "js": "레이더스 라쿠텐점 (일본 정규 대리점) 세금 포함가, 컬러 버전 기준 (11/26 확인)",
       "url": "https://item.rakuten.co.jp/rds/c/0000001415/",
       "urlShop": "Rakuten RDS",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NORTH WORKS",
@@ -28972,7 +29150,9 @@
       "js": "GOTHIC TOKYO (일본 정규 취급점) 세금 포함가 (11/26 확인)",
       "url": "https://gothic-tokyo.com/products/list.php?category_id=127",
       "urlShop": "GOTHIC TOKYO",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "krSoldOut": true,
+      "checkedAt": "2026-12-24"
     }
   ],
   "checkedFrom": "2026-11-18"
