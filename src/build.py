@@ -1137,6 +1137,8 @@ def build(skip_seo: bool = False) -> None:
         else:
             w, h = struct.unpack(">II", raw[16:24])
         logo_ratio[key] = round(w / h, 1)
+        if f.endswith(".svg"):  # 그림 파일은 브라우저가 1년 기억하므로, 고치면 주소가 바뀌게 한다
+            logos[key] = f"{f}?v={hashlib.sha256(raw).hexdigest()[:8]}"
 
     bundle_json = json.dumps(
         {
