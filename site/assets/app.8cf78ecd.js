@@ -910,7 +910,7 @@ function home(scrollTo){
   var isMobW = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
   h += '<div class="wrap"><div class="searchbox">' + favAlert() + '<label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (isMobW ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label>';
   h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','오라리 셔츠'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
-  h += '<div class="howc" aria-label="계산 방법"><span><b>한국 최저가</b>편집샵 판매가(할인 포함)와 KREAM 중 싼 쪽</span><span><b>일본 환급가</b>소비세 10%를 돌려받은 값</span><span><b>진짜 절약</b>$800 넘으면 관세까지 뺀 값</span></div>';
+  h += '<div class="howc" aria-label="계산 방법"><span><b>한국 최저가</b>편집샵(할인 포함)·KREAM 중 싼 쪽</span><span><b>일본 환급가</b>소비세 10%를 돌려받은 값</span><span><b>진짜 절약</b>$800 넘으면 관세까지 뺀 값</span></div>';
   h += '<p class="trust-line">평균 <b>' + avgAll + '% 절약</b> · 구매대행가 제외</p>';
   h += '<div id="res">' + resultsHtml() + '</div></div>';
   h += dropHtml();
@@ -985,7 +985,7 @@ function home(scrollTo){
     var rk = mine.filter(function(d){ return fairCmp(d) && d.save > 0; }).sort(function(x,y){ return y.pct - x.pct; });
     var hasCmp = mine.some(function(d){ return d.both; });
     var recheck = !rk.length && mine.some(function(d){ return d.both && d.save > 0; }); // 아끼는 상품이 있지만 모두 오래된 가격이거나 판매 페이지가 없음
-    var best = rk.length ? '최대 ' + Math.round(rk[0].pct) + '% 절약' : (recheck ? '가격 다시 확인 중' : hasCmp ? '한국이 더 저렴' : (b.official === 'jp' ? '일본 전용 가격' : '일본가만 안내 · 한국가 확인 중'));
+    var best = rk.length ? '최대 ' + Math.round(rk[0].pct) + '% 절약' : (recheck ? '가격 다시 확인 중' : hasCmp ? '한국이 더 저렴' : (b.official === 'jp' ? '일본 전용 가격' : '한국가 확인 중'));
     var bestColor = rk.length ? 'var(--red-txt)' : (b.official === 'jp' ? 'var(--blue)' : '#595959');
     return '<a class="bt" href="' + brandHref(b.key) + '" data-bt="' + esc(b.key) + '">' + (logoOf(b.key) ? '<span class="blogo"><img src="' + logoOf(b.key) + '" alt="' + esc(b.key) + ' 로고" loading="lazy"></span>' : '<span class="en">' + esc(b.key) + '</span>') + '<span class="ko">' + esc(b.ko) + '</span><span class="ct">상품 ' + mine.length + '개 · ' + (hasCmp ? '비교 ' + mine.filter(function(d){ return d.both; }).length + '개' : '일본가 안내') + '</span>' + offBadges(b.official) + '<span style="margin-top:6px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:600;color:' + bestColor + '">' + best + '</span></a>';
   }
@@ -1253,7 +1253,7 @@ function detail(id){
     h += '<div class="banner" style="background:#3A3A3C"><b>일본 가격을 확인하는 중입니다</b></div>';
   }
   if (!s.both) {
-  h += '<div class="cmp"><div class="box"><div class="klb" id="dKl">' + (s.kr ? krLabel(s) : '한국 가격') + '</div><div class="vl" id="dKr" style="color:' + (s.kr ? 'var(--ink)' : (jpOnly ? 'var(--blue)' : '#595959')) + '">' + (s.kr ? fmt(krOf(s)) + '원' : (jpOnly ? '판매처 없음' : '미등록')) + '</div><div class="src" id="dKrS">' + (s.kr ? krSub(s) : esc(jpOnly ? '국내 공식 매장·편집샵에서 새 상품을 팔지 않습니다' : '국내 정가·판매가 확인 전입니다 · 아래 링크로 현재가를 찾거나 제보할 수 있습니다')) + '</div></div>';
+  h += '<div class="cmp' + (s.kr ? '' : ' jp1') + '"><div class="box"><div class="klb" id="dKl">' + (s.kr ? krLabel(s) : '한국 가격') + '</div><div class="vl" id="dKr" style="color:' + (s.kr ? 'var(--ink)' : (jpOnly ? 'var(--blue)' : '#595959')) + '">' + (s.kr ? fmt(krOf(s)) + '원' : (jpOnly ? '판매처 없음' : '미등록')) + '</div><div class="src" id="dKrS">' + (s.kr ? krSub(s) : esc(jpOnly ? '국내 공식 매장·편집샵에서 새 상품을 팔지 않습니다' : '국내 정가·판매가 확인 전입니다 · 아래 링크로 현재가를 찾거나 제보할 수 있습니다')) + '</div></div>';
   h += '<div class="box"><div class="klb">일본 실구매가 (환급 후)</div><div class="vl" style="color:' + (s.yen ? 'var(--ink)' : '#595959') + '">' + (s.yen ? fmt(s.jp) + '원' : '확인 중') + '</div><div class="src">' + esc(s.yen ? s.js : '일본 가격을 확인하고 있습니다') + '</div></div></div>';
   h += '<div class="pchk' + (pm.stale ? ' stale' : '') + '"><span>' + pmTxt + ' · 환율 기준 ' + esc(dotDate(FX.date)) + '</span>' + (pm.stale ? '<a class="pbadge" href="#/report" data-reportitem="' + s.id + '">바뀐 가격 알려 주기</a>' : '') + '</div>';
   }
@@ -2532,7 +2532,7 @@ function nwForm(kind, p){
 function nwHtml(s){
   var T = NW.list.filter(function(r){ return !r.parent; }), V = NW.all ? T : T.slice(0, 5), lg = RV.db && RV.uid ? '' : ' data-login="1"', h = '';
   if (NW.open) h += nwForm(NW.open);
-  else if (!T.length) h += '<div class="k-cta lnw-e"><span>아직 소식이 없어요 — 첫 소식을 남겨 주세요</span><div class="lnw-cta"><button type="button" class="lnw-go"' + (lg || ' data-nw="seen"') + '>매장에서 봤어요</button><button type="button" class="lnw-no"' + (lg || ' data-nw="ask"') + '>물어보기</button></div>' + (lg ? '<small>카카오로 로그인하면 소식과 질문을 남길 수 있어요</small>' : '') + '</div>';
+  else if (!T.length) h += '<div class="lnw-cta"><button type="button" class="lnw-go"' + (lg || ' data-nw="seen"') + '>매장에서 봤어요</button><button type="button" class="lnw-no"' + (lg || ' data-nw="ask"') + '>물어보기</button></div><p class="lnw-n">아직 소식이 없어요. ' + (lg ? '카카오로 로그인하면 첫 소식을 남길 수 있어요.' : '첫 소식을 남겨 주세요.') + '</p>';
   else h += '<div class="lnw-cta"><button type="button" class="lnw-go"' + (lg || ' data-nw="seen"') + '>매장에서 봤어요</button><button type="button" class="lnw-no"' + (lg || ' data-nw="ask"') + '>물어보기</button></div>' + (lg ? '<p class="lnw-n">글을 쓰려면 카카오 로그인이 필요해요. 읽는 것은 로그인 없이도 돼요.</p>' : '');
   h += V.map(nwRow).join('');
   if (T.length > V.length) h += '<button type="button" class="lnw-more" data-nw="all">소식 ' + (T.length - V.length) + '개 더 보기</button>';
@@ -2661,9 +2661,11 @@ function reviewsHtml(s){
   var taps = function(attr, on){ return '<div class="k-tap">' + [1, 2, 3, 4, 5].map(function(v){ return '<button type="button" ' + attr + ' data-rate="' + v + '" aria-label="' + v + '점" class="' + (v <= on ? 'on' : '') + '">★</button>'; }).join('') + '</div>'; };
   if (RV.db) {
     if (RV.open) h += formHtml(s, mine);
-    else h += '<div class="k-cta"><span>' + (mine ? '내가 남긴 별점' : (n ? '이 상품, 어땠나요?' : '아직 후기가 없어요 — 첫 후기를 남겨 주세요')) + '</span>' + taps('data-rvact="open"', mine ? mine.rating : 0) + (mine ? '<button type="button" class="k-edit" data-rvact="open" data-rate="' + mine.rating + '">내 후기 수정</button>' : '<small>별을 누르면 사진과 실구매 후기를 남길 수 있어요</small>') + '</div>';
+    else if (!n && !mine) h += '<div class="k-none">' + taps('data-rvact="open"', 0) + '<p class="lnw-n">아직 후기가 없어요. 별을 누르면 사진과 실구매 후기를 남길 수 있어요.</p></div>';
+    else h += '<div class="k-cta"><span>' + (mine ? '내가 남긴 별점' : '이 상품, 어땠나요?') + '</span>' + taps('data-rvact="open"', mine ? mine.rating : 0) + (mine ? '<button type="button" class="k-edit" data-rvact="open" data-rate="' + mine.rating + '">내 후기 수정</button>' : '<small>별을 누르면 사진과 실구매 후기를 남길 수 있어요</small>') + '</div>';
   } else {
-    h += '<div class="k-cta"><span>' + (n ? '이 상품, 어땠나요?' : '아직 후기가 없어요 — 첫 후기를 남겨 주세요') + '</span>' + taps('data-login="1"', 0) + '<small>카카오로 로그인하면 별점과 사진 후기를 남길 수 있어요</small></div>';
+    h += n ? '<div class="k-cta"><span>이 상품, 어땠나요?</span>' + taps('data-login="1"', 0) + '<small>카카오로 로그인하면 별점과 사진 후기를 남길 수 있어요</small></div>'
+      : '<div class="k-none">' + taps('data-login="1"', 0) + '<p class="lnw-n">아직 후기가 없어요. 카카오로 로그인하면 별점과 사진 후기를 남길 수 있어요.</p></div>';
   }
   if (!n) return h;
   h += '<div class="k-sort" role="group" aria-label="후기 정렬">' + [['new', '최신순'], ['high', '별점 높은순'], ['low', '별점 낮은순']].map(function(o){ return '<button type="button" data-rvsort="' + o[0] + '" class="' + (RV.sort === o[0] ? 'on' : '') + '">' + o[1] + '</button>'; }).join('') + '<button type="button" data-rvsort="photo" class="' + (RV.photoOnly ? 'on' : '') + '">사진 후기만</button></div>';
