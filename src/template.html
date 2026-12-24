@@ -3218,7 +3218,14 @@ function resultsHtml(){
     return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong><em>' + line + '</em></div></div>' + badgeOf(d)[0] + '</a>';
   }).join('') + '</div>';
 }
-var KEEP_UPPER = {'S/L':1,'L/S':1,'S/S':1,'US':1,'UK':1,'JP':1,'USA':1,'GTX':1,'GORE-TEX':1,'2L':1,'3L':1,'II':1,'III':1,'IV':1,'MA-1':1,'M-65':1,'M-51':1,'A-2':1,'B-15':1,'N-1':1,'G-1':1,'L-2B':1,'XL':1,'XXL':1,'OS':1};
+var KEEP_UPPER = {'S/L':1,'L/S':1,'S/S':1,'US':1,'UK':1,'JP':1,'USA':1,'GTX':1,'GORE-TEX':1,'2L':1,'3L':1,'II':1,'III':1,'IV':1,'MA-1':1,'M-65':1,'M-51':1,'A-2':1,'B-15':1,'N-1':1,'G-1':1,'L-2B':1,'XL':1,'XXL':1,'OS':1,'UT':1};
+/* 단어 하나의 대소문자. 줄임말(JKT·DMGD·P/O), 품번(101X·5P)은 대문자로 두고 나머지는 첫 글자만 대문자 */
+function titleWord(w){
+  var up = w.toUpperCase();
+  if (KEEP_UPPER[up] || up.length === 1) return up;
+  if (/\d/.test(w) ? (w === up || /^\d+(l|ml|p)$/i.test(w) || /^l\d+l$/i.test(w)) : (w === up && up.length <= 5 && !/[AEIOUY]/.test(up))) return up;
+  return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+}
 function normEnTitle(s){
   s = String(s || '').trim();
   if (!s || /[가-힣]/.test(s)) return s;
@@ -3227,15 +3234,8 @@ function normEnTitle(s){
   if (letters === letters.toLowerCase() || (letters.length >= 6 && letters === letters.toUpperCase())) {
     return s.split(/(\s+)/).map(function(tok){
       if (!tok || /^\s+$/.test(tok)) return tok;
-      var up = tok.toUpperCase();
-      if (KEEP_UPPER[up]) return up;
-      if (/^\(?([A-Za-z]\.){2,}\)?$/.test(tok)) return up;
-      if (/^\d+(?:\.\d+)?(l|ml|p)$/i.test(tok) || /^l\d+l$/i.test(tok)) return up;
-      if (/^[A-Za-z0-9]+-[A-Za-z0-9]+$/.test(tok)) {
-        if (KEEP_UPPER[up]) return up;
-        return tok.split('-').map(function(p){ return /^\d+(?:\.\d+)?(l|ml|p)$/i.test(p) ? p.toUpperCase() : (p ? p.charAt(0).toUpperCase() + p.slice(1).toLowerCase() : p); }).join('-');
-      }
-      return tok.charAt(0).toUpperCase() + tok.slice(1).toLowerCase();
+      if (KEEP_UPPER[tok.toUpperCase()]) return tok.toUpperCase();
+      return tok.replace(/[A-Za-z0-9'’]+/g, titleWord);
     }).join('');
   }
   return s;
@@ -3741,7 +3741,7 @@ function realLink(s){
   if (!s.url || gone(s)) return '';
   return '<a class="reallink" href="' + esc(s.url) + '" target="_blank" rel="noopener"><span>실제 제품 사진 보기<small>' + esc(s.urlShop || '일본 판매처') + ' 상품 페이지에서 색상·디테일을 확인하세요</small></span><span aria-hidden="true">↗</span></a>';
 }
-function simOf(s){ return ALL.filter(function(d){ return d.cat === s.cat && d.brand !== s.brand && d.both && d.save > 0; }).sort(function(a, b){ return soRank(a, b) || b.pct - a.pct; }).reduce(function(o, d){ (o[0].length < 4 && !o[0].some(function(x){ return x.brand === d.brand; }) ? o[0] : o[1]).push(d); return o; }, [[], []]).reduce(function(a, x){ return a.concat(x); }, []).slice(0, 4); } /* 브랜드마다 하나씩 먼저, 모자라면 채운다 */
+function simOf(s){ return ALL.filter(function(d){ return d.cat === s.cat && d.brand !== s.brand && d.both && d.save > 0 && !oldKr(d) && !gone(d); }).sort(function(a, b){ return soRank(a, b) || b.pct - a.pct; }).reduce(function(o, d){ (o[0].length < 4 && !o[0].some(function(x){ return x.brand === d.brand; }) ? o[0] : o[1]).push(d); return o; }, [[], []]).reduce(function(a, x){ return a.concat(x); }, []).slice(0, 4); } /* 브랜드마다 하나씩 먼저, 모자라면 채운다 */
 document.addEventListener('click', function(e){ var t = e.target.closest('[data-jump]'); if (!t) return; e.preventDefault(); var el = document.getElementById(t.dataset.jump); if (el) el.scrollIntoView({behavior:'smooth', block:'start'}); });
 var KRSZ = {XXS:'80', XS:'85', S:'90', M:'95', L:'100', XL:'105', XXL:'110', '2XL':'110', XXXL:'115', '3XL':'115'};
 function sizeHelp(s){
@@ -3994,7 +3994,7 @@ function detail(id){
   h += '<section class="blk" id="buy"><h2>일본에서 구할 수 있는 곳</h2><p class="lead">' + buyLead + '</p><div id="mapsec">' + mapSection([mk]) + '</div>';
   h += jpAskHtml(s);
   h += '</section>';
-  var rel = ALL.filter(function(d){ return d.brand === s.brand && d.id !== s.id && d.yen; }).sort(function(a,b){ return (b.pct||0) - (a.pct||0); }).slice(0, 4);
+  var rel = ALL.filter(function(d){ return d.brand === s.brand && d.id !== s.id && d.yen; }).sort(function(a,b){ return oldKr(a) - oldKr(b) || (b.pct||0) - (a.pct||0); }) /* 오래된 가격은 뒤로 */.slice(0, 4);
   var sim = simOf(s);
   if (sim.length) h += '<section class="blk" id="sim"><h2>같은 종류, 다른 브랜드</h2><p class="lead">' + esc(s.cat) + ' 중 일본에서 사면 많이 아끼는 상품입니다.</p><div class="results" style="margin-top:12px">' + sim.map(function(d){ return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong><em>한국 ' + fmt(d.krb) + '원 → 일본 ' + fmt(d.jpc) + '원</em></div></div>' + badgeOf(d)[0] + '</a>'; }).join('') + '</div></section>';
   if (rel.length) h += '<section class="blk"><h2>같은 브랜드 다른 상품</h2><div class="results" style="margin-top:12px">' + rel.map(function(d){ return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong></div></div>' + badgeOf(d)[0] + '</a>'; }).join('') + '</div></section>';
