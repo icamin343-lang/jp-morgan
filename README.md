@@ -57,4 +57,5 @@ python3 -m http.server 8000
 - 이 저장소에는 오픈소스 라이선스를 주지 않았습니다. 코드, 화면 디자인, 글과 정리한 자료를 쓰려면 먼저 허락을 받아 주세요.
 - 상품 사진과 상표의 권리는 각 판매처와 브랜드에 있습니다. 키라키라는 이 브랜드·판매처와 제휴 관계가 없습니다.
 - 명화 아이콘 4개는 Yan Liu의 작품을 잘라 쓴 것입니다(CC BY 4.0, 자세한 내용은 `data/image-credits.json`).
+- 인사 창의 그림은 Treetop의 Surface Pack을 고쳐 그린 것입니다(CC BY 4.0, 바꾼 내용은 `data/image-credits.json`의 `greeting`).
 - 권리에 관한 문의와 삭제 요청: icamin343@gmail.com

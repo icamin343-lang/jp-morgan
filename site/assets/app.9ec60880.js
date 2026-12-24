@@ -3154,15 +3154,18 @@ function welcome(){
   if (/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return; /* 검색하는 중에는 끼어들지 않는다 */
   guideDlg(true);
 }
+/* 움직임을 줄인 기기에는 이미 숙인 멈춘 그림을 준다. 그림을 고치면 파일 이름도 바꾼다(img 는 1년 저장된다) */
+function hiPic(){ return absAsset('img/hi/greet' + (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? '-still' : '') + '.svg'); }
 /* 인사와 사용 방법. first=false 는 화면 아래 「사용 방법」을 눌러 연 때 */
 function guideDlg(first){
   var d = document.createElement('dialog'); if (!d.showModal || document.querySelector('dialog[open]')) return;
   hiDone = true; d.className = 'pf hi'; d.id = 'hiDlg'; d.setAttribute('aria-labelledby', 'hiH');
   var ST = [['찾아보기', '브랜드나 품번을 검색하거나, 절약률 순위에서 골라 보세요.'], ['비교하기', '상품을 누르면 한국 가격과 세금을 돌려받은 일본 가격이 나란히 나와요.'], ['담아 두기', '쇼핑 리스트에 담으면 면세 한도 $800와 세금까지 계산해 드려요.'], ['일본에서 쓰기', '매장 지도로 찾아가서, 재고를 묻는 일본어 문장을 직원에게 보여 주세요.']];
-  d.innerHTML = '<div class="hi-pic" aria-hidden="true">' + ['shoes', 'cat', 'bag'].map(function(k){ return '<img src="' + absAsset('img/avatar/' + k + '.webp') + '" alt="" width="240" height="240">'; }).join('') + '</div>' +
+  d.innerHTML = '<div class="hi-bow"><img src="' + hiPic() + '" alt="여행 가방을 든 사람이 고개 숙여 인사하는 그림" width="260" height="295"></div>' +
     (first ? '<h2 id="hiH" tabindex="-1" autofocus>클릭해 주셔서 감사합니다!</h2><p>매일매일 발전해 나가겠습니다!</p>' : '<h2 id="hiH" tabindex="-1" autofocus>키라키라 사용 방법</h2>') +
     '<div class="hi-what"><b>키라키라는 이런 사이트예요</b><span>일본 브랜드 옷과 가방을 일본에서 사면 한국보다 얼마나 아끼는지 비교해 드려요. 물건을 팔지는 않아요.</span></div>' +
     '<ol class="hi-how">' + ST.map(function(x, i){ return '<li><i aria-hidden="true">' + (i + 1) + '</i><div><b>' + x[0] + '</b><span>' + x[1] + '</span></div></li>'; }).join('') + '</ol>' +
+    '<p class="pf-cr">그림: Treetop의 Surface Pack을 고쳐 씀 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</p>' +
     '<div class="pf-a' + (first ? '' : ' one') + '">' + (first ? '<button type="button" data-hi="off">다시 보지 않기</button>' : '') + '<button type="button" class="ok" data-hi="day">닫기</button></div>';
   var keep = hiToday();
   d.addEventListener('click', function(e){
@@ -3173,7 +3176,13 @@ function guideDlg(first){
   document.body.appendChild(d); d.showModal();
 }
 document.addEventListener('click', function(e){ if (e.target.closest('[data-guide]')) { e.preventDefault(); guideDlg(false); } });
-setTimeout(welcome, 900);
+/* 그림을 먼저 받아 두고 창을 연다. 2.5초 안에 오지 않으면 그림 없이라도 연다 */
+var hiReady = (function(){
+  var seen = ''; try { seen = localStorage.getItem('jp_hi') || ''; } catch (e) {}
+  if (hiDone || seen === 'off' || seen === hiToday() || !window.fetch || routeKey() !== '#/') return Promise.resolve();
+  return Promise.race([fetch(hiPic()).then(function(r){ return r.blob(); }).catch(function(){}), new Promise(function(ok){ setTimeout(ok, 2500); })]);
+})();
+setTimeout(function(){ hiReady.then(welcome); }, 900);
 window.addEventListener('hashchange', function(){ setTimeout(welcome, 900); });
 window.__jpApplyFx = function(newFx){
   if (!newFx || !(Number(newFx.rate) >= 500 && Number(newFx.rate) <= 1500)) return;
