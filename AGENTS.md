@@ -63,6 +63,7 @@ supabase/           DB 설정 SQL, Edge Function(product-photo)
 
 ### 주요 화면(해시 라우트)
 `#/`(홈) · `#/ranking` · `#/jponly` · `#/stores` · `#/brands` · `#/guide` · `#/trip`(내 여행: 쇼핑 리스트·관심 상품·체크리스트) · `#/saved`(내 여행으로 연결) · `#/me` · `#/report` · `#/privacy` · `#/terms` · `#/search/<검색어>`
+- 받은 쇼핑 리스트 `/l/#298-400`(12/24): 「친구에게 보내기」로 만든 주소. 상품 번호만 들어가고 `#` 뒤는 서버로 전해지지 않는다. 검색 제외(noindex), 카카오톡 카드 그림은 `site/img/hi/og-list.png`. 상품 번호(`products.json` 순서)를 바꾸면 이미 보낸 링크가 깨지니 상품은 맨 뒤에만 추가한다.
 - 상품 상세 `/p/N/` 와 브랜드 `/b/slug/` 는 **정적 SEO 본문 + 앱 화면**을 합친 shell(`item_spa_shell`, `brand_spa_shell`). 검색엔진용 본문·title·canonical·JSON-LD 를 지우지 말 것.
 
 ### 워크플로

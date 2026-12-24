@@ -443,6 +443,8 @@ def item_spa_shell(
     ld_json: list[dict],
     body_html: str,
     spa_ctx: dict[str, str],
+    og_image: str = "og.png?v=3",
+    noindex: bool = False,
 ) -> str:
     """/p/{id}/ 상품 상세 페이지: 검색봇용 정적 메타·JSON-LD·본문과 메인 SPA 껍데기(style/app/data)를 하나로 통합합니다."""
     ld_str = safe_inline(json.dumps(ld_json, ensure_ascii=False))
@@ -457,7 +459,8 @@ def item_spa_shell(
         '<meta name="theme-color" content="#111111">\n'
         '<link rel="manifest" href="/manifest.json">\n'
         '<link rel="apple-touch-icon" href="/icon-192.png">\n'
-        f'{spa_ctx["preloads"]}\n'
+        + ('<meta name="robots" content="noindex">\n' if noindex else "")
+        + f'{spa_ctx["preloads"]}\n'
         f'{spa_ctx["verify_meta"]}\n'
         '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Ccircle cx=\'32\' cy=\'32\' r=\'32\' fill=\'%23111\'/%3E%3Cpath d=\'M20 14 L32 32 L44 14 M32 32 V52 M22 34 H42 M22 42 H42\' fill=\'none\' stroke=\'%23fff\' stroke-width=\'6\' stroke-linecap=\'round\' stroke-linejoin=\'round\'/%3E%3C/svg%3E">\n'
         '<meta property="og:type" content="website">\n'
@@ -465,12 +468,12 @@ def item_spa_shell(
         f'<meta property="og:title" content="{esc(title)}">\n'
         f'<meta property="og:description" content="{esc(desc)}">\n'
         f'<meta property="og:url" content="{esc(canonical)}">\n'
-        f'<meta property="og:image" content="{SITE_URL}/og.png?v=3">\n'
+        f'<meta property="og:image" content="{SITE_URL}/{og_image}">\n'
         '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n'
         '<meta name="twitter:card" content="summary_large_image">\n'
         f'<meta name="twitter:title" content="{esc(title)}">\n'
         f'<meta name="twitter:description" content="{esc(desc)}">\n'
-        f'<meta name="twitter:image" content="{SITE_URL}/og.png?v=3">\n'
+        f'<meta name="twitter:image" content="{SITE_URL}/{og_image}">\n'
         f'<link rel="canonical" href="{esc(canonical)}">\n'
         f"<title>{esc(title)}</title>\n"
         f'<script type="application/ld+json">{ld_str}</script>\n'
@@ -1178,6 +1181,22 @@ def build(skip_seo: bool = False) -> None:
         "body_before_app": body_before_app,
         "body_after_app": m_body.group(2),
     }
+
+    # 친구에게 보낸 쇼핑 리스트(/l/#상품번호). 카카오톡 카드용 제목·그림이 따로 있고 검색에는 나오지 않는다
+    (SITE_DIR / "l").mkdir(exist_ok=True)
+    (SITE_DIR / "l" / "index.html").write_text(
+        item_spa_shell(
+            "일본 쇼핑 리스트가 도착했어요 — 키라키라",
+            "친구가 고른 상품의 한국 가격과 일본 면세 환급가를 한눈에 비교해 보세요.",
+            f"{SITE_URL}/l/",
+            [],
+            '<div class="wrap" style="padding:32px 0 48px"><h1 style="font-size:28px">친구가 보낸 일본 쇼핑 리스트</h1></div>',
+            spa_ctx,
+            og_image="img/hi/og-list.png",
+            noindex=True,
+        ),
+        encoding="utf-8",
+    )
 
     # Netlify _headers (먼저 선언된 일반 규칙을 /assets/*가 덮어써 불변 장기 캐시 유지)
     (SITE_DIR / "_headers").write_text(

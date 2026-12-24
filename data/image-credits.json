@@ -78,7 +78,8 @@
   "greeting": {
     "files": [
       "site/img/hi/greet.svg",
-      "site/img/hi/greet-still.svg"
+      "site/img/hi/greet-still.svg",
+      "site/img/hi/og-list.png"
     ],
     "title": "Surface Pack - Business Travel",
     "author": "Treetop",

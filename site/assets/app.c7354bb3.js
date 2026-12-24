@@ -218,11 +218,13 @@ function pathBrandSlug(){
   if (!m) return null;
   try { return decodeURIComponent(m[1]).toLowerCase(); } catch (e) { return m[1].toLowerCase(); }
 }
+function pathList(){ return /^\/l\/?$/.test(location.pathname); }
 function routeKey(){
   var pid = pathItemId();
   if (pid != null) return '/p/' + pid + '/';
   var bsl = pathBrandSlug();
   if (bsl != null) return '/b/' + bsl + '/';
+  if (pathList()) return '/l/' + location.hash;
   return location.hash || '#/';
 }
 function isItemKey(k){ return /^(\/p\/|#\/item\/)/.test(String(k || '')); }
@@ -1809,16 +1811,60 @@ function shareItem(id){
   var ttl = s.ko + ' ' + s.name + (s.both && s.save > 0 ? ' — 일본에서 ' + Math.round(s.pct) + '% 절약' : ' — 일본 면세가 비교');
   var txt = s.both && s.save > 0 ? '한국 ' + fmt(s.krb) + '원 → 일본 ' + (s.duty ? '환급 후 + 관세 ' + fmt(s.jpc) : '환급 후 ' + fmt(s.jp)) + '원 (' + fmt(s.save) + '원 절약)' : '키라키라(KIRAKIRA)에서 일본 면세 환급가 확인하기';
   track('share_item', {item_id: ckey(s), brand: s.brand});
-  if (navigator.share) {
+  shareOut(ttl, txt, url, '카톡에 붙여넣으면 상품 절약률 카드가 떠요.');
+}
+/* 손가락으로 쓰는 기기는 보내기 창(카카오톡 포함)을, 컴퓨터는 링크 복사를 쓴다 */
+function shareOut(ttl, txt, url, tip){
+  if (navigator.share && window.matchMedia && matchMedia('(pointer: coarse)').matches) {
     navigator.share({title: ttl, text: txt, url: url}).catch(function(){});
     return;
   }
   if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(url).then(function(){ toast('<b>공유 링크를 복사했어요</b><span>카톡에 붙여넣으면 상품 절약률 카드가 떠요.</span>'); }, function(){ toast('<b>링크 복사</b><span>' + esc(url) + '</span>'); });
+    navigator.clipboard.writeText(url).then(function(){ toast('<b>공유 링크를 복사했어요</b><span>' + esc(tip) + '</span>'); }, function(){ toast('<b>링크 복사</b><span>' + esc(url) + '</span>'); });
   } else {
     copyAddr(url);
   }
 }
+/* 쇼핑 리스트 보내기. 주소에는 상품 번호만 들어간다(/l/#298-400). # 뒤는 서버로 전해지지 않는다 */
+function shareCart(){
+  var c = cartSummary(), its = c.its.slice(0, 60); if (!its.length) return;
+  var url = (/^https?:$/.test(location.protocol) ? location.origin : 'https://kirakira-jp.shop') + '/l/#' + its.map(function(d){ return d.id; }).join('-');
+  track('share_list', {items: its.length});
+  shareOut('일본 쇼핑 리스트 ' + its.length + '개', its[0].ko + ' ' + itemTitle(its[0]) + (its.length > 1 ? ' 외 ' + (its.length - 1) + '개' : '') + (c.nKr && c.kr > c.jp ? ' · 한국보다 ' + fmt(c.kr - c.jp) + '원 저렴' : ''), url, '카톡에 붙여넣으면 친구가 같은 리스트를 볼 수 있어요.');
+}
+function listItems(){
+  var seen = {};
+  return location.hash.replace(/^#/, '').split('-').filter(function(x){ return /^\d{1,5}$/.test(x) && !seen[x] && (seen[x] = 1); }).slice(0, 60).map(function(x){ return ALL[Number(x)]; }).filter(function(d){ return d && d.yen; });
+}
+function listCta(its){
+  var left = its.filter(function(d){ return CART.indexOf(ckey(d)) < 0; }).length;
+  return left ? '<button type="button" class="ls-pri" data-listadd="1">' + (left < its.length ? '나머지 ' + left + '개도 ' : '') + '내 쇼핑 리스트에 담기</button>'
+    : '<span class="ls-in">모두 내 쇼핑 리스트에 있어요</span><a class="ls-pri" href="#/trip">내 쇼핑 리스트 보기</a>';
+}
+function listPage(){
+  var its = listItems();
+  if (!its.length) {
+    app.innerHTML = '<div class="wrap trippg lspg"><div class="tp-empty"><p>리스트에 담긴 상품을 찾지 못했어요. 링크가 끝까지 복사되었는지 확인해 주세요.</p><a href="#/ranking">순위에서 상품 보기 →</a></div></div>';
+    return;
+  }
+  var c = cartSummary(its), dif = c.kr - c.jp;
+  S.zbL = its;
+  app.innerHTML = '<div class="wrap trippg lspg"><div class="ls-top"><h1>친구가 보낸 일본 쇼핑 리스트</h1><p class="lead">상품 ' + its.length + '개의 지금 가격이에요. 마음에 들면 내 리스트에 담아 두세요.</p>' +
+    (c.nKr ? '<dl class="ls-sum"><div><dt>한국에서 사면</dt><dd>' + fmt(c.kr) + '원</dd></div><div><dt>일본에서 사면<small>면세 환급 후</small></dt><dd>' + fmt(c.jp) + '원</dd></div>' + (dif > 0 ? '<div class="got"><dt>아끼는 금액</dt><dd>' + fmt(dif) + '원</dd></div>' : '') + '</dl>' +
+      '<p class="note">' + (c.nKr < its.length ? '한국 가격이 있는 상품 ' + c.nKr + '개만 더한 값이에요. ' : '') + (c.c.over ? '모두 한 사람이 사면 입국 면세 한도 $800를 넘어 세금이 붙을 수 있어요.' : '여행 가는 사람마다 사는 상품이 다르면 세금도 달라져요.') + '</p>' : '') +
+    '<div class="ls-act" id="lsAct">' + listCta(its) + '</div></div>' +
+    '<section class="tp-sec"><div class="tp-h"><h2>리스트 상품</h2><span>' + its.length + '개</span></div><div class="grid bp-grid">' + its.map(function(d){ return cardBrandItem(d); }).join('') + '</div></section>' +
+    '<section class="tp-sec">' + zoneBox(its) + '</section>' +
+    '<section class="tp-sec ls-hi"><div><h2>키라키라가 처음이신가요?</h2><p>일본 브랜드 옷과 가방을 일본에서 사면 한국보다 얼마나 아끼는지 비교해 드려요.</p></div><button type="button" class="chip" data-guide="1">사용 방법 보기</button></section></div>';
+}
+document.addEventListener('click', function(e){
+  if (e.target.closest('[data-sharecart]')) return shareCart();
+  if (!e.target.closest('[data-listadd]')) return;
+  var its = listItems(), n = 0;
+  its.forEach(function(d){ var k = ckey(d); if (CART.indexOf(k) < 0) { CART.push(k); n++; } });
+  if (n) { saveCart(); track('list_add', {items: n}); toast('<b>' + n + '개를 담았어요</b><span>「내 여행」에서 매장과 세금까지 볼 수 있어요.</span>'); }
+  var a = document.getElementById('lsAct'); if (a) { a.innerHTML = listCta(its); var f = a.querySelector('a'); if (f) f.focus({preventScroll: true}); }
+});
 function route(ev){
   // 예전 /#/item/번호, /#/b/slug 주소로 들어온 경우 공식 주소로 정리
   var hm = location.hash.match(/^#\/item\/(\d+)$/);
@@ -1875,6 +1921,7 @@ function route(ev){
     if (restored) window.scrollTo({top: restored.y, behavior: 'instant'});
     return;
   }
+  if (pathList()) { setSeo('친구가 보낸 일본 쇼핑 리스트', '', '/l/'); listPage(); window.scrollTo(0, restored ? restored.y : 0); return; }
   if (/^\/b\/.+/.test(location.pathname)) {
     setSeo('브랜드를 찾을 수 없어요');
     return notFoundPage('page', location.pathname);
@@ -2049,8 +2096,8 @@ function toggleCart(id){
   });
   var fb = document.getElementById('cartFab'); if (fb) { fb.classList.remove('pop'); void fb.offsetWidth; fb.classList.add('pop'); }
 }
-function cartSummary(){
-  var its = cartItems(), c = customs(its.map(function(d){ return {v: d.jp, cat: d.cat}; }));
+function cartSummary(list){
+  var its = list || cartItems(), c = customs(its.map(function(d){ return {v: d.jp, cat: d.cat}; }));
   var both = its.filter(function(d){ return d.kr; });
   var kr = both.reduce(function(s, d){ return s + krOf(d); }, 0), jp = both.reduce(function(s, d){ return s + d.jp; }, 0);
   var share = c.total ? jp / c.total : 0, paid = c.total * 1.1, fee = paid * CARDFEE / 100;
@@ -2111,7 +2158,7 @@ function zoneBox(its){
 document.addEventListener('click', function(e){
   var b = e.target.closest('[data-zc]'); if (!b) return;
   S.zc = b.dataset.zc; var z = document.getElementById('zoneBox'); if (!z) return;
-  z.outerHTML = zoneBox(cartItems()); var n = document.querySelector('[data-zc="' + S.zc + '"]'); if (n) n.focus({preventScroll: true});
+  z.outerHTML = zoneBox(pathList() ? S.zbL || [] : cartItems()); var n = document.querySelector('[data-zc="' + S.zc + '"]'); if (n) n.focus({preventScroll: true});
 });
 function homeCartInner(){
   var s = cartSummary();
@@ -2122,7 +2169,7 @@ function homeCartInner(){
   var preview = s.its.slice(0, 3).map(function(d){
     return '<a class="hcart-it" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><b>' + esc(d.ko) + '</b><span>' + esc(itemTitle(d)) + '</span><em>' + fmt(d.jp) + '원</em></a>';
   }).join('') + (s.its.length > 3 ? '<button type="button" class="hcart-more" data-open-cart="1">+' + (s.its.length - 3) + '개 더 보기</button>' : '');
-  return '<div class="hcart-top"><div class="hcart-l"><div class="hcart-ttl">' + s.its.length + '개 담음 · <span class="hcart-save">' + saveTxt + '</span></div><p class="hcart-desc">살 수 있는 일본 매장과 $800 면세 한도를 함께 확인할 수 있어요.</p></div><button type="button" class="hcart-btn" data-open-cart="1">쇼핑 리스트 열기</button></div><div class="hcart-list">' + preview + '</div>' + zoneBox(s.its);
+  return '<div class="hcart-top"><div class="hcart-l"><div class="hcart-ttl">' + s.its.length + '개 담음 · <span class="hcart-save">' + saveTxt + '</span></div><p class="hcart-desc">살 수 있는 일본 매장과 $800 면세 한도를 함께 확인할 수 있어요.</p></div><button type="button" class="hcart-btn" data-open-cart="1">쇼핑 리스트 열기</button><button type="button" class="hcart-btn snd" data-sharecart="1">친구에게 보내기</button></div><div class="hcart-list">' + preview + '</div>' + zoneBox(s.its);
 }
 function drawCartBtn(){
   var fb = document.getElementById('cartFab');
@@ -2269,7 +2316,7 @@ function cartStoreQuery(brandKo, store){
 }
 function drawDrawer(){
   var s = cartSummary(), c = s.c, pct = LIMIT ? Math.min(100, c.total / LIMIT * 100) : 0;
-  var h = '<div class="dh"><b>내 쇼핑 리스트</b><button type="button" class="dx" data-cx="close" aria-label="닫기">×</button></div>';
+  var h = '<div class="dh"><b>내 쇼핑 리스트</b>' + (s.its.length ? '<button type="button" class="dsh" data-sharecart="1">친구에게 보내기</button>' : '') + '<button type="button" class="dx" data-cx="close" aria-label="닫기">×</button></div>';
   if (s.its.length) {
     var groups = [], gmap = {};
     s.its.forEach(function(d){
