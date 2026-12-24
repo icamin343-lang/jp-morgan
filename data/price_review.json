@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "items": [
   {
    "i": 56,
@@ -14,96 +14,10 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
-   "i": 139,
-   "item": "VISVIM CORDURA 22L",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 142,
-   "item": "VISVIM WHYMPER BOOTS-FOLK",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 143,
-   "item": "VISVIM JUDD SHIRT S/S",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 145,
-   "item": "VISVIM SS 101X JKT DMGD-1010",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 147,
-   "item": "VISVIM DOUGLAS STADIUM DOWN JKT",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 149,
-   "item": "VISVIM IRIS DOWN JKT",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 150,
-   "item": "VISVIM SOCIAL SCULPTURE 01 WIDE DMGD-44",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 152,
-   "item": "VISVIM SKAGWAY LO",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
    "i": 155,
    "item": "VISVIM BEUYS TREKKER-FOLK",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
-  },
-  {
-   "i": 159,
-   "item": "VISVIM COPLESTON FIELD PARKA 3L DMGD",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 169,
-   "item": "UNLIKELY Guide 2P Trousers Twill",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 181,
-   "item": "BEAUTIFUL PEOPLE lamb leather coach jacket",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 429)"
-  },
-  {
-   "i": 182,
-   "item": "BEAUTIFUL PEOPLE vintage leather riders jacket",
-   "side": "jp",
-   "reason": "가격이 44% 바뀜",
-   "old": 99000,
-   "new": 143000
-  },
-  {
-   "i": 194,
-   "item": "FRESH SERVICE PERTEX QUANTUM AIR MINI RIPSTOP SNAP JACKET",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 0)"
-  },
-  {
-   "i": 195,
-   "item": "FRESH SERVICE PERTEX QUANTUM AIR MINI RIPSTOP ZIP-UP BLOUSON",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 0)"
   },
   {
    "i": 203,
@@ -112,72 +26,16 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
-   "i": 213,
-   "item": "FRESH SERVICE PERTEX EQUILIBRIUM COACH JACKET",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 0)"
-  },
-  {
-   "i": 220,
-   "item": "GRAPHPAPER Sheep Leather Track Blouson",
-   "side": "kr",
-   "reason": "가격이 28% 바뀜",
-   "old": 1288000,
-   "new": 1648000
-  },
-  {
    "i": 263,
    "item": "AURALEE SEAMLESS L/S TEE",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
-   "i": 274,
-   "item": "NANAMICA Regular Collar Wind Shirt",
-   "side": "kr",
-   "reason": "가격이 35% 바뀜",
-   "old": 335000,
-   "new": 452000
-  },
-  {
-   "i": 289,
-   "item": "URU CREW NECK S/S TEE",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 0)"
-  },
-  {
-   "i": 305,
-   "item": "GRAPHPAPER PERTEX QUANTUM AIR Ripstop Regular Collar Pullover",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 0)"
-  },
-  {
    "i": 316,
    "item": "AURALEE SEAMLESS CREW NECK TEE",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
-  },
-  {
-   "i": 338,
-   "item": "OUTIL PANTALON BLESLE",
-   "side": "kr",
-   "reason": "가격이 29% 바뀜",
-   "old": 528000,
-   "new": 683000
-  },
-  {
-   "i": 358,
-   "item": "GRAPHPAPER Selvage Denim Two Tuck Wide Pants",
-   "side": "kr",
-   "reason": "가격이 46% 바뀜",
-   "old": 323000,
-   "new": 473000
-  },
-  {
-   "i": 378,
-   "item": "FRESH SERVICE PERTEX QUANTUM AIR MINI RIPSTOP SCARF",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 0)"
   },
   {
    "i": 385,
