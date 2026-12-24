@@ -73,6 +73,20 @@ def manual_list(items: list[dict], today: dt.date, rate: float, n: int = 30) -> 
             for _, neg, i, what, now, day in pool[:n]]
 
 
+def sale_list(items: list[dict], today: dt.date) -> list[str]:
+    """확인한 지 5일이 지난 한국 할인가. 7일이 지나면 순위에서 빠지므로 그 전에 다시 볼 수 있게 올린다."""
+    pool = []
+    for i, it in enumerate(items):
+        sale, day = it.get("krSale"), str(it.get("krSaleAt") or "")
+        if not (sale and day and it.get("yen") and it.get("kr")) or sale >= it["kr"] or it.get("jpGone"):
+            continue
+        p = (it.get("km") or {}).get("p")
+        if (p and p < sale) or (today - dt.date.fromisoformat(day)).days < 5:
+            continue
+        pool.append((day, it["brand"], i, f"| [{it['brand']} {it['name']}]({SITE}/p/{i}/) | {it.get('ks') or '한국 가격'} | {won(sale, 'kr')} | {won(it['kr'], 'kr')} | {day} |"))
+    return [x[3] for x in sorted(pool)]
+
+
 def build(review: dict, items: list[dict], new: set[tuple], held: str) -> str:
     rs = review["items"]
     g = {k: [r for r in rs if kind(r) == k] for k in ("price", "name", "gone", "")}
@@ -99,6 +113,9 @@ def build(review: dict, items: list[dict], new: set[tuple], held: str) -> str:
     ml = manual_list(items, dt.date.fromisoformat(review["date"]), rate)
     L += ["", f"### 4. 직접 봐야 하는 한국 가격 ({len(ml)}개)", "자동으로 확인할 수 없는 상품 중 절약 금액이 큰 것부터 30개까지입니다. 확인한 지 30일이 지나면 순위에서 빠집니다.", ""]
     L += (["| 상품 | 볼 것 | 지금 값 | 관세 전 절약 | 마지막 확인 |", "|---|---|---|---|---|"] + ml) if ml else ["없습니다."]
+    sl = sale_list(items, dt.date.fromisoformat(review["date"]))
+    L += ["", f"### 5. 다시 봐야 하는 한국 할인가 ({len(sl)}개)", "확인한 지 7일이 지나면 순위에서 빠지고, 다시 확인하면 돌아옵니다.", ""]
+    L += (["| 상품 | 볼 것 | 마지막으로 본 할인가 | 정가 | 마지막 확인 |", "|---|---|---|---|---|"] + sl) if sl else ["없습니다."]
     L += ["", f"<sub>잠깐 접속이 안 된 상품 {len(g[''])}개는 내일 다시 확인합니다.</sub>"]
     return "\n".join(L)
 

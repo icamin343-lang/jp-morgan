@@ -548,13 +548,8 @@ def main() -> int:
                 break
             time.sleep(60)
             jobs = later
-        # 7일 넘게 다시 확인되지 않은 한국 할인가는 지우고 정가로 돌아간다 (읽기 실패·이름 불일치가 이어질 때)
-        if a.apply:
-            for _, it in rng:
-                if it.get("krSale") and (dt.date.fromisoformat(day) - dt.date.fromisoformat(str(it.get("krSaleAt") or "2000-01-01"))).days > 7:
-                    it.pop("krSale", None)
-                    it.pop("krSaleAt", None)
-                    it.pop("krSaleNote", None)
+        # 다시 확인하지 못한 한국 할인가는 지우지 않는다. 지우면 정가로 돌아가 절약 금액이 실제보다 커진다.
+        # 확인한 지 7일이 지나면 화면(priceCheckMeta 의 saleStale)이 순위와 첫 화면 추천에서 빼고, krSaleAt 이 바뀌면 다시 넣는다.
         if not a.jp_only:
             REVIEW.write_text(json.dumps({"date": day, "items": review}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         lines += ["### 가격 확인",

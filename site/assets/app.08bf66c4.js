@@ -625,22 +625,25 @@ function dataCounts(){
   var krChecking = ALL.filter(function(d){ return d.yen && !d.kr && d.official !== 'jp'; }).length;
   return {total: total, compared: compared, jpOnly: jpOnly, krChecking: krChecking};
 }
+var SALE_DAYS = 7; /* 한국 할인가는 자주 바뀌어서 확인한 지 7일이 지나면 오래된 가격으로 본다 */
 function priceCheckMeta(s){
   var krD = (s && (s.priceCheckedAt || s.checkedAt)) || (PJ && PJ.updatedAt) || '';
   var jpD = (s && (s.jpCheckedAt || s.priceCheckedAt)) || krD;
   if (s && s.kr && s.km && s.km.d && (s.kmLow || s.ksrc === 'KR')) krD = String(s.km.d); /* 보여 주는 한국가가 KREAM이면 KREAM을 확인한 날 */
+  var onSale = !!(s && s.slLow && s.krSaleAt); if (onSale) krD = String(s.krSaleAt); /* 보여 주는 한국가가 할인가면 할인가를 확인한 날 */
   if (s && !s.kr) krD = jpD; /* 한국가가 없으면 한국가 확인일을 따로 보여 주지 않는다 */
   var ts = krD ? Date.parse(krD + 'T00:00:00+09:00') : NaN;
   var days = isNaN(ts) ? null : Math.floor((Date.now() - ts) / 864e5);
+  var saleOld = onSale && days !== null && days > SALE_DAYS;
   var jpTs = jpD ? Date.parse(jpD + 'T00:00:00+09:00') : NaN;
   var jpDays = isNaN(jpTs) ? null : Math.floor((Date.now() - jpTs) / 864e5);
-  return {date: krD, days: days, jpDate: jpD, jpDays: jpDays, split: !!(jpD && krD && jpD !== krD), stale: days !== null && days >= 30};
+  return {date: krD, days: days, jpDate: jpD, jpDays: jpDays, split: !!(jpD && krD && jpD !== krD), saleStale: saleOld, stale: saleOld || (days !== null && days >= 30)};
 }
-/* 한국 가격을 확인한 지 30일이 지난 비교 상품. 순위와 첫 화면 추천에서는 기본으로 뺀다 */
+/* 한국 가격을 확인한 지 30일(할인가는 7일)이 지난 비교 상품. 순위와 첫 화면 추천에서는 기본으로 뺀다. 다시 확인해 날짜를 바꾸면 돌아온다 */
 function oldKr(d){ return !!(d && d.both && priceCheckMeta(d).stale); }
 /* 최근 확인한 상품만 고르되, 너무 적으면 전체에서 고른다 */
 function freshFirst(list, min){ var f = list.filter(function(d){ return !oldKr(d); }); return f.length >= min ? f : list; }
-function oldTxt(pm){ return '한국 가격은 <span class="nb">' + esc(dt(pm.date)) + '에</span> 확인했어요. 사기 전에 판매처에서 한 번 더 확인해 주세요.'; }
+function oldTxt(pm, s){ if (pm.saleStale) return '할인가 <span class="nb">' + fmt(s.krb) + '원은</span> <span class="nb">' + esc(dt(pm.date)) + '에</span> 마지막으로 확인했어요. 할인이 끝났을 수 있으니 <span class="nb">한 번 더 확인해 주세요.</span>'; return '한국 가격은 <span class="nb">' + esc(dt(pm.date)) + '에</span> 확인했어요. 사기 전에 판매처에서 한 번 더 확인해 주세요.'; }
 function bannerById(id){
   for (var i = 0; i < (BANNERS || []).length; i++) if (BANNERS[i].id === id) return BANNERS[i];
   return null;
@@ -909,7 +912,7 @@ function home(scrollTo){
   // ranking
   var rankNotes = '<p class="rank-note">※ 한국 가격은 국내 판매가(편집샵·공식몰, 할인 중이면 할인가)와 KREAM 최저 구매가 중 더 싼 쪽, 일본 가격은 소비세 전액 환급(÷1.1)·트래블카드(수수료 0%) 기준입니다. 한 상품만으로 입국 면세 한도($800)를 넘으면 자진신고 시 예상 세금을 더해 계산했습니다.</p>' +
     (KR_LOSE ? '<p class="rank-note">※ 한국에서 사는 편이 더 싼 상품 ' + KR_LOSE + '개는 「한국이 저렴」이라 순위에서 뺐습니다. 브랜드 페이지와 상품 상세에서 볼 수 있습니다.</p>' : '') +
-    (OLD_N ? '<p class="rank-note">※ 한국 가격을 확인한 지 30일이 지난 상품은 순위에서 빼 둡니다. 「함께 보기」를 누르면 볼 수 있습니다.</p>' : '') +
+    (OLD_N ? '<p class="rank-note">※ 한국 가격을 확인한 지 30일, 할인가는 7일이 지난 상품은 순위에서 빼 둡니다. 「함께 보기」를 누르면 볼 수 있습니다.</p>' : '') +
     (SO_N ? '<p class="rank-note">※ 일본 온라인 품절 상품은 순위 뒤쪽에 둡니다. 그래서 브랜드의 「최대 %」가 순위 위쪽에 안 보일 수 있습니다.</p>' : '') +
     (SO_N ? '<p class="rank-note so-note">※ 온라인 품절이어도 일본 매장에는 있을 수 있어요. 상품 상세의 일본어 재고 문의 문구로 확인해 보세요.</p>' : '') +
     '<p class="rank-note">※ 상품 사진은 각 판매처의 사진이며, 출처는 상품 상세에 적어 둡니다.</p>';
@@ -951,7 +954,7 @@ function home(scrollTo){
     var rankCountLabel = ranked.length + '개 중 ' + Math.min(S.rankN, ranked.length) + '개를 보고 있어요' + (ranked.length === ct.compared - KR_LOSE - GONE_N - (oldHidden ? OLD_N : 0) && KR_LOSE + GONE_N ? ' · ' + [KR_LOSE ? '한국이 더 싼 ' + KR_LOSE + '개' : '', GONE_N ? '판매 페이지가 없어진 ' + GONE_N + '개' : ''].filter(Boolean).join(', ') + '는 순위에서 뺌' : (ranked.length < ct.compared ? ' · 필터 적용 중' : ''));
     var rkSay = [], rkOldOn = oldHere && S.brand === '전체';
     if (rkPick.some(function(x){ return x[0] !== 'hideSo'; })) rkSay.push('상품 <b>' + ranked.length + '개</b>');
-    if (rkOldOn) rkSay.push('30일 지난 가격 <b>' + oldHere + '개</b>' + (oldHidden ? '는 뺐어요' : '도 보여요'));
+    if (rkOldOn) rkSay.push('확인한 지 오래된 가격 <b>' + oldHere + '개</b>' + (oldHidden ? '는 뺐어요' : '도 보여요'));
     if (!S.hideSo && ranked.some(soldOut)) rkSay.push('품절은 뒤쪽');
     if (rkSay.length) h += '<p class="rk-say"><span>' + rkSay.join(' · ') + '</span>' + (rkOldOn ? '<button type="button" data-act="showOld" aria-pressed="' + S.showOld + '">' + (oldHidden ? '함께 보기' : '빼고 보기') + '</button>' : '') + '</p>';
     h += ranked.length ? '<div class="rlist">' + ranked.slice(0, S.rankN).map(rowRank).join('') + '</div><div class="count">' + rankCountLabel + '</div>' + (ranked.length > S.rankN ? '<button type="button" class="more" data-act="rankMore">순위 더 보기</button>' : '') : '<div class="empty" style="margin-top:14px">조건에 맞는 상품이 없습니다. <button type="button" class="chip" data-act="rkClear">필터 지우기</button></div>';
@@ -1134,7 +1137,7 @@ function krOf(d){ if (!d.kr) return 0; if (KRD === -1) return d.km && d.km.p ? d
 function krColor(d){ var t = String((d && d.krTitle) || '').replace(/\s+-\s+[^|()]*\|.*$/, ''), m = t.match(/\(([^()]*)\)\s*$/); return m ? m[1] : ''; }
 function krColorTxt(d){ var c = krColor(d); return c && d.krUrl && KRD !== -1 && !(KRD === 0 && d.kmLow) ? ' · ' + esc(c) + ' 색상 기준' : ''; }
 function krSub(d){ return krSub0(d) + krColorTxt(d) + (d.krSoldOut && KRD !== -1 && !(KRD === 0 && d.kmLow) ? ' · 국내 품절' : ''); }
-function krSub0(d){ if (KRD === -1) return d.km && d.km.p ? 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원' : 'KREAM 가격이 없어 정가로 계산 · ' + esc(d.ks); if (KRD === -2) return '정가 그대로 · ' + esc(d.ks); if (!KRD && d.kmLow) return 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원보다 쌈'; if (!KRD && d.slLow) return krShopName(d) + ' 할인 중' + (d.krSaleAt ? ' (' + dt(d.krSaleAt) + ' 확인)' : '') + ' · <span class="nb">정가 ' + fmt(d.kr) + '원</span>' + (d.krSaleNote ? ' · <span class="nb">' + esc(d.krSaleNote) + '</span>' : ''); return KRD ? '정가 ' + fmt(d.kr) + '원에서 ' + KRD + '% 할인 가정 · ' + esc(d.ks) : esc(d.ks); }
+function krSub0(d){ if (KRD === -1) return d.km && d.km.p ? 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원' : 'KREAM 가격이 없어 정가로 계산 · ' + esc(d.ks); if (KRD === -2) return '정가 그대로 · ' + esc(d.ks); if (!KRD && d.kmLow) return 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원보다 쌈'; if (!KRD && d.slLow) return krShopName(d) + (priceCheckMeta(d).saleStale ? ' 할인가' : ' 할인 중') + (d.krSaleAt ? ' (' + dt(d.krSaleAt) + ' 확인)' : '') + ' · <span class="nb">정가 ' + fmt(d.kr) + '원</span>' + (d.krSaleNote ? ' · <span class="nb">' + esc(d.krSaleNote) + '</span>' : ''); return KRD ? '정가 ' + fmt(d.kr) + '원에서 ' + KRD + '% 할인 가정 · ' + esc(d.ks) : esc(d.ks); }
 function kreamRow(s){
   if (s.km && s.km.p) { var lo = s.kr && s.km.p < s.kr; return '<div class="kr2"><span class="k1">KREAM 최저 구매가<small>' + esc(s.km.n) + (s.km.s ? ' · 스토어 할인가' : '') + '</small></span><span class="k2">' + fmt(s.km.p) + '원<small>' + (lo ? '정가보다 ' + fmt(s.kr - s.km.p) + '원 쌈 · ' : '') + dt(s.km.d) + ' 확인</small></span><a href="https://kream.co.kr/products/' + s.km.id + '" target="_blank" rel="noopener">보기 ↗</a></div>'; }
   if (s.km && s.km.id) return '<div class="kr2"><span class="k1">KREAM · 지금은 판매 입찰 없음<small>' + esc(s.km.n) + ' · ' + dt(s.km.d) + ' 확인</small></span><a href="https://kream.co.kr/products/' + s.km.id + '" target="_blank" rel="noopener">보기 ↗</a></div>';
@@ -1180,7 +1183,7 @@ function qOf(d){
 function kCheck(s, jpOnly){
   var h = '<div class="kchk">';
   var baseLbl = isSelectShopKr(s) ? '판매가 그대로' : '정가 그대로';
-  if (s.both) h += '<div class="kt">한국에서 더 싸게 산다면?</div><div class="kh">' + (s.kmLow ? '한국 가격은 정가보다 싼 KREAM 최저 구매가로 계산했습니다. ' : s.slLow ? '한국 가격은 지금 ' + krShopName(s) + ' 할인가로 계산했습니다. 할인이 끝나면 정가로 돌아갑니다. ' : '한국 가격은 ' + krBasisText(s) + ' 기준입니다. ') + '세일가나 다른 가격으로 바꿔 다시 계산해 볼 수 있습니다.</div><div class="chips2" role="group" aria-label="한국 할인율 가정">' + (s.kmLow ? [0, -2, 10, 20, 30] : s.slLow ? [0, -2].concat(s.km && s.km.p ? [-1] : []) : [0, 10, 20, 30].concat(s.km && s.km.p ? [-1] : [])).map(function(v){ return '<button type="button" data-krd="' + v + '" data-sid="' + s.id + '" class="' + (KRD === v ? 'on' : '') + '" aria-pressed="' + (KRD === v) + '">' + (v === -1 ? 'KREAM 가격으로' : v === -2 ? (s.slLow ? '정가로' : baseLbl) : v ? v + '% 할인' : (s.kmLow ? '가장 싼 값 (KREAM)' : s.slLow ? '지금 할인가' : baseLbl)) + '</button>'; }).join('') + '</div>';
+  if (s.both) h += '<div class="kt">한국에서 더 싸게 산다면?</div><div class="kh">' + (s.kmLow ? '한국 가격은 정가보다 싼 KREAM 최저 구매가로 계산했습니다. ' : s.slLow ? (priceCheckMeta(s).saleStale ? '한국 가격은 ' + dt(s.krSaleAt) + '에 마지막으로 본 ' + krShopName(s) + ' 할인가로 계산했습니다. 지금은 할인이 끝났을 수 있습니다. ' : '한국 가격은 지금 ' + krShopName(s) + ' 할인가로 계산했습니다. 할인이 끝나면 값이 달라집니다. ') : '한국 가격은 ' + krBasisText(s) + ' 기준입니다. ') + '세일가나 다른 가격으로 바꿔 다시 계산해 볼 수 있습니다.</div><div class="chips2" role="group" aria-label="한국 할인율 가정">' + (s.kmLow ? [0, -2, 10, 20, 30] : s.slLow ? [0, -2].concat(s.km && s.km.p ? [-1] : []) : [0, 10, 20, 30].concat(s.km && s.km.p ? [-1] : [])).map(function(v){ return '<button type="button" data-krd="' + v + '" data-sid="' + s.id + '" class="' + (KRD === v ? 'on' : '') + '" aria-pressed="' + (KRD === v) + '">' + (v === -1 ? 'KREAM 가격으로' : v === -2 ? (s.slLow ? '정가로' : baseLbl) : v ? v + '% 할인' : (s.kmLow ? '가장 싼 값 (KREAM)' : s.slLow ? (priceCheckMeta(s).saleStale ? '마지막으로 본 할인가' : '지금 할인가') : baseLbl)) + '</button>'; }).join('') + '</div>';
   else h += '<div class="kt">' + (jpOnly ? '국내 중고·병행수입 가격 찾아보기' : '한국 현재가 찾아보기') + '</div><div class="kh">' + (jpOnly ? '국내에 새 상품 판매처는 없지만, 리셀·중고 가격은 있을 수 있습니다.' : '국내 판매가를 확인하는 동안 아래에서 직접 찾아볼 수 있습니다.') + '</div>';
   h += '<div class="kp">' + kreamRow(s) + '<div class="kr2"><span class="k1">네이버쇼핑 최저가<small>여러 판매처 가격을 한 번에 비교합니다</small></span><span class="k2 dn">네이버에서 확인</span><a href="https://search.shopping.naver.com/search/all?query=' + qOf(s) + '" target="_blank" rel="noopener">비교 ↗</a></div><div class="kr2"><span class="k1">무신사<small>국내 정식 판매가·세일가</small></span><span class="k2 dn">무신사에서 확인</span><a href="https://www.musinsa.com/search/goods?keyword=' + qOf(s) + '" target="_blank" rel="noopener">검색 ↗</a></div></div></div>';
   return h;
@@ -1227,7 +1230,7 @@ function detail(id){
   var pm = priceCheckMeta(s);
   var oneDate = pm.date || pm.jpDate;
   var pmTxt = pm.stale && s.kr
-    ? oldTxt(pm) + '<br>일본 가격 확인일 ' + esc(dotDate(pm.jpDate))
+    ? oldTxt(pm, s) + '<br>일본 가격 확인일 ' + esc(dotDate(pm.jpDate))
     : pm.split
     ? '가격 확인일 한국가 ' + esc(dotDate(pm.date)) + ' · 일본가 ' + esc(dotDate(pm.jpDate))
     : (oneDate ? '가격 확인일 ' + esc(dotDate(oneDate)) + (s.jpFrom && (s.krFrom || !s.kr) && daysAgo(oneDate) <= 3 ? ' (매일 확인)' : '') : '가격 확인일 미기록');
