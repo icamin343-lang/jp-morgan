@@ -125,12 +125,14 @@ revoke all on function public.flag_local_note(uuid, text) from public, anon;
 grant execute on function public.flag_local_note(uuid, text) to authenticated;
 
 -- 6) 누구나 보는 화면용 뷰: 가린 글은 빼고, user_id 대신 짧은 해시만 보여 줍니다.
+--    이름은 회원이 직접 정한 닉네임만 나갑니다(카카오 이름·사진은 담지 않음). is_op 는 운영자 글 표시용입니다.
 create or replace view public.local_notes_public as
 select
   n.id, n.item_key, n.kind, n.parent, n.store, n.seen_on, n.stock, n.yen, n.sizes, n.body, n.created_at,
   p.nick, p.icon,
   left(encode(sha256(convert_to(n.user_id::text, 'UTF8')), 'hex'), 16) as author_key,
-  exists (select 1 from public.reviews r where r.user_id = n.user_id and r.item_key = n.item_key) as reviewed
+  exists (select 1 from public.reviews r where r.user_id = n.user_id and r.item_key = n.item_key) as reviewed,
+  exists (select 1 from public.admins a where a.user_id = n.user_id) as is_op
 from public.local_notes n
 left join public.profiles p on p.user_id = n.user_id
 left join public.local_notes q on q.id = n.parent

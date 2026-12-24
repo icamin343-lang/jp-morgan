@@ -767,7 +767,7 @@ footer .big{font-family:var(--font-system)!important;color:var(--red)}
 .more2[open]{padding-bottom:14px}.more2 .fg,.more2 .g2,.more2 .ck{margin-top:10px}
 .sv{font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;background:var(--red);color:#fff;padding:2px 8px;border-radius:99px}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:90;background:#111;color:#fff;border-radius:16px;padding:16px 22px;display:flex;flex-direction:column;gap:4px;min-width:280px;box-shadow:0 24px 50px -16px rgba(0,0,0,.6);animation:tin .5s cubic-bezier(.34,1.56,.64,1)}
-.toast b{font:600 var(--t-title2)/var(--t-title2-lh) var(--font-system);color:#ff4d55}.toast span{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);color:#ccc}.toast a{color:#fff;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;margin-top:4px}
+.toast b{font:600 var(--t-title2)/var(--t-title2-lh) var(--font-system);color:#fff}.toast.bad b{color:#ff7a80}.toast.bad b::before{content:"!";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;margin-right:8px;border-radius:50%;background:#ff7a80;color:#111;font-size:14px;line-height:1;vertical-align:2px}.toast span{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);color:#ccc}.toast a{color:#fff;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;margin-top:4px}
 .toast.out{opacity:0;transform:translate(-50%,20px);transition:all .5s}
 @keyframes tin{from{opacity:0;transform:translate(-50%,40px) scale(.9)}}
 .me-hero{margin-top:18px;background:#000;color:#fff;border-radius:22px;padding:40px}
@@ -1843,7 +1843,7 @@ section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
 .lnw-tag.ok{background:var(--ok-bg);color:var(--ok-ink)}
 .lnw-f{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .lnw-f span{padding:5px 11px;border-radius:999px;background:var(--n-fill);color:var(--n-ink);font-size:var(--t-footnote);line-height:1.4;font-weight:600;word-break:keep-all}
-.lnw-p p{margin:8px 0 0;font-size:var(--t-subhead);line-height:1.55;color:var(--n-ink);white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere}
+.lnw-p>p,.lnw-ri>p{margin:8px 0 0;font-size:var(--t-subhead);line-height:1.55;color:var(--n-ink);white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere}
 .lnw-d{display:block;margin-top:6px;font-size:var(--t-caption);color:var(--n-3)}
 .lnw-a{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px}
 .lnw-a button,.lnw-x{min-height:36px;padding:0;border:0;background:none;color:var(--n-3);font:600 var(--t-footnote)/1.3 var(--font-system);cursor:pointer}
@@ -1869,12 +1869,27 @@ section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
 .lnw-seg input:focus-visible+span{outline:3px solid #7AA7FF;outline-offset:2px}
 .lnw-b{display:flex;gap:10px}
 .lnw-form .lnw-no{background:#fff}
+.lnw-tag.op{background:var(--n-ink);color:#fff}
+.lnw-tag.by{background:transparent;box-shadow:inset 0 0 0 1px var(--n-3);color:var(--n-ink)}
+.lnw-ri .lnw-tag.op{background:var(--n-ink)}.lnw-ri .lnw-tag.by{background:transparent}
+.lnw-ask{margin-top:10px;padding:14px 16px;border-radius:14px;background:var(--n-fill)}
+.lnw-ri .lnw-ask{background:#fff}
+.lnw-ask p{margin:0;font-size:var(--t-subhead);line-height:1.5;color:var(--n-ink);word-break:keep-all}
+.lnw-ask>div{display:flex;gap:8px;margin-top:12px}
+.lnw-ask button{min-height:44px;padding:0 20px;border-radius:999px;font:600 var(--t-footnote)/1.3 var(--font-system);cursor:pointer}
+.lnw-ask .lnw-no{border:1px solid var(--n-line);background:#fff}
+.lnw-ri .lnw-ask .lnw-no{background:var(--n-fill);border-color:transparent}
+.lnw-del{border:0;background:var(--n-ink);color:#fff}.lnw-del:disabled{opacity:.5}
+.lnw-adm .lnw-ask{flex:1 1 100%}
+.lnw-e{padding:20px 18px}
+.lnw-e .lnw-cta{justify-content:center;margin:6px 0 2px;width:100%}
+.lnw-e>span{word-break:keep-all;text-wrap:balance}
 .lnw-adm{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:14px 0;border-top:1px solid var(--n-line)}
 .lnw-adm>div:first-child{flex:1 1 260px;min-width:0}
 .lnw-adm small{display:block;color:var(--n-3);font-size:var(--t-caption)}
 .lnw-adm a,.lnw-adm b{font-size:var(--t-subhead);font-weight:600;color:var(--n-ink)}
 .lnw-adm p{margin:4px 0 0;font-size:var(--t-footnote);line-height:1.5;overflow-wrap:anywhere}
-@media (max-width:719px){.lnw-cta .lnw-go,.lnw-cta .lnw-no{flex:1 1 0;padding:0 12px}.lnw-form{padding:18px 16px}.lnw-b .lnw-go{flex:1}}
+@media (max-width:719px){.lnw-form{scroll-margin:64px 0 150px}.lnw-ask{scroll-margin-bottom:150px}.lnw-cta .lnw-go,.lnw-cta .lnw-no{flex:1 1 auto;padding:0 12px;white-space:nowrap}.lnw-form{padding:18px 16px}.lnw-b .lnw-go{flex:1}}
 @media (max-width:359px){.lnw-2{grid-template-columns:minmax(0,1fr)}}
 @media (min-width:760px) and (max-height:700px){.hi{padding-top:18px}.hi-bow{height:92px;margin-bottom:8px}.hi .hi-how{gap:9px;margin-top:12px}.hi .hi-what{padding:11px 16px}.hi .pf-cr{margin-top:10px}}
 .hi .pf-cr{margin:14px 0 14px;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#666;text-wrap:pretty}
@@ -2662,6 +2677,7 @@ html body .rk-fpanel .chip.on{background:var(--n-ink)!important}
   html body .wrap:has(> .sectabs) + .blk .lead{font-size:13px!important;line-height:18px!important}
 }
 @media (max-width:374px){.rk-bar{gap:6px}html body .rk-bar .seg button{padding:0 11px!important}.rk-sort{padding:0 11px}html body .rk-fbtn{padding:0 11px!important}}
+@media (max-width:339px){html body .mybtn svg{display:none!important}}
 @media (max-width:350px){html body .rk-bar .seg button{padding:0 8px!important}.rk-bar{gap:4px}.rk-sort{gap:4px;padding:0 9px}html body .rk-fbtn{padding:0 9px!important;gap:3px}html body .loginbtn .lfull{display:none!important}}
 </style>
 </head>
@@ -3048,7 +3064,7 @@ function favAlert(){ var n = favDrops(true).length; return n ? '<a class="fp-al"
    개인정보처리방침을 바꾸면 7일 전부터 알리기로 했으므로 실제 사이트에서는 시행일부터 켠다(?pf=1 로 먼저 시험) */
 var SY_FROM = Date.parse('2027-01-01T00:00:00+09:00'), SY = {ok: null, none: false, busy: false, again: false, timer: null, at: 0};
 /* 현지 소식은 개인정보처리방침·이용약관을 바꾼 뒤 시행일부터 켠다(?pf=1 로 먼저 시험) */
-var NW_FROM = Date.parse('2027-01-02T00:00:00+09:00'), NW = {key: '', list: [], ok: false, none: false, open: '', rep: null, flag: null, all: false, busy: false};
+var NW_FROM = Date.parse('2027-01-02T00:00:00+09:00'), NW = {key: '', list: [], ok: false, none: false, open: '', rep: null, flag: null, del: null, adel: null, all: false, busy: false};
 function syOn(){ return (!LIVE || PF_EARLY || Date.now() >= SY_FROM) && !(LIVE && SY.none); }
 function syKeys(a){ var o = {}; return (Array.isArray(a) ? a : []).filter(function(k){ return typeof k === 'string' && k && k.length < 200 && !o[k] && (o[k] = 1); }).slice(0, 500); }
 function syMerge(L, R, B){ var has = function(a, k){ return a.indexOf(k) >= 0; }; return R.filter(function(k){ return has(L, k) || !has(B, k); }).concat(L.filter(function(k){ return !has(R, k) && !has(B, k); })); }
@@ -5118,7 +5134,7 @@ function nwOn(){ return /^https?:$/.test(location.protocol) && !NW.none && (!LIV
 function nwInit(){
   var sec = document.getElementById('local'); if (!sec || !nwOn()) return;
   var k = sec.dataset.nw;
-  if (NW.key !== k) { NW.key = k; NW.list = []; NW.ok = false; NW.open = ''; NW.rep = NW.flag = null; NW.all = false; nwLoad(); }
+  if (NW.key !== k) { NW.key = k; NW.list = []; NW.ok = false; NW.open = ''; NW.rep = NW.flag = NW.del = null; NW.all = false; nwLoad(); }
   else nwPaint();
 }
 function nwLoad(){
@@ -5140,13 +5156,27 @@ function nwAgo(t){
   var m = Math.floor((Date.now() - Date.parse(t)) / 6e4);
   return m < 1 ? '방금' : m < 60 ? m + '분 전' : m < 1440 ? Math.floor(m / 60) + '시간 전' : m < 10080 ? Math.floor(m / 1440) + '일 전' : dotDate(new Date(Date.parse(t) + 324e5).toISOString().slice(0, 10));
 }
-function nwHead(r, tag){
-  var nm = r.nick || '익명';
-  return '<div class="lnw-h"><span class="lnw-av" aria-hidden="true">' + (avImg(r.icon) || esc(nm.charAt(0))) + '</span><b>' + esc(nm) + '</b>' + (tag ? '<span class="lnw-tag">' + tag + '</span>' : '') + (r.reviewed ? '<span class="lnw-tag ok">구매 후기 있음</span>' : '') + '<time>' + nwAgo(r.created_at) + '</time></div>';
+/* 닉네임이 없는 사람은 이 상품에 글을 쓴 순서대로 「익명 1」「익명 2」. 이름은 회원이 직접 정한 닉네임만 쓴다(카카오 이름·사진은 쓰지 않는다) */
+function nwAnon(k){
+  var seen = [];
+  NW.list.slice().reverse().forEach(function(x){ if (!x.nick && !x.is_op && seen.indexOf(x.author_key) < 0) seen.push(x.author_key); });
+  return seen.indexOf(k) + 1;
+}
+function nwHead(r, tag, asker){
+  var no = r.nick || r.is_op ? 0 : nwAnon(r.author_key), nm = r.nick || (r.is_op ? '키라키라' : '익명 ' + no);
+  return '<div class="lnw-h"><span class="lnw-av" aria-hidden="true">' + (avImg(r.icon) || (no ? no : esc(nm.charAt(0)))) + '</span><b>' + esc(nm) + '</b>' + (r.is_op ? '<span class="lnw-tag op">운영자</span>' : '') + (asker ? '<span class="lnw-tag by">글쓴이</span>' : '') + (tag ? '<span class="lnw-tag">' + tag + '</span>' : '') + (r.reviewed ? '<span class="lnw-tag ok">구매 후기 있음</span>' : '') + '<time>' + nwAgo(r.created_at) + '</time></div>';
+}
+/* 지우기 전에 묻기. 「취소」가 먼저이고 초점도 취소에 가서, 두 번 눌러도 지워지지 않는다 */
+function nwAsk(id, txt, act){
+  return '<div class="lnw-ask" role="group" aria-label="삭제 확인"><p>' + txt + '</p><div><button type="button" class="lnw-no" data-nw="' + act + 'x">취소</button><button type="button" class="lnw-del" data-nw="' + act + 'ok" data-id="' + id + '">삭제</button></div></div>';
 }
 function nwActs(r, top){
   var mk = myAuthorKey(), mine = !!mk && r.author_key === mk, h = '';
   if (NW.flag === r.id) return '<div class="lnw-fl" role="group" aria-label="신고 이유"><span>왜 신고하시나요?</span>' + [['ad', '광고·거래'], ['abuse', '욕설·비방'], ['privacy', '개인정보'], ['wrong', '틀린 정보']].map(function(x){ return '<button type="button" class="chip" data-nwflag="' + x[0] + '" data-id="' + r.id + '">' + x[1] + '</button>'; }).join('') + '<button type="button" class="lnw-x" data-nw="flagx">취소</button></div>';
+  if (NW.del === r.id) {
+    var n = NW.list.filter(function(x){ return x.parent === r.id; }).length;
+    return nwAsk(r.id, '이 글을 지울까요?' + (n ? ' 달린 답글 ' + n + '개도 함께 지워져요.' : ''), 'del');
+  }
   if (top) h += '<button type="button" data-nw="rep" data-id="' + r.id + '">답글 쓰기</button>';
   if (mine || (RV.owner && RV.uid)) h += '<button type="button" data-nw="del" data-id="' + r.id + '">삭제</button>';
   if (!mine) h += '<button type="button" data-nw="flag" data-id="' + r.id + '">신고</button>';
@@ -5158,7 +5188,7 @@ function nwRow(r){
   return '<article class="lnw-p">' + nwHead(r, r.kind === 'seen' ? '봤어요' : '질문') +
     (f.length ? '<div class="lnw-f">' + f.map(function(x){ return '<span>' + x + '</span>'; }).join('') + '</div>' : '') +
     (r.body ? '<p>' + esc(r.body) + '</p>' : '') + (r.kind === 'seen' && r.seen_on ? '<small class="lnw-d">' + md(r.seen_on) + '에 봤어요</small>' : '') + nwActs(r, true) +
-    (R.length ? '<div class="lnw-r">' + R.map(function(x){ return '<div class="lnw-ri">' + nwHead(x) + '<p>' + esc(x.body) + '</p>' + nwActs(x) + '</div>'; }).join('') + '</div>' : '') +
+    (R.length ? '<div class="lnw-r">' + R.map(function(x){ return '<div class="lnw-ri">' + nwHead(x, '', x.author_key === r.author_key) + '<p>' + esc(x.body) + '</p>' + nwActs(x) + '</div>'; }).join('') + '</div>' : '') +
     (NW.rep === r.id ? nwForm('reply', r) : '') + '</article>';
 }
 function nwForm(kind, p){
@@ -5177,6 +5207,7 @@ function nwForm(kind, p){
 function nwHtml(s){
   var T = NW.list.filter(function(r){ return !r.parent; }), V = NW.all ? T : T.slice(0, 5), lg = RV.db && RV.uid ? '' : ' data-login="1"', h = '';
   if (NW.open) h += nwForm(NW.open);
+  else if (!T.length) h += '<div class="k-cta lnw-e"><span>아직 소식이 없어요 — 첫 소식을 남겨 주세요</span><div class="lnw-cta"><button type="button" class="lnw-go"' + (lg || ' data-nw="seen"') + '>매장에서 봤어요</button><button type="button" class="lnw-no"' + (lg || ' data-nw="ask"') + '>물어보기</button></div>' + (lg ? '<small>카카오로 로그인하면 소식과 질문을 남길 수 있어요</small>' : '') + '</div>';
   else h += '<div class="lnw-cta"><button type="button" class="lnw-go"' + (lg || ' data-nw="seen"') + '>매장에서 봤어요</button><button type="button" class="lnw-no"' + (lg || ' data-nw="ask"') + '>물어보기</button></div>' + (lg ? '<p class="lnw-n">글을 쓰려면 카카오 로그인이 필요해요. 읽는 것은 로그인 없이도 돼요.</p>' : '');
   h += V.map(nwRow).join('');
   if (T.length > V.length) h += '<button type="button" class="lnw-more" data-nw="all">소식 ' + (T.length - V.length) + '개 더 보기</button>';
@@ -5214,19 +5245,20 @@ document.addEventListener('click', function(e){
   var fb = e.target.closest('[data-nwflag]');
   if (fb) {
     fb.disabled = true;
-    BE.sb.rpc('flag_local_note', {p_id: fb.dataset.id, p_reason: fb.dataset.nwflag}).then(function(r){ if (r.error) throw r.error; NW.flag = null; return nwLoad().then(function(){ toast('<b>신고를 받았어요</b><span>운영자가 확인할게요. 알려 주셔서 고마워요.</span>'); }); }).catch(function(x){ fb.disabled = false; toast('<b>신고하지 못했어요</b><span>' + esc(nwErr(x).replace('올리지', '보내지')) + '</span>'); });
+    BE.sb.rpc('flag_local_note', {p_id: fb.dataset.id, p_reason: fb.dataset.nwflag}).then(function(r){ if (r.error) throw r.error; NW.flag = null; return nwLoad().then(function(){ toast('<b>신고를 받았어요</b><span>운영자가 확인할게요. 알려 주셔서 고마워요.</span>'); }); }).catch(function(x){ fb.disabled = false; toast('<b>신고하지 못했어요</b><span>' + esc(nwErr(x).replace('올리지', '보내지')) + '</span>', true); });
     return;
   }
   var b = e.target.closest('button[data-nw]'); if (!b) return;
   var a = b.dataset.nw, id = b.dataset.id;
-  if (a === 'admdel' || a === 'admshow') return nwAdmAct(a, id, b);
+  if (/^adm/.test(a)) return nwAdmAct(a, id, b);
   if ((a === 'rep' || a === 'flag') && !(RV.db && RV.uid)) { toast('<b>로그인이 필요해요</b><span>카카오로 로그인한 뒤 답글을 쓰거나 신고할 수 있어요.</span>'); return; }
-  if (a === 'del') {
-    if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = '정말 삭제할까요?'; return; }
+  if (a === 'delok') {
     b.disabled = true;
-    BE.sb.from('local_notes').delete().eq('id', id).then(function(r){ if (r.error) throw r.error; return nwLoad().then(function(){ toast('<b>글을 지웠어요</b>'); }); }).catch(function(){ b.disabled = false; toast('<b>지우지 못했어요</b><span>잠시 후 다시 해 주세요.</span>'); });
+    BE.sb.from('local_notes').delete().eq('id', id).then(function(r){ if (r.error) throw r.error; NW.del = null; return nwLoad().then(function(){ toast('<b>글을 지웠어요</b>'); }); }).catch(function(){ b.disabled = false; toast('<b>지우지 못했어요</b><span>잠시 후 다시 해 주세요.</span>', true); });
     return;
   }
+  NW.del = a === 'del' ? id : null;
+  if (a === 'del') { NW.open = ''; NW.rep = NW.flag = null; }
   if (a === 'seen' || a === 'ask') { NW.open = a; NW.rep = NW.flag = null; }
   if (a === 'rep') { NW.rep = id; NW.open = ''; NW.flag = null; }
   if (a === 'flag') { NW.flag = id; NW.rep = null; NW.open = ''; }
@@ -5234,6 +5266,7 @@ document.addEventListener('click', function(e){
   if (a === 'x') { NW.open = ''; NW.rep = null; }
   if (a === 'all') NW.all = true;
   nwDraw();
+  if (a === 'del') { var c = document.querySelector('#nwBody [data-nw=delx]'); if (c) c.focus({preventScroll: true}); return; }
   var f = document.getElementById('nwForm'); if (f && a !== 'x') { var n = f.querySelector('select,input:not([hidden]),textarea'); if (n) n.focus({preventScroll: true}); f.scrollIntoView({block: 'nearest', behavior: 'smooth'}); }
 });
 /* 운영자 전용: 내 절약 화면 아래에 최근 글을 모아 보고 지우거나 다시 보이게 한다 */
@@ -5241,17 +5274,22 @@ function nwAdmin(){
   var box = document.getElementById('nwAdm'); if (!box || !RV.owner || !BE || !BE.sb || NW.none) return;
   BE.sb.from('local_notes').select('id,item_key,kind,store,body,hidden,flag_count,created_at').order('created_at', {ascending: false}).limit(40).then(function(r){
     if (r.error || !r.data) return;
-    var L = r.data.sort(function(a, b){ return (b.hidden - a.hidden) || (b.flag_count - a.flag_count); });
-    box.innerHTML = '<div class="sh"><span class="no">운영자에게만 보여요</span><h2>최근 현지 소식</h2></div>' + (L.length ? L.map(function(n){
-      var d = ALL.filter(function(x){ return ckey(x) === n.item_key; })[0];
-      return '<div class="lnw-adm"><div><small>' + ({seen: '봤어요', ask: '질문', reply: '답글'})[n.kind] + ' · ' + nwAgo(n.created_at) + (n.flag_count ? ' · 신고 ' + n.flag_count + '번' : '') + (n.hidden ? ' · 가려짐' : '') + '</small>' + (d ? '<a href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + esc(itemTitle(d)) + '</a>' : '<b>' + esc(n.item_key) + '</b>') + '<p>' + esc([n.store, n.body].filter(Boolean).join(' · ')) + '</p></div><div class="lnw-a">' + (n.hidden ? '<button type="button" data-nw="admshow" data-id="' + n.id + '">다시 보이기</button>' : '') + '<button type="button" data-nw="admdel" data-id="' + n.id + '">삭제</button></div></div>';
-    }).join('') : '<p class="note">아직 올라온 글이 없어요.</p>');
+    NW.adm = r.data.sort(function(a, b){ return (b.hidden - a.hidden) || (b.flag_count - a.flag_count); });
+    nwAdmDraw();
   });
 }
+function nwAdmDraw(){
+  var box = document.getElementById('nwAdm'), L = NW.adm || []; if (!box) return;
+  box.innerHTML = '<div class="sh"><span class="no">운영자에게만 보여요</span><h2>최근 현지 소식</h2></div>' + (L.length ? L.map(function(n){
+    var d = ALL.filter(function(x){ return ckey(x) === n.item_key; })[0];
+    return '<div class="lnw-adm"><div><small>' + ({seen: '봤어요', ask: '질문', reply: '답글'})[n.kind] + ' · ' + nwAgo(n.created_at) + (n.flag_count ? ' · 신고 ' + n.flag_count + '번' : '') + (n.hidden ? ' · 가려짐' : '') + '</small>' + (d ? '<a href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + esc(itemTitle(d)) + '</a>' : '<b>' + esc(n.item_key) + '</b>') + '<p>' + esc([n.store, n.body].filter(Boolean).join(' · ')) + '</p></div>' + (NW.adel === n.id ? nwAsk(n.id, '이 글을 지울까요?' + (n.kind === 'reply' ? '' : ' 달린 답글이 있으면 함께 지워져요.'), 'admdel') : '<div class="lnw-a">' + (n.hidden ? '<button type="button" data-nw="admshow" data-id="' + n.id + '">다시 보이기</button>' : '') + '<button type="button" data-nw="admdel" data-id="' + n.id + '">삭제</button></div>') + '</div>';
+  }).join('') : '<p class="note">아직 올라온 글이 없어요.</p>');
+}
 function nwAdmAct(a, id, b){
-  if (a === 'admdel' && b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = '정말 삭제할까요?'; return; }
+  if (a === 'admdel' || a === 'admdelx') { NW.adel = a === 'admdel' ? id : null; nwAdmDraw(); var c = document.querySelector('#nwAdm [data-nw=admdelx]'); if (c) c.focus({preventScroll: true}); return; }
+  NW.adel = null;
   var q = BE.sb.from('local_notes'); b.disabled = true; NW.key = '';
-  (a === 'admdel' ? q.delete() : q.update({hidden: false, kept: true})).eq('id', id).then(function(r){ if (r.error) { b.disabled = false; toast('<b>처리하지 못했어요</b><span>잠시 후 다시 해 주세요.</span>'); return; } nwAdmin(); });
+  (a === 'admdelok' ? q.delete() : q.update({hidden: false, kept: true})).eq('id', id).then(function(r){ if (r.error) { b.disabled = false; toast('<b>처리하지 못했어요</b><span>잠시 후 다시 해 주세요.</span>', true); return; } nwAdmin(); });
 }
 
 /* ===== 구매 후기 (리뷰·사진) ===== */
@@ -5476,8 +5514,9 @@ function drawMyBtn(){
   b.setAttribute('aria-label', '내 절약 금액 ' + fmt(st.total) + '원');
   b.innerHTML = (avImg(myIcon()) || USER_SVG) + '<span>내 절약</span><b>' + fmt(st.total) + '원</b>';
 }
-function toast(html){
-  var t = document.createElement('div'); t.className = 'toast'; t.innerHTML = html; document.body.appendChild(t);
+/* bad: 하지 못한 일을 알릴 때만. 그때만 빨간 글씨와 느낌표를 쓴다 */
+function toast(html, bad){
+  var t = document.createElement('div'); t.className = 'toast' + (bad ? ' bad' : ''); t.setAttribute('role', bad ? 'alert' : 'status'); t.innerHTML = html; document.body.appendChild(t);
   setTimeout(function(){ t.classList.add('out'); }, 3600); setTimeout(function(){ t.remove(); }, 4200);
 }
 function mePage(){
@@ -5838,10 +5877,10 @@ function sbInit(){
     del:function(uid, k){ return sb.from('reviews').delete().eq('user_id', uid).eq('item_key', k).then(function(x){ if (x.error) throw x.error; return load(); }); },
     login:function(){
       if (!web) { alert('카카오 로그인은 인터넷 주소(http/https)로 사이트를 열었을 때만 됩니다.'); return; }
-      if (RV.offline) { toast('<b>서버에 연결할 수 없습니다</b><span>잠시 후 다시 시도하거나, 운영자에게 서버 상태를 알려 주세요.</span>'); return; }
+      if (RV.offline) { toast('<b>서버에 연결할 수 없습니다</b><span>잠시 후 다시 시도하거나, 운영자에게 서버 상태를 알려 주세요.</span>', true); return; }
       try { sessionStorage.setItem('jp_after', JSON.stringify({k: routeKey(), t: Date.now()})); } catch (e) {}
       track('kakao_login_click', {});
-      sb.auth.signInWithOAuth({provider:'kakao', options:{redirectTo:location.origin + '/'}}).then(function(r){ if (r && r.error) toast('<b>카카오 로그인 실패</b><span>' + esc(r.error.message) + '</span>'); });
+      sb.auth.signInWithOAuth({provider:'kakao', options:{redirectTo:location.origin + '/'}}).then(function(r){ if (r && r.error) toast('<b>카카오 로그인 실패</b><span>' + esc(r.error.message) + '</span>', true); });
     },
     withdraw:function(){
       var uid = RV.uid; if (!uid) return;
@@ -5860,7 +5899,7 @@ function sbInit(){
   var q = new URLSearchParams(location.search), herr = q.get('error_description') || new URLSearchParams(location.hash.replace(/^#/, '')).get('error_description');
   if (herr) {
     var hmsg = /email|KOE205/i.test(herr) ? '카카오 동의항목(이메일/프로필) 설정 확인이 필요합니다. (' + herr + ')' : /redirect|KOE006/i.test(herr) ? '카카오 로그인 리다이렉트 주소 설정을 확인해 주세요. (' + herr + ')' : herr;
-    setTimeout(function(){ toast('<b>카카오 로그인 실패</b><span>' + esc(hmsg) + '</span>'); }, 600);
+    setTimeout(function(){ toast('<b>카카오 로그인 실패</b><span>' + esc(hmsg) + '</span>', true); }, 600);
     try { history.replaceState(history.state, '', location.pathname + (location.hash && /^#\//.test(location.hash) ? location.hash : '')); } catch (e) {}
   }
   var timeout = new Promise(function(res){ setTimeout(function(){ res('T'); }, window.claude ? 2500 : 7000); });
@@ -5945,7 +5984,7 @@ document.addEventListener('click', function(e){
   if (e.target.closest('[data-retry]')) { e.preventDefault(); RV.ready = false; RV.offline = false; RV.err = ''; rvRefresh(); (BE ? sbInit() : loadReviewsLite()).catch(function(){}); return; }
   if (e.target.closest('[data-login]')) {
     e.preventDefault();
-    ensureSupabase().then(function(b){ if (b && b.login) b.login(); }, function(){ toast('<b>로그인 모듈을 불러오지 못했습니다</b><span>잠시 후 다시 시도해 주세요.</span>'); });
+    ensureSupabase().then(function(b){ if (b && b.login) b.login(); }, function(){ toast('<b>로그인 모듈을 불러오지 못했습니다</b><span>잠시 후 다시 시도해 주세요.</span>', true); });
     return;
   }
   if (e.target.closest('[data-pfopen]')) { e.preventDefault(); profDialog(); return; }
