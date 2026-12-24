@@ -2035,7 +2035,8 @@ div.dec-chk.stale{background:#fff!important}
 .cbadge.tax .tx-mb{display:none}
 @media (max-width:760px){
   .cbadge{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .cbadge .tx-pc{display:none}
+  .cbadge .tx-pc,.bp-sep{display:none}
+  .bp-chk2{display:block} /* 한국가·일본가 확인일이 한 줄에 모이게 */
   .cbadge.tax .tx-mb{display:inline}
   .bp-head{padding:20px 18px;border-radius:18px}
   .bp-logo{height:44px;padding:6px 12px}
@@ -3269,6 +3270,7 @@ function mdDate(s){
   var m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
   return m ? (+m[2]) + '월 ' + (+m[3]) + '일' : '';
 }
+function kmBeatsJp(d){ return !!(d.jp && d.km && d.km.p && d.km.p < d.jp); }
 function itemBadgesHtml(d){
   var out = [];
   if (oldKr(d)) out.push('<span class="cbadge old">' + esc(dt(priceCheckMeta(d).date)) + ' 가격</span>');
@@ -3277,7 +3279,7 @@ function itemBadgesHtml(d){
   if (d.yen && d.yen < 5500) out.push('<span class="cbadge min">단독 면세 불가<span class="tx-pc">&nbsp;(5,000엔 미만)</span></span>');
   if (d.duty) out.push('<span class="cbadge tax"><span class="tx-pc">관세 ' + fmt(d.duty) + '원 포함 ($800↑)</span><span class="tx-mb">관세 포함 ($800↑)</span></span>');
   else if (d.jp && LIMIT && d.jp > LIMIT) out.push('<span class="cbadge tax">관세 별도 ($800↑)</span>');
-  if (d.jp && d.km && d.km.p && d.km.p < d.jp) out.push('<span class="cbadge krm">KREAM이 더 저렴<span class="tx-pc">&nbsp;(' + fmt(d.km.p) + '원)</span></span>');
+  if (kmBeatsJp(d)) out.push('<span class="cbadge krm">KREAM이 더 저렴<span class="tx-pc">&nbsp;(' + fmt(d.km.p) + '원)</span></span>');
   else if (d.kmLow) out.push('<span class="cbadge krm">KREAM 최저가 기준</span>');
   else if (d.slLow) out.push('<span class="cbadge krm">한국 할인가 기준</span>');
   return out.length ? '<div class="cbadges">' + out.join('') + '</div>' : '';
@@ -3352,6 +3354,13 @@ function priceCheckMeta(s){
 /* 한국 가격을 확인한 지 30일(할인가는 7일)이 지난 비교 상품. 순위와 첫 화면 추천에서는 기본으로 뺀다. 다시 확인해 날짜를 바꾸면 돌아온다 */
 function oldKr(d){ return !!(d && d.both && priceCheckMeta(d).stale); }
 /* 브랜드의 「최대 %」와 「평균 %」에 넣는 상품: 일본 판매 페이지가 있고 한국 가격을 최근에 확인한 것. 순위와 같은 기준 */
+/* 브랜드 화면의 「가격 확인」: 한국가·일본가마다 가장 최근 확인일. 다르면 상품 화면처럼 나눠 보여 준다 */
+function brandChk(list){
+  var kr = '', jp = '';
+  list.forEach(function(d){ var m = priceCheckMeta(d); if (d.kr && m.date > kr) kr = m.date; if (d.yen && m.jpDate > jp) jp = m.jpDate; });
+  if (kr && jp && kr !== jp) return '<span class="bp-sep"> · </span><span class="bp-chk2">가격 확인 <span class="nw">한국가 ' + esc(dotDate(kr)) + '</span> · <span class="nw">일본가 ' + esc(dotDate(jp)) + '</span></span>';
+  return kr || jp ? ' · <span class="nw">가격 확인 ' + esc(dotDate(kr || jp)) + '</span>' : '';
+}
 function fairCmp(d){ return !!(d && d.both && !gone(d) && !oldKr(d)); }
 /* 최근 확인한 상품만 고르되, 너무 적으면 전체에서 고른다 */
 function freshFirst(list, min){ var f = list.filter(function(d){ return !oldKr(d); }); return f.length >= min ? f : list; }
@@ -3415,11 +3424,11 @@ function cardBrandItem(d, note){
       '<div class="row r-sv"><span class="rl red-t" style="font-weight:600"><span class="rl-pc">절약 금액</span><span class="rl-mb">절약</span></span><strong class="red-t rv-p" style="font-weight:600">' + fmt(d.save) + '원</strong></div>' +
       '</div>';
   } else if (d.both) {
-    var diff = Math.round(d.jpc - d.krb);
-    body = '<span class="bp-krlose">한국이 저렴</span><div class="rows">' +
+    var diff = Math.round(d.jpc - d.krb), km1 = kmBeatsJp(d); // 「KREAM이 더 저렴」이 붙으면 같은 뜻의 「한국이 저렴」은 쓰지 않는다
+    body = (km1 ? '' : '<span class="bp-krlose">한국이 저렴</span>') + '<div class="rows">' +
       '<div class="row r-kr"><span class="rl"><span class="rl-pc">' + krbLabel(d) + '</span><span class="rl-mb">한국가<small class="rl-src">' + esc(krShopShort(d)) + '</small></span></span><strong class="rv-p">' + fmt(d.krb) + '원</strong></div>' +
       '<div class="row r-jp"><span class="rl"><span class="rl-pc">' + jpcLabel(d) + '</span><span class="rl-mb">일본가' + (jpSub ? '<small class="rl-src">' + esc(jpSub) + '</small>' : '') + '</span></span><span class="rv-p">' + fmt(d.jpc) + '원</span></div>' +
-      '<div class="row r-sv"><span class="rl" style="font-weight:600;color:#595959"><span class="rl-pc">한국이 저렴</span><span class="rl-mb">차이</span></span><strong class="rv-p" style="color:#111">' + (diff > 0 ? '+' + fmt(diff) + '원' : '동일') + '</strong></div>' +
+      '<div class="row r-sv"><span class="rl" style="font-weight:600;color:#595959"><span class="rl-pc">' + (km1 ? '차이' : '한국이 저렴') + '</span><span class="rl-mb">차이</span></span><strong class="rv-p" style="color:#111">' + (diff > 0 ? '+' + fmt(diff) + '원' : '동일') + '</strong></div>' +
       '</div>';
   } else {
     var krTxt = d.official === 'jp' ? '판매처 없음' : '확인 중';
@@ -3451,12 +3460,7 @@ function brandPage(b, keepScroll){
   var avgPct = validPcts.length ? Math.round(validPcts.reduce(function(a, x){ return a + x; }, 0) / validPcts.length) : null;
   var isJpOnly = b.official === 'jp';
   var isJpGuide = !compared.length && !isJpOnly;
-  var bMax = (PJ && PJ.updatedAt) || '';
-  allItems.forEach(function(it){
-    ['priceCheckedAt', 'checkedAt', 'jpCheckedAt'].forEach(function(k){
-      if (it[k] && (!bMax || String(it[k]) > bMax)) bMax = String(it[k]);
-    });
-  });
+  var chk = brandChk(allItems);
   var lg = logoOf(bkey);
   var banHtml = '';
   if (avgPct !== null && avgPct > 0) {
@@ -3498,7 +3502,7 @@ function brandPage(b, keepScroll){
     (lg ? '<span class="bp-logo"><img src="' + lg + '" alt="' + esc(bkey) + ' 로고" loading="eager"></span>' : '') +
     '<div class="bp-titles"><h1>' + esc(b.ko) + ' <span class="bp-en">' + esc(bkey) + '</span></h1><div class="bp-badges">' + offBadges(b.official) + '</div></div></div>' +
     banHtml +
-    '<p class="bp-meta">등록 상품 ' + allItems.length + '개' + (bMax ? ' · 가격 확인 ' + esc(dotDate(bMax)) : '') + '<span class="bp-fx"> · 환율 기준 ' + esc(dotDate(FX.date)) + ' (100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원)</span></p></div>' + brandIntroHtml(b) + '</header>';
+    '<p class="bp-meta">등록 상품 ' + allItems.length + '개' + chk + '<span class="bp-fx"> · 환율 기준 ' + esc(dotDate(FX.date)) + ' (100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원)</span></p></div>' + brandIntroHtml(b) + '</header>';
   h += '<section class="bp-sec"><div class="bp-ctrl">' +
     '<div class="seg" role="group" aria-label="정렬"><button type="button" data-bpsort="pct" class="' + (S.bpSort==='pct'?'on':'') + '">절약률순</button><button type="button" data-bpsort="amt" class="' + (S.bpSort==='amt'?'on':'') + '">절약 금액순</button><button type="button" data-bpsort="low" class="' + (S.bpSort==='low'?'on':'') + '">낮은 가격순</button></div>' +
     '<button type="button" class="toggle' + (S.bpHideSo?' on':'') + '" data-act="bpHideSo" aria-pressed="' + S.bpHideSo + '">' + (S.bpHideSo ? '✓ ' : '') + '<span>품절 <span class="bp-long">상품 </span>빼기</span></button>' +
