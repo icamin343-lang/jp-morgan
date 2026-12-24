@@ -74,5 +74,17 @@
     "changes": "얼굴 부분만 정사각형으로 잘라 240px로 줄임",
     "addedAt": "2026-12-23",
     "own": "나머지 6개(jacket, denim, shoes, bag, cap, cat)는 키라키라가 직접 그림"
+  },
+  "greeting": {
+    "files": [
+      "site/img/hi/bow.svg",
+      "site/img/hi/bow-still.svg"
+    ],
+    "title": "Surface Pack - Business Travel",
+    "author": "Treetop",
+    "source": "Figma Community 'Free 75+ illustrations - Surface Pack'",
+    "license": "CC BY 4.0 (Figma Community 무료 파일)",
+    "changes": "허리와 목을 굽혀 인사하는 자세로 바꾸고, 카메라를 든 팔·뒷다리·얼굴 표정·바지 색·배경·반짝이를 새로 그림",
+    "addedAt": "2026-12-24"
   }
 }
