@@ -1099,7 +1099,6 @@ nav.menu a .fc{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px
 .cbadge.so{background:#262421;color:#FFFFFF}
 .card.so .thumb img{filter:grayscale(1);opacity:.55}
 .so-note{word-break:keep-all}
-.rank-fx{margin:8px 0 0;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;word-break:keep-all}
 .rank-note{margin:4px 0 0;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;word-break:keep-all}
 .card .cb .pct{letter-spacing:-.03em}
 .savebar{background:linear-gradient(135deg,#111 0%,#1E1415 100%);border:1px solid rgba(229,9,20,.25)}
@@ -1601,18 +1600,6 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
   .lb .tl b{font-size:var(--t-caption) !important;line-height:1.15 !important;letter-spacing:0 !important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 }
 /* 절약률 순위: 계산 기준 접기 · 모바일 필터 접기 · 두 칸 카드 가격 정렬 */
-.rank-meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:6px}
-.rank-meta-row .rank-fx{margin:0}
-.rank-calc-det{margin:6px 0 0;word-break:keep-all}
-.rank-calc-det summary{display:inline-flex;align-items:center;gap:5px;cursor:pointer;list-style:none;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;color:#595959;padding:4px 10px;border-radius:999px;background:#F4F4F4}
-.rank-calc-det summary::-webkit-details-marker{display:none}
-.rank-calc-det summary::after{content:"▾";font-size:12px;color:#595959}
-.rank-calc-det[open] summary::after{content:"▴"}
-.rank-calc-body{margin-top:8px;padding:10px 14px;border-radius:12px;background:#F6F6F6;display:flex;flex-direction:column;gap:4px}
-.rank-calc-body .rank-note{margin:0}
-.rk-ctrl-row{display:contents}
-.rk-fbtn,.rk-mob-toggles{display:none}
-.rk-fpanel{display:block}
 .rl-mb{display:none}
 .row.r-sv{font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .rows .rv-p{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
@@ -1622,25 +1609,9 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
   #ranking .sh{gap:4px}
   #ranking .sh h2{font-size:var(--t-title1);line-height:var(--t-title1-lh)}
   #ranking > .wrap > .lead{margin:6px 0 0;font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
-  .rank-calc-det{margin-top:6px}
-  .toolbar.rk-tb{margin-top:10px;gap:6px;flex-wrap:wrap;align-items:center}
-  .rk-tb .rk-desk-t,.rk-tb .rk-full{display:none}
-  .rk-tb .rk-ctrl-row{display:flex;align-items:center;justify-content:space-between;gap:6px;flex:1 1 100%;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .rk-tb .rk-ctrl-row::-webkit-scrollbar{display:none}
-  .rk-tb .seg{flex:none;padding:2px;gap:1px}
-  .rk-tb .seg button{padding:5px 7px !important;font-size:12px !important;line-height:16px !important;white-space:nowrap}
   .rk-fbtn{display:inline-flex;align-items:center;gap:4px;flex:none;border:1px solid #D4D4D4;background:#fff;color:#111;border-radius:999px;padding:5px 11px;font:600 var(--t-caption)/var(--t-caption-lh) var(--font-system);cursor:pointer;white-space:nowrap}
   .rk-fbtn.on,.rk-fbtn.open{background:#111;border-color:#111;color:#fff}
   .rk-fbtn .rk-fcnt{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 5px;border-radius:999px;background:var(--red);color:#fff;font-size:12px;font-weight:600;line-height:1}
-  .rk-fpanel{display:none;margin-top:10px;padding:12px;border-radius:14px;background:#F6F6F6}
-  .rk-fpanel.open{display:block}
-  .rk-mob-toggles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
-  .rk-mob-toggles .toggle{font-size:var(--t-caption);line-height:var(--t-caption-lh);padding:7px 11px;background:#fff}
-  .rk-mob-toggles .toggle.on{background:var(--red);color:#fff}
-  .rk-fpanel .chips{margin-top:4px}
-  .rk-fpanel .chip{background:#fff}
-  .rk-fpanel .chip.on{background:#111;color:#fff}
-  .rk-fpanel .fbar{margin-top:8px}
   #ranking .grid{margin-top:12px}
   .grid .card .rl-pc{display:none}
   .grid .card .rl-mb{display:flex;flex-direction:column;min-width:0;line-height:1.25}
@@ -1995,24 +1966,12 @@ nav.menu .nav-cart .fc{display:inline-block;min-width:18px;margin-left:4px;paddi
 .grid .card .cb > .cbadges{margin-top:auto}
 .grid .card .cb > .cbadges + .pct,.grid .card .cb > .cbadges + .bp-krlose{margin-top:4px}
 /* 4. 순위 위 품절 정렬 안내 */
-.rk-old{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;justify-content:space-between}
-.rk-old>span{flex:1 1 220px}
-.rk-old .chip{flex:none;background:#fff}
 .nb{white-space:nowrap}
-.rk-sortnote{margin:12px 0 0;padding:9px 12px;border-radius:12px;background:#F4F4F4;color:#444;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);word-break:keep-all}
 /* 5. 컴퓨터에서도 순위 필터를 「필터」 버튼 하나로 접기, 목록 사진의 「판매처 사진」 배지는 상세에만 */
-.rk-tb .rk-desk-t{display:none!important}
 .rk-fbtn{display:inline-flex;align-items:center;gap:4px;flex:none;border:1px solid #D4D4D4;background:#fff;color:#111;border-radius:999px;cursor:pointer;white-space:nowrap}
-@media (min-width:761px){.rk-fbtn{padding:7px 14px;font:600 var(--t-footnote)/var(--t-footnote-lh) var(--font-system)}.rk-fpanel{padding:14px 16px}}
+@media (min-width:761px){.rk-fbtn{padding:7px 14px;font:600 var(--t-footnote)/var(--t-footnote-lh) var(--font-system)}}
 .rk-fbtn.on,.rk-fbtn.open{background:#111;border-color:#111;color:#fff}
 .rk-fbtn .rk-fcnt{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 5px;border-radius:999px;background:var(--red);color:#fff;font-size:12px;font-weight:600;line-height:1}
-.rk-fpanel{display:none;margin-top:10px;padding:12px;border-radius:14px;background:#F6F6F6}
-.rk-fpanel.open{display:block}
-.rk-mob-toggles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
-.rk-mob-toggles .toggle{background:#fff}
-.rk-mob-toggles .toggle.on{background:var(--red);color:#fff}
-.rk-fpanel .chip{background:#fff}
-.rk-fpanel .chip.on{background:#111;color:#fff}
 .thumb.shopph::before{content:none!important;display:none!important}
 
 /* 출국 전 체크리스트: 체크 반응·진행 표시 */
@@ -2429,22 +2388,14 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 /* 브랜드 로고: 상자보다 넓어지지 않게 */
 .bt .blogo img{max-width:min(148px,100%)!important}
 /* 제보 보내기·필터 켜짐 표시: 빨강은 절약 숫자에만 */
-.rp-sub,.rk-mob-toggles .toggle.on{background:var(--n-ink)!important;color:#fff!important}
+.rp-sub{background:var(--n-ink)!important;color:#fff!important}
 .rp-sub:hover{background:#000!important}
 .rk-fbtn .rk-fcnt{background:#fff!important;color:var(--n-ink)!important}
 /* 필터 상자 안: 끝부분 흐림을 상자 색에 맞춤 */
-.rk-fpanel .hscroll::after{background:linear-gradient(90deg,rgba(246,246,246,0),#F6F6F6 92%)}
 @media (max-width:760px){
   /* 검색 상자: 버튼 양옆 여백 같게 */
   .searchbox .search .go,.sr-top .search .go,.search .go{width:calc(100% + 10px);flex:1 0 calc(100% + 10px);margin-left:-10px}
   /* 순위: 첫 줄 보기 방식 + 필터, 둘째 줄 정렬 */
-  .rk-tb .rk-ctrl-row{display:contents}
-  .rk-tb .rk-ctrl-row .seg:first-child{order:1;flex:none!important;width:auto!important}
-  .rk-tb .rk-ctrl-row .seg:first-child button{flex:none!important}
-  .rk-tb .rk-fbtn{order:2;margin-left:auto;min-height:36px;padding:7px 14px;font-size:13px}
-  .rk-tb .rk-ctrl-row .seg:last-child{order:3;flex:1 1 100%;display:flex}
-  .rk-tb .rk-ctrl-row .seg:last-child button{flex:1}
-  .rk-tb .seg button{padding:7px 14px!important;font-size:13px!important}
 }
 /* 브랜드별 순위: 순위 숫자는 무채색, 휴대폰은 아래 줄을 위아래 두 줄로 */
 .lb .rk,.lb:first-child .rk{background:#EFEFEF!important;color:var(--n-ink)!important}
@@ -2529,3 +2480,63 @@ html body :is(.gc-h h3,.jm-head h2){font-size:20px!important;line-height:26px!im
 html body .sy button{background:#fff!important;color:var(--n-ink)!important;border:1px solid var(--n-line)!important}
 html body .hp-fld>label,html body h1>.bp-en{font-size:15px!important;font-weight:600!important}
 @media (max-width:760px){.dtop2 .dact button{min-height:42px!important}}
+
+/* 1224 · 순위 화면: 제목 → 한 줄 설명 → 한 줄 도구 → 고른 필터 → 한 줄 안내 → 목록 */
+#ranking .sh{margin-bottom:0}
+.rk-why{margin-top:6px;word-break:keep-all}
+.rk-why summary{display:flex;align-items:center;gap:12px;min-height:28px;list-style:none;cursor:pointer;font-size:13px;line-height:18px;color:var(--n-2)}
+.rk-why summary::-webkit-details-marker{display:none}
+.rk-why summary b{color:var(--n-ink)}
+.rk-why summary em{display:inline-flex;align-items:center;gap:4px;margin-left:auto;font-style:normal;font-weight:600;color:var(--n-ink);white-space:nowrap}
+.rk-why summary em::after,.rk-sort::after{content:"";flex:none;width:7px;height:7px;margin:-4px 2px 0 2px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg)}
+.rk-why[open] summary em::after{margin-top:4px;transform:rotate(225deg)}
+.rk-whyb{margin:8px 0 4px;padding:14px 16px;border-radius:14px;background:var(--n-fill)}
+.rk-whyb p{margin:0;font-size:13px;line-height:1.55;color:var(--n-2)}
+.rk-whyb p+p{margin-top:6px}
+.rk-bar{display:flex;align-items:center;gap:8px;margin-top:10px}
+.rk-bar .seg{flex:none}
+html body .rk-bar .seg button{min-height:32px;padding:0 13px!important;font-size:13px!important;line-height:18px!important;white-space:nowrap}
+.rk-sort{display:none;position:relative;align-items:center;gap:6px;height:36px;margin-left:auto;padding:0 13px;border-radius:999px;background:var(--fill-gray);color:var(--n-ink);font-size:13px;line-height:18px;font-weight:600;white-space:nowrap}
+.rk-sort select{position:absolute;inset:0;width:100%;height:100%;margin:0;border:0;opacity:0;font-size:16px;cursor:pointer}
+.rk-sort:focus-within{outline:2px solid var(--n-ink);outline-offset:2px}
+html body .rk-fbtn{padding:0 14px!important;gap:5px;border:0;background:var(--fill-gray);color:var(--n-ink)}
+html body .rk-fbtn.open{background:var(--n-ink);color:#fff}
+html body .rk-fbtn .rk-fcnt{min-width:18px;height:18px;padding:0 5px;background:var(--n-ink)!important;color:#fff!important;line-height:18px}
+html body .rk-fbtn.open .rk-fcnt{background:#fff!important;color:var(--n-ink)!important}
+.rk-fpanel{margin-top:10px;padding:12px 14px;border-radius:16px;background:var(--n-fill)}
+.rk-fpanel .hscroll::after{background:linear-gradient(90deg,rgba(242,242,247,0),#F2F2F7 92%)}
+.rk-fpanel .frow{padding:4px 0}
+.rk-fpanel .frow .fl{width:40px;color:var(--n-2)}
+.rk-fpanel .rk-fx{display:contents}
+.rk-fpanel .chip:hover{transform:none!important}
+html body .rk-fpanel .chip{background:#fff!important}
+html body .rk-fpanel .chip.on{background:var(--n-ink)!important}
+.rk-ffoot{display:flex;align-items:center;gap:14px;margin-top:10px;font-size:12px;line-height:16px;color:var(--n-2);word-break:keep-all}
+.rk-ffoot>span{margin-right:auto}
+.rk-done{flex:none;min-height:36px;padding:0 16px;border:0;border-radius:999px;background:var(--n-ink);color:#fff;font:600 13px/18px var(--font-system);cursor:pointer}
+.rk-picks{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}
+.rk-pick{display:inline-flex;align-items:center;gap:3px;min-height:32px;padding:0 7px 0 12px;border:1px solid var(--n-ink);border-radius:999px;background:#fff;color:var(--n-ink);font:600 13px/18px var(--font-system);white-space:nowrap;cursor:pointer}
+.rk-pick svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.rk-pick:hover{background:var(--n-fill)}
+.rk-clear,.rk-say button{padding:6px 0;border:0;background:none;color:var(--n-ink);font:600 13px/18px var(--font-system);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;cursor:pointer}
+.rk-clear{margin-left:6px}
+.rk-say{display:flex;align-items:center;gap:10px;min-height:30px;margin:8px 0 0;font-size:13px;line-height:18px;color:var(--n-2);word-break:keep-all}
+.rk-say b{color:var(--n-ink)}
+#ranking .rlist,#ranking .lb-list{margin-top:4px}
+@media (min-width:761px){
+  .rk-why summary em{margin-left:0}
+  .rk-fpanel .frow{align-items:flex-start;overflow:visible}
+  .rk-fpanel .frow .fl{line-height:36px}
+  .rk-fpanel .rk-fx{display:flex;flex-wrap:wrap;gap:8px}
+  .rk-fpanel .hscroll::after{display:none}
+  .rr-s small br{display:none}
+}
+@media (max-width:760px){
+  .wrap:has(> .sectabs) + .blk{padding-top:20px!important}
+  .rk-sseg{display:none!important}
+  .rk-sort{display:inline-flex}
+  .rk-say button{margin-left:auto}
+  html body .wrap:has(> .sectabs) + .blk .lead{font-size:13px!important;line-height:18px!important}
+}
+@media (max-width:374px){.rk-bar{gap:6px}html body .rk-bar .seg button{padding:0 11px!important}.rk-sort{padding:0 11px}html body .rk-fbtn{padding:0 11px!important}}
+@media (max-width:350px){html body .rk-bar .seg button{padding:0 8px!important}.rk-bar{gap:4px}.rk-sort{gap:4px;padding:0 9px}html body .rk-fbtn{padding:0 9px!important;gap:3px}html body .loginbtn .lfull{display:none!important}}

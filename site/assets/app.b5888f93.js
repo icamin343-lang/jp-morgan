@@ -587,7 +587,7 @@ function rowRank(d, i){
     '<span class="rr-nm">' + titleHtml(d) + '</span>' +
     '<span class="rr-kr">한국 <s>' + fmt(d.krb) + '원</s> · ' + esc(krShopShort(d)) + '</span>' +
     '<span class="rr-jp">일본 ' + fmt(d.jpc) + '원</span></div>' +
-    '<div class="rr-s"><b>' + Math.round(d.pct) + '<i>%</i></b><small>' + fmt(d.save) + '원<br>절약</small></div></a>';
+    '<div class="rr-s"><b>' + Math.round(d.pct) + '<i>%</i></b><small>' + fmt(d.save) + '원 <br>절약</small></div></a>';
 }
 function cardJp(d){
   return '<a class="card" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span><div class="rows"><div class="row"><span>일본 정가</span><span>¥' + d.yen.toLocaleString('ja-JP') + '</span></div><div class="row" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh)"><span style="font-weight:600">일본가 <small class="rl-src">면세 환급 후</small></span><strong style="font-weight:600">' + fmt(d.jp) + '원</strong></div></div></div></a>';
@@ -603,11 +603,11 @@ function brandStats(){
     var best = c.reduce(function(m,d){ return d.pct > m.pct ? d : m; }, c[0]);
     out.push({b:b, n:c.length, pct:ap, save:as, best:best, win:c.filter(function(d){ return d.save > 0; }).length});
   });
-  return out.sort(function(x,y){ return S.sort === 'pct' ? y.pct - x.pct : y.save - x.save; });
+  return out.sort(function(x,y){ return S.sort === 'amt' ? y.save - x.save : y.pct - x.pct; });
 }
 function rowBrand(r, i, max){
   var o = offInfo(r.b.official), k = r.b.key, lg = logoOf(k);
-  var w = Math.max(4, Math.round((S.sort === 'pct' ? r.pct / max : r.save / max) * 100));
+  var w = Math.max(4, Math.round((S.sort === 'amt' ? r.save / max : r.pct / max) * 100));
   var tl = lg
     ? '<span class="tl tl-logo"><span class="tl-img"><img src="' + lg + '" alt="' + esc(k) + ' 로고" loading="lazy"></span><i>' + esc(r.b.ko) + '</i></span>'
     : '<span class="tl" style="background:' + tileColor(k) + ';color:' + tileFg(k) + '"><b>' + esc(k) + '</b><i>' + esc(r.b.ko) + '</i></span>';
@@ -904,30 +904,52 @@ function home(scrollTo){
   // ranking
   var rankNotes = '<p class="rank-note">※ 한국 가격은 국내 판매가(편집샵·공식몰, 할인 중이면 할인가)와 KREAM 최저 구매가 중 더 싼 쪽, 일본 가격은 소비세 전액 환급(÷1.1)·트래블카드(수수료 0%) 기준입니다. 한 상품만으로 입국 면세 한도($800)를 넘으면 자진신고 시 예상 세금을 더해 계산했습니다.</p>' +
     (KR_LOSE ? '<p class="rank-note">※ 한국에서 사는 편이 더 싼 상품 ' + KR_LOSE + '개는 「한국이 저렴」이라 순위에서 뺐습니다. 브랜드 페이지와 상품 상세에서 볼 수 있습니다.</p>' : '') +
+    (OLD_N ? '<p class="rank-note">※ 한국 가격을 확인한 지 30일이 지난 상품은 순위에서 빼 둡니다. 「함께 보기」를 누르면 볼 수 있습니다.</p>' : '') +
+    (SO_N ? '<p class="rank-note">※ 일본 온라인 품절 상품은 순위 뒤쪽에 둡니다. 그래서 브랜드의 「최대 %」가 순위 위쪽에 안 보일 수 있습니다.</p>' : '') +
     (SO_N ? '<p class="rank-note so-note">※ 온라인 품절이어도 일본 매장에는 있을 수 있어요. 상품 상세의 일본어 재고 문의 문구로 확인해 보세요.</p>' : '') +
     '<p class="rank-note">※ 상품 사진은 각 판매처의 사진이며, 출처는 상품 상세에 적어 둡니다.</p>';
-  var rkFCount = (S.gap ? 1 : 0) + (S.hideSo ? 1 : 0) + (S.view !== 'brand' && S.brand !== '전체' ? 1 : 0) + (S.view !== 'brand' && S.cat !== '전체' ? 1 : 0) + (S.view !== 'brand' && S.pb !== '전체' ? 1 : 0);
-  var rkSortHtml = S.view === 'brand'
-    ? '<div class="seg"><button type="button" data-sort="pct" class="' + (S.sort!=='amt'?'on':'') + '">절약률순</button><button type="button" data-sort="amt" class="' + (S.sort==='amt'?'on':'') + '">절약 금액순</button></div>'
-    : sortSeg();
-  h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><p class="lead">한국·일본 가격을 모두 확인한 <strong>' + ct.compared + '개 상품</strong> 중 일본 면세 환급 시 절약 비율입니다.</p><div class="rank-meta-row"><p class="rank-fx">환율 기준 ' + esc(dotDate(FX.date)) + ' · 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원</p></div><details class="rank-calc-det"><summary>계산 기준 보기</summary><div class="rank-calc-body">' + rankNotes + '</div></details>';
-  h += '<div class="toolbar rk-tb"><div class="rk-ctrl-row"><div class="seg"><button type="button" data-view="item" class="' + (S.view==='item'?'on':'') + '">상품별<span class="rk-full"> 순위</span></button><button type="button" data-view="brand" class="' + (S.view==='brand'?'on':'') + '">브랜드별<span class="rk-full"> 순위</span></button></div><button type="button" class="toggle rk-desk-t' + (S.gap?' on':'') + '" data-act="gap" aria-pressed="' + S.gap + '">' + (S.gap ? '✓ ' : '') + '국내 공식 판매처 없는 브랜드만</button><button type="button" class="toggle rk-desk-t' + (S.hideSo?' on':'') + '" data-act="hideSo" aria-pressed="' + S.hideSo + '">' + (S.hideSo ? '✓ ' : '') + '품절 상품 빼기</button><span class="sep rk-desk-t"></span>' + rkSortHtml + '</div><button type="button" class="rk-fbtn' + (rkFCount ? ' on' : '') + (S.rkFOpen ? ' open' : '') + '" data-act="rkFilter" aria-expanded="' + (!!S.rkFOpen) + '">필터' + (rkFCount ? ' <span class="rk-fcnt">' + rkFCount + '</span>' : '') + '</button></div>';
-  h += '<div class="rk-fpanel' + (S.rkFOpen ? ' open' : '') + '"><div class="rk-mob-toggles"><button type="button" class="toggle' + (S.gap?' on':'') + '" data-act="gap" aria-pressed="' + S.gap + '">' + (S.gap ? '✓ ' : '') + '국내 공식 판매처 없는 브랜드만</button><button type="button" class="toggle' + (S.hideSo?' on':'') + '" data-act="hideSo" aria-pressed="' + S.hideSo + '">' + (S.hideSo ? '✓ ' : '') + '품절 상품 빼기</button></div>';
-  if (S.view !== 'brand') {
-    h += hwrap('<div class="chips">' + ['전체'].concat(rbrands.map(function(b){ return b.key; })).map(function(k){ return '<button type="button" class="chip' + (S.brand===k?' on':'') + '" data-brand="' + esc(k) + '">' + esc(k==='전체'?'전체':B[k].ko) + '</button>'; }).join('') + '</div>');
-    h += filterBar(rankBase);
+  var rkFCount = (S.gap ? 1 : 0) + (S.view !== 'brand' && S.hideSo ? 1 : 0) + (S.view !== 'brand' && S.brand !== '전체' ? 1 : 0) + (S.view !== 'brand' && S.cat !== '전체' ? 1 : 0) + (S.view !== 'brand' && S.pb !== '전체' ? 1 : 0);
+  var isBr = S.view === 'brand', rkSorts = isBr ? [['pct','절약률순'],['amt','절약 금액순']] : [['pct','절약률순'],['amt','절약 금액순'],['low','낮은 가격순']];
+  var rkCur = rkSorts.some(function(x){ return x[0] === S.sort; }) ? S.sort : 'pct';
+  var rkCurT = rkSorts.filter(function(x){ return x[0] === rkCur; })[0][1];
+  // 제목 → 한 줄 설명(누르면 계산 기준) → 한 줄 도구 → 고른 필터 → 한 줄 안내 → 목록
+  h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><details class="rk-why"><summary><span>한국·일본 가격을 모두 확인한 <b>' + ct.compared + '개</b> 비교</span><em>계산 기준</em></summary><div class="rk-whyb"><p>환율은 ' + esc(dotDate(FX.date)) + ' 기준 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원입니다.</p>' + rankNotes.replace(/※ /g, '') + '</div></details>';
+  h += '<div class="rk-bar"><div class="seg" role="group" aria-label="보기 방식"><button type="button" data-view="item" aria-pressed="' + !isBr + '" class="' + (isBr ? '' : 'on') + '">상품별</button><button type="button" data-view="brand" aria-pressed="' + isBr + '" class="' + (isBr ? 'on' : '') + '">브랜드별</button></div>' +
+    '<div class="seg rk-sseg" role="group" aria-label="정렬">' + rkSorts.map(function(x){ return '<button type="button" data-sort="' + x[0] + '" aria-pressed="' + (x[0] === rkCur) + '" class="' + (x[0] === rkCur ? 'on' : '') + '">' + x[1] + '</button>'; }).join('') + '</div>' +
+    '<label class="rk-sort"><span aria-hidden="true">' + rkCurT + '</span><select data-rksort="1" aria-label="정렬">' + rkSorts.map(function(x){ return '<option value="' + x[0] + '"' + (x[0] === rkCur ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label>' +
+    '<button type="button" class="rk-fbtn' + (S.rkFOpen ? ' open' : '') + '" data-act="rkFilter" aria-expanded="' + (!!S.rkFOpen) + '" aria-controls="rkPanel">필터' + (rkFCount ? ' <span class="rk-fcnt">' + rkFCount + '</span>' : '') + '</button></div>';
+  var rkPick = [];
+  if (!isBr && S.cat !== '전체') rkPick.push(['cat', S.cat]);
+  if (!isBr && S.pb !== '전체') rkPick.push(['pb', S.pb]);
+  if (!isBr && S.brand !== '전체') rkPick.push(['brand', (B[S.brand] || {}).ko || S.brand]);
+  if (S.gap) rkPick.push(['gap', '국내 공식 없음']);
+  if (!isBr && S.hideSo) rkPick.push(['hideSo', '품절 제외']);
+  if (S.rkFOpen) {
+    var rkChip = function(on, attr, t){ return '<button type="button" class="chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" ' + attr + '>' + t + '</button>'; };
+    var rkRow = function(t, inner){ return hwrap('<div class="frow" role="group" aria-label="' + t + '"><span class="fl">' + t + '</span><div class="rk-fx">' + inner + '</div></div>'); };
+    h += '<div class="rk-fpanel open" id="rkPanel">';
+    if (!isBr) {
+      h += rkRow('종류', CG.map(function(c){ var n = c[1] ? rankBase.filter(function(d){ return c[1].indexOf(d.cat) >= 0; }).length : 1; return n || c[0] === S.cat ? rkChip(S.cat === c[0], 'data-fc="' + c[0] + '"', c[0] + (c[1] ? ' ' + n : '')) : ''; }).join(''));
+      h += rkRow('가격', PB.map(function(c){ return rkChip(S.pb === c[0], 'data-fp="' + c[0] + '"', c[0]); }).join(''));
+      h += rkRow('브랜드', ['전체'].concat(rbrands.map(function(b){ return b.key; })).map(function(k){ return rkChip(S.brand === k, 'data-brand="' + esc(k) + '"', esc(k === '전체' ? '전체' : B[k].ko)); }).join(''));
+    }
+    h += rkRow('조건', rkChip(S.gap, 'data-act="gap"', '국내 공식 없음') + (isBr ? '' : rkChip(S.hideSo, 'data-act="hideSo"', '품절 제외')));
+    h += '<div class="rk-ffoot"><span>' + (isBr ? '' : '가격은 일본 환급가 기준') + '</span>' + (rkPick.length ? '<button type="button" class="rk-clear" data-act="rkClear">초기화</button>' : '') + '<button type="button" class="rk-done" data-act="rkFilter">' + (isBr ? '닫기' : ranked.length + '개 보기') + '</button></div></div>';
   }
-  h += '</div>';
+  // 필터를 열어 둔 동안에는 상자 안에서 이미 보이므로, 닫았을 때만 고른 필터를 보여 준다
+  if (rkPick.length && !S.rkFOpen) h += '<div class="rk-picks" role="group" aria-label="고른 필터">' + rkPick.map(function(x){ return '<button type="button" class="rk-pick" data-rkx="' + x[0] + '" aria-label="' + esc(x[1]) + ' 필터 지우기">' + esc(x[1]) + '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button>'; }).join('') + (rkPick.length > 1 ? '<button type="button" class="rk-clear" data-act="rkClear">초기화</button>' : '') + '</div>';
   if (S.view === 'brand') {
-    var bs = brandStats(), mx = bs.reduce(function(m,r){ return Math.max(m, S.sort === 'pct' ? r.pct : r.save); }, 1);
-    h += '<p class="lead" style="margin-top:0">브랜드마다 한국·일본 가격을 모두 아는 상품의 절약률(또는 절약 금액)을 평균 낸 순위입니다. 비교 상품이 2개 이상인 브랜드만 보여 드립니다.</p>';
+    var bs = brandStats(), mx = bs.reduce(function(m,r){ return Math.max(m, S.sort === 'amt' ? r.save : r.pct); }, 1);
+    h += '<p class="rk-say"><span>비교 상품이 2개 이상인 브랜드의 평균이에요</span></p>';
     h += bs.length ? '<div class="lb-list">' + bs.slice(0, S.brN).map(function(r, i){ return rowBrand(r, i, mx); }).join('') + '</div><div class="count">' + Math.min(S.brN, bs.length) + ' / ' + bs.length + '개 브랜드</div>' + (bs.length > S.brN ? '<button type="button" class="more" data-act="brMore">브랜드 더 보기</button>' : '') : '<div class="empty" style="margin-top:14px">조건에 맞는 브랜드가 없습니다.</div>';
   } else {
     var rankCountLabel = ranked.length + '개 중 ' + Math.min(S.rankN, ranked.length) + '개를 보고 있어요' + (ranked.length === ct.compared - KR_LOSE - GONE_N - (oldHidden ? OLD_N : 0) && KR_LOSE + GONE_N ? ' · ' + [KR_LOSE ? '한국이 더 싼 ' + KR_LOSE + '개' : '', GONE_N ? '판매 페이지가 없어진 ' + GONE_N + '개' : ''].filter(Boolean).join(', ') + '는 순위에서 뺌' : (ranked.length < ct.compared ? ' · 필터 적용 중' : ''));
-    if (oldHere && S.brand === '전체') h += '<div class="rk-sortnote rk-old"><span>' + (oldHidden ? '한국 가격을 확인한 지 30일이 지난 <b>' + oldHere + '개</b>는 순위에서 뺐어요.' : '확인한 지 30일이 지난 가격 <b>' + oldHere + '개</b>도 함께 보고 있어요.') + (!S.hideSo && ranked.some(soldOut) ? '<br>일본 온라인 품절 상품은 순위 뒤쪽에 있어요.' : '') + '</span><button type="button" class="chip" data-act="showOld" aria-pressed="' + S.showOld + '">' + (oldHidden ? '함께 보기' : '빼고 보기') + '</button></div>';
-    var soInRank = !S.hideSo && ranked.some(soldOut);
-    if (soInRank && !(oldHere && S.brand === '전체')) h += '<p class="rk-sortnote">일본 온라인 품절 상품은 순위 뒤쪽에 둡니다. 그래서 브랜드의 「최대 %」가 순위 위쪽에 안 보일 수 있습니다.</p>';
-    h += ranked.length ? '<div class="rlist">' + ranked.slice(0, S.rankN).map(rowRank).join('') + '</div><div class="count">' + rankCountLabel + '</div>' + (ranked.length > S.rankN ? '<button type="button" class="more" data-act="rankMore">순위 더 보기</button>' : '') : '<div class="empty" style="margin-top:14px">조건에 맞는 상품이 없습니다. <button type="button" class="chip" data-act="freset">필터 지우기</button></div>';
+    var rkSay = [], rkOldOn = oldHere && S.brand === '전체';
+    if (rkPick.some(function(x){ return x[0] !== 'hideSo'; })) rkSay.push('상품 <b>' + ranked.length + '개</b>');
+    if (rkOldOn) rkSay.push('30일 지난 가격 <b>' + oldHere + '개</b>' + (oldHidden ? '는 뺐어요' : '도 보여요'));
+    if (!S.hideSo && ranked.some(soldOut)) rkSay.push('품절은 뒤쪽');
+    if (rkSay.length) h += '<p class="rk-say"><span>' + rkSay.join(' · ') + '</span>' + (rkOldOn ? '<button type="button" data-act="showOld" aria-pressed="' + S.showOld + '">' + (oldHidden ? '함께 보기' : '빼고 보기') + '</button>' : '') + '</p>';
+    h += ranked.length ? '<div class="rlist">' + ranked.slice(0, S.rankN).map(rowRank).join('') + '</div><div class="count">' + rankCountLabel + '</div>' + (ranked.length > S.rankN ? '<button type="button" class="more" data-act="rankMore">순위 더 보기</button>' : '') : '<div class="empty" style="margin-top:14px">조건에 맞는 상품이 없습니다. <button type="button" class="chip" data-act="rkClear">필터 지우기</button></div>';
   }
   h += '</div></section>';
   var rankH = h; h = '';
@@ -973,7 +995,10 @@ function home(scrollTo){
     var prevH = '<section class="blk hprev"><div class="wrap"><div class="sh"><h2>많이 아끼는 순위</h2></div><p class="lead">일본 온라인에 재고가 있는 상품 중 절약률이 높은 순서입니다.</p><div class="rlist">' + prev.map(rowRank).join('') + '</div><a class="morebtn" href="/#/ranking">순위 전체 보기 (' + (ct.compared - KR_LOSE - GONE_N - OLD_N) + '개)</a></div></section>';
     h = topH + prevH + jpH + brH + gdH;
   }
+  // 필터 줄을 옆으로 밀어 고른 뒤에도 그 위치를 지킨다
+  var fsx = [].map.call(app.querySelectorAll('#rkPanel .frow'), function(x){ return x.scrollLeft; });
   app.innerHTML = h;
+  if (fsx.length) [].forEach.call(app.querySelectorAll('#rkPanel .frow'), function(x, i){ if (fsx[i]) x.scrollLeft = fsx[i]; });
   if (scrollTo) window.scrollTo(0, 0);
 }
 function miniSearch(){
@@ -1949,6 +1974,8 @@ app.addEventListener('click', function(e){
   if (d.act === 'gap') { S.gap = !S.gap; S.rankN = 8; return rerender('ranking'); }
   if (d.act === 'showOld') { S.showOld = !S.showOld; S.rankN = 8; return rerender('ranking'); }
   if (d.act === 'hideSo') { S.hideSo = !S.hideSo; S.rankN = 8; return rerender('ranking'); }
+  if (d.rkx) { if (d.rkx === 'gap' || d.rkx === 'hideSo') S[d.rkx] = false; else S[d.rkx] = '전체'; S.rankN = 8; return rerender('ranking'); }
+  if (d.act === 'rkClear') { S.cat = S.pb = S.brand = '전체'; S.gap = S.hideSo = false; S.rankN = 8; return rerender('ranking'); }
   if (d.act === 'rkFilter') { S.rkFOpen = !S.rkFOpen; var y0 = window.scrollY; home(); window.scrollTo({top: y0, behavior: 'instant'}); return; }
   if (d.bpsort || d.bpcat || d.act === 'bpHideSo' || d.act === 'bpMore' || d.act === 'bpReset') {
     if (d.bpsort) { S.bpSort = d.bpsort; S.bpN = 24; }
@@ -1983,6 +2010,7 @@ app.addEventListener('input', function(e){
 });
 app.addEventListener('keydown', function(e){ if (e.key === 'Enter' && !e.isComposing && (e.target.id === 'q' || e.target.id === 'q2')) { e.preventDefault(); goSearch(e.target.value); } });
 function refreshSearch(scroll){ var y = window.scrollY; home(); var q = document.getElementById('q'); if (scroll) { q.scrollIntoView({behavior:'smooth', block:'center'}); } else window.scrollTo(0, y); }
+app.addEventListener('change', function(e){ var t = e.target; if (!t.matches || !t.matches('[data-rksort]')) return; S.sort = t.value; S.rankN = 8; S.brN = 10; rerender('ranking'); var n = app.querySelector('[data-rksort]'); if (n) n.focus({preventScroll: true}); });
 function rerender(sec){ var y = window.scrollY; var qf = document.activeElement && document.activeElement.id === 'q'; home(); window.scrollTo(0, y); if (qf) document.getElementById('q').focus(); }
 window.addEventListener('hashchange', route);
 app.addEventListener('submit', function(e){ var f = e.target.closest('[data-msearch]'); if (!f) return; e.preventDefault(); var qi = f.querySelector('input'); goSearch(qi ? qi.value : ''); });
