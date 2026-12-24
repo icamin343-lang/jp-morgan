@@ -30,7 +30,7 @@ jobs:
           repoToken: '${{ secrets.GITHUB_TOKEN }}'
           firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_KIRAKIRA_3F0C2 }}'
           projectId: kirakira-3f0c2
-          channelId: stale-sale-1224
+          channelId: prices-sheet-1224   # 미리보기 자리 한도가 차서, dev 반영이 끝난 자리를 다시 쓴다
           expires: 7d
 
       - name: Leave preview URL as a commit comment

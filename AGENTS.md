@@ -28,7 +28,7 @@
 1. 운영자는 코딩 초보다. **매 단계마다 무엇을 할지 쉬운 말로 먼저 설명하고, 확인을 받은 뒤 진행**한다.
 2. 시작 전 항상 `git checkout dev && git pull origin dev`. 보고할 때 `origin/dev` 맨 위 커밋 번호를 적는다.
 3. **단계마다 최신 dev 에서 새 브랜치**를 만든다. 이름: `feat/…-MMDD`, `fix/…-MMDD`.
-4. 브랜치마다 **미리보기 워크플로**를 만든다: `.github/workflows/preview-<이름>.yml`, 채널 `<이름>`, 7일 만료.
+4. 브랜치마다 **미리보기 워크플로**를 만든다: `.github/workflows/preview-<이름>.yml`, 채널 `<이름>`, 7일 만료. "channel quota reached"로 실패하면 미리보기 자리가 찬 것이다. 새로 만들지 말고 dev 반영이 끝난 미리보기의 `channelId`를 다시 쓴다.
 5. **dev 병합은 운영자가 미리보기를 보고 "반영"이라고 한 뒤에만.** 병합은 fast-forward.
    dev 에는 **매일 자동 커밋**(가격·재고, 환율)이 들어온다. 병합 직전에 `git fetch` 후 최신 dev 를 합치고,
    `site/` 충돌은 손으로 고치지 말고 `python3 src/build.py` 로 다시 만든다. `data/` 는 dev 것을 유지한다.
