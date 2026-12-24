@@ -362,6 +362,39 @@ def search_kr(item: dict) -> list[dict]:
     return cands[:6]
 
 
+# ---------- 가격 변화 기록 ----------
+
+HIST_MAX = 60
+
+
+def kr_now(it: dict) -> int:
+    """한국 매장에서 지금 살 수 있는 값(할인 중이면 할인가)."""
+    kr, sale = it.get("kr") or 0, it.get("krSale") or 0
+    return sale if sale and sale < kr else kr
+
+
+def log_price(it: dict, side: str, day: str, old: int, new: int) -> None:
+    """매일 자동으로 확인한 값만 남긴다. <side>From: 매일 확인을 시작한 날, <side>Hist: [[날짜, 값], ...] (바뀐 적이 있을 때만).
+    사람이 데이터를 고쳐서 값이 달라진 것은 가격 변화가 아니므로 마지막 기록만 바로잡는다."""
+    f, h = f"{side}From", f"{side}Hist"
+    if not old or not new:
+        return
+    if f not in it:
+        it[f] = day
+    hist = it.get(h)
+    if hist and hist[-1][1] != old:
+        hist[-1][1] = old
+    if new == old:
+        return
+    if not hist:
+        hist = [[it[f], old]]
+    if hist[-1][0] == day:
+        hist[-1][1] = new
+    else:
+        hist.append([day, new])
+    it[h] = hist[-HIST_MAX:]
+
+
 # ---------- 실행 ----------
 
 def main() -> int:
@@ -459,6 +492,7 @@ def main() -> int:
                         continue
                     if a.apply and not it.get("krTitle"):
                         it["krTitle"] = r["title"]
+                kr_was = kr_now(it)
                 if side == "kr" and r.get("soldOut") is not None and a.apply:
                     if r["soldOut"]:
                         it["krSoldOut"] = True
@@ -508,6 +542,7 @@ def main() -> int:
                 if a.apply:
                     it[key] = new
                     it[datekey] = day
+                    log_price(it, side, day, old if side == "jp" else kr_was, new if side == "jp" else kr_now(it))
             if not later:
                 break
             time.sleep(60)

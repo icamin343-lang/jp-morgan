@@ -1786,6 +1786,11 @@ section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
   .ls-sum .got dd{font-size:var(--t-title2)}
   .ls-act .ls-pri{width:100%}
 }
+.phist h4{margin:14px 0 6px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:600}
+.phist ol{list-style:none;margin:0;padding:0}
+.phist li{display:grid;grid-template-columns:92px minmax(0,1fr) auto;align-items:baseline;gap:10px;padding:9px 0;border-top:1px solid var(--n-line);font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
+.phist li span,.phist li small{color:var(--n-3);font-size:var(--t-footnote)}
+.phist li b{font-weight:600;color:var(--n-ink);font-variant-numeric:tabular-nums}
 @media (min-width:760px) and (max-height:700px){.hi{padding-top:18px}.hi-bow{height:92px;margin-bottom:8px}.hi .hi-how{gap:9px;margin-top:12px}.hi .hi-what{padding:11px 16px}.hi .pf-cr{margin-top:10px}}
 .hi .pf-cr{margin:14px 0 14px;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#666;text-wrap:pretty}
 .hi .pf-cr a{white-space:nowrap}

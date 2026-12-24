@@ -1819,6 +1819,11 @@ section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
   .ls-sum .got dd{font-size:var(--t-title2)}
   .ls-act .ls-pri{width:100%}
 }
+.phist h4{margin:14px 0 6px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:600}
+.phist ol{list-style:none;margin:0;padding:0}
+.phist li{display:grid;grid-template-columns:92px minmax(0,1fr) auto;align-items:baseline;gap:10px;padding:9px 0;border-top:1px solid var(--n-line);font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
+.phist li span,.phist li small{color:var(--n-3);font-size:var(--t-footnote)}
+.phist li b{font-weight:600;color:var(--n-ink);font-variant-numeric:tabular-nums}
 @media (min-width:760px) and (max-height:700px){.hi{padding-top:18px}.hi-bow{height:92px;margin-bottom:8px}.hi .hi-how{gap:9px;margin-top:12px}.hi .hi-what{padding:11px 16px}.hi .pf-cr{margin-top:10px}}
 .hi .pf-cr{margin:14px 0 14px;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#666;text-wrap:pretty}
 .hi .pf-cr a{white-space:nowrap}
@@ -3527,6 +3532,7 @@ function home(scrollTo){
   h += '<div class="howc" aria-label="계산 방법"><span><b>한국 최저가</b>편집샵 판매가(할인 포함)와 KREAM 중 싼 쪽</span><span><b>일본 환급가</b>소비세 10%를 돌려받은 값</span><span><b>진짜 절약</b>$800 넘으면 관세까지 뺀 값</span></div>';
   h += '<p class="trust-line">평균 <b>' + avgAll + '% 절약</b> · 구매대행가 제외</p>';
   h += '<div id="res">' + resultsHtml() + '</div></div>';
+  h += dropHtml();
   h += recentHtml(2, false);
   h += '</div>';
   var topH = h; h = '';
@@ -3854,7 +3860,7 @@ function detail(id){
     ? oldTxt(pm) + '<br>일본 가격 확인일 ' + esc(dotDate(pm.jpDate))
     : pm.split
     ? '가격 확인일 한국가 ' + esc(dotDate(pm.date)) + ' · 일본가 ' + esc(dotDate(pm.jpDate))
-    : (oneDate ? '가격 확인일 ' + esc(dotDate(oneDate)) : '가격 확인일 미기록');
+    : (oneDate ? '가격 확인일 ' + esc(dotDate(oneDate)) + (s.jpFrom && (s.krFrom || !s.kr) && daysAgo(oneDate) <= 3 ? ' (매일 확인)' : '') : '가격 확인일 미기록');
   if (s.both) {
     h += decCard(s, pmTxt, pm);
   } else if (jpOnly) {
@@ -3874,6 +3880,7 @@ function detail(id){
   else if (soldOut(s)) h += noteBox('warn', '온라인 품절이어도 매장에는 있을 수 있어요', esc(onlineName(s)) + ' ' + esc(soDate(s) || '최근') + ' 확인 기준 품절입니다. 방문 전에 매장에 재고를 물어보세요.', askBtn);
   if (s.yen && s.yen < 5500) h += noteBox('warn', '이 상품 하나만으로는 면세를 받을 수 없어요', '세금 포함 ¥' + s.yen.toLocaleString('ja-JP') + '이라 면세 기준인 세금 제외 5,000엔에 못 미칩니다. 같은 매장에서 같은 날 다른 상품과 합쳐 5,000엔 이상 사면 환급받을 수 있습니다.');
   if (!s.both && s.jp && s.km && s.km.p && s.km.p < s.jp) h += noteBox('warn', 'KREAM이 일본 환급가보다 ' + fmt(s.jp - s.km.p) + '원 더 저렴해요', 'KREAM 최저가 ' + fmt(s.km.p) + '원 · 이 상품은 한국에서 KREAM으로 사는 편이 쌉니다.');
+  h += histHtml(s);
   if (s.note) h += noteBox('info', '가격 안내', esc(s.note));
   if (s.rare) h += noteBox('info', '한정판', esc(s.rare));
   h += '<details class="fold"><summary><span><b>' + (s.both ? '한국 다른 가격으로 계산하기' : '한국 가격 찾아보기') + '</b><small>KREAM · 네이버쇼핑 · 무신사' + (s.both ? ' · 할인 가정' : '') + '</small></span></summary>' + kCheck(s, jpOnly) + '</details>';
@@ -4735,6 +4742,31 @@ function cartSummary(list){
 /* 최근 본 상품: 이 기기에만 저장한다(jp_recent, 최대 12개) */
 var RECENT = []; try { RECENT = JSON.parse(localStorage.getItem('jp_recent') || '[]'); if (!Array.isArray(RECENT)) RECENT = []; } catch (e) { RECENT = []; }
 function sawItem(d){ var k = ckey(d); RECENT = [k].concat(RECENT.filter(function(x){ return x !== k; })).slice(0, 12); try { localStorage.setItem('jp_recent', JSON.stringify(RECENT)); } catch (e) {} }
+/* 매일 자동으로 확인하며 남긴 가격 변화(jpHist·krHist: [[날짜, 값], ...]). 바뀐 적이 있는 상품에만 있다 */
+function md(d){ var p = String(d || '').split('-'); return p.length === 3 ? Number(p[1]) + '월 ' + Number(p[2]) + '일' : ''; }
+function daysAgo(d){ return Math.floor((Date.now() - Date.parse(d + 'T00:00:00+09:00')) / 864e5); }
+function lastChg(d, side){
+  var h = d[side + 'Hist']; if (!h || h.length < 2) return null;
+  var a = h[h.length - 2], b = h[h.length - 1], lo = Math.min.apply(null, h.map(function(x){ return x[1]; }));
+  return {date: b[0], from: a[1], to: b[1], dif: b[1] - a[1], low: b[1] === lo && h.filter(function(x){ return x[1] === lo; }).length === 1, all: h};
+}
+function histHtml(s){
+  var L = [['jp', '일본 가격', function(v){ return '¥' + Number(v).toLocaleString('ja-JP'); }], ['kr', '한국 가격', function(v){ return fmt(v) + '원'; }]].map(function(x){ return {k: x[1], f: x[2], c: lastChg(s, x[0]), from: s[x[0] + 'From']}; }).filter(function(x){ return x.c; });
+  if (!L.length) return '';
+  var h = '', n = L.filter(function(x){ return x.c.dif < 0 && daysAgo(x.c.date) <= 30; })[0];
+  if (n) h += noteBox('info', n.k + '이 ' + md(n.c.date) + '에 ' + n.f(-n.c.dif) + ' 내렸어요', n.c.low ? md(n.from) + '부터 매일 확인한 값 가운데 가장 낮아요.' : '전에는 ' + n.f(n.c.from) + '이었어요.');
+  h += '<details class="fold"><summary><span><b>가격 변화 기록</b><small>' + L.map(function(x){ return x.k + ' ' + (x.c.all.length - 1) + '번 바뀜'; }).join(' · ') + '</small></span></summary><div class="phist">' + L.map(function(x){
+    return '<h4>' + x.k + '</h4><ol>' + x.c.all.slice(-8).reverse().map(function(r, i, a){ var p = a[i + 1], g = p ? r[1] - p[1] : 0; return '<li><span>' + dotDate(r[0]) + '</span><b>' + x.f(r[1]) + '</b><small>' + (g ? x.f(Math.abs(g)) + (g < 0 ? ' 내림' : ' 오름') : p ? '' : '확인 시작') + '</small></li>'; }).join('') + '</ol>';
+  }).join('') + '<p class="note">매일 아침 매장 가격을 확인해 바뀐 날만 적어요. 환율에 따라 달라지는 원화 금액은 넣지 않았어요.</p></div></details>';
+  return h;
+}
+/* 첫 화면: 2주 안에 일본 가격이 내린 상품. 3개보다 적으면 보이지 않는다 */
+function dropHtml(){
+  var L = ALL.filter(function(d){ if (!d.both || !(d.save > 0) || gone(d) || oldKr(d)) return false; var c = lastChg(d, 'jp'); return c && c.dif < 0 && daysAgo(c.date) <= 14; }).sort(function(a, b){ var x = lastChg(a, 'jp'), y = lastChg(b, 'jp'); return x.dif / x.from - y.dif / y.from; }).slice(0, 12);
+  if (L.length < 3) return '';
+  return '<section class="rcs" id="drops"><div class="rcs-h"><h2>일본 가격이 내린 상품</h2></div><div class="rcs-l">' + L.map(function(d){ var c = lastChg(d, 'jp');
+    return '<a class="rc" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><span class="rc-p">' + miniThumb(d) + '</span><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b><em>¥' + (-c.dif).toLocaleString('ja-JP') + ' 내림</em></a>'; }).join('') + '</div></section>';
+}
 function recentHtml(min, clear){
   var L = RECENT.map(favItem).filter(Boolean); if (L.length < min) return '';
   return '<section class="rcs" id="rcs"><div class="rcs-h"><h2>최근 본 상품</h2>' + (clear ? '<button type="button" data-rcclear="1">모두 지우기</button>' : '') + '</div><div class="rcs-l">' + L.map(function(d){
@@ -5083,7 +5115,7 @@ function reviewsHtml(s){
     var isMine = !!mk && r.uid === mk, canDel = RV.db && (isMine || (RV.owner && !RV.useView)), nm = r.nick || '익명';
     return '<article class="rvi k"><div class="rh"><div class="who"><span class="av" aria-hidden="true">' + (avImg((RV.all[r.uid] || {})._icon) || esc(nm.charAt(0))) + '</span><b>' + esc(nm) + '</b></div>' + (r.receipt ? '<span class="vb">영수증 있음</span>' : '') + (r.save > 0 ? '<span class="sv">' + fmt(r.save) + '원 아낌</span>' : '') + (canDel ? '<button type="button" class="rv-del" data-rvact="del"' + (isMine ? ' data-mine="1"' : ' data-uid="' + esc(r.uid) + '"') + ' style="margin-left:auto">삭제</button>' : '') + '</div>' +
       '<div class="kst">' + starBar(r.rating) + '<span>' + (r.month ? esc(r.month) + ' 구매' : rvDate(r)) + '</span></div>' +
-      (r.photos && r.photos.length ? '<div class="ph">' + r.photos.map(function(p){ return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener"><img src="' + esc(p.url) + '" alt="사용자가 올린 상품 사진" loading="lazy"></a>'; }).join('') + '</div>' : '') +
+      (r.photos && r.photos.length ? '<div class="phist">' + r.photos.map(function(p){ return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener"><img src="' + esc(p.url) + '" alt="사용자가 올린 상품 사진" loading="lazy"></a>'; }).join('') + '</div>' : '') +
       (r.text ? '<p>' + esc(r.text) + '</p>' : '') +
       '<div class="rm2">' + [r.size ? '사이즈 ' + esc(r.size) : '', r.fit ? {small:'작게 나옴', true:'정사이즈', big:'크게 나옴'}[r.fit] : '', r.store ? esc(r.store) : '', r.yen ? '¥' + Number(r.yen).toLocaleString('ja-JP') : ''].filter(Boolean).map(function(x){ return '<span>' + x + '</span>'; }).join('') + '</div></article>';
   }).join('') + '</div>' : '<p class="rv-empty">조건에 맞는 후기가 없습니다.</p>';
