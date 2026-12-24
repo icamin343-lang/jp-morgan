@@ -363,6 +363,8 @@ function favAlert(){ var n = favDrops(true).length; return n ? '<a class="fp-al"
    jp_sync = {u:회원, f:관심 상품, c:쇼핑 리스트} 는 마지막으로 맞춘 목록. 이것과 비교해 이 기기와 서버에서 각각 담고 뺀 것을 모두 살린다.
    개인정보처리방침을 바꾸면 7일 전부터 알리기로 했으므로 실제 사이트에서는 시행일부터 켠다(?pf=1 로 먼저 시험) */
 var SY_FROM = Date.parse('2027-01-01T00:00:00+09:00'), SY = {ok: null, none: false, busy: false, again: false, timer: null, at: 0};
+/* 현지 소식은 개인정보처리방침·이용약관을 바꾼 뒤 시행일부터 켠다(?pf=1 로 먼저 시험) */
+var NW_FROM = Date.parse('2027-01-02T00:00:00+09:00'), NW = {key: '', list: [], ok: false, none: false, open: '', rep: null, flag: null, all: false, busy: false};
 function syOn(){ return (!LIVE || PF_EARLY || Date.now() >= SY_FROM) && !(LIVE && SY.none); }
 function syKeys(a){ var o = {}; return (Array.isArray(a) ? a : []).filter(function(k){ return typeof k === 'string' && k && k.length < 200 && !o[k] && (o[k] = 1); }).slice(0, 500); }
 function syMerge(L, R, B){ var has = function(a, k){ return a.indexOf(k) >= 0; }; return R.filter(function(k){ return has(L, k) || !has(B, k); }).concat(L.filter(function(k){ return !has(R, k) && !has(B, k); })); }
@@ -1220,7 +1222,7 @@ function detail(id){
   var nSt = storesOf('@' + s.id).length;
   h += '<h1 class="dname">' + titleHtml(s) + '</h1>' + (itemOrig(s) ? '<div class="meta" style="margin-bottom:2px">' + esc(itemOrig(s)) + '</div>' : '') + '<div class="meta dcode"><span>품번 ' + esc(String(s.code || '').toUpperCase()) + ' · ' + esc(s.cat) + '</span>' + offBadges(s.official) + '</div><div class="dact"><button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button><button type="button" class="sharebtn" data-shareitem="' + s.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>공유하기</span></button></div>' + (isFav(s) ? favNote(s) : '');
   h += '</div>';
-  var dlB = '<div class="panel dl-b"><div class="jump">' + (nSt ? '<a href="#buy" data-jump="buy">일본 매장 ' + nSt + '곳 · 지도</a>' : '') + '<a href="#reviews" data-jump="reviews">구매 후기</a>' + (simOf(s).length ? '<a href="#sim" data-jump="sim">비슷한 상품 비교</a>' : '') + '</div>' + specHtml(s) + sizeGuideHtml(s) + realLink(s) + '</div>';
+  var dlB = '<div class="panel dl-b"><div class="jump">' + (nSt ? '<a href="#buy" data-jump="buy">일본 매장 ' + nSt + '곳 · 지도</a>' : '') + '<a href="#local" data-jump="local" id="jumpLocal" hidden>현지 소식</a><a href="#reviews" data-jump="reviews">구매 후기</a>' + (simOf(s).length ? '<a href="#sim" data-jump="sim">비슷한 상품 비교</a>' : '') + '</div>' + specHtml(s) + sizeGuideHtml(s) + realLink(s) + '</div>';
   h += '<div class="panel dpanel">';
   var pm = priceCheckMeta(s);
   var oneDate = pm.date || pm.jpDate;
@@ -1270,6 +1272,7 @@ function detail(id){
     : (oneDate ? '가격 확인일 ' + esc(dotDate(oneDate)) : '');
   h += '<details class="fold"><summary><span><b>면세 받는 조건</b><small>하루 같은 매장 5,000엔 이상 · 90일 안에 출국</small></span></summary><p class="note">' + (pmNote ? pmNote + ' · ' : '') + '환율 기준 ' + esc(dotDate(FX.date)) + '. 2026년 11월 1일부터 일본 면세는 「매장에서 세금 포함 결제 → 출국 때 세관 확인 → 소비세 환급」 순서입니다. 같은 매장에서 하루 5,000엔 이상(세금 제외) 사고, 산 날부터 90일 안에 직접 가지고 출국해야 합니다. 매장에 따라 환급 수수료를 뗄 수 있습니다. <a href="/#/guide">면세 안내 보기</a></p></details><a class="rp-link" href="/#/report" data-reportitem="' + s.id + '">가격·정보가 달라졌나요? 수정 제보하기 →</a></div>' + dlB + '</div>';
   if (s.yen) { var inC2 = CART.indexOf(ckey(s)) >= 0; h += '<div class="dcta">' + (nSt ? '<a href="#buy" data-jump="buy">매장 ' + nSt + '곳</a>' : '') + '<button type="button" class="dcta-cart' + (inC2 ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC2 ? '✓ 쇼핑 리스트에 담김' : '+ 쇼핑 리스트에 담기') + '</button></div>'; }
+  h += '<section class="blk lnw" id="local" data-nw="' + esc(ckey(s)) + '" hidden><div class="sh"><span class="no">LOCAL NOTES · 현지 소식</span><h2>현지 소식</h2></div><p class="lead">매장에서 본 가격과 재고를 나누는 곳이에요. 궁금한 점도 물어보세요.</p><div id="nwBody"></div></section>';
   h += '<section class="blk rvw" id="reviews" data-rv="' + esc(ckey(s)) + '"><div class="sh"><span class="no">REVIEWS · 실구매 후기</span><h2>구매 후기</h2></div><div id="rvBody">' + reviewsHtml(s) + '</div></section>';
   // stores
   var mk = '@' + s.id, sh0 = shopOf(s), psN = shopStores(s).length, bko = B[s.brand] ? B[s.brand].ko : s.brand;
@@ -1285,7 +1288,7 @@ function detail(id){
   if (sim.length) h += '<section class="blk" id="sim"><h2>같은 종류, 다른 브랜드</h2><p class="lead">' + esc(s.cat) + ' 중 일본에서 사면 많이 아끼는 상품입니다.</p><div class="results" style="margin-top:12px">' + sim.map(function(d){ return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong><em>한국 ' + fmt(d.krb) + '원 → 일본 ' + fmt(d.jpc) + '원</em></div></div>' + badgeOf(d)[0] + '</a>'; }).join('') + '</div></section>';
   if (rel.length) h += '<section class="blk"><h2>같은 브랜드 다른 상품</h2><div class="results" style="margin-top:12px">' + rel.map(function(d){ return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong></div></div>' + badgeOf(d)[0] + '</a>'; }).join('') + '</div></section>';
   h += '</div>';
-  app.innerHTML = h;
+  app.innerHTML = h; nwInit();
   window.scrollTo(0, 0);
 }
 var MAP_OK = !/claude|anthropic/i.test(location.hostname);
@@ -2425,6 +2428,148 @@ window.addEventListener('hashchange', function(){ var d = document.getElementByI
 window.addEventListener('popstate', function(){ var d = document.getElementById('cartDrawer'); if (d) d.classList.remove('open'); });
 drawCartBtn(); drawFavNav();
 
+/* ===== 현지 소식: 매장에서 봤어요 · 물어보기 · 답글 · 신고 (supabase/local-notes.sql) =====
+   로그인하지 않아도 읽을 수 있고, 표가 없거나 시행일 전이면 아무것도 보이지 않는다 */
+function nwOn(){ return /^https?:$/.test(location.protocol) && !NW.none && (!LIVE || PF_EARLY || Date.now() >= NW_FROM); }
+function nwInit(){
+  var sec = document.getElementById('local'); if (!sec || !nwOn()) return;
+  var k = sec.dataset.nw;
+  if (NW.key !== k) { NW.key = k; NW.list = []; NW.ok = false; NW.open = ''; NW.rep = NW.flag = null; NW.all = false; nwLoad(); }
+  else nwPaint();
+}
+function nwLoad(){
+  var k = NW.key;
+  return fetch(SB_URL + '/rest/v1/local_notes_public?item_key=eq.' + encodeURIComponent(k) + '&order=created_at.desc&limit=200', {headers: {'apikey': SB_KEY}}).then(function(r){
+    if (r.status === 404 || r.status === 401 || r.status === 403) { NW.none = true; return null; }
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(function(L){ if (NW.key !== k) return; if (L) { NW.list = L; NW.ok = true; } nwPaint(); }).catch(function(e){ console.warn('JP local', e); });
+}
+function nwPaint(){
+  var sec = document.getElementById('local'), on = !!sec && NW.ok && nwOn() && sec.dataset.nw === NW.key, j = document.getElementById('jumpLocal');
+  if (sec) { sec.hidden = !on; if (on && !sec.querySelector('form')) nwDraw(); }
+  if (j) j.hidden = !on;
+}
+function nwDraw(){ var b = document.getElementById('nwBody'), s = nwItem(); if (b && s) b.innerHTML = nwHtml(s); }
+function nwItem(){ return ALL.filter(function(d){ return ckey(d) === NW.key; })[0]; }
+function nwAgo(t){
+  var m = Math.floor((Date.now() - Date.parse(t)) / 6e4);
+  return m < 1 ? '방금' : m < 60 ? m + '분 전' : m < 1440 ? Math.floor(m / 60) + '시간 전' : m < 10080 ? Math.floor(m / 1440) + '일 전' : dotDate(new Date(Date.parse(t) + 324e5).toISOString().slice(0, 10));
+}
+function nwHead(r, tag){
+  var nm = r.nick || '익명';
+  return '<div class="lnw-h"><span class="lnw-av" aria-hidden="true">' + (avImg(r.icon) || esc(nm.charAt(0))) + '</span><b>' + esc(nm) + '</b>' + (tag ? '<span class="lnw-tag">' + tag + '</span>' : '') + (r.reviewed ? '<span class="lnw-tag ok">구매 후기 있음</span>' : '') + '<time>' + nwAgo(r.created_at) + '</time></div>';
+}
+function nwActs(r, top){
+  var mk = myAuthorKey(), mine = !!mk && r.author_key === mk, h = '';
+  if (NW.flag === r.id) return '<div class="lnw-fl" role="group" aria-label="신고 이유"><span>왜 신고하시나요?</span>' + [['ad', '광고·거래'], ['abuse', '욕설·비방'], ['privacy', '개인정보'], ['wrong', '틀린 정보']].map(function(x){ return '<button type="button" class="chip" data-nwflag="' + x[0] + '" data-id="' + r.id + '">' + x[1] + '</button>'; }).join('') + '<button type="button" class="lnw-x" data-nw="flagx">취소</button></div>';
+  if (top) h += '<button type="button" data-nw="rep" data-id="' + r.id + '">답글 쓰기</button>';
+  if (mine || (RV.owner && RV.uid)) h += '<button type="button" data-nw="del" data-id="' + r.id + '">삭제</button>';
+  if (!mine) h += '<button type="button" data-nw="flag" data-id="' + r.id + '">신고</button>';
+  return '<div class="lnw-a">' + h + '</div>';
+}
+function nwRow(r){
+  var f = r.kind === 'seen' ? [esc(r.store), r.stock === 'yes' ? '재고 있었어요' : '재고 없었어요', r.yen ? '¥' + Number(r.yen).toLocaleString('ja-JP') : '', r.sizes ? '사이즈 ' + esc(r.sizes) : ''].filter(Boolean) : [];
+  var R = NW.list.filter(function(x){ return x.parent === r.id; }).reverse();
+  return '<article class="lnw-p">' + nwHead(r, r.kind === 'seen' ? '봤어요' : '질문') +
+    (f.length ? '<div class="lnw-f">' + f.map(function(x){ return '<span>' + x + '</span>'; }).join('') + '</div>' : '') +
+    (r.body ? '<p>' + esc(r.body) + '</p>' : '') + (r.kind === 'seen' && r.seen_on ? '<small class="lnw-d">' + md(r.seen_on) + '에 봤어요</small>' : '') + nwActs(r, true) +
+    (R.length ? '<div class="lnw-r">' + R.map(function(x){ return '<div class="lnw-ri">' + nwHead(x) + '<p>' + esc(x.body) + '</p>' + nwActs(x) + '</div>'; }).join('') + '</div>' : '') +
+    (NW.rep === r.id ? nwForm('reply', r) : '') + '</article>';
+}
+function nwForm(kind, p){
+  var s = nwItem(), h = '<form class="lnw-form" id="nwForm" data-kind="' + kind + '"' + (p ? ' data-parent="' + p.id + '"' : '') + ' novalidate>';
+  if (kind === 'seen') {
+    var seen = {}, st = storesOf('@' + s.id).map(function(x){ return String(x.name).replace(/\s*\([^)]*\)\s*$/, ''); }).filter(function(n){ return !seen[n] && (seen[n] = 1); });
+    var kst = function(d){ return new Date(Date.now() + 324e5 - d * 864e5).toISOString().slice(0, 10); };
+    h += '<div class="lnw-g"><label for="nwSt">어느 매장인가요?</label>' + (st.length ? '<select id="nwSt" name="st"><option value="">매장을 골라 주세요</option>' + st.map(function(n){ return '<option>' + esc(n) + '</option>'; }).join('') + '<option value="*">목록에 없는 매장</option></select>' : '') + '<input name="st2" maxlength="60" placeholder="매장 이름"' + (st.length ? ' hidden aria-label="매장 이름"' : ' id="nwSt"') + '></div>';
+    h += '<fieldset class="lnw-g"><legend>재고가 있었나요?</legend><div class="lnw-seg">' + [['yes', '있었어요'], ['no', '없었어요']].map(function(x){ return '<label><input type="radio" name="stock" value="' + x[0] + '"><span>' + x[1] + '</span></label>'; }).join('') + '</div></fieldset>';
+    h += '<div class="lnw-2"><div class="lnw-g"><label for="nwOn">언제 봤나요?</label><input id="nwOn" name="on" type="date" value="' + kst(0) + '" min="' + kst(60) + '" max="' + kst(0) + '"></div><div class="lnw-g"><label for="nwYen">가격 (엔, 선택)</label><input id="nwYen" name="yen" type="number" inputmode="numeric" min="100" max="5000000" placeholder="예: ' + (s.yen || 28600) + '"></div></div>';
+    h += '<div class="lnw-g"><label for="nwSz">남아 있던 사이즈 (선택)</label><input id="nwSz" name="sizes" maxlength="40" placeholder="예: M, L"></div>';
+  }
+  h += '<div class="lnw-g"><label for="nwTx">' + (kind === 'seen' ? '한마디 (선택)' : kind === 'ask' ? '무엇이 궁금한가요?' : '답글') + '</label><textarea id="nwTx" name="body" rows="3" maxlength="300" placeholder="' + (kind === 'seen' ? '예: 입어 볼 수 있었고 면세도 됐어요' : kind === 'ask' ? '예: 평소 32 입는데 몇 사이즈가 맞을까요?' : '아는 만큼 알려 주세요') + '"></textarea></div>';
+  return h + '<p class="lnw-n">누구나 볼 수 있어요. 연락처, 링크, 대리구매·거래 글은 올릴 수 없어요.</p><p class="k-err" id="nwErr" role="alert"></p><div class="lnw-b"><button type="submit" class="lnw-go">올리기</button><button type="button" class="lnw-no" data-nw="x">취소</button></div></form>';
+}
+function nwHtml(s){
+  var T = NW.list.filter(function(r){ return !r.parent; }), V = NW.all ? T : T.slice(0, 5), lg = RV.db && RV.uid ? '' : ' data-login="1"', h = '';
+  if (NW.open) h += nwForm(NW.open);
+  else h += '<div class="lnw-cta"><button type="button" class="lnw-go"' + (lg || ' data-nw="seen"') + '>매장에서 봤어요</button><button type="button" class="lnw-no"' + (lg || ' data-nw="ask"') + '>물어보기</button></div>' + (lg ? '<p class="lnw-n">글을 쓰려면 카카오 로그인이 필요해요. 읽는 것은 로그인 없이도 돼요.</p>' : '');
+  h += V.map(nwRow).join('');
+  if (T.length > V.length) h += '<button type="button" class="lnw-more" data-nw="all">소식 ' + (T.length - V.length) + '개 더 보기</button>';
+  return h;
+}
+var NW_MSG = {TOO_FAST: '조금 뒤에 다시 올려 주세요. 15초에 한 번씩 쓸 수 있어요.', DAY_LIMIT: '하루에 20개까지 쓸 수 있어요. 내일 다시 써 주세요.', NO_CONTACT: '링크나 연락처가 들어 있어 올릴 수 없어요. 그 부분을 지워 주세요.', NO_PARENT: '원래 글이 지워져 답글을 올릴 수 없어요.', BAD_DATE: '날짜를 다시 골라 주세요. 최근 60일 안의 날짜만 쓸 수 있어요.', NOT_SIGNED_IN: '로그인이 풀렸어요. 다시 로그인해 주세요.'};
+function nwErr(e){ var m = String((e && e.message) || ''), k = Object.keys(NW_MSG).filter(function(x){ return m.indexOf(x) >= 0; })[0]; return k ? NW_MSG[k] : /JWT|auth/i.test(m) ? NW_MSG.NOT_SIGNED_IN : '올리지 못했어요. 잠시 후 다시 해 주세요.'; }
+document.addEventListener('input', function(e){ if (e.target.closest && e.target.closest('#nwForm')) document.getElementById('nwErr').textContent = ''; });
+document.addEventListener('change', function(e){
+  if (e.target.id !== 'nwSt' || e.target.tagName !== 'SELECT') return;
+  var o = e.target.form.st2; o.hidden = e.target.value !== '*'; if (!o.hidden) o.focus();
+});
+document.addEventListener('submit', function(e){
+  if (e.target.id !== 'nwForm') return;
+  e.preventDefault(); if (NW.busy) return;
+  var f = e.target, kind = f.dataset.kind, er = document.getElementById('nwErr'), body = f.body.value.trim(), a = {p_item: NW.key, p_kind: kind, p_body: body || null};
+  er.textContent = '';
+  if (kind === 'seen') {
+    var st = f.st && f.st.value !== '*' ? f.st.value : f.st2.value.trim(), sk = f.querySelector('[name=stock]:checked'), y = f.yen.value ? Math.round(Number(f.yen.value)) : null;
+    if (!st) { er.textContent = '매장을 골라 주세요.'; (f.st && f.st.value !== '*' ? f.st : f.st2).focus(); return; }
+    if (!sk) { er.textContent = '재고가 있었는지 골라 주세요.'; f.querySelector('[name=stock]').focus(); return; }
+    if (y !== null && !(y >= 100 && y <= 5000000)) { er.textContent = '가격은 100엔에서 500만 엔 사이로 적어 주세요.'; f.yen.focus(); return; }
+    a.p_store = st; a.p_stock = sk.value; a.p_seen_on = f.on.value || null; a.p_yen = y; a.p_sizes = f.sizes.value.trim() || null;
+  } else if (body.length < 2) { er.textContent = '두 글자 이상 적어 주세요.'; f.body.focus(); return; }
+  if (f.dataset.parent) a.p_parent = f.dataset.parent;
+  NW.busy = true; var go = f.querySelector('.lnw-go'); go.disabled = true; go.textContent = '올리는 중';
+  Promise.resolve(BE && BE.sb ? BE.sb.rpc('post_local_note', a) : {error: {message: 'NOT_SIGNED_IN'}}).then(function(r){
+    if (r.error) throw r.error;
+    track('local_note', {kind: kind});
+    NW.busy = false; NW.open = ''; NW.rep = null; f.remove();
+    return nwLoad().then(function(){ toast(kind === 'ask' ? '<b>질문을 올렸어요</b><span>답글은 이 상품 화면에서 볼 수 있어요.</span>' : kind === 'reply' ? '<b>답글을 올렸어요</b>' : '<b>소식을 올렸어요</b><span>다음에 가는 분들에게 큰 도움이 돼요.</span>'); });
+  }).catch(function(x){ NW.busy = false; go.disabled = false; go.textContent = '올리기'; er.textContent = nwErr(x); });
+});
+document.addEventListener('click', function(e){
+  var fb = e.target.closest('[data-nwflag]');
+  if (fb) {
+    fb.disabled = true;
+    BE.sb.rpc('flag_local_note', {p_id: fb.dataset.id, p_reason: fb.dataset.nwflag}).then(function(r){ if (r.error) throw r.error; NW.flag = null; return nwLoad().then(function(){ toast('<b>신고를 받았어요</b><span>운영자가 확인할게요. 알려 주셔서 고마워요.</span>'); }); }).catch(function(x){ fb.disabled = false; toast('<b>신고하지 못했어요</b><span>' + esc(nwErr(x).replace('올리지', '보내지')) + '</span>'); });
+    return;
+  }
+  var b = e.target.closest('button[data-nw]'); if (!b) return;
+  var a = b.dataset.nw, id = b.dataset.id;
+  if (a === 'admdel' || a === 'admshow') return nwAdmAct(a, id, b);
+  if ((a === 'rep' || a === 'flag') && !(RV.db && RV.uid)) { toast('<b>로그인이 필요해요</b><span>카카오로 로그인한 뒤 답글을 쓰거나 신고할 수 있어요.</span>'); return; }
+  if (a === 'del') {
+    if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = '정말 삭제할까요?'; return; }
+    b.disabled = true;
+    BE.sb.from('local_notes').delete().eq('id', id).then(function(r){ if (r.error) throw r.error; return nwLoad().then(function(){ toast('<b>글을 지웠어요</b>'); }); }).catch(function(){ b.disabled = false; toast('<b>지우지 못했어요</b><span>잠시 후 다시 해 주세요.</span>'); });
+    return;
+  }
+  if (a === 'seen' || a === 'ask') { NW.open = a; NW.rep = NW.flag = null; }
+  if (a === 'rep') { NW.rep = id; NW.open = ''; NW.flag = null; }
+  if (a === 'flag') { NW.flag = id; NW.rep = null; NW.open = ''; }
+  if (a === 'flagx') NW.flag = null;
+  if (a === 'x') { NW.open = ''; NW.rep = null; }
+  if (a === 'all') NW.all = true;
+  nwDraw();
+  var f = document.getElementById('nwForm'); if (f && a !== 'x') { var n = f.querySelector('select,input:not([hidden]),textarea'); if (n) n.focus({preventScroll: true}); f.scrollIntoView({block: 'nearest', behavior: 'smooth'}); }
+});
+/* 운영자 전용: 내 절약 화면 아래에 최근 글을 모아 보고 지우거나 다시 보이게 한다 */
+function nwAdmin(){
+  var box = document.getElementById('nwAdm'); if (!box || !RV.owner || !BE || !BE.sb || NW.none) return;
+  BE.sb.from('local_notes').select('id,item_key,kind,store,body,hidden,flag_count,created_at').order('created_at', {ascending: false}).limit(40).then(function(r){
+    if (r.error || !r.data) return;
+    var L = r.data.sort(function(a, b){ return (b.hidden - a.hidden) || (b.flag_count - a.flag_count); });
+    box.innerHTML = '<div class="sh"><span class="no">운영자에게만 보여요</span><h2>최근 현지 소식</h2></div>' + (L.length ? L.map(function(n){
+      var d = ALL.filter(function(x){ return ckey(x) === n.item_key; })[0];
+      return '<div class="lnw-adm"><div><small>' + ({seen: '봤어요', ask: '질문', reply: '답글'})[n.kind] + ' · ' + nwAgo(n.created_at) + (n.flag_count ? ' · 신고 ' + n.flag_count + '번' : '') + (n.hidden ? ' · 가려짐' : '') + '</small>' + (d ? '<a href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + esc(itemTitle(d)) + '</a>' : '<b>' + esc(n.item_key) + '</b>') + '<p>' + esc([n.store, n.body].filter(Boolean).join(' · ')) + '</p></div><div class="lnw-a">' + (n.hidden ? '<button type="button" data-nw="admshow" data-id="' + n.id + '">다시 보이기</button>' : '') + '<button type="button" data-nw="admdel" data-id="' + n.id + '">삭제</button></div></div>';
+    }).join('') : '<p class="note">아직 올라온 글이 없어요.</p>');
+  });
+}
+function nwAdmAct(a, id, b){
+  if (a === 'admdel' && b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = '정말 삭제할까요?'; return; }
+  var q = BE.sb.from('local_notes'); b.disabled = true; NW.key = '';
+  (a === 'admdel' ? q.delete() : q.update({hidden: false, kept: true})).eq('id', id).then(function(r){ if (r.error) { b.disabled = false; toast('<b>처리하지 못했어요</b><span>잠시 후 다시 해 주세요.</span>'); return; } nwAdmin(); });
+}
+
 /* ===== 구매 후기 (리뷰·사진) ===== */
 var RV = {db:null, user:null, assets:null, uid:null, owner:false, ready:false, err:'', all:{}, open:false, busy:false};
 function rvList(k){ var out = []; Object.keys(RV.all).forEach(function(uid){ var m = RV.all[uid] || {}; var r = m[k]; if (r) out.push(Object.assign({uid: uid}, r)); }); return out.sort(function(a, b){ return (b.at || 0) - (a.at || 0); }); }
@@ -2684,8 +2829,9 @@ function mePage(){
       h += '<section class="blk"><div class="sh"><span class="no">LEADERBOARD · 득템왕</span><h2>절약 순위</h2></div><ol class="board">' + board.map(function(x, i){ return '<li class="' + (mk && x.uid === mk ? 'me1' : '') + '"><span class="bk1">' + (i + 1) + '</span><span class="bk-av" aria-hidden="true">' + (avImg(x.icon) || USER_SVG) + '</span><b>' + esc(x.nick || '익명') + (mk && x.uid === mk ? ' (나)' : '') + '</b><small>후기 ' + x.n + '개</small><em>' + fmt(x.total) + '원</em></li>'; }).join('') + '</ol></section>';
     }
   }
+  if (RV.owner) h += '<section class="blk" id="nwAdm"></section>';
   h += (BE && BE.mode === 'sb' ? '<section class="me-acct"><h3 class="me-acct-h">계정</h3><div class="me-acct-btns"><button type="button" class="logout" data-logout="1">로그아웃</button><button type="button" class="withdraw" data-withdraw="1">회원 탈퇴</button></div></section>' : '') + '</div>';
-  app.innerHTML = h; window.scrollTo(0, 0);
+  app.innerHTML = h; window.scrollTo(0, 0); nwAdmin();
 }
 app.addEventListener('input', function(e){ if (e.target.id === 'rvYen') { var sec = app.querySelector('.rvw'), s = sec && ALL.filter(function(d){ return ckey(d) === sec.dataset.rv; })[0]; if (s) document.getElementById('rvPrev').innerHTML = previewHtml(s, e.target.value); } });
 function totalSaved(){ var sum = 0, n = 0; Object.keys(RV.all || {}).forEach(function(uid){ var m = RV.all[uid] || {}; Object.keys(m).forEach(function(k){ if (k.charAt(0) === '_') return; n++; sum += Math.max(0, m[k].save || 0); }); }); return {sum: Math.round(sum), n: n}; }
@@ -2707,7 +2853,7 @@ function rvRefresh(){
   drawTotal();
   drawMyBtn(); if (/^#\/me/.test(location.hash)) { mePage(); return; }
   var sec = app.querySelector('.rvw'); if (sec) { var s = ALL.filter(function(d){ return ckey(d) === sec.dataset.rv; })[0]; if (s && !app.querySelector('#rvForm')) document.getElementById('rvBody').innerHTML = reviewsHtml(s); }
-  paintPhotos();
+  paintPhotos(); nwPaint();
 }
 var KMAP = null;
 function itemByKey(k){ if (!KMAP) { KMAP = {}; ALL.forEach(function(d){ KMAP[ckey(d)] = d; }); } return KMAP[k]; }
@@ -3122,7 +3268,7 @@ document.addEventListener('click', function(e){
   if (e.target.closest('[data-logout]')) { e.preventDefault(); if (BE && BE.logout) BE.logout(); return; }
   var wd = e.target.closest('[data-withdraw]');
   if (wd && BE && BE.withdraw) {
-    if (!wd.dataset.sure) { wd.dataset.sure = '1'; wd.textContent = '정말 탈퇴할까요? 후기와 사진, 프로필, 계정에 저장한 목록이 모두 삭제됩니다. 한 번 더 누르면 탈퇴합니다.'; setTimeout(function(){ delete wd.dataset.sure; wd.textContent = '회원 탈퇴'; }, 6000); return; }
+    if (!wd.dataset.sure) { wd.dataset.sure = '1'; wd.textContent = '정말 탈퇴할까요? 후기와 사진, 현지 소식, 프로필, 계정에 저장한 목록이 모두 삭제됩니다. 한 번 더 누르면 탈퇴합니다.'; setTimeout(function(){ delete wd.dataset.sure; wd.textContent = '회원 탈퇴'; }, 6000); return; }
     wd.disabled = true; wd.textContent = '탈퇴 처리 중…'; BE.withdraw();
   }
 });
