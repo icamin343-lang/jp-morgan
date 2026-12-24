@@ -2483,7 +2483,7 @@ function reviewsHtml(s){
     var isMine = !!mk && r.uid === mk, canDel = RV.db && (isMine || (RV.owner && !RV.useView)), nm = r.nick || '익명';
     return '<article class="rvi k"><div class="rh"><div class="who"><span class="av" aria-hidden="true">' + (avImg((RV.all[r.uid] || {})._icon) || esc(nm.charAt(0))) + '</span><b>' + esc(nm) + '</b></div>' + (r.receipt ? '<span class="vb">영수증 있음</span>' : '') + (r.save > 0 ? '<span class="sv">' + fmt(r.save) + '원 아낌</span>' : '') + (canDel ? '<button type="button" class="rv-del" data-rvact="del"' + (isMine ? ' data-mine="1"' : ' data-uid="' + esc(r.uid) + '"') + ' style="margin-left:auto">삭제</button>' : '') + '</div>' +
       '<div class="kst">' + starBar(r.rating) + '<span>' + (r.month ? esc(r.month) + ' 구매' : rvDate(r)) + '</span></div>' +
-      (r.photos && r.photos.length ? '<div class="phist">' + r.photos.map(function(p){ return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener"><img src="' + esc(p.url) + '" alt="사용자가 올린 상품 사진" loading="lazy"></a>'; }).join('') + '</div>' : '') +
+      (r.photos && r.photos.length ? '<div class="ph">' + r.photos.map(function(p){ return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener"><img src="' + esc(p.url) + '" alt="사용자가 올린 상품 사진" loading="lazy"></a>'; }).join('') + '</div>' : '') +
       (r.text ? '<p>' + esc(r.text) + '</p>' : '') +
       '<div class="rm2">' + [r.size ? '사이즈 ' + esc(r.size) : '', r.fit ? {small:'작게 나옴', true:'정사이즈', big:'크게 나옴'}[r.fit] : '', r.store ? esc(r.store) : '', r.yen ? '¥' + Number(r.yen).toLocaleString('ja-JP') : ''].filter(Boolean).map(function(x){ return '<span>' + x + '</span>'; }).join('') + '</div></article>';
   }).join('') + '</div>' : '<p class="rv-empty">조건에 맞는 후기가 없습니다.</p>';
