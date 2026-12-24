@@ -2711,7 +2711,8 @@ footer .flinks :is(a,.flk){display:inline-flex;align-items:center;min-height:32p
 .tr-p{position:relative}
 .tr .thumb.tr-th{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:auto;min-height:0;aspect-ratio:1;margin:0;padding:0;border-radius:16px!important;overflow:hidden}
 .tr .thumb.tr-th::before{display:none!important}
-.tr .thumb.tr-th .pimg{transition:transform .35s ease}
+.tr .thumb.tr-th.hasph>.pimg{padding:0!important;transition:transform .35s ease}
+.tr1 .thumb.tr-th.hasph>.pimg{width:auto;max-width:100%;margin:0 auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)} /* 넓은 칸에서 사진 양옆 경계가 비치지 않게 */
 .tr:hover .thumb.tr-th .pimg{transform:scale(1.04)}.tr:hover .rr-nm{text-decoration:underline}
 .tr-no{position:absolute;left:10px;top:10px;z-index:3;padding:5px 11px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--n-line);font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:700}
 .tr-b{display:flex;flex-direction:column;gap:2px;min-width:0;margin-top:10px}
@@ -2747,9 +2748,9 @@ footer .flinks :is(a,.flk){display:inline-flex;align-items:center;min-height:32p
 }
 /* 1225 · 브랜드 카드 사진. 사진이 있으면 사진+작은 로고, 없거나 안 열리면 큰 로고+영문 이름 */
 .bt .bt-p{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:auto;min-height:0;aspect-ratio:1/1;margin:0 0 6px;padding:0;border:0;border-radius:12px!important;overflow:hidden;background:#fff;box-shadow:inset 0 0 0 1px var(--n-line)}
-.bt .bt-p.hasph{background:#F4F4F4}
+.bt .bt-p.hasph{background:#F4F4F4;box-shadow:none}
 .bt .thumb.bt-p::before{display:none!important}
-.bt .bt-p .pimg{transition:transform .35s ease}
+.bt .bt-p.hasph>.pimg{padding:0!important;transition:transform .35s ease}
 .bt:hover .bt-p .pimg{transform:scale(1.04)}
 .bt .bt-p>img:not(.pimg){width:auto;height:auto;max-width:72%;max-height:64px;object-fit:contain}
 .bt .bt-p.hasph>:not(.pimg),.bt .bt-p:not(.hasph)+.bt-lg img,.bt .bt-p.hasph+.bt-lg img+.bt-en{display:none}
