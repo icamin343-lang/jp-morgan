@@ -2466,9 +2466,22 @@ function nwHead(r, tag, asker){
   var no = r.nick || r.is_op ? 0 : nwAnon(r.author_key), nm = r.nick || (r.is_op ? '키라키라' : '익명 ' + no);
   return '<div class="lnw-h"><span class="lnw-av" aria-hidden="true">' + (avImg(r.icon) || (no ? no : esc(nm.charAt(0)))) + '</span><b>' + esc(nm) + '</b>' + (r.is_op ? '<span class="lnw-tag op">운영자</span>' : '') + (asker ? '<span class="lnw-tag by">글쓴이</span>' : '') + (tag ? '<span class="lnw-tag">' + tag + '</span>' : '') + (r.reviewed ? '<span class="lnw-tag ok">구매 후기 있음</span>' : '') + '<time>' + nwAgo(r.created_at) + '</time></div>';
 }
-/* 지우기 전에 묻기. 「취소」가 먼저이고 초점도 취소에 가서, 두 번 눌러도 지워지지 않는다 */
+/* 되돌릴 수 없는 일을 하기 전에 묻기(현지 소식·구매 후기 삭제, 회원 탈퇴가 함께 쓴다).
+   「취소」가 먼저이고 초점도 취소에 가서, 두 번 눌러도 실행되지 않는다. no·ok 는 버튼에 붙일 속성 */
+function askBox(label, txt, no, ok, go){
+  return '<div class="lnw-ask" role="group" aria-label="' + label + '"><p>' + txt + '</p><div><button type="button" class="lnw-no" ' + no + '>취소</button><button type="button" class="lnw-del" ' + ok + '>' + go + '</button></div></div>';
+}
 function nwAsk(id, txt, act){
-  return '<div class="lnw-ask" role="group" aria-label="삭제 확인"><p>' + txt + '</p><div><button type="button" class="lnw-no" data-nw="' + act + 'x">취소</button><button type="button" class="lnw-del" data-nw="' + act + 'ok" data-id="' + id + '">삭제</button></div></div>';
+  return askBox('삭제 확인', txt, 'data-nw="' + act + 'x"', 'data-nw="' + act + 'ok" data-id="' + id + '"', '삭제');
+}
+/* btn 을 잠그고 host 끝에 확인 상자를 붙인다. askOff 는 되돌린다 */
+function askOn(btn, host, html){
+  btn.disabled = true; host.insertAdjacentHTML('beforeend', html);
+  host.lastElementChild.querySelector('.lnw-no').focus({preventScroll: true}); host.lastElementChild.scrollIntoView({block: 'nearest', behavior: 'smooth'});
+}
+function askOff(host, sel){
+  var x = host.querySelector('.lnw-ask'), b = host.querySelector(sel); if (x) x.remove();
+  if (b) { b.disabled = false; b.focus({preventScroll: true}); }
 }
 function nwActs(r, top){
   var mk = myAuthorKey(), mine = !!mk && r.author_key === mk, h = '';
@@ -3035,13 +3048,15 @@ app.addEventListener('click', function(e){
   var sec = app.querySelector('.rvw'), s = sec && ALL.filter(function(d){ return ckey(d) === sec.dataset.rv; })[0]; if (!s) return;
   var act = b.dataset.rvact;
   if (act === 'open' || act === 'cancel') { RV.open = act === 'open'; document.getElementById('rvBody').innerHTML = reviewsHtml(s); if (RV.open) { var f = document.getElementById('rvForm'); if (f) f.scrollIntoView({behavior:'smooth', block:'center'}); } return; }
-  if (act === 'del') {
-    if (!confirmDel(b)) return;
-    var targetUid = b.dataset.mine === '1' ? RV.uid : b.dataset.uid;
-    BE.del(targetUid, ckey(s)).then(rvRefresh, function(){ alert('삭제하지 못했습니다. 잠시 후 다시 시도해 주세요.'); });
+  var art = b.closest('.rvi');
+  if (act === 'del') askOn(b, art, askBox('후기 삭제 확인', '이 후기를 지울까요?' + (art.querySelector('.ph') ? ' 올린 사진도 함께 지워져요.' : '') + ' 지우면 되돌릴 수 없어요.', 'data-rvact="delx"', 'data-rvact="delok"', '삭제'));
+  if (act === 'delx') askOff(art, '.rv-del');
+  if (act === 'delok') {
+    var o = art.querySelector('.rv-del'), targetUid = o.dataset.mine === '1' ? RV.uid : o.dataset.uid;
+    b.disabled = true;
+    BE.del(targetUid, ckey(s)).then(function(){ rvRefresh(); toast('<b>후기를 지웠어요</b>'); }, function(){ b.disabled = false; toast('<b>지우지 못했어요</b><span>잠시 후 다시 해 주세요.</span>', true); });
   }
 });
-function confirmDel(b){ if (b.dataset.sure) return true; b.dataset.sure = '1'; b.textContent = '정말 삭제?'; setTimeout(function(){ b.textContent = '삭제'; delete b.dataset.sure; }, 3000); return false; }
 app.addEventListener('submit', function(e){
   if (e.target.id === 'rpForm') {
     e.preventDefault();
@@ -3190,7 +3205,7 @@ function sbInit(){
       }).then(function(){ return sb.rpc('delete_my_account'); }).then(function(x){
         if (x && x.error) throw x.error;
         return sb.auth.signOut();
-      }).then(function(){ try { localStorage.removeItem('jp_sync'); } catch (e) {} setUser(null); return load(); }).then(function(){ goHash('#/'); rvRefresh(); toast('<b>탈퇴가 끝났어요</b><span>후기와 사진, 프로필이 모두 삭제됐습니다. 그동안 고마웠어요.</span>'); }, function(err){
+      }).then(function(){ try { localStorage.removeItem('jp_sync'); } catch (e) {} setUser(null); return load(); }).then(function(){ goHash('#/'); rvRefresh(); toast('<b>탈퇴가 끝났어요</b><span>후기와 사진, 현지 소식, 프로필, 계정에 저장한 목록이 모두 삭제됐습니다. 그동안 고마웠어요.</span>'); }, function(err){
         console.warn('JP withdraw', err); alert('탈퇴를 끝내지 못했습니다. 잠시 후 다시 시도하거나 icamin343@gmail.com으로 요청해 주세요.'); mePage();
       });
     },
@@ -3289,10 +3304,11 @@ document.addEventListener('click', function(e){
   }
   if (e.target.closest('[data-pfopen]')) { e.preventDefault(); profDialog(); return; }
   if (e.target.closest('[data-logout]')) { e.preventDefault(); if (BE && BE.logout) BE.logout(); return; }
-  var wd = e.target.closest('[data-withdraw]');
-  if (wd && BE && BE.withdraw) {
-    if (!wd.dataset.sure) { wd.dataset.sure = '1'; wd.textContent = '정말 탈퇴할까요? 후기와 사진, 현지 소식, 프로필, 계정에 저장한 목록이 모두 삭제됩니다. 한 번 더 누르면 탈퇴합니다.'; setTimeout(function(){ delete wd.dataset.sure; wd.textContent = '회원 탈퇴'; }, 6000); return; }
-    wd.disabled = true; wd.textContent = '탈퇴 처리 중…'; BE.withdraw();
+  var wd = e.target.closest('[data-withdraw]'), box = wd && wd.closest('.me-acct');
+  if (wd && box && BE && BE.withdraw) {
+    if (wd.dataset.withdraw === 'x') return askOff(box, '[data-withdraw="1"]');
+    if (wd.dataset.withdraw === '1') return askOn(wd, box, askBox('회원 탈퇴 확인', '<b>정말 탈퇴할까요?</b> 후기와 사진, 현지 소식, 프로필, 계정에 저장한 목록이 모두 삭제됩니다. 탈퇴하면 되돌릴 수 없습니다.', 'data-withdraw="x"', 'data-withdraw="ok"', '탈퇴하기'));
+    box.querySelectorAll('.lnw-ask button').forEach(function(x){ x.disabled = true; }); wd.textContent = '탈퇴 처리 중…'; BE.withdraw();
   }
 });
 if (needsAuthNow()) {

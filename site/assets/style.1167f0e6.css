@@ -560,7 +560,7 @@ section.blk{padding-top:88px}
 /* 브랜드 · 랭킹 리스트 */
 .bt{background:#F6F6F6;border-radius:12px}
 .bt:hover{background:#111;color:#fff;transform:translateY(-3px)}
-.bt:hover .en,.bt:hover .ko,.bt:hover .ct,.bt:hover span{color:#fff !important}
+.bt:hover .en,.bt:hover .ko,.bt:hover .ct,.bt:hover span:not(.obadge){color:#fff !important}
 .bt .en{font-size:var(--t-body);line-height:var(--t-body-lh)}
 .lb{background:#F6F6F6;border-radius:14px}
 .lb .rk{background:#fff}
@@ -1848,7 +1848,14 @@ section.lbk .lbk-t.big img{height:calc(100% - 71px);padding:0}
 .lnw-ask .lnw-no{border:1px solid var(--n-line);background:#fff}
 .lnw-ri .lnw-ask .lnw-no{background:var(--n-fill);border-color:transparent}
 .lnw-del{border:0;background:var(--n-ink);color:#fff}.lnw-del:disabled{opacity:.5}
-.lnw-adm .lnw-ask{flex:1 1 100%}
+.lnw-adm .lnw-ask,.me-acct .lnw-ask{flex:1 1 100%}
+.lnw-ask p b{display:block;margin-bottom:4px;font-weight:600}
+.rvi .lnw-ask p{font-size:var(--t-subhead);line-height:1.5;color:var(--n-ink)}
+.me-acct .lnw-ask{margin-top:4px;background:#fff}
+.lnw-ask .lnw-no:disabled{opacity:.5}
+/* 묻는 동안 자리를 남긴다: 없애면 옆의 로그아웃이 그 자리로 밀려 와서 두 번 누를 때 로그아웃된다 */
+.rv-del:disabled{visibility:hidden}
+.me-acct .withdraw:disabled{color:#767676;text-decoration:none;cursor:default}
 .lnw-e{padding:20px 18px}
 .lnw-e .lnw-cta{justify-content:center;margin:6px 0 2px;width:100%}
 .lnw-e>span{word-break:keep-all;text-wrap:balance}
