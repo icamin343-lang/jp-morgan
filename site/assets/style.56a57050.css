@@ -2270,7 +2270,6 @@ header.top,body.scrolled header.top{background:rgba(255,255,255,.94)!important;b
 .warn-alert{background:var(--n-fill)!important;border-color:transparent!important}
 .warn-alert-h,.warn-alert .warn-list li::before,.warn-alert .warn-red{color:var(--n-ink)!important}
 .sh h2,.blk h2,.band h2{font-size:var(--t-page)!important;line-height:1.2!important}
-@media (max-width:760px){.hprev .rrow:nth-child(6){display:none}}
 .wrap:has(> .msearch) + .blk,.wrap:has(> .msearch) + .band,.wrap:has(> .msearch) + .guide-wrap{padding-top:28px!important;margin-top:0!important}
 .wrap:has(> .msearch) + .band{margin-top:16px!important;padding-top:48px!important}
 /* 디자인 개선 1222 · 화면 디테일 정리 (컴퓨터 폭 기준) */
@@ -2687,6 +2686,46 @@ footer .flinks :is(a,.flk){display:inline-flex;align-items:center;min-height:32p
   .bt .ct{font-size:13px;line-height:18px}
   .bt .obadges{gap:3px}.bt .obadge{padding:3px 6px}
   .bt>span:last-child{margin-top:auto!important;padding-top:6px}
+}
+/* 1225 · 순위 1~3위 */
+.trs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px;margin-top:14px}
+.tr{display:flex;flex-direction:column;min-width:0;color:var(--n-ink);text-decoration:none}
+.tr-p{position:relative}
+.tr .thumb.tr-th{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:auto;min-height:0;aspect-ratio:1;margin:0;padding:0;border-radius:16px!important;overflow:hidden}
+.tr .thumb.tr-th::before{display:none!important}
+.tr .thumb.tr-th .pimg{transition:transform .35s ease}
+.tr:hover .thumb.tr-th .pimg{transform:scale(1.04)}.tr:hover .rr-nm{text-decoration:underline}
+.tr-no{position:absolute;left:10px;top:10px;z-index:3;padding:5px 11px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--n-line);font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:700}
+.tr-b{display:flex;flex-direction:column;gap:2px;min-width:0;margin-top:10px}
+.tr-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.tr-s{margin-top:8px;color:var(--red-txt)}
+.tr-s b{display:block;font-size:34px;line-height:38px;font-weight:800;letter-spacing:-.03em}
+.tr-s b i{font-style:normal;font-size:20px;margin-left:1px}
+.tr-s small{display:block;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;color:var(--n-3)}
+.tr2 .tr-shop,.tr3 .tr-shop{display:none}
+.tr1 .tr-no{left:14px;top:14px;padding:7px 15px;background:var(--n-ink);color:#fff;box-shadow:none;font-size:var(--t-body);line-height:var(--t-body-lh)}
+.tr1 .rr-nm{font-size:20px;line-height:26px;font-weight:700}
+.tr1 .rr-jp{font-size:20px;line-height:26px}
+.tr1 .tr-s b{font-size:60px;line-height:60px}.tr1 .tr-s b i{font-size:34px}
+.tr .thumb.tr-th.exph{padding:16px 12px 36px;background-size:contain!important;background-origin:content-box!important;background-repeat:no-repeat!important}
+.rlist.after{margin-top:20px!important;border-top:1px solid var(--n-line)}
+.hprev .rlist:not(.after) .rrow:nth-child(7){display:none}
+@media (max-width:760px){.hprev .rlist.after .rrow:nth-child(n+3),.hprev .rlist:not(.after) .rrow:nth-child(n+6){display:none}}
+@media (max-width:760px){
+  .tr1{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:0 12px}
+  .tr1 .tr-p{grid-column:1/-1}
+  .tr1 .thumb.tr-th{aspect-ratio:350/250;border-radius:20px!important}
+  .tr1 .tr-s{text-align:right;margin-top:0}
+  .tr2 .tr-s,.tr3 .tr-s{margin-top:auto;padding-top:8px}
+}
+@media (min-width:761px){
+  .trs{grid-template-columns:2fr 1fr 1fr;gap:24px;margin-top:20px}
+  .tr .thumb.tr-th,.tr1 .thumb.tr-th{aspect-ratio:auto;height:clamp(220px,25vw,320px)}
+  .tr1{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr;gap:0 20px}
+  .tr1 .tr-p{grid-column:1/-1}
+  .tr1 .thumb.tr-th{border-radius:20px!important}
+  .tr1 .tr-s{align-self:start;text-align:right;margin-top:10px}
+  .tr1 .tr-s b{font-size:72px;line-height:72px}.tr1 .tr-s b i{font-size:40px}
 }
 @media (max-width:374px){.rk-bar{gap:6px}html body .rk-bar .seg button{padding:0 11px!important}.rk-sort{padding:0 11px}html body .rk-fbtn{padding:0 11px!important}}
 @media (max-width:339px){html body .mybtn svg{display:none!important}}
