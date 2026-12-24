@@ -767,7 +767,8 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpSoldOut": false,
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -870,7 +871,8 @@
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
       "ksrc": "SP",
       "it": "jeans",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -883,7 +885,8 @@
       "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
       "ksrc": "SP",
       "it": "flight",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -1110,7 +1113,8 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpSoldOut": false,
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "FULLCOUNT",
@@ -1291,7 +1295,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 405000,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "FULLCOUNT",
@@ -1449,7 +1456,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 558450,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "FULLCOUNT",
@@ -1655,7 +1665,10 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "krSale": 160650,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "FULLCOUNT",
@@ -1722,7 +1735,10 @@
       ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "it": "jeans",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "krSale": 382500,
+      "krSaleAt": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "FULLCOUNT",
@@ -2513,7 +2529,8 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-24",
       "phu": "https://hinoya.shop/products/br14900",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -2568,14 +2585,15 @@
         "id": 852054,
         "p": 1098000,
         "n": "버즈릭슨 윌리엄 깁슨 컬렉션 타입 알버트 터너 MA-1 블랙",
-        "d": "2026-11-23",
+        "d": "2026-12-24",
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/br15414-2.jpg",
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-24",
       "phu": "https://hinoya.shop/products/br15414",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -2617,7 +2635,8 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-24",
       "phu": "https://hinoya.shop/products/br15125",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -5256,7 +5275,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "KAMIYA",
@@ -5327,7 +5347,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "KAMIYA",
@@ -5886,7 +5907,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6400,7 +6422,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -6711,7 +6734,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "NEEDLES",
@@ -7123,7 +7147,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "OLD JOE",
@@ -9605,7 +9630,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -9669,7 +9695,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -9766,7 +9793,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "UNLIKELY",
@@ -10495,7 +10523,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -10574,7 +10603,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -23955,7 +23985,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/1001xx_dsb_1947.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -24043,7 +24074,8 @@
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_b4687c93-7553-4f15-aacf-2ceacabe814f.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -24303,7 +24335,8 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/dd-2001t-2.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -24342,7 +24375,8 @@
       "it": "leatherjk",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_875fa32a-917d-4a17-80a1-2463b1072b03.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "WAREHOUSE",
@@ -24448,7 +24482,8 @@
       ],
       "jpStockAt": "2026-12-24",
       "jpSoldOut": false,
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "REMI RELIEF",
@@ -25421,7 +25456,8 @@
         }
       ],
       "jpStockAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -25476,14 +25512,15 @@
         "id": 1174320,
         "p": 1060000,
         "n": "버즈릭슨 타입 N-1 디파트먼트 데모텍스 에디션 카키",
-        "d": "2026-11-23",
+        "d": "2026-12-24",
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/br15340-2.jpg",
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-24",
       "phu": "https://hinoya.shop/products/br15340",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -25699,7 +25736,8 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-24",
       "phu": "https://hinoya.shop/products/br11702",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -26356,14 +26394,15 @@
         "id": 1171142,
         "p": 884000,
         "n": "슈가케인 슈퍼 데님 컬렉터블스 #50 웨이스트 오버올",
-        "d": "2026-11-23",
+        "d": "2026-12-24",
         "s": 0
       },
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/sc49050_aaa.jpg",
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/sc49050",
       "jpCheckedAt": "2026-12-24",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "checkedAt": "2026-12-24"
     },
     {
       "brand": "SUGAR CANE",
