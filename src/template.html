@@ -4379,21 +4379,37 @@ function latinName(d){
   for (var i = 0; i < c.length; i++) if (!/[\uAC00-\uD7A3]/.test(c[i])) return c[i];
   return '';
 }
+/* 한 사이즈뿐인 표기: ONE SIZE, FREE, F, フリー. 뒤의 치수 설명(괄호)은 떼고 본다 */
+function oneSz(t){ return /^(one[\s-]?size|o\/?s|free([\s-]?size)?|f|フリー(サイズ)?|ワンサイズ)$/i.test(String(t || '').normalize('NFKC').replace(/\s*\(.*$/, '').trim()); }
+/* 문의 문장에 넣을 색상·사이즈 고르기. 판매처가 색상만 적은 칸(BLACK, NAVY …)은 사이즈가 아니라 색상으로 다룬다 */
+function askOpts(s){
+  var has = !gone(s) && Array.isArray(s.jpStock) && s.jpStock.length > 0, sz = (s.sz || []).map(String);
+  var list = has
+    ? s.jpStock.filter(function(x){ return x && x.s && String(x.s).length <= 24; }).map(function(x){ return {s: String(x.s), ok: !!x.ok}; })
+    : sz.filter(function(x){ return x.length <= 8; }).map(function(x){ return {s: x, ok: null}; });
+  list.forEach(function(z){
+    var k = z.s.indexOf(' / '), t = z.s.normalize('NFKC').trim();
+    if (k >= 0) { z.col = z.s.slice(0, k).trim(); z.size = z.s.slice(k + 3).trim(); }
+    else if (has && !/\d/.test(t) && !/^(X{0,3}S|S|M|L|X{0,4}L)$/i.test(t) && !oneSz(t) && sz.indexOf(z.s) < 0) z.col = z.s;
+    else z.size = z.s;
+  });
+  var sized = list.filter(function(z){ return z.size; }), colOnly = list.length > 0 && !sized.length;
+  // 한 사이즈: 고를 수 있는 사이즈가 모두 ONE SIZE이거나, 판매처에 색상 선택만 있는 상품
+  var one = sized.length ? sized.every(function(z){ return oneSz(z.size); }) : sz.length ? sz.every(oneSz) : colOnly;
+  return {list: one && !list.some(function(z){ return z.col; }) ? [] : list, one: one, colOnly: colOnly, only: sz.length === 1 ? sz[0] : ''};
+}
 function jpAskText(s){
-  var sz = S.jpSz || '', code = codeOf(s).toUpperCase(), nm = latinName(s);
-  var sp = sz.indexOf(' / ');
-  var col = sp >= 0 ? sz.slice(0, sp).trim() : '';
-  var szOnly = sp >= 0 ? sz.slice(sp + 3).trim() : sz;
-  var hasCol = !!(col && szOnly);
+  var o = askOpts(s), z = o.list.filter(function(x){ return x.s === S.jpSz; })[0] || {}, code = codeOf(s).toUpperCase(), nm = latinName(s);
+  var col = z.col || '', size = o.one ? '' : z.size || (o.colOnly ? o.only : ''), needCol = !!col || o.colOnly, needSz = !o.one;
   if (S.jpM === 'call') {
-    var jaSpec = hasCol ? 'カラー' + col + '、サイズ' + szOnly : 'サイズ' + (sz || '〇〇');
-    var koSpec = hasCol ? '색상 ' + col + '·사이즈 ' + szOnly : '사이즈 ' + (sz || '○○');
-    return {ja: 'お忙しいところ失礼します。在庫を確認したいのですが、\n' + s.brand + (code ? 'の品番「' + code + '」' + (nm ? '（' + nm + '）' : '') : 'の「' + nm + '」') + '、' + jaSpec + 'の在庫はございますか？\n近いうちにお店に伺う予定です。取り置きはお願いできますか？',
-      ko: '바쁘신데 실례합니다. 재고를 확인하고 싶은데요, ' + s.brand + (code ? ' 품번 「' + code + '」, ' : ' 「' + nm + '」, ') + koSpec + ' 재고 있나요? 조만간 매장에 갈 예정인데, 따로 보관해 주실 수 있나요?'};
+    var ja = [needCol ? 'カラー' + (col || '〇〇') : '', needSz ? 'サイズ' + (size || '〇〇') : ''].filter(Boolean).join('、');
+    var ko = [needCol ? '색상 ' + (col || '○○') : '', needSz ? '사이즈 ' + (size || '○○') : ''].filter(Boolean).join('·');
+    return {ja: 'お忙しいところ失礼します。在庫を確認したいのですが、\n' + s.brand + (code ? 'の品番「' + code + '」' + (nm ? '（' + nm + '）' : '') : 'の「' + nm + '」') + (ja ? '、' + ja : '') + 'の在庫はございますか？\n近いうちにお店に伺う予定です。取り置きはお願いできますか？',
+      ko: '바쁘신데 실례합니다. 재고를 확인하고 싶은데요, ' + s.brand + (code ? ' 품번 「' + code + '」' : ' 「' + nm + '」') + (ko ? ', ' + ko : '') + ' 재고 있나요? 조만간 매장에 갈 예정인데, 따로 보관해 주실 수 있나요?'};
   }
-  var showLine = hasCol ? 'カラー：' + col + '\nサイズ：' + szOnly : 'サイズ：' + (sz || '（　　）');
-  return {ja: 'すみません、この商品の在庫はありますか？\nブランド：' + s.brand + (code ? '\n品番：' + code : '') + (nm ? '\n商品名：' + nm : '') + '\n' + showLine + '\n免税で購入できますか？',
-    ko: '실례합니다, 이 상품 재고가 있나요? 브랜드' + (code ? '·품번' : '') + (nm ? '·상품명' : '') + (hasCol ? '·색상·사이즈' : '·사이즈') + '를 보여 드리고, 마지막 줄은 「면세로 살 수 있나요?」라는 뜻입니다.'};
+  var line = (needCol ? '\nカラー：' + (col || '（　　）') : '') + (needSz ? '\nサイズ：' + (size || '（　　）') : '');
+  return {ja: 'すみません、この商品の在庫はありますか？\nブランド：' + s.brand + (code ? '\n品番：' + code : '') + (nm ? '\n商品名：' + nm : '') + line + '\n免税で購入できますか？',
+    ko: '실례합니다, 이 상품 재고가 있나요? ' + josa(['브랜드', code ? '품번' : '', nm ? '상품명' : '', needCol ? '색상' : '', needSz ? '사이즈' : ''].filter(Boolean).join('·'), '을/를') + ' 보여 드리고, 마지막 줄은 「면세로 살 수 있나요?」라는 뜻입니다.'};
 }
 function jpAskInner(s){
   var t = jpAskText(s);
@@ -4402,13 +4418,10 @@ function jpAskInner(s){
 function jpAskHtml(s){
   if (!s.code) return '';
   if (S.jpFor !== s.id) { S.jpFor = s.id; S.jpSz = ''; S.jpM = S.jpM || 'show'; }
-  var hasStock = !gone(s) && Array.isArray(s.jpStock) && s.jpStock.length > 0;
-  var szItems = hasStock
-    ? s.jpStock.filter(function(x){ return x && x.s && String(x.s).length <= 24; }).map(function(x){ return {s: String(x.s), ok: !!x.ok}; })
-    : (s.sz || []).map(String).filter(function(x){ return x.length <= 8; }).map(function(x){ return {s: x, ok: null}; });
-  return '<div class="jpask" id="jpAsk" data-jpid="' + s.id + '"><h3>매장에 재고를 물어보는 일본어</h3><p class="lead">매장에서는 화면을 직원에게 보여 주고, 전화로는 그대로 읽어 주세요. 사이즈를 고르면 문장에 들어갑니다.</p>' +
+  var o = askOpts(s), szItems = o.list, pick = o.colOnly ? '색상' : szItems.some(function(z){ return z.col; }) ? '색상·사이즈' : '사이즈';
+  return '<div class="jpask" id="jpAsk" data-jpid="' + s.id + '"><h3>매장에 재고를 물어보는 일본어</h3><p class="lead">매장에서는 화면을 직원에게 보여 주고, 전화로는 그대로 읽어 주세요.' + (szItems.length ? ' ' + josa(pick, '을/를') + ' 고르면 문장에 들어갑니다.' : '') + '</p>' +
     '<div class="seg" role="group" aria-label="문의 방법"><button type="button" data-jpm="show" class="' + (S.jpM !== 'call' ? 'on' : '') + '">매장에서 보여 주기</button><button type="button" data-jpm="call" class="' + (S.jpM === 'call' ? 'on' : '') + '">전화로 묻기</button></div>' +
-    (szItems.length ? '<div class="chips2" role="group" aria-label="사이즈">' + szItems.map(function(z){
+    (szItems.length ? '<div class="chips2" role="group" aria-label="' + pick + '">' + szItems.map(function(z){
       var stCls = z.ok === true ? ' st-ok' : (z.ok === false ? ' st-out' : '');
       return '<button type="button" data-jpsz="' + esc(z.s) + '" class="' + (S.jpSz === z.s ? 'on' : '') + stCls + '" aria-pressed="' + (S.jpSz === z.s) + '">' + esc(z.s) + '</button>';
     }).join('') + '</div>' : '') +
