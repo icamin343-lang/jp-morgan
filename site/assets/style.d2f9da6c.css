@@ -2330,7 +2330,7 @@ footer .flinks a:hover{color:var(--n-ink)!important;text-decoration:underline!im
 .tp-empty a{display:inline-block;margin-top:8px;color:var(--n-ink);font-weight:600;font-size:15px;text-decoration:none}
 .tp-empty a:hover{text-decoration:underline;text-underline-offset:4px}
 .tp-start{margin-top:20px;padding:24px 20px 18px;border-radius:20px;background:var(--n-fill);word-break:keep-all}
-.tps-p{height:176px}.tps-p img{display:block;width:auto;height:100%;aspect-ratio:52/59;margin:0 auto}
+.tps-p{height:164px}.tps-p img{display:block;width:auto;height:100%;aspect-ratio:52/59;margin:0 auto}
 .tps-b h2{margin:16px 0 0;font-size:20px;line-height:26px;font-weight:700;text-align:center}
 .tps-b ul{list-style:none;margin:14px 0 0;padding:0}
 .tps-b li{padding:12px 0;border-top:1px solid var(--n-line)}
