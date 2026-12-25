@@ -214,25 +214,12 @@ def fmt_won(n: float | int) -> str:
 
 
 def fmt_date_kr(d: str) -> str:
+    """화면(template.html dt)과 같은 표기: 「12월 24일」, 300일이 넘은 날짜만 앞에 연도."""
     parts = str(d or "").split("-")
     if len(parts) == 3 and parts[1].isdigit() and parts[2].isdigit():
-        return f"{int(parts[1])}월 {int(parts[2])}일"
+        old = (date.today() - date.fromisoformat(str(d))).days > 300
+        return (f"{parts[0]}년 " if old else "") + f"{int(parts[1])}월\u00a0{int(parts[2])}일"
     return str(d or "")
-
-
-def kr_short_label(it: dict) -> str:
-    ks = str(it.get("ks") or "")
-    if re.search(r"시세|희망가", ks):
-        return "한국 시세 (KREAM)"
-    if "슬로우스테디" in ks:
-        return "편집샵가 (슬로우스테디)"
-    if "스컬프" in ks:
-        return "편집샵가 (스컬프)"
-    if "아이엠샵" in ks:
-        return "편집샵가 (아이엠샵)"
-    if "편집샵" in ks:
-        return "한국 편집샵가"
-    return "한국 공식가"
 
 
 def shopify_sized(url: str, width: int = 900) -> str:
@@ -240,10 +227,6 @@ def shopify_sized(url: str, width: int = 900) -> str:
     if width and re.search(r"cdn\.shopify\.com|/cdn/shop/", s, re.I) and "width=" not in s:
         return s + ("&" if "?" in s else "?") + f"width={width}"
     return s
-
-
-def dot_date(d: str) -> str:
-    return str(d or "").replace("-", ".")
 
 
 def clean_fx_source(src: str) -> str:
@@ -261,8 +244,8 @@ def data_date_span(pj: dict | None, fallback: str = "") -> str:
             if v and (not max_d or str(v) > max_d):
                 max_d = str(v)
     if min_d and max_d and min_d != max_d:
-        return f"{dot_date(min_d)} ~ {dot_date(max_d)}"
-    return dot_date(max_d or min_d)
+        return f"{fmt_date_kr(min_d)} ~ {fmt_date_kr(max_d)}"
+    return fmt_date_kr(max_d or min_d)
 
 
 def esc(s: object) -> str:
@@ -340,9 +323,9 @@ def seo_shell(
     rate_str = f"{rate:,.2f}".rstrip("0").rstrip(".")
     chk_span = data_date_span(pj_obj, "")
     foot_meta = (
-        f"가격 확인 {esc(chk_span)} · 환율 기준 {esc(dot_date(fx_date))} · {esc(fx_src)}"
+        f"가격 확인 {esc(chk_span)} · 환율 기준 {esc(fmt_date_kr(fx_date))} · {esc(fx_src)}"
         if chk_span
-        else f"환율 기준 {esc(dot_date(fx_date))} · {esc(fx_src)}"
+        else f"환율 기준 {esc(fmt_date_kr(fx_date))} · {esc(fx_src)}"
     )
     return (
         "<!DOCTYPE html>\n"
@@ -550,7 +533,7 @@ def home_static_html(pj: dict) -> str:
         '<div class="wrap" style="padding-top:32px;padding-bottom:48px">'
         '<h1 style="margin:0 0 10px;font-size:28px;line-height:1.3">일본에서 사면 얼마나 아낄까?</h1>'
         f'<p style="margin:0 0 20px;color:#595959">일본 편집샵 브랜드 {len(pj.get("brands", []))}곳, '
-        f'상품 {len(pj.get("items", []))}개의 한국 가격과 일본 면세 환급가를 비교합니다.</p>'
+        f'상품 {len(pj.get("items", []))}개의 한국가와 일본가(면세 환급 후)를 비교합니다.</p>'
         '<h2 style="margin:0 0 8px;font-size:18px">브랜드별 일본 가격</h2>'
         f'<p style="margin:0;color:#595959;line-height:2">{brand_links_html(pj)}</p></div>'
     )
@@ -674,9 +657,9 @@ def generate_seo_pages(
             stores_html = f'<section class="card"><h2 style="margin:0 0 10px">일본 매장 ({len(b_stores)}곳)</h2><div class="list">{st_cards}</div></section>'
 
         if kr_max and jp_max and kr_max != jp_max:
-            b_chk_meta = f" · 가격 확인 한국가 {esc(dot_date(kr_max))} · 일본가 {esc(dot_date(jp_max))}"
+            b_chk_meta = f" · 가격 확인 한국가 {esc(fmt_date_kr(kr_max))} · 일본가 {esc(fmt_date_kr(jp_max))}"
         else:
-            b_chk_meta = f" · 가격 확인 {esc(dot_date(kr_max or jp_max))}" if (kr_max or jp_max) else ""
+            b_chk_meta = f" · 가격 확인 {esc(fmt_date_kr(kr_max or jp_max))}" if (kr_max or jp_max) else ""
         b_h1 = (
             f"{esc(bko)} ({esc(bkey)}) 일본 면세가 · 매장 안내"
             if is_jp_guide_brand
@@ -686,7 +669,7 @@ def generate_seo_pages(
             f'<div class="ban win"><b>일본 면세 환급 시 평균 {avg_pct}% 절약</b><span>{len(valid_pcts)}개 비교</span></div>'
             if avg_pct is not None and avg_pct > 0
             else (
-                '<div class="ban jp"><b>일본 면세 환급가와 일본 매장만 먼저 안내합니다</b><span>한국가 확인 중</span></div>'
+                '<div class="ban jp"><b>일본가와 매장만 먼저 안내합니다</b><span>한국가 확인 중</span></div>'
                 if is_jp_guide_brand
                 else (
                     '<div class="ban jp"><b>국내 판매처가 없는 일본 전용 브랜드입니다</b><span>일본에서만</span></div>'
@@ -701,7 +684,7 @@ def generate_seo_pages(
             '<section class="card">'
             + (f'<div class="brand-row"><img src="/{esc(logo_path)}" alt="{esc(bkey)} 로고"></div>' if logo_path else "")
             + f"<h1>{b_h1}</h1>"
-            f'<div class="meta">등록 상품 {len(b_items)}개 · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</div>'
+            f'<div class="meta">등록 상품 {len(b_items)}개 · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</div>'
             + b_ban
             + f'<div class="cta-row"><a class="btn pri" href="/#/search/{urllib.parse.quote(bko)}">{b_cta}</a>'
             f'<a class="btn sec" href="/#/stores">일본 매장 구글 지도</a></div>'
@@ -760,7 +743,7 @@ def generate_seo_pages(
                 f"일본 면세 환급 시 평균 {avg_pct}% 절약 ({len(valid_pcts)}개 비교)"
                 if avg_pct is not None and avg_pct > 0
                 else (
-                    "일본 면세 환급가와 일본 매장만 먼저 안내합니다 (한국가 확인 중)"
+                    "일본가와 매장만 먼저 안내합니다 (한국가 확인 중)"
                     if is_jp_guide_brand
                     else (
                         "국내 판매처가 없는 일본 전용 브랜드입니다 (일본에서만)"
@@ -780,7 +763,7 @@ def generate_seo_pages(
                     else ""
                 )
                 + (f'<p style="font-size:17px;font-weight:700;margin:12px 0">{esc(ssr_sum)}</p>' if ssr_sum else "")
-                + f'<p style="font-size:13px;color:#595959">등록 상품 {len(b_items)}개 · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</p>'
+                + f'<p style="font-size:13px;color:#595959">등록 상품 {len(b_items)}개 · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</p>'
                 + f'<section style="margin-top:24px"><h2 style="font-size:18px">등록 상품 목록 ({len(b_items)}개)</h2><ul style="padding-left:18px;line-height:1.8">{ssr_rows}</ul></section>'
                 + ssr_stores
                 + '<section style="margin-top:24px"><h2 style="font-size:18px">다른 브랜드 일본 가격</h2>'
@@ -825,46 +808,46 @@ def generate_seo_pages(
         elif jp:
             title = f"{bko} {it['name']} 일본 면세 환급가 {fmt_won(jp)}원 — 키라키라"
             desc = f"{bko} {it['name']}{code_txt} 일본 정가 ¥{yen:,}, 면세 환급 후 {fmt_won(jp)}원. 국내 판매처 및 일본 매장 안내."
-            ban = f'<div class="ban jp"><b>일본 면세 환급 후 {fmt_won(jp)}원</b><span>일본가 안내</span></div>'
+            ban = f'<div class="ban jp"><b>일본가 {fmt_won(jp)}원</b><span>면세 환급 후</span></div>'
         else:
             title = f"{bko} {it['name']} 가격 비교 — 키라키라"
             desc = f"{bko} {it['name']}{code_txt} 한국 판매가 {fmt_won(kr or 0)}원 및 일본 매장 정보."
-            ban = '<div class="ban jp"><b>일본 가격 확인 중</b><span>정보 안내</span></div>'
+            ban = '<div class="ban jp"><b>일본가 확인 중</b><span>정보 안내</span></div>'
 
         is_jp_only_item = (b.get("official") == "jp") and not kr
-        kr_lbl = "한국 KREAM 최저가" if cv["km_low"] else kr_short_label(it)
-        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"한국 {'편집샵' if '편집샵' in str(it.get('ks') or '') else '공식몰'} 할인가{' (' + dot_date(str(it['krSaleAt'])) + ' 확인)' if it.get('krSaleAt') else ''} · 정가 {fmt_won(kr)}원{' · ' + it['krSaleNote'] if it.get('krSaleNote') else ''}" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준")) + (f" · {kr_color(it)} 색상 기준" if kr_color(it) and not cv["km_low"] else "") + (" · 국내 품절" if it.get("krSoldOut") and not cv["km_low"] else "")
+        kr_lbl = "한국가"
+        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"한국 {'편집샵' if '편집샵' in str(it.get('ks') or '') else '공식몰'} 할인가{' (' + fmt_date_kr(str(it['krSaleAt'])) + ' 확인)' if it.get('krSaleAt') else ''} · 정가 {fmt_won(kr)}원{' · ' + it['krSaleNote'] if it.get('krSaleNote') else ''}" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준")) + (f" · {kr_color(it)} 색상 기준" if kr_color(it) and not cv["km_low"] else "") + (" · 국내 품절" if it.get("krSoldOut") and not cv["km_low"] else "")
         kr_box = (
             f'<div class="box"><div class="lb">{esc(kr_lbl)}</div><div class="vl">{fmt_won(krb or 0)}원</div>'
             f'<div class="src">{esc(kr_src)}</div></div>'
             if kr
             else (
-                '<div class="box"><div class="lb">한국 가격</div><div class="vl" style="color:#595959">판매처 없음</div>'
+                '<div class="box"><div class="lb">한국가</div><div class="vl" style="color:#595959">판매처 없음</div>'
                 '<div class="src">국내 공식 매장·편집샵에서 새 상품을 팔지 않습니다</div></div>'
                 if is_jp_only_item
-                else '<div class="box"><div class="lb">한국 가격</div><div class="vl" style="color:#595959">미등록</div>'
+                else '<div class="box"><div class="lb">한국가</div><div class="vl" style="color:#595959">미등록</div>'
                 '<div class="src">국내 정가·판매가 확인 전으로 일본가만 먼저 안내합니다</div></div>'
             )
         )
         jp_box = (
-            f'<div class="box jp-box"><div class="lb">일본 실구매가 (환급 후)</div><div class="vl">{fmt_won(jp)}원</div>'
+            f'<div class="box jp-box"><div class="lb">일본가 · 면세 환급 후</div><div class="vl">{fmt_won(jp)}원</div>'
             f'<div class="src">세금 포함 ¥{yen:,} ÷ 1.1 · {esc(it.get("js") or "일본 공식 출처")}'
             + (f' · $800 초과로 예상 관세 {fmt_won(cv["duty"])}원 별도 (비교에는 포함)' if cv["duty"] else "")
             + '</div></div>'
             if jp
-            else '<div class="box"><div class="lb">일본 실구매가 (환급 후)</div><div class="vl" style="color:#595959">확인 중</div>'
-            '<div class="src">일본 가격을 확인하고 있습니다</div></div>'
+            else '<div class="box"><div class="lb">일본가 · 면세 환급 후</div><div class="vl" style="color:#595959">확인 중</div>'
+            '<div class="src">일본가를 확인하고 있습니다</div></div>'
         )
 
         # 상품별 실제 저장된 가격 확인일 (SPA와 동일 기준 · updatedAt 없을 때 환율 날짜 대체 금지)
         kr_chk, jp_chk = check_dates(it, cv, updated)
         one_chk = kr_chk or jp_chk
         if kr_chk and jp_chk and jp_chk != kr_chk:
-            chk_html = f"가격 확인일 한국가 {esc(dot_date(kr_chk))} · 일본가 {esc(dot_date(jp_chk))}"
-            chk_note_prefix = f"가격 확인일 한국가 {esc(dot_date(kr_chk))} · 일본가 {esc(dot_date(jp_chk))} · "
+            chk_html = f"가격 확인일 한국가 {esc(fmt_date_kr(kr_chk))} · 일본가 {esc(fmt_date_kr(jp_chk))}"
+            chk_note_prefix = f"가격 확인일 한국가 {esc(fmt_date_kr(kr_chk))} · 일본가 {esc(fmt_date_kr(jp_chk))} · "
         elif one_chk:
-            chk_html = f"가격 확인일 {esc(dot_date(one_chk))}"
-            chk_note_prefix = f"가격 확인일 {esc(dot_date(one_chk))} · "
+            chk_html = f"가격 확인일 {esc(fmt_date_kr(one_chk))}"
+            chk_note_prefix = f"가격 확인일 {esc(fmt_date_kr(one_chk))} · "
         else:
             chk_html = "가격 확인일 미기록"
             chk_note_prefix = ""
@@ -930,14 +913,14 @@ def generate_seo_pages(
             '<div class="card">'
             f"{ban}"
             f'<div class="cmp">{kr_box}{jp_box}</div>'
-            f'<div class="pchk">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</div>'
+            f'<div class="pchk">{chk_html} · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원)</div>'
             + (f'<div class="pchk" style="word-break:keep-all"><strong>가격 안내</strong> · {esc(it["note"])}</div>' if it.get("note") else "")
             + (f'<div class="pchk" style="word-break:keep-all"><strong>한정판</strong> · {esc(it["rare"])}</div>' if it.get("rare") else "")
             + (
                 '<div class="pchk" style="word-break:keep-all">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값입니다.</div>"
                 if it.get("jpGone") is True
                 else f'<div class="pchk" style="word-break:keep-all"><strong>일본 온라인몰 품절:</strong> '
-                f'{esc(online_name(it))}에서 {esc(dot_date(str(it.get("jpCheckedAt") or "")) or "최근")} '
+                f'{esc(online_name(it))}에서 {esc(fmt_date_kr(str(it.get("jpCheckedAt") or "")) or "최근")} '
                 "확인했을 때 모든 사이즈가 품절이었습니다. 일본 매장 재고는 다를 수 있습니다.</div>"
                 if it.get("jpSoldOut") is True
                 else ""
@@ -946,7 +929,7 @@ def generate_seo_pages(
             f'<a class="btn pri" href="/#/item/{idx}">실구매가 계산기 · KREAM 시세 · 후기 열기 →</a>'
             f'<a class="btn sec" href="/b/{esc(bslug)}/">{esc(bko)} 전체 비교</a>'
             f"{ext_btn}</div>"
-            f'<p class="note">{chk_note_prefix}환율 기준 {esc(dot_date(fx_date))}. 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
+            f'<p class="note">{chk_note_prefix}환율 기준 {esc(fmt_date_kr(fx_date))}. 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
             "</div></article>"
             + sib_html
         )
@@ -991,13 +974,13 @@ def generate_seo_pages(
             kr_txt = (
                 f"{esc(kr_lbl)} {fmt_won(krb or 0)}원 ({esc(kr_src)})"
                 if kr
-                else ("한국 가격: 국내 판매처 없음" if is_jp_only_item else "한국 가격: 국내 판매가 확인 중 (일본가만 먼저 안내)")
+                else ("한국가: 국내 판매처 없음" if is_jp_only_item else "한국가: 국내 판매가 확인 중 (일본가만 먼저 안내)")
             )
             jp_txt = (
-                f"일본 면세 환급가 {fmt_won(jp)}원 (세금 포함 ¥{yen:,} ÷ 1.1)"
+                f"일본가 {fmt_won(jp)}원 (면세 환급 후 · 세금 포함 ¥{yen:,} ÷ 1.1)"
                 + (f" · 예상 관세 {fmt_won(cv['duty'])}원" if cv["duty"] else "")
                 if jp
-                else "일본 가격 확인 중"
+                else "일본가 확인 중"
             )
             sum_txt = (
                 f"일본에서 사면 {fmt_won(save)}원({js_round(pct)}%) 절약{duty_note}"
@@ -1005,7 +988,7 @@ def generate_seo_pages(
                 else (
                     f"한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다"
                     if (both and save is not None)
-                    else (f"일본 면세 환급 후 {fmt_won(jp)}원" if jp else "일본 가격 확인 중")
+                    else (f"일본가 {fmt_won(jp)}원 (면세 환급 후)" if jp else "일본가 확인 중")
                 )
             )
             ssr_img = (
@@ -1021,7 +1004,7 @@ def generate_seo_pages(
                 f"{ssr_img}"
                 f'<p style="font-size:18px;font-weight:700;margin:12px 0">{esc(sum_txt)}</p>'
                 f'<ul style="padding-left:18px;line-height:1.8"><li>{kr_txt}</li><li>{jp_txt}</li></ul>'
-                f'<p style="font-size:13px;color:#595959">{chk_html} · 환율 기준 {esc(dot_date(fx_date))} (100엔 = {rate:,.2f}원)</p>'
+                f'<p style="font-size:13px;color:#595959">{chk_html} · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원)</p>'
                 + (
                     '<p style="font-size:13px;color:#B20710">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값입니다.</p>"
                     if it.get("jpGone") is True

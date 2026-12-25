@@ -1538,6 +1538,8 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .dl-gh .dl-yen{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;color:#111;white-space:nowrap}
 .dl-grp .dl{margin:10px 0 0;gap:6px}
 .dl-grp .dl li{background:#fff;border:1px solid #EFEFEF}
+/* 폭이 좁은 휴대폰: 상품명이 한 단어씩 끊기지 않게 가격을 상품명 아래 줄로 */
+@media (max-width:374px){.dl li{grid-template-columns:1fr 30px}.dl li .dp{grid-column:1;grid-row:2;text-align:left;display:flex;flex-wrap:wrap;gap:0 10px}.dl li .rm{grid-column:2;grid-row:1/3}}
 .dl-min{grid-column:1 / -1;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#8A5300;background:#FFF7E6;border-radius:8px;padding:6px 9px;margin-top:2px;word-break:keep-all}
 .dl-st{margin-top:10px;padding-top:8px;border-top:1px dashed #E2E2E2}
 .dl-stl{font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;color:#595959;margin-bottom:6px}
