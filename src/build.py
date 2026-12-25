@@ -1096,6 +1096,11 @@ def build(skip_seo: bool = False) -> None:
 
     # JSON 유효성 검증
     pj = json.loads(products_raw)
+    # 큰 상품 카드에서 위아래 빈칸을 사진 가장자리 색으로 채울 사진 (data/photo_fill.json)
+    fill = set(json.loads((DATA_DIR / "photo_fill.json").read_text(encoding="utf-8"))["photos"])
+    for it in pj["items"]:
+        if (it.get("ph") or "").split("?")[0] in fill:
+            it["pf"] = 1
     sj = json.loads(stores_raw)
     smap = json.loads((DATA_DIR / "store_map.json").read_text(encoding="utf-8"))
     zones = {f"{c}:{z['n']}" for c, v in smap["cities"].items() for z in v["zones"]}

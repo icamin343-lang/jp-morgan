@@ -745,7 +745,7 @@ function cardBrandItem(d, note){
       '</div>';
   }
   var cbtn = d.yen ? '<button type="button" class="bp-cbtn' + (inC ? ' on' : '') + '" data-cart="' + d.id + '">' + (inC ? '✓ 쇼핑 리스트 담김' : '+ 쇼핑 리스트') + '</button>' : '';
-  return '<div class="bp-cell"><a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + body + '</div></a>' + (typeof note === 'string' ? note : '') + cbtn + '</div>';
+  return '<div class="bp-cell"><a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb"' + (d.pf ? ' data-edge="1"' : '') + ' data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + body + '</div></a>' + (typeof note === 'string' ? note : '') + cbtn + '</div>';
 }
 function brandIntroHtml(b){
   var n = b.intro; if (!n) return '';
@@ -3000,13 +3000,14 @@ function applyFallbackPhoto(el){
   else if (CATIMG[el.dataset.cat]) { el.classList.add('exph'); el.style.backgroundImage = 'url("' + absAsset(CATIMG[el.dataset.cat]) + '")'; }
   else { el.classList.remove('exph'); el.style.backgroundImage = ''; }
 }
-/* 칸보다 좁은 사진은 양옆 빈칸을 사진 맨 가장자리(3%)로 이어 채워, 사진의 네모 경계가 비치지 않게 한다. 사진은 자르지 않는다 */
+/* 사진과 칸의 비율이 다를 때 남는 빈칸(양옆 또는 위아래)을 사진 맨 가장자리(3%)로 이어 채워, 사진의 네모 경계가 비치지 않게 한다. 사진은 자르지 않는다 */
 function edgeWrap(el, img, url){
   var w = document.createElement('span'); w.className = 'egw'; w.innerHTML = '<i></i><i></i>';
   w.insertBefore(img, w.lastChild);
   img.onload = function(){
-    var box = el.clientHeight ? el.clientWidth / el.clientHeight : 1;
-    if (img.naturalWidth / img.naturalHeight < box - .01) w.firstChild.style.backgroundImage = w.lastChild.style.backgroundImage = 'url("' + url + '")';
+    var box = el.clientHeight ? el.clientWidth / el.clientHeight : 1, r = img.naturalWidth / img.naturalHeight;
+    w.classList.toggle('v', r > box + .01); // v: 빈칸이 위아래
+    if (Math.abs(r - box) > .01) w.firstChild.style.backgroundImage = w.lastChild.style.backgroundImage = 'url("' + url + '")';
   };
   el.insertBefore(w, el.firstChild);
 }
