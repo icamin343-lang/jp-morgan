@@ -590,7 +590,7 @@ function rowRank(d, i){
   var st = soldOut(d) ? '<span class="rr-tag so">' + soLabel(d) + '</span>' : (partialStock(d) ? '<span class="rr-tag part">일부 사이즈 재고</span>' : '');
   var tax = (d.duty ? '<span class="rr-tag tax">관세 포함</span>' : '') + (oldKr(d) ? '<span class="rr-tag old">' + esc(dt(priceCheckMeta(d).date)) + ' 확인</span>' : '');
   return '<a class="rrow' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' +
-    '<div class="thumb rr-th" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + brandMark(d.brand, 30) + '</div>' +
+    '<div class="thumb rr-th" data-edge="1" data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + brandMark(d.brand, 30) + '</div>' +
     '<div class="rr-b"><div class="rr-meta"><span class="rank-pill' + rc + '">' + (i+1) + '위</span><span class="rr-br">' + esc(d.ko) + '</span>' + st + tax + '</div>' +
     '<span class="rr-nm">' + titleHtml(d) + '</span>' +
     '<span class="rr-kr">한국 <s>' + fmt(d.krb) + '원</s> · ' + esc(krShopShort(d)) + '</span>' +
