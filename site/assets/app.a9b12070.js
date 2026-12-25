@@ -857,11 +857,14 @@ function lbNow(){
   if (!S.lb) { S.lb = []; for (var i = 0; i < 5; i++) { var d = lbNext(-1); if (d) S.lb.push(d.id); } }
   return S.lb.map(function(id){ return ALL[id]; }).filter(Boolean);
 }
-function lbInner(d, i){ return '<img src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"><span class="lbk-pct">' + Math.round(d.pct) + '% 절약</span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b></span>'; }
+function lbInner(d, i){ return '<span class="lbk-ph"><img class="pimg" src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"></span><span class="lbk-pct">' + Math.round(d.pct) + '% 절약</span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b></span>'; }
 function lbTile(d, i){ return '<a class="lbk-t' + (i === 0 ? ' big' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + lbInner(d, i) + '</a>'; }
+/* 옷이 잘리지 않게 사진 전체를 보여 주고, 남는 칸은 사진의 가장자리 색으로 채운다 */
+function lbEdge(el){ [].forEach.call(el.querySelectorAll('.lbk-ph > img'), function(im){ edgeWrap(im.parentNode, im, im.src); }); }
 var lbTimer = null, lbTouch = 0, lbStep = 0;
 function lbSync(){
   var g = app.querySelector('.lbk-grid'); clearInterval(lbTimer); lbTimer = null;
+  if (g) lbEdge(g);
   if (!g || RM) return;
   if (!g.dataset.on) { g.dataset.on = '1'; ['touchstart', 'touchmove', 'scroll'].forEach(function(ev){ g.addEventListener(ev, function(){ lbTouch = Date.now(); }, {passive: true}); }); }
   lbTimer = setInterval(lbSwap, LB_MS);
@@ -884,7 +887,7 @@ function lbPut(el, i, tries){
     el.classList.add('sw');
     setTimeout(function(){
       if (!el.isConnected) return;
-      S.lb[i] = d.id; el.href = itemHref(d.id); el.dataset.item = d.id; el.innerHTML = lbInner(d, i);
+      S.lb[i] = d.id; el.href = itemHref(d.id); el.dataset.item = d.id; el.innerHTML = lbInner(d, i); lbEdge(el);
       requestAnimationFrame(function(){ requestAnimationFrame(function(){ el.classList.remove('sw'); }); });
     }, 360);
   };
