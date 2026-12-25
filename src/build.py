@@ -1131,8 +1131,14 @@ def build(skip_seo: bool = False) -> None:
     # 로고마다 가로세로 비율이 달라, 비슷한 크기로 보이게 화면에서 쓸 비율
     logo_ratio = {}
     for key, f in logos.items():
-        w, h = struct.unpack(">II", (SITE_DIR / f).read_bytes()[16:24])
+        raw = (SITE_DIR / f).read_bytes()
+        if f.endswith(".svg"):
+            w, h = map(float, re.search(rb'viewBox="[\d.\- ]*?([\d.]+) ([\d.]+)"', raw).groups())
+        else:
+            w, h = struct.unpack(">II", raw[16:24])
         logo_ratio[key] = round(w / h, 1)
+        if f.endswith(".svg"):  # 그림 파일은 브라우저가 1년 기억하므로, 고치면 주소가 바뀌게 한다
+            logos[key] = f"{f}?v={hashlib.sha256(raw).hexdigest()[:8]}"
 
     bundle_json = json.dumps(
         {
