@@ -2707,10 +2707,17 @@ footer .flinks :is(a,.flk){display:inline-flex;align-items:center;min-height:32p
 .tr .thumb.tr-th::before{display:none!important}
 .egw{position:absolute;inset:0;z-index:1;display:flex;justify-content:center;pointer-events:none;transition:transform .35s ease}
 .egw .pimg{position:relative;z-index:1;flex:none;display:block;width:auto;max-width:100%;height:100%;object-fit:cover}
-.egw i{flex:1 1 0;min-width:0;background-size:3000% 100%;background-repeat:no-repeat}
+.egw i{flex:1 1 0;min-width:0;background-size:10000% 100%;background-repeat:no-repeat}
 .egw i:first-child{margin-right:-1px;background-position:0 50%}
 .egw i:last-child{margin-left:-1px;background-position:100% 50%}
+.egw.v{flex-direction:column}
+.egw.v .pimg{width:100%;height:auto;max-height:100%}
+.egw.v i{min-height:0;background-size:100% 10000%} /* 맨 가장자리 1%만 쓴다. 더 넓히면 옷 끝이 점처럼 비친다 */
+.egw.v i:first-child{margin:0 0 -1px;background-position:50% 0}
+.egw.v i:last-child{margin:-1px 0 0;background-position:50% 100%}
 .thumb.hasph:not(.bg-gray):not(.bg-soft)>.egw{mix-blend-mode:multiply}
+.card.so .thumb .egw{filter:grayscale(1);opacity:.5}
+.card.so .thumb .egw .pimg{filter:none;opacity:1}
 @media (hover:hover){.tr:hover .egw,.bt:hover .egw,.bt:hover .bt-p>img{transform:scale(1.04)}.tr:hover .rr-nm{text-decoration:underline}}
 .tr-no{position:absolute;left:10px;top:10px;z-index:3;padding:5px 11px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--n-line);font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:700}
 .tr-b{display:flex;flex-direction:column;gap:2px;min-width:0;margin-top:10px}
