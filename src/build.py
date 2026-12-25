@@ -628,9 +628,9 @@ def generate_seo_pages(
         rows_html = []
         for idx, it, jp, pct in both_list:
             sub_txt = (
-                f"한국 {fmt_won(compare_vals(it, rate, usd)['krb'])}원 → 일본 환급 후 {fmt_won(jp)}원"
+                f"한국 {fmt_won(compare_vals(it, rate, usd)['krb'])}원 → 일본 {fmt_won(jp)}원"
                 if (jp and it.get("kr"))
-                else (f"일본 환급 후 {fmt_won(jp)}원" if jp else f"한국 {fmt_won(it.get('kr', 0))}원")
+                else (f"일본 {fmt_won(jp)}원" if jp else f"한국 {fmt_won(it.get('kr', 0))}원")
             )
             badge = (
                 f"<em>{js_round(pct)}% 절약</em>"
@@ -718,9 +718,9 @@ def generate_seo_pages(
             ssr_rows = "".join(
                 f'<li><a href="/p/{idx}/">{esc(it["name"])}</a> — {"품번 " + esc(code_of(it)) + " · " if code_of(it) else ""}'
                 + (
-                    f"한국 {fmt_won(compare_vals(it, rate, usd)['krb'])}원 → 일본 환급 후 {fmt_won(jp)}원"
+                    f"한국 {fmt_won(compare_vals(it, rate, usd)['krb'])}원 → 일본 {fmt_won(jp)}원"
                     if (jp and it.get("kr"))
-                    else (f"일본 환급 후 {fmt_won(jp)}원" if jp else f"한국 {fmt_won(it.get('kr', 0))}원")
+                    else (f"일본 {fmt_won(jp)}원" if jp else f"한국 {fmt_won(it.get('kr', 0))}원")
                 )
                 + (
                     f" ({js_round(pct)}% 절약)"
