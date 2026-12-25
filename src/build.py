@@ -136,9 +136,9 @@ footer .flinks a:hover{color:#fff;text-decoration:underline}
   --t-title2:22px;--t-title2-lh:28px;     /* 제목2 */
   --t-title3:20px;--t-title3-lh:25px;     /* 제목3 */
   --t-body:17px;--t-body-lh:22px;         /* 본문 */
-  --t-subhead:15px;--t-subhead-lh:20px;   /* 소제목 */
-  --t-footnote:13px;--t-footnote-lh:18px; /* 작은 글씨 */
-  --t-caption:12px;--t-caption-lh:16px;   /* 캡션 */
+  --t-subhead:16px;--t-subhead-lh:22px;   /* 소제목 */
+  --t-footnote:14px;--t-footnote-lh:20px; /* 작은 글씨 */
+  --t-caption:14px;--t-caption-lh:20px;   /* 캡션 */
   /* 강조색 (라이트 모드) */
   --ios-blue:#0088FF;--ios-green:#34C759;
   /* 빨강은 키라키라 원래 색 유지 */
@@ -170,21 +170,21 @@ a{color:var(--ios-blue)}
 /* 디자인 1222: 본 화면(template.html)과 같은 머리말·바닥글·무채색 버튼 */
 body{background:#fff}
 nav.menu a:hover{color:#111;text-decoration:underline;text-underline-offset:6px}
-.fx{padding:0 4px;background:none;color:#6E6E73;font-size:13px;font-weight:500}
+.fx{padding:0 4px;background:none;color:#6E6E73;font-size:14px;font-weight:500}
 .fx strong{color:#3A3A3C;font-weight:600}
 .btn.pri,.btn.pri:hover{background:#1C1C1E}
 .btn.out,.btn.out:hover{background:#F2F2F7;border-color:transparent;color:#1C1C1E}
-footer{margin-top:72px;padding:32px 0 40px;background:#fff;border-top:1px solid #E5E5EA;color:#6E6E73;font-size:13px;line-height:1.7}
-footer .f-line,footer .f-op{margin-top:0;color:#6E6E73;font-size:13px;line-height:1.7}
+footer{margin-top:72px;padding:32px 0 40px;background:#fff;border-top:1px solid #E5E5EA;color:#6E6E73;font-size:14px;line-height:1.7}
+footer .f-line,footer .f-op{margin-top:0;color:#6E6E73;font-size:14px;line-height:1.7}
 footer .f-line strong{margin-right:6px;color:#1C1C1E}
 footer .f-op a{color:#3A3A3C}
 footer .flinks{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px}
-footer .flinks a{margin:0;color:#3A3A3C;font-size:13px;text-decoration:none}
+footer .flinks a{margin:0;color:#3A3A3C;font-size:14px;text-decoration:none}
 footer .flinks a:hover{text-decoration:underline}
 .nf{max-width:560px;margin:56px auto 72px;padding:20px 0;text-align:center}
 .nf-code{color:#8E8E93;font-size:var(--t-large);line-height:1;font-weight:700;letter-spacing:.04em}
 .nf h1{margin:12px 0 10px;font-size:var(--t-title1);line-height:var(--t-title1-lh);font-weight:700}
-.nf p{margin:0 0 22px;color:#3A3A3C;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
+.nf p{margin:0 0 22px;color:#3A3A3C;font-size:var(--t-subhead);line-height:1.5;text-wrap:balance}
 .nf .cta-row{justify-content:center}
 """.strip()
 
@@ -754,7 +754,7 @@ def generate_seo_pages(
             )
             ssr_body = (
                 '<div class="wrap" style="padding-top:24px;padding-bottom:48px">'
-                f'<p style="font-size:13px;color:#595959;margin:0 0 12px"><a href="/">홈</a> › <a href="/#/brands">브랜드</a> › {esc(bko)}</p>'
+                f'<p style="font-size:14px;color:#595959;margin:0 0 12px"><a href="/">홈</a> › <a href="/#/brands">브랜드</a> › {esc(bko)}</p>'
                 f'<article><h1 style="margin:0 0 8px;font-size:28px;line-height:1.25">{b_h1}</h1>'
                 f'<p style="margin:0 0 12px;color:#595959">{esc(desc)}</p>'
                 + (
@@ -763,7 +763,7 @@ def generate_seo_pages(
                     else ""
                 )
                 + (f'<p style="font-size:17px;font-weight:700;margin:12px 0">{esc(ssr_sum)}</p>' if ssr_sum else "")
-                + f'<p style="font-size:13px;color:#595959">등록 상품 {len(b_items)}개 · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</p>'
+                + f'<p style="font-size:14px;color:#595959">등록 상품 {len(b_items)}개 · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원){b_chk_meta}</p>'
                 + f'<section style="margin-top:24px"><h2 style="font-size:18px">등록 상품 목록 ({len(b_items)}개)</h2><ul style="padding-left:18px;line-height:1.8">{ssr_rows}</ul></section>'
                 + ssr_stores
                 + '<section style="margin-top:24px"><h2 style="font-size:18px">다른 브랜드 일본 가격</h2>'
@@ -998,17 +998,17 @@ def generate_seo_pages(
             )
             ssr_body = (
                 '<div class="wrap" style="padding-top:24px;padding-bottom:48px">'
-                f'<p style="font-size:13px;color:#595959;margin:0 0 12px"><a href="/">홈</a> › <a href="/b/{esc(bslug)}/">{esc(bko)}</a> › {esc(it["name"])}</p>'
+                f'<p style="font-size:14px;color:#595959;margin:0 0 12px"><a href="/">홈</a> › <a href="/b/{esc(bslug)}/">{esc(bko)}</a> › {esc(it["name"])}</p>'
                 f'<article><h1 style="margin:0 0 8px;font-size:28px;line-height:1.25">{esc(bko)} {esc(it["name"])}</h1>'
                 f'<p style="margin:0 0 12px;color:#595959">{esc(bko)} · {esc(bkey)}{" · 품번 " + esc(code_of(it).upper()) if code_of(it) else ""}</p>'
                 f"{ssr_img}"
                 f'<p style="font-size:18px;font-weight:700;margin:12px 0">{esc(sum_txt)}</p>'
                 f'<ul style="padding-left:18px;line-height:1.8"><li>{kr_txt}</li><li>{jp_txt}</li></ul>'
-                f'<p style="font-size:13px;color:#595959">{chk_html} · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원)</p>'
+                f'<p style="font-size:14px;color:#595959">{chk_html} · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원)</p>'
                 + (
-                    '<p style="font-size:13px;color:#B20710">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값이에요.</p>"
+                    '<p style="font-size:14px;color:#B20710">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값이에요.</p>"
                     if it.get("jpGone") is True
-                    else f'<p style="font-size:13px;color:#B20710"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(online_name(it))} 최근 확인 기준 품절).</p>'
+                    else f'<p style="font-size:14px;color:#B20710"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(online_name(it))} 최근 확인 기준 품절).</p>'
                     if it.get("jpSoldOut") is True
                     else ""
                 )
