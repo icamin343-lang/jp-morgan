@@ -368,7 +368,7 @@ def seo_shell(
         '<footer><div class="w">'
         '<span class="f-line"><strong>키라키라 KIRAKIRA</strong> 일본 여행 쇼핑 가격 비교</span>'
         f'<span class="f-line">{foot_meta}</span>'
-        '<span class="f-op">가격은 확인일 기준이며 매장 사정에 따라 달라질 수 있습니다.</span>'
+        '<span class="f-op">가격은 확인일 기준이며 매장 사정에 따라 달라질 수 있어요.</span>'
         '<span class="f-op">운영자·개인정보 보호책임자 이찬민 · 문의와 이미지 삭제 요청 <a href="mailto:icamin343@gmail.com">icamin343@gmail.com</a></span>'
         '<div class="flinks"><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a></div>'
         "</div></footer>\n"
@@ -533,7 +533,7 @@ def home_static_html(pj: dict) -> str:
         '<div class="wrap" style="padding-top:32px;padding-bottom:48px">'
         '<h1 style="margin:0 0 10px;font-size:28px;line-height:1.3">일본에서 사면 얼마나 아낄까?</h1>'
         f'<p style="margin:0 0 20px;color:#595959">일본 편집샵 브랜드 {len(pj.get("brands", []))}곳, '
-        f'상품 {len(pj.get("items", []))}개의 한국가와 일본가(면세 환급 후)를 비교합니다.</p>'
+        f'상품 {len(pj.get("items", []))}개의 한국가와 일본가(면세 환급 후)를 비교해요.</p>'
         '<h2 style="margin:0 0 8px;font-size:18px">브랜드별 일본 가격</h2>'
         f'<p style="margin:0;color:#595959;line-height:2">{brand_links_html(pj)}</p></div>'
     )
@@ -669,10 +669,10 @@ def generate_seo_pages(
             f'<div class="ban win"><b>일본 면세 환급 시 평균 {avg_pct}% 절약</b><span>{len(valid_pcts)}개 비교</span></div>'
             if avg_pct is not None and avg_pct > 0
             else (
-                '<div class="ban jp"><b>일본가와 매장만 먼저 안내합니다</b><span>한국가 확인 중</span></div>'
+                '<div class="ban jp"><b>일본가와 매장만 먼저 안내해요</b><span>한국가 확인 중</span></div>'
                 if is_jp_guide_brand
                 else (
-                    '<div class="ban jp"><b>국내 판매처가 없는 일본 전용 브랜드입니다</b><span>일본에서만</span></div>'
+                    '<div class="ban jp"><b>국내 판매처가 없는 일본 전용 브랜드예요</b><span>일본에서만</span></div>'
                     if is_jp_only_brand
                     else ""
                 )
@@ -743,10 +743,10 @@ def generate_seo_pages(
                 f"일본 면세 환급 시 평균 {avg_pct}% 절약 ({len(valid_pcts)}개 비교)"
                 if avg_pct is not None and avg_pct > 0
                 else (
-                    "일본가와 매장만 먼저 안내합니다 (한국가 확인 중)"
+                    "일본가와 매장만 먼저 안내해요 (한국가 확인 중)"
                     if is_jp_guide_brand
                     else (
-                        "국내 판매처가 없는 일본 전용 브랜드입니다 (일본에서만)"
+                        "국내 판매처가 없는 일본 전용 브랜드예요 (일본에서만)"
                         if is_jp_only_brand
                         else ""
                     )
@@ -804,7 +804,7 @@ def generate_seo_pages(
             else:
                 title = f"{bko} {it['name']} 한국·일본 가격 비교 — 키라키라"
                 desc = f"{bko} {it['name']}{code_txt} 한국가 {fmt_won(krb)}원 vs 일본 면세 환급가 {fmt_won(jp)}원{duty_note}. 한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다."
-                ban = f'<div class="ban lose"><b>한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다</b><span>한국 저렴</span></div>'
+                ban = f'<div class="ban lose"><b>한국에서 사는 편이 {fmt_won(-save)}원 저렴해요</b><span>한국 저렴</span></div>'
         elif jp:
             title = f"{bko} {it['name']} 일본 면세 환급가 {fmt_won(jp)}원 — 키라키라"
             desc = f"{bko} {it['name']}{code_txt} 일본 정가 ¥{yen:,}, 면세 환급 후 {fmt_won(jp)}원. 국내 판매처 및 일본 매장 안내."
@@ -823,10 +823,10 @@ def generate_seo_pages(
             if kr
             else (
                 '<div class="box"><div class="lb">한국가</div><div class="vl" style="color:#595959">판매처 없음</div>'
-                '<div class="src">국내 공식 매장·편집샵에서 새 상품을 팔지 않습니다</div></div>'
+                '<div class="src">국내 공식 매장·편집샵에서 새 상품을 팔지 않아요</div></div>'
                 if is_jp_only_item
                 else '<div class="box"><div class="lb">한국가</div><div class="vl" style="color:#595959">미등록</div>'
-                '<div class="src">국내 정가·판매가 확인 전으로 일본가만 먼저 안내합니다</div></div>'
+                '<div class="src">국내 정가·판매가 확인 전으로 일본가만 먼저 안내해요</div></div>'
             )
         )
         jp_box = (
@@ -836,7 +836,7 @@ def generate_seo_pages(
             + '</div></div>'
             if jp
             else '<div class="box"><div class="lb">일본가 · 면세 환급 후</div><div class="vl" style="color:#595959">확인 중</div>'
-            '<div class="src">일본가를 확인하고 있습니다</div></div>'
+            '<div class="src">일본가를 확인하고 있어요</div></div>'
         )
 
         # 상품별 실제 저장된 가격 확인일 (SPA와 동일 기준 · updatedAt 없을 때 환율 날짜 대체 금지)
@@ -917,11 +917,11 @@ def generate_seo_pages(
             + (f'<div class="pchk" style="word-break:keep-all"><strong>가격 안내</strong> · {esc(it["note"])}</div>' if it.get("note") else "")
             + (f'<div class="pchk" style="word-break:keep-all"><strong>한정판</strong> · {esc(it["rare"])}</div>' if it.get("rare") else "")
             + (
-                '<div class="pchk" style="word-break:keep-all">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값입니다.</div>"
+                '<div class="pchk" style="word-break:keep-all">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값이에요.</div>"
                 if it.get("jpGone") is True
                 else f'<div class="pchk" style="word-break:keep-all"><strong>일본 온라인몰 품절:</strong> '
                 f'{esc(online_name(it))}에서 {esc(fmt_date_kr(str(it.get("jpCheckedAt") or "")) or "최근")} '
-                "확인했을 때 모든 사이즈가 품절이었습니다. 일본 매장 재고는 다를 수 있습니다.</div>"
+                "확인했을 때 모든 사이즈가 품절이었어요. 일본 매장 재고는 다를 수 있어요.</div>"
                 if it.get("jpSoldOut") is True
                 else ""
             )
@@ -929,7 +929,7 @@ def generate_seo_pages(
             f'<a class="btn pri" href="/#/item/{idx}">실구매가 계산기 · KREAM 시세 · 후기 열기 →</a>'
             f'<a class="btn sec" href="/b/{esc(bslug)}/">{esc(bko)} 전체 비교</a>'
             f"{ext_btn}</div>"
-            f'<p class="note">{chk_note_prefix}환율 기준 {esc(fmt_date_kr(fx_date))}. 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가입니다. 매장에 따라 환급 수수료가 달라질 수 있습니다.</p>'
+            f'<p class="note">{chk_note_prefix}환율 기준 {esc(fmt_date_kr(fx_date))}. 2026년 11월 1일 리펀드 면세 제도(매장 세금 포함 결제 후 출국 세관 확인 및 소비세 환급) 기준 예상가예요. 매장에 따라 환급 수수료가 달라질 수 있어요.</p>'
             "</div></article>"
             + sib_html
         )
@@ -986,7 +986,7 @@ def generate_seo_pages(
                 f"일본에서 사면 {fmt_won(save)}원({js_round(pct)}%) 절약{duty_note}"
                 if (both and save is not None and pct is not None and save > 0)
                 else (
-                    f"한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다"
+                    f"한국에서 사는 편이 {fmt_won(-save)}원 저렴해요"
                     if (both and save is not None)
                     else (f"일본가 {fmt_won(jp)}원 (면세 환급 후)" if jp else "일본가 확인 중")
                 )
@@ -1006,7 +1006,7 @@ def generate_seo_pages(
                 f'<ul style="padding-left:18px;line-height:1.8"><li>{kr_txt}</li><li>{jp_txt}</li></ul>'
                 f'<p style="font-size:13px;color:#595959">{chk_html} · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원)</p>'
                 + (
-                    '<p style="font-size:13px;color:#B20710">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값입니다.</p>"
+                    '<p style="font-size:13px;color:#B20710">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값이에요.</p>"
                     if it.get("jpGone") is True
                     else f'<p style="font-size:13px;color:#B20710"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(online_name(it))} 최근 확인 기준 품절).</p>'
                     if it.get("jpSoldOut") is True
@@ -1275,7 +1275,7 @@ def build(skip_seo: bool = False) -> None:
     body_404 = (
         '<section class="nf"><div class="nf-code">404</div>'
         '<h1>페이지를 찾을 수 없어요</h1>'
-        '<p>주소가 잘못되었거나 삭제된 페이지입니다. 홈이나 순위에서 다시 찾아 보세요.</p>'
+        '<p>주소가 잘못되었거나 삭제된 페이지예요. 홈이나 순위에서 다시 찾아 보세요.</p>'
         '<div class="cta-row">'
         '<a class="btn pri" href="/">홈으로 가기</a>'
         '<a class="btn out" href="/#/ranking">순위</a>'
@@ -1285,7 +1285,7 @@ def build(skip_seo: bool = False) -> None:
     (SITE_DIR / "404.html").write_text(
         seo_shell(
             "페이지를 찾을 수 없어요 — 키라키라 (KIRAKIRA)",
-            "요청하신 페이지를 찾을 수 없습니다. 키라키라 홈으로 이동해 주세요.",
+            "요청하신 페이지를 찾을 수 없어요. 키라키라 홈으로 이동해 주세요.",
             f"{SITE_URL}/404.html",
             [],
             body_404,
