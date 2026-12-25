@@ -2740,12 +2740,12 @@ footer .flinks :is(a,.flk){display:inline-flex;align-items:center;min-height:32p
 .tr .thumb.tr-th::before{display:none!important}
 .egw{position:absolute;inset:0;z-index:1;display:flex;justify-content:center;pointer-events:none;transition:transform .35s ease}
 .egw .pimg{position:relative;z-index:1;flex:none;display:block;width:auto;max-width:100%;height:100%;object-fit:cover}
-.egw i{flex:1 1 0;min-width:0;background-size:3000% 100%;background-repeat:no-repeat}
+.egw i{flex:1 1 0;min-width:0;background-size:10000% 100%;background-repeat:no-repeat}
 .egw i:first-child{margin-right:-1px;background-position:0 50%}
 .egw i:last-child{margin-left:-1px;background-position:100% 50%}
 .egw.v{flex-direction:column}
 .egw.v .pimg{width:100%;height:auto;max-height:100%}
-.egw.v i{min-height:0;background-size:100% 3000%}
+.egw.v i{min-height:0;background-size:100% 10000%} /* 맨 가장자리 1%만 쓴다. 더 넓히면 옷 끝이 점처럼 비친다 */
 .egw.v i:first-child{margin:0 0 -1px;background-position:50% 0}
 .egw.v i:last-child{margin:-1px 0 0;background-position:50% 100%}
 .thumb.hasph:not(.bg-gray):not(.bg-soft)>.egw{mix-blend-mode:multiply}
@@ -5819,7 +5819,7 @@ function applyFallbackPhoto(el){
   else if (CATIMG[el.dataset.cat]) { el.classList.add('exph'); el.style.backgroundImage = 'url("' + absAsset(CATIMG[el.dataset.cat]) + '")'; }
   else { el.classList.remove('exph'); el.style.backgroundImage = ''; }
 }
-/* 사진과 칸의 비율이 다를 때 남는 빈칸(양옆 또는 위아래)을 사진 맨 가장자리(3%)로 이어 채워, 사진의 네모 경계가 비치지 않게 한다. 사진은 자르지 않는다 */
+/* 사진과 칸의 비율이 다를 때 남는 빈칸(양옆 또는 위아래)을 사진 맨 가장자리(1%)로 이어 채워, 사진의 네모 경계가 비치지 않게 한다. 사진은 자르지 않는다 */
 function edgeWrap(el, img, url){
   var w = document.createElement('span'); w.className = 'egw'; w.innerHTML = '<i></i><i></i>';
   w.insertBefore(img, w.lastChild);

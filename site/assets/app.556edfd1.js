@@ -3000,7 +3000,7 @@ function applyFallbackPhoto(el){
   else if (CATIMG[el.dataset.cat]) { el.classList.add('exph'); el.style.backgroundImage = 'url("' + absAsset(CATIMG[el.dataset.cat]) + '")'; }
   else { el.classList.remove('exph'); el.style.backgroundImage = ''; }
 }
-/* 사진과 칸의 비율이 다를 때 남는 빈칸(양옆 또는 위아래)을 사진 맨 가장자리(3%)로 이어 채워, 사진의 네모 경계가 비치지 않게 한다. 사진은 자르지 않는다 */
+/* 사진과 칸의 비율이 다를 때 남는 빈칸(양옆 또는 위아래)을 사진 맨 가장자리(1%)로 이어 채워, 사진의 네모 경계가 비치지 않게 한다. 사진은 자르지 않는다 */
 function edgeWrap(el, img, url){
   var w = document.createElement('span'); w.className = 'egw'; w.innerHTML = '<i></i><i></i>';
   w.insertBefore(img, w.lastChild);
