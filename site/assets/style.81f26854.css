@@ -652,8 +652,6 @@ footer .big{font-family:var(--font-system)!important;color:var(--red)}
 .legal th{background:#F4F4F4;font-weight:600;white-space:nowrap}
 .legal .ltabs{display:flex;gap:8px;margin-top:8px}.legal .ltabs a{padding:8px 16px;border-radius:999px;background:#F4F4F4;color:#111;text-decoration:none;font-weight:600;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}.legal .ltabs a.on{background:#111;color:#fff}
 .flinks{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px}.flinks a{color:#C9D6E6;text-decoration:underline;text-underline-offset:3px}.flinks a:hover{color:#fff}
-.rkcap{position:absolute;left:10px;bottom:10px;z-index:3;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;background:rgba(0,0,0,.65);color:#fff;padding:4px 10px;border-radius:99px;text-decoration:none}
-.rkcap:hover{background:#E50914}
 .thumb.exph,.dimg.exph{background-size:cover !important;background-position:center !important}
 .dimg.exph{background-size:contain !important;background-repeat:no-repeat !important;background-position:center !important;background-color:#FFFFFF !important}
 .thumb.exph{background-color:#fff !important;box-shadow:inset 0 0 0 1px #E4E4E4}
@@ -1185,7 +1183,7 @@ small{font-size:var(--t-caption);line-height:var(--t-caption-lh)}
 .cb .pct small{font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .row{font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .row span:first-child,.strike,.meta,.box .klb,.box .src,.spec .sr>span,.spec small,.spec th,.dl small,.dp s,.dp i,.dn,.kd small,.k-cta small,.rvi.k .kst,.board small,.rh time,.fg>label small,.rp-box .fg label small,.st-brand,.qn span,.fsum,.frow .fl,.reallink small,.kp .kr2 .k1 small,.kp .kr2 .k2 small,.kp .kr2 .k2.dn,.hid .hs,.trip span,.rv-note,.hl small,.k-cnt,.k-add,.ks-score small,.kd,.kx,.rv-del,.withdraw,.logo .lko{color:#595959}
-.kd small,.kp .kr2 .k2 small,.vb,.sv,.rkcap,.savebar .sb-k,.st-brand,nav.menu a .fc,.tabbar a,.tabbar .fc,.thumb.hasph::before,.dimg.hasph::before,.thumb.exph::after,.trust-strip span{font-size:var(--t-caption)!important;line-height:var(--t-caption-lh)!important}
+.kd small,.kp .kr2 .k2 small,.vb,.sv,.savebar .sb-k,.st-brand,nav.menu a .fc,.tabbar a,.tabbar .fc,.thumb.hasph::before,.dimg.hasph::before,.thumb.exph::after,.trust-strip span{font-size:var(--t-caption)!important;line-height:var(--t-caption-lh)!important}
 /* WCAG AA 4.5:1 명도 대비 보정 */
 .trust-strip span{color:#333;background:#F4F4F4}
 .trust-strip span.live b{color:var(--red-txt);font-weight:600}
@@ -2561,7 +2559,7 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 .dcode .obadges{margin-top:0}
 @media (max-width:760px){
   .dtop2>.dl-a{position:relative;padding-top:0}
-  .dtop2 .dimg{height:clamp(140px,calc(62vh - 272px),260px);height:clamp(140px,calc(62svh - 272px),260px);width:100%;margin:0;border-radius:18px}
+  .dtop2 .dimg{height:clamp(118px,calc(62vh - 278px),254px);height:clamp(118px,calc(62svh - 278px),254px);width:100%;margin:0;border-radius:18px}
   .dtop2 .dimg .dgal-cnt{top:auto;bottom:12px}
   /* 뒤로 단추를 사진 위에 얹어, 가격이 아래 버튼에 가려지지 않게 한다 */
   .wrap:has(>.dtop2){position:relative}
@@ -2570,8 +2568,13 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
   .dtop2 .dimg.hasph::before{top:56px}
   .cmp.jp1{display:flex;flex-direction:column}.cmp.jp1>.box:first-child{order:2}
   .dtop2{margin-top:10px}
-  .dbrand{margin-top:10px}
-  .dtop2 .dec{padding-top:14px}.dtop2 .dec-bars{margin-top:12px}.dtop2 .dec-bar{height:8px}
+  .dbrand{margin-top:8px}
+  .dtop2 .dec{padding-top:12px}.dtop2 .dec-bars{margin-top:10px}.dtop2 .dec-bar{height:8px}
+  /* 가격은 첫 줄 오른쪽, 작은 설명은 그 아래 전체 너비로. 설명이 길어도 일본 가격이 아래 버튼에 가려지지 않게 한다 */
+  .dtop2 .dec-r{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:0 12px}
+  .dtop2 .dec-l{display:contents}
+  .dtop2 .dec-l small{order:2;grid-column:1/-1}
+  .dtop2 .dec-v{order:1}
   .dtop2 .dname{margin:4px 0 4px;font-size:20px;line-height:26px}
   .dtop2 .dact{position:absolute;top:10px;right:10px;z-index:5;margin:0;gap:12px}
   .dtop2 .dact button{position:relative;width:36px;height:36px;padding:0!important;justify-content:center;gap:0;border:0!important;background:rgba(255,255,255,.94)!important;box-shadow:0 1px 4px rgba(0,0,0,.14)}
@@ -2609,7 +2612,7 @@ html body .search .go{padding:0 20px!important}
 html body :is(.favbtn,.sharebtn,.st-cta,.back,.chip,.copybtn,.toggle,.bp-cbtn,.si-ask,.sb-a,.hcart-btn,.sy button,.rk-fbtn,.nbx-go,.rp-link,.st-go,.mapbox .mf a,.mapbox .mf button){min-height:36px!important;padding-top:0!important;padding-bottom:0!important;border-radius:999px!important;font:600 15px/20px var(--font-system)!important}
 html body :is(.bp-cbtn,.copybtn,.rk-fbtn,.nbx-go,.rp-link,.si-ask,.st-go,.mapbox .mf a,.mapbox .mf button,.frow .chip,.toggle,.loginbtn){font-size:13px!important;line-height:18px!important}
 html body .loginbtn{min-height:36px}
-html body :is(.jump a,.seg button,.rkcap){font-weight:600!important}
+html body :is(.jump a,.seg button){font-weight:600!important}
 html body :is(.kr2 a){min-height:32px;display:inline-flex;align-items:center;font-size:13px}
 /* 가장 중요한 단추만 검정: 전화는 회색, 상품 화면에서는 길찾기도 회색(아래 「담기」가 검정) */
 html body .mapbox .mf a.telbtn,html body #buy .mapbox .mf a{background:var(--fill-gray)!important;color:var(--n-ink)!important}
@@ -2715,7 +2718,21 @@ footer .flinks :is(a,.flk){display:inline-flex;align-items:center;min-height:32p
 .egw.v i{min-height:0;background-size:100% 10000%} /* 맨 가장자리 1%만 쓴다. 더 넓히면 옷 끝이 점처럼 비친다 */
 .egw.v i:first-child{margin:0 0 -1px;background-position:50% 0}
 .egw.v i:last-child{margin:-1px 0 0;background-position:50% 100%}
-.thumb.hasph:not(.bg-gray):not(.bg-soft)>.egw{mix-blend-mode:multiply}
+:is(.thumb,.dimg,.dgal-slide):not(.bg-gray):not(.bg-soft)>.egw{mix-blend-mode:multiply}
+/* 여러 장일 때도 한 장짜리 사진과 같게 */
+.dgal-slide{position:relative}
+.dgal-slide>.pimg{position:absolute;inset:0;padding:10px;mix-blend-mode:multiply}
+.dgal-slide.bg-soft{background:#F2F2F2!important}.dgal-slide.bg-soft>.pimg{padding:4px;mix-blend-mode:normal}
+.dgal-slide.bg-gray{background:#EAEAEA!important}.dgal-slide.bg-gray>.pimg{padding:0;mix-blend-mode:normal}
+/* 사진 바로 아래 줄: 왼쪽 브랜드, 오른쪽 사진 출처. 한 줄에 안 들어가면 출처가 윗줄 */
+.dbrand{display:flex;flex-flow:row-reverse wrap;justify-content:space-between;align-items:baseline;gap:2px 12px}
+.dbrand-link{margin-right:auto}
+.dsrc{max-width:100%;margin:-8px 0;padding:8px 0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:var(--n-3);text-decoration:none}
+.dsrc[hidden]{display:none}
+.dsrc[href]::after{content:" ↗"}
+@media (max-width:760px){.dbrand-link{font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}}
+@media (max-width:374px){.dsrc[href]::after{content:none}}
+.dsrc:hover{color:var(--n-ink);text-decoration:underline;text-underline-offset:3px}
 .card.so .thumb .egw{filter:grayscale(1);opacity:.5}
 .card.so .thumb .egw .pimg{filter:none;opacity:1}
 @media (hover:hover){.tr:hover .egw,.bt:hover .egw,.bt:hover .bt-p>img{transform:scale(1.04)}.tr:hover .rr-nm{text-decoration:underline}}

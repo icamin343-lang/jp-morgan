@@ -685,8 +685,6 @@ footer .big{font-family:var(--font-system)!important;color:var(--red)}
 .legal th{background:#F4F4F4;font-weight:600;white-space:nowrap}
 .legal .ltabs{display:flex;gap:8px;margin-top:8px}.legal .ltabs a{padding:8px 16px;border-radius:999px;background:#F4F4F4;color:#111;text-decoration:none;font-weight:600;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}.legal .ltabs a.on{background:#111;color:#fff}
 .flinks{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px}.flinks a{color:#C9D6E6;text-decoration:underline;text-underline-offset:3px}.flinks a:hover{color:#fff}
-.rkcap{position:absolute;left:10px;bottom:10px;z-index:3;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;background:rgba(0,0,0,.65);color:#fff;padding:4px 10px;border-radius:99px;text-decoration:none}
-.rkcap:hover{background:#E50914}
 .thumb.exph,.dimg.exph{background-size:cover !important;background-position:center !important}
 .dimg.exph{background-size:contain !important;background-repeat:no-repeat !important;background-position:center !important;background-color:#FFFFFF !important}
 .thumb.exph{background-color:#fff !important;box-shadow:inset 0 0 0 1px #E4E4E4}
@@ -1218,7 +1216,7 @@ small{font-size:var(--t-caption);line-height:var(--t-caption-lh)}
 .cb .pct small{font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .row{font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .row span:first-child,.strike,.meta,.box .klb,.box .src,.spec .sr>span,.spec small,.spec th,.dl small,.dp s,.dp i,.dn,.kd small,.k-cta small,.rvi.k .kst,.board small,.rh time,.fg>label small,.rp-box .fg label small,.st-brand,.qn span,.fsum,.frow .fl,.reallink small,.kp .kr2 .k1 small,.kp .kr2 .k2 small,.kp .kr2 .k2.dn,.hid .hs,.trip span,.rv-note,.hl small,.k-cnt,.k-add,.ks-score small,.kd,.kx,.rv-del,.withdraw,.logo .lko{color:#595959}
-.kd small,.kp .kr2 .k2 small,.vb,.sv,.rkcap,.savebar .sb-k,.st-brand,nav.menu a .fc,.tabbar a,.tabbar .fc,.thumb.hasph::before,.dimg.hasph::before,.thumb.exph::after,.trust-strip span{font-size:var(--t-caption)!important;line-height:var(--t-caption-lh)!important}
+.kd small,.kp .kr2 .k2 small,.vb,.sv,.savebar .sb-k,.st-brand,nav.menu a .fc,.tabbar a,.tabbar .fc,.thumb.hasph::before,.dimg.hasph::before,.thumb.exph::after,.trust-strip span{font-size:var(--t-caption)!important;line-height:var(--t-caption-lh)!important}
 /* WCAG AA 4.5:1 명도 대비 보정 */
 .trust-strip span{color:#333;background:#F4F4F4}
 .trust-strip span.live b{color:var(--red-txt);font-weight:600}
@@ -2594,7 +2592,7 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 .dcode .obadges{margin-top:0}
 @media (max-width:760px){
   .dtop2>.dl-a{position:relative;padding-top:0}
-  .dtop2 .dimg{height:clamp(140px,calc(62vh - 272px),260px);height:clamp(140px,calc(62svh - 272px),260px);width:100%;margin:0;border-radius:18px}
+  .dtop2 .dimg{height:clamp(118px,calc(62vh - 278px),254px);height:clamp(118px,calc(62svh - 278px),254px);width:100%;margin:0;border-radius:18px}
   .dtop2 .dimg .dgal-cnt{top:auto;bottom:12px}
   /* 뒤로 단추를 사진 위에 얹어, 가격이 아래 버튼에 가려지지 않게 한다 */
   .wrap:has(>.dtop2){position:relative}
@@ -2603,8 +2601,13 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
   .dtop2 .dimg.hasph::before{top:56px}
   .cmp.jp1{display:flex;flex-direction:column}.cmp.jp1>.box:first-child{order:2}
   .dtop2{margin-top:10px}
-  .dbrand{margin-top:10px}
-  .dtop2 .dec{padding-top:14px}.dtop2 .dec-bars{margin-top:12px}.dtop2 .dec-bar{height:8px}
+  .dbrand{margin-top:8px}
+  .dtop2 .dec{padding-top:12px}.dtop2 .dec-bars{margin-top:10px}.dtop2 .dec-bar{height:8px}
+  /* 가격은 첫 줄 오른쪽, 작은 설명은 그 아래 전체 너비로. 설명이 길어도 일본 가격이 아래 버튼에 가려지지 않게 한다 */
+  .dtop2 .dec-r{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:0 12px}
+  .dtop2 .dec-l{display:contents}
+  .dtop2 .dec-l small{order:2;grid-column:1/-1}
+  .dtop2 .dec-v{order:1}
   .dtop2 .dname{margin:4px 0 4px;font-size:20px;line-height:26px}
   .dtop2 .dact{position:absolute;top:10px;right:10px;z-index:5;margin:0;gap:12px}
   .dtop2 .dact button{position:relative;width:36px;height:36px;padding:0!important;justify-content:center;gap:0;border:0!important;background:rgba(255,255,255,.94)!important;box-shadow:0 1px 4px rgba(0,0,0,.14)}
@@ -2642,7 +2645,7 @@ html body .search .go{padding:0 20px!important}
 html body :is(.favbtn,.sharebtn,.st-cta,.back,.chip,.copybtn,.toggle,.bp-cbtn,.si-ask,.sb-a,.hcart-btn,.sy button,.rk-fbtn,.nbx-go,.rp-link,.st-go,.mapbox .mf a,.mapbox .mf button){min-height:36px!important;padding-top:0!important;padding-bottom:0!important;border-radius:999px!important;font:600 15px/20px var(--font-system)!important}
 html body :is(.bp-cbtn,.copybtn,.rk-fbtn,.nbx-go,.rp-link,.si-ask,.st-go,.mapbox .mf a,.mapbox .mf button,.frow .chip,.toggle,.loginbtn){font-size:13px!important;line-height:18px!important}
 html body .loginbtn{min-height:36px}
-html body :is(.jump a,.seg button,.rkcap){font-weight:600!important}
+html body :is(.jump a,.seg button){font-weight:600!important}
 html body :is(.kr2 a){min-height:32px;display:inline-flex;align-items:center;font-size:13px}
 /* 가장 중요한 단추만 검정: 전화는 회색, 상품 화면에서는 길찾기도 회색(아래 「담기」가 검정) */
 html body .mapbox .mf a.telbtn,html body #buy .mapbox .mf a{background:var(--fill-gray)!important;color:var(--n-ink)!important}
@@ -2748,7 +2751,21 @@ footer .flinks :is(a,.flk){display:inline-flex;align-items:center;min-height:32p
 .egw.v i{min-height:0;background-size:100% 10000%} /* 맨 가장자리 1%만 쓴다. 더 넓히면 옷 끝이 점처럼 비친다 */
 .egw.v i:first-child{margin:0 0 -1px;background-position:50% 0}
 .egw.v i:last-child{margin:-1px 0 0;background-position:50% 100%}
-.thumb.hasph:not(.bg-gray):not(.bg-soft)>.egw{mix-blend-mode:multiply}
+:is(.thumb,.dimg,.dgal-slide):not(.bg-gray):not(.bg-soft)>.egw{mix-blend-mode:multiply}
+/* 여러 장일 때도 한 장짜리 사진과 같게 */
+.dgal-slide{position:relative}
+.dgal-slide>.pimg{position:absolute;inset:0;padding:10px;mix-blend-mode:multiply}
+.dgal-slide.bg-soft{background:#F2F2F2!important}.dgal-slide.bg-soft>.pimg{padding:4px;mix-blend-mode:normal}
+.dgal-slide.bg-gray{background:#EAEAEA!important}.dgal-slide.bg-gray>.pimg{padding:0;mix-blend-mode:normal}
+/* 사진 바로 아래 줄: 왼쪽 브랜드, 오른쪽 사진 출처. 한 줄에 안 들어가면 출처가 윗줄 */
+.dbrand{display:flex;flex-flow:row-reverse wrap;justify-content:space-between;align-items:baseline;gap:2px 12px}
+.dbrand-link{margin-right:auto}
+.dsrc{max-width:100%;margin:-8px 0;padding:8px 0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:var(--n-3);text-decoration:none}
+.dsrc[hidden]{display:none}
+.dsrc[href]::after{content:" ↗"}
+@media (max-width:760px){.dbrand-link{font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}}
+@media (max-width:374px){.dsrc[href]::after{content:none}}
+.dsrc:hover{color:var(--n-ink);text-decoration:underline;text-underline-offset:3px}
 .card.so .thumb .egw{filter:grayscale(1);opacity:.5}
 .card.so .thumb .egw .pimg{filter:none;opacity:1}
 @media (hover:hover){.tr:hover .egw,.bt:hover .egw,.bt:hover .bt-p>img{transform:scale(1.04)}.tr:hover .rr-nm{text-decoration:underline}}
@@ -4089,7 +4106,7 @@ function detail(id){
   var o = offInfo(s.official), jpOnly = s.official === 'jp' && !s.kr;
   var won = s.yen ? s.yen * RATE / 100 : null;
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button><div class="dtop dtop2"><div class="panel dl-a"><div class="dimg" data-rk="' + esc(ckey(s)) + '" data-cat="' + esc(s.it || '') + '" style="background:' + tileColor(s.brand) + ';color:' + tileFg(s.brand) + '">' + brandMark(s.brand, Math.round(tileSize(s.brand) * 1.5)) + '<span class="bk">' + esc(s.ko) + '</span><span class="ci">' + iconSvg(s.cat, 26) + '</span></div>';
-  h += '<div class="dbrand"><a class="meta dbrand-link" href="' + brandHref(s.brand) + '" data-brandgo="' + esc(s.brand) + '">' + esc(s.brandLine) + '</a></div>';
+  h += '<div class="dbrand"><a class="dsrc" target="_blank" rel="noopener" hidden></a><a class="meta dbrand-link" href="' + brandHref(s.brand) + '" data-brandgo="' + esc(s.brand) + '">' + esc(s.brandLine) + '</a></div>';
   var nSt = storesOf('@' + s.id).length;
   h += '<h1 class="dname">' + titleHtml(s) + '</h1>' + (itemOrig(s) ? '<div class="meta" style="margin-bottom:2px">' + esc(itemOrig(s)) + '</div>' : '') + '<div class="meta dcode"><span>' + (codeOf(s) ? '품번 ' + esc(codeOf(s).toUpperCase()) + ' · ' : '') + esc(s.cat) + '</span>' + offBadges(s.official) + '</div><div class="dact"><button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button><button type="button" class="sharebtn" data-shareitem="' + s.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>공유하기</span></button></div>' + (isFav(s) ? favNote(s) : '');
   h += '</div>';
@@ -5808,13 +5825,16 @@ function photoUrl(u, w){
   if (w && /cdn\.shopify\.com|\/cdn\/shop\//i.test(s) && s.indexOf('width=') < 0) return s + (s.indexOf('?') >= 0 ? '&' : '?') + 'width=' + w;
   return s;
 }
+/* 상품 화면 사진 바로 아래의 「사진 출처」. 사진이 여러 장이면 지금 보이는 사진의 출처를 적는다 */
+function setSrc(el, text, href){
+  var a = el.classList.contains('dimg') && el.parentNode && el.parentNode.querySelector('.dsrc'); if (!a) return;
+  a.hidden = !text; a.textContent = text || '';
+  if (text && href && href !== '#') a.href = href; else a.removeAttribute('href');
+}
+function clearPhoto(el){ Array.prototype.slice.call(el.children).forEach(function(c){ if (/(^| )(egw|pimg|dgal|dgal-cnt|dgal-dots)( |$)/.test(c.className)) c.remove(); }); }
 function applyFallbackPhoto(el){
   el.classList.remove('hasph', 'shopph', 'rkph');
-  var old = el.querySelector('.egw') || el.querySelector('.pimg'); if (old) old.remove();
-  var gal = el.querySelector('.dgal'); if (gal) gal.remove();
-  var gc = el.querySelector('.dgal-cnt'); if (gc) gc.remove();
-  var gd = el.querySelector('.dgal-dots'); if (gd) gd.remove();
-  var cap = el.querySelector('.rkcap'); if (cap) cap.remove();
+  clearPhoto(el); setSrc(el, '');
   if (el.dataset.nodraw) { el.classList.remove('exph'); el.style.backgroundImage = ''; }
   else if (CATIMG[el.dataset.cat]) { el.classList.add('exph'); el.style.backgroundImage = 'url("' + absAsset(CATIMG[el.dataset.cat]) + '")'; }
   else { el.classList.remove('exph'); el.style.backgroundImage = ''; }
@@ -5831,13 +5851,13 @@ function edgeWrap(el, img, url){
   el.insertBefore(w, el.firstChild);
 }
 function mountImg(el, url, alt, cls, capText, capHref){
-  if (el.dataset.imgSrc === url && el.querySelector('.pimg')) return;
+  if (el.dataset.imgSrc === url && el.querySelector('.pimg') && !el.querySelector('.dgal')) return;
   el.dataset.imgSrc = url;
   el.classList.remove('exph', 'hasph', 'shopph', 'rkph', 'bg-gray', 'bg-soft');
   el.style.backgroundImage = '';
   el.classList.add('hasph');
   if (cls) cls.split(/\s+/).filter(Boolean).forEach(function(c){ el.classList.add(c); });
-  var old = el.querySelector('.egw') || el.querySelector('.pimg'); if (old) old.remove();
+  clearPhoto(el);
   var img = document.createElement('img');
   img.className = 'pimg';
   img.src = url;
@@ -5847,28 +5867,24 @@ function mountImg(el, url, alt, cls, capText, capHref){
   img.referrerPolicy = 'no-referrer';
   img.onerror = function(){ el.dataset.imgErr = url; applyFallbackPhoto(el); };
   if (el.dataset.edge) edgeWrap(el, img, url); else el.insertBefore(img, el.firstChild);
-  if (el.classList.contains('dimg') && capText && !el.querySelector('.rkcap')) {
-    var a = document.createElement('a'); a.className = 'rkcap'; a.href = capHref || '#'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = capText; el.appendChild(a);
-  }
+  setSrc(el, capText, capHref);
 }
-function mountGallery(el, items, alt, cls, capText, capHref){
+/* items: {url, cls(배경 처리), fill(빈칸 채우기), cap, href}. 장마다 한 장짜리 사진과 똑같이 처리한다 */
+function mountGallery(el, items, alt){
   var key = items.map(function(x){ return x.url; }).join('|');
   if (el.dataset.galKey === key && el.querySelector('.dgal')) return;
   el.dataset.galKey = key;
   el.classList.remove('exph', 'hasph', 'shopph', 'rkph', 'bg-gray', 'bg-soft');
   el.style.backgroundImage = '';
   el.classList.add('hasph');
-  if (cls) cls.split(/\s+/).filter(Boolean).forEach(function(c){ el.classList.add(c); });
-  var oldImg = el.querySelector('.pimg'); if (oldImg) oldImg.remove();
-  var oldGal = el.querySelector('.dgal'); if (oldGal) oldGal.remove();
-  var oldCnt = el.querySelector('.dgal-cnt'); if (oldCnt) oldCnt.remove();
-  var oldDots = el.querySelector('.dgal-dots'); if (oldDots) oldDots.remove();
+  clearPhoto(el);
   var gal = document.createElement('div');
   gal.className = 'dgal';
   gal.setAttribute('aria-label', '상품 사진 갤러리');
   items.forEach(function(it, idx){
-    var sl = document.createElement('div'); sl.className = 'dgal-slide';
+    var sl = document.createElement('div'); sl.className = ('dgal-slide ' + (it.cls || '')).trim(); sl._it = it;
     var img = document.createElement('img');
+    img.className = 'pimg';
     img.src = it.url;
     img.alt = (alt || '상품 사진') + ' ' + (idx + 1);
     img.loading = idx === 0 ? 'eager' : 'lazy';
@@ -5880,7 +5896,7 @@ function mountGallery(el, items, alt, cls, capText, capHref){
       if (!left) { applyFallbackPhoto(el); return; }
       updateDots();
     };
-    sl.appendChild(img);
+    if (it.fill) edgeWrap(sl, img, it.url); else sl.appendChild(img);
     gal.appendChild(sl);
   });
   el.insertBefore(gal, el.firstChild);
@@ -5889,18 +5905,17 @@ function mountGallery(el, items, alt, cls, capText, capHref){
   items.forEach(function(_, idx){ var i = document.createElement('i'); if (idx === 0) i.className = 'on'; dots.appendChild(i); });
   el.appendChild(dots);
   function updateDots(){
-    var n = gal.querySelectorAll('.dgal-slide').length;
-    if (n <= 1) { cnt.hidden = true; dots.hidden = true; return; }
-    cnt.hidden = false; dots.hidden = false;
+    var sls = gal.querySelectorAll('.dgal-slide'), n = sls.length;
     var w = gal.clientWidth || 1, cur = Math.max(0, Math.min(n - 1, Math.round(gal.scrollLeft / w)));
+    if (n) setSrc(el, sls[cur]._it.cap, sls[cur]._it.href);
+    cnt.hidden = n <= 1; dots.hidden = n <= 1 || n > 8; // 점이 많으면 장수 표시와 닿으므로 숫자만
+    if (n <= 1) return;
     cnt.textContent = (cur + 1) + ' / ' + n;
     while (dots.children.length > n) dots.lastChild.remove();
     Array.prototype.forEach.call(dots.children, function(d, idx){ d.classList.toggle('on', idx === cur); });
   }
   gal.addEventListener('scroll', updateDots, {passive: true});
-  if (capText && !el.querySelector('.rkcap')) {
-    var a = document.createElement('a'); a.className = 'rkcap'; a.href = capHref || '#'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = capText; el.appendChild(a);
-  }
+  updateDots();
 }
 function shopBgClass(d){
   var sh = String((d && (d.phs || d.urlShop)) || '');
@@ -5912,7 +5927,7 @@ function shopPhoto(el){
   var L = rvList(el.dataset.rk); if (L.some(function(r){ return r.photos && r.photos.length; })) return false;
   var url = photoUrl(d.ph, el.classList.contains('dimg') || el.classList.contains('big') ? 900 : 500);
   if (el.dataset.imgErr === url) return false;
-  mountImg(el, url, d.ko + ' ' + d.name, shopBgClass(d), '사진 출처: ' + (d.phs || '판매처') + ' ↗', d.phu || d.url);
+  mountImg(el, url, d.ko + ' ' + d.name, shopBgClass(d));
   return true;
 }
 function paintPhotos(){
@@ -5928,23 +5943,15 @@ function paintPhotos(){
     var rk = rkGet(el.dataset.rk);
     if (el.classList.contains('dimg')) {
       var list = [], seen = {};
-      function addP(u){ u = photoUrl(u, 900); if (u && !seen[u] && el.dataset.imgErr !== u) { seen[u] = 1; list.push({url: u}); } }
-      rvPhotos.forEach(addP);
-      if (d && d.ph && (ALLOW_SHOP_PHOTO || (d.phs && ALLOWED_PHOTO_SHOPS[d.phs]))) addP(d.ph);
-      if (rk && rk.img) addP(rk.img);
+      function addP(u, o){ u = photoUrl(u, 900); if (u && !seen[u] && el.dataset.imgErr !== u) { seen[u] = 1; o.url = u; list.push(o); } }
+      rvPhotos.forEach(function(u){ addP(u, {cls: ''}); });
+      if (d && d.ph && (ALLOW_SHOP_PHOTO || (d.phs && ALLOWED_PHOTO_SHOPS[d.phs]))) addP(d.ph, {cls: shopBgClass(d), fill: d.pf, cap: '사진 출처: ' + (d.phs || '판매처'), href: d.phu || d.url});
+      if (rk && rk.img) addP(rk.img, {cls: 'rkph', cap: '사진: ' + (rk.source === 'rakuten' ? '楽天市場' : 'Yahoo!ショッピング') + (rk.shop ? ' · ' + rk.shop : ''), href: rk.url});
       if (!rk) rkWant(el.dataset.rk, true);
-      if (list.length > 1) {
-        var cls = rvPhotos.length ? '' : (d && d.ph ? shopBgClass(d) : 'rkph');
-        var capT = !rvPhotos.length && d && d.ph ? ('사진 출처: ' + (d.phs || '판매처') + ' ↗') : (!rvPhotos.length && rk && rk.img ? ('사진: ' + (rk.source === 'rakuten' ? '楽天市場' : 'Yahoo!ショッピング') + (rk.shop ? ' · ' + rk.shop : '') + ' ↗') : '');
-        var capH = !rvPhotos.length && d && d.ph ? (d.phu || d.url) : (rk && rk.url ? rk.url : '#');
-        mountGallery(el, list, alt, cls, capT, capH);
-        return;
-      }
+      if (list.length > 1) { mountGallery(el, list, alt); return; }
       if (list.length === 1) {
-        var cls1 = rvPhotos.length ? '' : (d && d.ph ? shopBgClass(d) : 'rkph');
-        var capT1 = !rvPhotos.length && d && d.ph ? ('사진 출처: ' + (d.phs || '판매처') + ' ↗') : (!rvPhotos.length && rk && rk.img ? ('사진: ' + (rk.source === 'rakuten' ? '楽天市場' : 'Yahoo!ショッピング') + (rk.shop ? ' · ' + rk.shop : '') + ' ↗') : '');
-        var capH1 = !rvPhotos.length && d && d.ph ? (d.phu || d.url) : (rk && rk.url ? rk.url : '#');
-        mountImg(el, list[0].url, alt, cls1, capT1, capH1);
+        var o1 = list[0]; if (o1.fill) el.dataset.edge = '1'; else delete el.dataset.edge;
+        mountImg(el, o1.url, alt, o1.cls, o1.cap, o1.href);
         return;
       }
       applyFallbackPhoto(el);
