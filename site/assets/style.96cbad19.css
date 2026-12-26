@@ -1681,7 +1681,9 @@ header.top .logo .lko{font-size:var(--t-caption) !important;font-weight:600 !imp
 .pf-a .ok:hover{background:#333}
 .pf-a button:disabled{opacity:.5;cursor:default}
 .pf-cr{margin:16px 0 0;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:var(--n-3)}
-.pf-cr a{color:inherit;text-decoration:underline}
+/* 그림 출처: 링크는 살리고 밑줄은 올리거나 키보드로 고를 때만 */
+.pf-cr a{color:inherit;text-decoration:none}
+.pf-cr a:hover,.pf-cr a:focus-visible{text-decoration:underline}
 @media (max-width:430px){.mybtn>span{display:none}}
 @media (max-width:760px){.me-av{width:56px;height:56px}.board li{grid-template-columns:28px 32px 1fr auto;gap:12px;padding:12px}.board small{display:none}.pf{padding:20px}.pf-g{gap:8px}}
 
