@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 49개, 상품 536개(비교 가능 469), 일본 매장 64곳(주소 기준) |
+| 데이터 규모 | 브랜드 49개, 상품 558개, 일본 매장 64곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(536개)·/b/slug/(49개) 검색엔진용 페이지 + sitemap.xml(580 URL)
+src/build.py        site/ 생성. /p/N/(558개)·/b/slug/(49개) 검색엔진용 페이지 + sitemap.xml(580 URL)
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -104,6 +104,8 @@ save = krb − jpc,   pct = save / krb
   저장하면 내 후기의 `nick` 도 같은 이름으로 바뀐다. 사진 올리기는 넣지 않는다(운영자 결정). 아이콘 이름(`AVATARS`)은 DB 에 저장되므로 바꾸거나 지우지 말 것.
   실제 사이트의 편집 버튼은 개인정보처리방침 시행일(`PF_FROM`, 12/31)부터 열린다. 미리보기에서는 바로 보인다.
   시행일 전에 시험할 때는 `/?pf=1#/me` 로 한 번 들어온다(그 브라우저에서만 열림).
+- **나나미카 공식몰(12/27)**: `www.nanamica.com/item/<번호>/`. `price_check.py` 의 `parse_nanamica` 가 품번(NUMBER)이 같을 때만 세금 포함 가격과 색상·사이즈별 재고를 읽는다. 공식 사진은 쓰지 않는다(예시 그림). 한국은 슬로우스테디클럽과 시즌·소재·치수를 맞춰 연결했다. 다이버스는 한국에서 열면 세금 뺀 가격이 보이니 ×1.1 로 읽을 것.
+- **품절 줄이기(12/27)**: 품절 상품은 지우지 말고, 같은 품번(또는 같은 시즌·이름·가격)의 재고가 있는 다른 매장으로 `url`·`urlShop`·`js`·`jsrc`·`jpStock` 을 바꾼다. 순서는 나나미카·오라리(완료) → 그라프페이퍼·프레시 서비스 → 비즈빔.
 - **읽을거리(12/27)**: 운영자가 쓴 글. `data/posts.json` 한 곳에 적으면 `/read/<slug>/` 페이지, 첫 화면 소개 칸(맨 앞 글 하나), sitemap 이 함께 만들어진다. 상품은 `items`(상품 번호)로만 넣고 가격 숫자를 글에 적지 말 것(카드가 지금 가격으로 그린다). 한국이 더 싸지거나 가격이 오래된 상품은 글에서 저절로 빠진다. 회원 글인 「현지 소식」과 다른 것이다.
 - **현지 소식(12/24)**: 상품 화면의 「매장에서 봤어요 · 물어보기 · 답글 · 신고」. SQL: `supabase/local-notes.sql`(표 `local_notes`·`local_note_flags`, 공개 뷰 `local_notes_public`, 저장은 `post_local_note`, 신고는 `flag_local_note`).
   실제 사이트에서는 방침·약관 시행일(`NW_FROM`, 2027-01-02)부터 켜진다. 먼저 시험할 때는 `/?pf=1` 로 한 번 들어온다. 표가 없으면 화면에 아무것도 보이지 않는다.

@@ -1,6 +1,6 @@
 {
   "note": "배경이 흰색이 아니고 위아래 가장자리에 상품이 닿지 않는 사진. 큰 상품 카드에서 위아래 빈칸을 사진 가장자리 색으로 채운다. 여기 없는 사진은 원래 모양 그대로 보인다. scripts/photo_edges.js 로 다시 잴 수 있다.",
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-27",
   "photos": [
     "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/12_0255b4d1-45cc-4dda-9be0-5f4713822e85.jpg",
     "https://cdn.shopify.com/s/files/1/0558/2956/1453/files/98905C85-E40B-45C4-9EFF-9391C8630BCD.png",
@@ -30,6 +30,12 @@
     "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-JU4503_054_02_30ec67e3-d1f0-4095-a4b4-3c00a8b6510a.jpg",
     "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-J4506_036_01_cfb24cc4-d76c-4eaa-85dc-823b24308922.jpg",
     "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VGR-JU4503_019_02_90fc3abc-1b26-4121-ac3f-ba1906d67a0f.jpg",
-    "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VNE-J4503_019_01_a962faa9-397c-4dd0-a3b8-a6925d6a879d.jpg"
+    "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VNE-J4503_019_01_a962faa9-397c-4dd0-a3b8-a6925d6a879d.jpg",
+    "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-JU4505_036_01_bfbbc48c-5a4a-42eb-89d2-0c9ce557afaf.jpg",
+    "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-P4505_036_01_aa5fec62-e791-412b-bdc0-1c509f7c41b7.jpg",
+    "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-BG4503_019_01_ebb2f5fa-1d60-4084-8dc7-b2c71a2876ee.jpg",
+    "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRL-BG4502_036_01_b125f15b-b930-4004-b6c2-2ceb1bc32e11.jpg",
+    "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-C4603_019_01_d4407044-9da2-422f-8758-ea0c91bc086f.jpg",
+    "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-C4602_019_01_07f4c1e6-cc05-48c2-8ca2-97268ab5e348.jpg"
   ]
 }
