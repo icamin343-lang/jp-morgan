@@ -2898,20 +2898,50 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
   .search input{flex:1 1 120px!important;min-width:0!important;width:auto!important}
 }
 @media (max-width:349px){.grid .card .cb{padding-left:2px;padding-right:2px}.grid .card .rows .row{column-gap:3px}.grid .card .rows .row>:last-child{letter-spacing:-.05em}.grid .card .rows .row.r-long>:last-child{grid-column:1/-1;grid-row:2}}
-.lbk-cap b{-webkit-line-clamp:3}
+.lbk-cap b{-webkit-line-clamp:2;overflow-wrap:anywhere}
+.lbk-money{font-size:var(--t-footnote);line-height:19px;font-weight:600;color:var(--n-ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:349px){.lbk-slot .lbk-money{font-size:13px;letter-spacing:-.035em}}
+@media(min-width:761px){
+  .lbk-grid{grid-template-rows:repeat(2,248px)}
+  .lbk-t:not(.big) .lbk-cap{padding-inline:10px}
+  .lbk-t:not(.big) .lbk-cap b{height:calc(2 * var(--t-subhead-lh))}
+}
+.hprev .seg{margin-top:16px;max-width:100%}
+.hprev .seg button{white-space:nowrap}
+.home-calc{margin-top:14px;font-size:var(--t-footnote);color:var(--n-2)}
+.home-calc summary{cursor:pointer;min-height:36px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.home-calc summary::-webkit-details-marker{display:none}
+.home-calc summary span{color:var(--n-ink);font-weight:600;white-space:nowrap}
+.home-calc summary span:after{content:"⌄";display:inline-block;margin-left:6px}
+.home-calc[open] summary span:after{transform:rotate(180deg)}
+.home-calc .howc{margin-top:6px}
+.home-guide .lead{max-width:620px}
+.home-calc .howc b{width:auto;min-width:68px}
+.home-guide .txt-link{display:inline-block;margin-top:12px;padding-block:8px}
+.band .home-jp-link{display:block;text-align:center;margin-top:20px;text-decoration:none}
+@media(max-width:1024px) and (min-width:761px){#jponly .jp-peek .card:nth-child(n+4){display:none}}
+@media(max-width:760px){
+  #jponly .jp-peek .card:nth-child(n+3){display:none}
+  html body .hprev .seg{display:flex;width:100%}
+  html body .hprev .seg button{flex:1 1 auto;padding:0 5px!important;font-size:var(--t-footnote)!important;min-height:36px}
+}
+@media(max-width:640px){.brands.hb .bt:nth-child(n+5){display:none}}
+@media(min-width:1025px){.brands.hb .bt:nth-child(n+6){display:none}}
 /* 1228 · 휴대폰 첫 화면: 검색창을 추천 상품 위에 둔다. 상품 줄은 검색 상자 안쪽 여백(14px)에 맞춰 끝까지 이어진다 */
 .lbk-slot:empty{display:none}
 .lbk-slot{margin:14px 0 16px}
 @media (max-width:760px){
+  section.lbk .lbk-copy .hbtn{display:none!important}
+  section.lbk .lbk-copy .lbk-trust{margin-bottom:0}
   .lbk-slot{min-width:0}
   .lbk-slot .lbk-grid{margin:0;padding:0;scroll-padding-inline:0;gap:12px}
-  .lbk-slot .lbk-t{flex:0 0 calc(50% - 6px);min-width:0;height:clamp(246px,65vw,320px)}
+  .lbk-slot .lbk-t{flex:0 0 calc(50% - 6px);min-width:0;height:clamp(266px,calc(65vw + 20px),340px)}
   .lbk-slot .lbk-t .lbk-cap{padding:8px 8px 12px}
   .lbk-slot .lbk-cap b{height:calc(2 * var(--t-subhead-lh));-webkit-line-clamp:2;overflow-wrap:anywhere}
   .lbk-slot .lbk-ph .pimg{object-fit:contain}
   .lbk-slot .lbk-ph>.pimg{width:100%;height:100%}
   .lbk-slot .lbk-t:hover{transform:none}
-  section.lbk{padding-bottom:44px}
+  section.lbk{padding-bottom:48px}
 }
 @media (min-width:761px) and (max-width:790px){header.top .lko{display:none!important}}  /* 메뉴 끝 글자가 잘리지 않게 */
 /* 1227 · 그림 출처는 바닥글에서 펼쳐 본다 */
