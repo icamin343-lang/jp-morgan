@@ -1078,7 +1078,7 @@ function tripStart(){
   var ST = [['쇼핑 리스트', '$800 면세 한도와 관세까지 계산해 드려요.'], ['관심 상품', '하트를 누르면 내려간 가격을 보여 드려요.']];
   return '<section class="tp-start" id="tpStart"><div class="tps-p"><img src="' + hiPic() + '" alt="" width="260" height="295"></div><div class="tps-b"><h2>첫 상품을 담아 볼까요?</h2><ul>' +
     ST.map(function(x){ return '<li><b>' + x[0] + '</b><span>' + x[1] + '</span></li>'; }).join('') +
-    '</ul><div class="tps-a"><a class="tps-go" href="#/ranking">순위에서 고르기</a><a class="tps-2" href="#/brands">브랜드 보기</a></div></div><p class="pf-cr">그림: Treetop의 Surface Pack을 <span class="ib">고쳐 씀 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</span></p></section>';
+    '</ul><div class="tps-a"><a class="tps-go" href="#/ranking">순위에서 고르기</a><a class="tps-2" href="#/brands">브랜드 보기</a></div></div></section>';
 }
 function tripPage(){
   var L = FAV.map(function(k){ return ALL.filter(function(d){ return ckey(d) === k; })[0]; }).filter(Boolean);
@@ -3552,7 +3552,6 @@ function guideDlg(first){
     (first ? '<h2 id="hiH" tabindex="-1" autofocus>클릭해 주셔서 감사합니다!</h2><p>매일매일 발전해 나가겠습니다!</p>' : '<h2 id="hiH" tabindex="-1" autofocus>키라키라 사용 방법</h2>') +
     '<div class="hi-what"><b>키라키라는 이런 사이트예요</b><span>일본 브랜드 옷과 가방을 일본에서 사면 한국보다 얼마나 아끼는지 비교해 드려요. <span class="ib">물건을 팔지는 않아요.</span></span></div>' +
     '<ol class="hi-how">' + ST.map(function(x, i){ return '<li><i aria-hidden="true">' + (i + 1) + '</i><div><b>' + x[0] + '</b><span>' + x[1] + '</span></div></li>'; }).join('') + '</ol>' +
-    '<p class="pf-cr">그림: Treetop의 Surface Pack을 <span class="ib">고쳐 씀 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</span></p>' +
     '<div class="pf-a' + (first ? '' : ' one') + '">' + (first ? '<button type="button" data-hi="off">다시 보지 않기</button>' : '') + '<button type="button" class="ok" data-hi="day">닫기</button></div>';
   var keep = hiToday();
   d.addEventListener('click', function(e){

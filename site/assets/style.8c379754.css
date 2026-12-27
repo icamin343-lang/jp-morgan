@@ -1852,9 +1852,7 @@ section.lbk .lbk-cap{position:relative}
 .lnw-adm p{margin:4px 0 0;font-size:var(--t-footnote);line-height:1.5;overflow-wrap:anywhere}
 @media (max-width:719px){.lnw-form{scroll-margin:64px 0 150px}.lnw-ask{scroll-margin-bottom:150px}.lnw-cta .lnw-go,.lnw-cta .lnw-no{flex:1 1 auto;padding:0 12px;white-space:nowrap}.lnw-form{padding:16px 16px}.lnw-b .lnw-go{flex:1}}
 @media (max-width:359px){.lnw-2{grid-template-columns:minmax(0,1fr)}}
-@media (min-width:760px) and (max-height:700px){.hi{padding-top:16px}.hi-bow{height:92px;margin-bottom:8px}.hi .hi-how{gap:8px;margin-top:12px}.hi .hi-what{padding:12px 16px}.hi .pf-cr{margin-top:12px}}
-.hi .pf-cr{margin:16px 0 16px;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:var(--n-3);text-wrap:pretty}
-.hi .pf-cr a{white-space:nowrap}
+@media (min-width:760px) and (max-height:700px){.hi{padding-top:16px}.hi-bow{height:92px;margin-bottom:8px}.hi .hi-how{gap:8px;margin-top:12px}.hi .hi-what{padding:12px 16px}}
 .hi-what{padding:12px 16px;border-radius:16px;background:#F6F6F6;text-align:left}
 .hi h2+.hi-what{margin-top:16px}
 .hi-what b,.hi-how b{display:block;font-size:var(--t-subhead);line-height:1.45;font-weight:600;color:var(--n-ink)}
@@ -2321,13 +2319,11 @@ footer .flinks a:hover{color:var(--n-ink)!important;text-decoration:underline!im
 .tps-a{display:flex;gap:8px;margin-top:8px}
 .tps-a a{display:flex;flex:1;align-items:center;justify-content:center;min-height:48px;padding:0 12px;white-space:nowrap;border-radius:999px;background:#fff;color:var(--n-ink);font-size:var(--t-subhead);font-weight:600;text-decoration:none}
 .tps-a .tps-go{background:var(--n-ink);color:#fff}
-.tp-start .pf-cr{margin-top:16px;text-align:center}
 @media (min-width:761px){
   .tp-start{display:grid;grid-template-columns:280px minmax(0,1fr);gap:0 40px;align-items:center;padding:32px 48px 20px}
   .tps-p{height:264px}
   .tps-b h2{margin:0;font-size:28px;line-height:36px;text-align:left}
   .tps-a{margin-top:12px}.tps-a a{flex:none;padding:0 24px}
-  .tp-start .pf-cr{grid-column:1/-1;text-align:left}
 }
 .trippg [data-act="favAll"]{margin-bottom:6px}
 /* 체크리스트: 카드 안 카드를 걷어내고 한 겹으로 */
@@ -2848,3 +2844,10 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
   .kinds button{flex-direction:column;gap:4px;min-height:64px;padding:8px 0;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);letter-spacing:-.02em}
 }
 @media (max-width:350px){.kinds{grid-template-columns:repeat(4,1fr) 1.45fr;gap:4px}}
+/* 1227 · 그림 출처는 바닥글에서 펼쳐 본다 */
+.f-cr{margin-top:4px;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:var(--n-3)}
+.f-cr summary{display:inline-flex;align-items:center;min-height:32px;cursor:pointer;list-style:none}
+.f-cr summary::-webkit-details-marker{display:none}
+.f-cr summary:hover,.f-cr a{text-decoration:underline;text-underline-offset:3px}
+.f-cr p{margin:0}
+.f-cr a{color:inherit}
