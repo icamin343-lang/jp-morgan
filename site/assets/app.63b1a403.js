@@ -213,7 +213,7 @@ function jpSubShort(d){
 /* 견주는 금액의 이름은 어디서나 「한국가」 「일본가」. 일본가의 작은 설명은 jpSubShort */
 function jpcLabel(d){ return '일본가'; }
 var ALL = buildAll();
-var S = {cat:'전체', pb:'전체', q:'', srN:12, mapB:null, mapI:0, mapKeys:[], stHash:'', stQ:'', stI:0, stKey:'', stF:'전체', stN:8, stAsk:null, view:'item', brand:'전체', sort:'pct', gap:false, hideSo:false, showOld:false, rkFOpen:false, brN:10, rankN:8, jpB:'전체', jpN:8, bpSlug:'', bpCat:'전체', bpSort:'pct', bpHideSo:false, bpN:24, navDepth:0};
+var S = {cat:'전체', pb:'전체', q:'', srN:12, mapB:null, mapI:0, mapKeys:[], stHash:'', stQ:'', stI:0, stKey:'', stF:'전체', stN:8, stAsk:null, view:'item', brand:'전체', sort:'pct', gap:false, hideSo:false, showOld:false, rkFOpen:false, brN:10, rankN:8, bGen:'전체', jpB:'전체', jpN:8, bpSlug:'', bpCat:'전체', bpSort:'pct', bpHideSo:false, bpN:24, navDepth:0};
 var IS_WEB = /^https?:$/.test(location.protocol);
 function pathItemId(){
   var m = location.pathname.match(/^\/p\/(\d+)\/?$/);
@@ -288,7 +288,7 @@ function saveListState(key){
       hash: key || routeKey(),
       y: window.scrollY || 0,
       cat: S.cat, pb: S.pb, brand: S.brand, sort: S.sort, view: S.view, gap: S.gap, hideSo: S.hideSo, showOld: S.showOld,
-      rankN: S.rankN, brN: S.brN, jpB: S.jpB, jpN: S.jpN, srN: S.srN,
+      rankN: S.rankN, brN: S.brN, bGen: S.bGen, jpB: S.jpB, jpN: S.jpN, srN: S.srN,
       bpSlug: S.bpSlug, bpCat: S.bpCat, bpSort: S.bpSort, bpHideSo: S.bpHideSo, bpN: S.bpN,
       stHash: S.stHash, stQ: S.stQ, stI: S.stI, stKey: S.stKey, stF: S.stF, stN: S.stN
     }));
@@ -463,6 +463,19 @@ var KG = [
 function kgOf(n){ return KG.filter(function(g){ return g[0] === n || (g[1].length > 1 && g[1].indexOf(n) >= 0); })[0] || null; }
 function catsOf(n){ var g = KG.concat(CG).filter(function(c){ return c[0] === n; })[0]; return g ? g[1] : (kgOf(n) ? [n] : null); } // 모르는 이름(예전에 저장된 필터)이면 거르지 않는다
 function kindN(L, n){ var c = catsOf(n); return c ? L.filter(function(d){ return c.indexOf(d.cat) >= 0; }).length : L.length; }
+/* 장르: 브랜드마다 하나(products.json 의 brands[].genre). 브랜드 화면 위쪽 줄에서 고른다 */
+var GN = [
+  ['아메카지·데님', '미국 빈티지 옷과 청바지가 바탕이에요.'],
+  ['미니멀', '장식을 줄이고 소재와 모양을 살렸어요.'],
+  ['디자이너', '무늬나 모양에 개성이 뚜렷해요.'],
+  ['아웃도어·기능성', '기능성 소재로 활동하기 편해요.'],
+  ['가방·시계·소품', '옷보다 가방, 시계, 신발이 중심이에요.']
+];
+function genreIn(L){ return S.bGen === '전체' ? L : L.filter(function(b){ return b.genre === S.bGen; }); }
+function genreBar(){
+  var g = GN.filter(function(x){ return x[0] === S.bGen; })[0], chip = function(v, t){ return '<button type="button" class="chip' + (S.bGen === v ? ' on' : '') + '" aria-pressed="' + (S.bGen === v) + '" data-bgen="' + v + '">' + t + '</button>'; };
+  return '<div class="rk-kind gn-bar">' + hwrap('<div class="frow" role="group" aria-label="장르">' + chip('전체', '전체') + GN.map(function(x){ var n = PJ.brands.filter(function(b){ return b.genre === x[0]; }).length; return n ? chip(x[0], x[0] + ' ' + n) : ''; }).join('') + '</div>') + (g ? '<p class="gn-say">' + g[1] + '</p>' : '') + '</div>';
+}
 /* 첫 화면: 종류 단추 다섯 개 → 그 종류의 절약률 순위 */
 function kindNav(){ return '<div class="kinds" role="group" aria-label="종류로 보기">' + KG.map(function(g){ return '<button type="button" data-kind="' + g[0] + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + g[2] + '</svg>' + g[0] + '</button>'; }).join('') + '</div>'; }
 /* 순위 위쪽: 큰 종류 한 줄 + 고른 종류 안의 작은 종류 한 줄 */
@@ -1040,8 +1053,8 @@ function home(scrollTo){
     return '<a class="bt" href="' + brandHref(b.key) + '" data-bt="' + esc(b.key) + '">' + (pic ? '<div class="thumb bt-p" data-rk="' + esc(ckey(pic)) + '" data-cat="' + esc(pic.it || '') + '" data-nodraw="1" data-edge="1">' : '<div class="bt-p">') + lg + '</div><span class="bt-lg">' + (logo ? '<img src="' + logo + '" alt="" loading="lazy" style="width:' + logoW(b.key) + 'px">' : '') + '<span class="bt-en">' + esc(b.key) + '</span></span><span class="ko">' + esc(b.ko) + '</span><span class="ct">상품 ' + mine.length + '개 · ' + (hasCmp ? '비교 ' + mine.filter(function(d){ return d.both; }).length + '개' : '일본가 안내') + '</span>' + offBadge1(b.official) + '<span style="margin-top:6px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:600;color:' + bestColor + '">' + best + '</span></a>';
   }
   var bSummary = '브랜드 ' + PJ.brands.length + '곳, 상품 ' + ct.total + '개를 비교해요. <span class="ib">일본 매장 ' + allStores().length + '곳은 매장 지도에서 볼 수 있어요.</span>';
-  h += '<section class="blk" id="brands"><div class="wrap"><div class="sh"><span class="no">03 · BRANDS</span><h2>등록된 브랜드</h2></div><p class="lead">' + bSummary + '</p><div class="brands' + (scrollTo === 'brands' ? '' : ' hb') + '">' + (scrollTo === 'brands' ? mainBrands : mainBrands.slice(0, 10)).map(brandCardHtml).join('') + '</div>' +
-    (scrollTo === 'brands' && jpGuideBrands.length ? '<div class="brands-sub"><h3>일본가만 안내 중인 브랜드 (' + jpGuideBrands.length + '곳)</h3><p class="lead">국내 판매가 확인 전이라 일본가와 매장 위치만 먼저 안내해요. 한국가를 아시면 <a href="/#/report">제보하기</a>로 알려 주세요.</p><div class="brands">' + jpGuideBrands.map(brandCardHtml).join('') + '</div></div>' : '') +
+  h += '<section class="blk" id="brands"><div class="wrap"><div class="sh"><span class="no">03 · BRANDS</span><h2>등록된 브랜드</h2></div><p class="lead">' + bSummary + '</p>' + (scrollTo === 'brands' ? genreBar() : '') + '<div class="brands' + (scrollTo === 'brands' ? '' : ' hb') + '">' + (scrollTo === 'brands' ? genreIn(mainBrands) : mainBrands.slice(0, 10)).map(brandCardHtml).join('') + '</div>' +
+    (scrollTo === 'brands' && genreIn(jpGuideBrands).length ? '<div class="brands-sub"><h3>일본가만 안내 중인 브랜드 (' + genreIn(jpGuideBrands).length + '곳)</h3><p class="lead">국내 판매가 확인 전이라 일본가와 매장 위치만 먼저 안내해요. 한국가를 아시면 <a href="/#/report">제보하기</a>로 알려 주세요.</p><div class="brands">' + genreIn(jpGuideBrands).map(brandCardHtml).join('') + '</div></div>' : '') +
     (scrollTo === 'brands' ? '' : '<a class="morebtn" href="/#/brands">전체 ' + PJ.brands.length + '개 브랜드 보기</a>') + '</div></section>';
   var brH = h; h = '';
   // guide
@@ -2173,6 +2186,7 @@ app.addEventListener('click', function(e){
   if (d.lb) { S.view = 'item'; S.brand = d.lb; S.rankN = 8; S.gap = false; rerender(); document.getElementById('ranking').scrollIntoView({behavior:'smooth'}); return; }
   if (d.brand) { S.brand = d.brand; S.rankN = 8; return rerender('ranking'); }
   if (d.act === 'rankMore') { S.rankN += 8; return rerender(); }
+  if (d.bgen) { S.bGen = d.bgen; rerender('brands'); var gb = app.querySelector('.gn-bar .on'); if (gb) gb.focus({preventScroll: true}); return; }
   if (d.jpb) { S.jpB = d.jpb; S.jpN = 8; return rerender(); }
   if (d.act === 'jpMore') { var n = ALL.filter(function(x){ return x.official==='jp' && (S.jpB==='전체'||x.brand===S.jpB); }).length; S.jpN = S.jpN >= n ? 8 : n; return rerender(); }
   if (d.bt) { var b = B[d.bt]; if (b.official === 'jp') { S.jpB = d.bt; S.jpN = 8; goHash('#/jponly'); } else { goSearch(b.ko); } }

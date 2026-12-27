@@ -7,6 +7,7 @@
       "ko": "오어슬로우",
       "alias": "orslow 오어슬로우 오슬로우 오어 슬로우",
       "official": "yes",
+      "genre": "아메카지·데님",
       "intro": {
         "lead": "2005년 디자이너 나카쓰 이치로가 효고현에서 시작한 데님·작업복 브랜드예요.",
         "more": "이름에는 유행을 빠르게 좇지 않고 옷을 천천히 만든다는 뜻을 담았어요. 미국 빈티지 데님과 군복, 작업복을 오래 모으고 연구해 지금 입기 좋은 옷으로 다시 만들어요.",
@@ -41,6 +42,7 @@
       "ko": "포터",
       "alias": "porter 포터 요시다 요시다포터 yoshida 탱커 tanker",
       "official": "yes",
+      "genre": "가방·시계·소품",
       "intro": {
         "lead": "1935년에 창업한 요시다 가방이 1962년에 내놓은 가방 브랜드예요.",
         "more": "이름은 호텔에서 손님의 가방을 맡아 옮기는 포터에서 왔어요. 대표작 탱커는 미 공군 항공 재킷 MA-1을 본떠 만든 시리즈로, 1983년에 처음 나왔어요.",
@@ -75,6 +77,7 @@
       "ko": "웨어하우스",
       "alias": "warehouse 웨어하우스 웨어 하우스",
       "official": "no",
+      "genre": "아메카지·데님",
       "intro": {
         "lead": "1995년 쌍둥이 형제 시오타니 겐이치와 고지가 오사카에서 시작한 브랜드예요.",
         "more": "1990년대 일본 청바지 붐을 이끈 다섯 브랜드, 이른바 오사카 파이브의 막내예요. 오래된 미국 청바지와 작업복을 원단부터 재현하고, 1930년대 데님을 풀어 실과 짜임까지 연구한 일화로 알려져 있어요.",
@@ -109,6 +112,7 @@
       "ko": "풀카운트",
       "alias": "fullcount 풀카운트 풀 카운트",
       "official": "yes",
+      "genre": "아메카지·데님",
       "intro": {
         "lead": "1992년 쓰지타 미키하루가 오사카에서 시작한 청바지 브랜드예요.",
         "more": "1990년대 일본 청바지 붐을 이끈 다섯 브랜드, 이른바 오사카 파이브 가운데 하나예요. 일본에서 처음으로 짐바브웨 면을 데님에 쓴 곳으로 알려져 있어요. 손으로 따는 긴 섬유 면이라 부드럽고 튼튼해요.",
@@ -142,13 +146,15 @@
       "key": "BUZZ RICKSON'S",
       "ko": "버즈릭슨",
       "alias": "buzz ricksons buzzrickson 버즈릭슨 버즈 릭슨",
-      "official": "no"
+      "official": "no",
+      "genre": "아메카지·데님"
     },
     {
       "key": "AURALEE",
       "ko": "오라리",
       "alias": "auralee 오라리",
       "official": "no",
+      "genre": "미니멀",
       "intro": {
         "lead": "2015년 디자이너 이와이 료타가 시작한 도쿄 브랜드예요.",
         "more": "시즌마다 옷보다 원단을 먼저 개발하는 것으로 알려져 있어요. 로고나 장식을 앞세우지 않고, 소재의 촉감과 차분한 색으로 차이를 내요.",
@@ -182,247 +188,288 @@
       "key": "KAPTAIN SUNSHINE",
       "ko": "캡틴 선샤인",
       "alias": "kaptain sunshine 캡틴선샤인 캡틴 선샤인 캡틴썬샤인",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "HENDER SCHEME",
       "ko": "엔더스키마",
       "alias": "hender scheme 엔더스키마 핸더스킴 헨더스킴",
-      "official": "no"
+      "official": "no",
+      "genre": "가방·시계·소품"
     },
     {
       "key": "TEATORA",
       "ko": "테아토라",
       "alias": "teatora 테아토라",
-      "official": "no"
+      "official": "no",
+      "genre": "아웃도어·기능성"
     },
     {
       "key": "REMI RELIEF",
       "ko": "레미 릴리프",
       "alias": "remi relief 레미릴리프 레미 릴리프",
-      "official": "no"
+      "official": "no",
+      "genre": "아메카지·데님"
     },
     {
       "key": "DIGAWEL",
       "ko": "디가웰",
       "alias": "digawel 디가웰",
-      "official": "no"
+      "official": "no",
+      "genre": "디자이너"
     },
     {
       "key": "KAMIYA",
       "ko": "카미야",
       "alias": "kamiya 카미야",
-      "official": "no"
+      "official": "no",
+      "genre": "디자이너"
     },
     {
       "key": "NEEDLES",
       "ko": "니들스",
       "alias": "needles 니들스 니들즈",
-      "official": "no"
+      "official": "no",
+      "genre": "디자이너"
     },
     {
       "key": "OLD JOE",
       "ko": "올드조",
       "alias": "old joe 올드조 올드 조",
-      "official": "no"
+      "official": "no",
+      "genre": "아메카지·데님"
     },
     {
       "key": "SOUTH2 WEST8",
       "ko": "사우스2 웨스트8",
       "alias": "south2 west8 s2w8 사우스투웨스트에잇 사우스2웨스트8",
-      "official": "no"
+      "official": "no",
+      "genre": "아웃도어·기능성"
     },
     {
       "key": "VISVIM",
       "ko": "비즈빔",
       "alias": "visvim 비즈빔 비즈빔",
-      "official": "no"
+      "official": "no",
+      "genre": "디자이너"
     },
     {
       "key": "UNLIKELY",
       "ko": "언라이클리",
       "alias": "unlikely 언라이클리",
-      "official": "no"
+      "official": "no",
+      "genre": "디자이너"
     },
     {
       "key": "BEAUTIFUL PEOPLE",
       "ko": "뷰티풀 피플",
       "alias": "beautiful people 뷰티풀피플",
-      "official": "no"
+      "official": "no",
+      "genre": "디자이너"
     },
     {
       "key": "DESCENTE ALLTERRAIN",
       "ko": "데상트 올테레인",
       "alias": "descente allterrain mizusawa 데상트 올테레인 미즈사와",
-      "official": "yes"
+      "official": "yes",
+      "genre": "아웃도어·기능성"
     },
     {
       "key": "YOKO SAKAMOTO",
       "ko": "요코 사카모토",
       "alias": "yoko sakamoto 요코사카모토",
-      "official": "no"
+      "official": "no",
+      "genre": "디자이너"
     },
     {
       "key": "REFOMED",
       "ko": "리포메드",
       "alias": "refomed 리포메드",
-      "official": "no"
+      "official": "no",
+      "genre": "디자이너"
     },
     {
       "key": "GRAPHPAPER",
       "ko": "그라프페이퍼",
       "alias": "graphpaper 그라프페이퍼 그래프페이퍼",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "FRESH SERVICE",
       "ko": "프레시 서비스",
       "alias": "fresh service freshservice 프레시서비스 프레쉬서비스",
-      "official": "no"
+      "official": "no",
+      "genre": "아웃도어·기능성"
     },
     {
       "key": "IS-NESS",
       "ko": "이즈네스",
       "alias": "is-ness isness 이즈네스",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "NANAMICA",
       "ko": "나나미카",
       "alias": "nanamica 나나미카",
-      "official": "no"
+      "official": "no",
+      "genre": "아웃도어·기능성"
     },
     {
       "key": "BLURHMS",
       "ko": "블러즘",
       "alias": "blurhms 블러즘",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "CCU",
       "ko": "씨씨유",
       "alias": "ccu 씨씨유",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "OUTIL",
       "ko": "우틸",
       "alias": "outil 우띠 우틸",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "BLURHMS ROOTSTOCK",
       "ko": "블러즘 루트스탁",
       "alias": "blurhms rootstock 블러즘 루트스톡 루트스탁",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "URU",
       "ko": "우루",
       "alias": "uru 우루",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "MFPEN",
       "ko": "엠에프펜",
       "alias": "mfpen 엠에프펜",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "CIOTA",
       "ko": "시오타",
       "alias": "ciota 시오타",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "STILL BY HAND",
       "ko": "스틸 바이 핸드",
       "alias": "still by hand 스틸바이핸드",
-      "official": "no"
+      "official": "no",
+      "genre": "미니멀"
     },
     {
       "key": "SUGAR CANE",
       "ko": "슈가케인",
       "alias": "sugar cane sugarcane 슈가케인 슈가 케인",
-      "official": "no"
+      "official": "no",
+      "genre": "아메카지·데님"
     },
     {
       "key": "SUN SURF",
       "ko": "선서프",
       "alias": "sun surf sunsurf 선서프 선 서프 알로하",
-      "official": "jp"
+      "official": "jp",
+      "genre": "아메카지·데님"
     },
     {
       "key": "TAILOR TOYO",
       "ko": "테일러 토요",
       "alias": "tailor toyo 테일러토요 테일러 토요 스카잔 스카쟌 수베니어",
-      "official": "jp"
+      "official": "jp",
+      "genre": "아메카지·데님"
     },
     {
       "key": "MOMOTARO JEANS",
       "ko": "모모타로 진",
       "alias": "momotaro jeans 모모타로 모모타로진 모모타로진스",
-      "official": "jp"
+      "official": "jp",
+      "genre": "아메카지·데님"
     },
     {
       "key": "PURE BLUE JAPAN",
       "ko": "퓨어블루재팬",
       "alias": "pure blue japan pbj 퓨어블루재팬 퓨어 블루 재팬",
-      "official": "jp"
+      "official": "jp",
+      "genre": "아메카지·데님"
     },
     {
       "key": "IRON HEART",
       "ko": "아이언하트",
       "alias": "iron heart ironheart 아이언하트 아이언 하트",
-      "official": "jp"
+      "official": "jp",
+      "genre": "아메카지·데님"
     },
     {
       "key": "THE REAL McCOY'S",
       "ko": "더 리얼 맥코이",
       "alias": "the real mccoy's real mccoys 리얼맥코이 리얼 맥코이 더리얼맥코이 맥코이",
-      "official": "no"
+      "official": "no",
+      "genre": "아메카지·데님"
     },
     {
       "key": "MOONSTAR",
       "ko": "문스타",
       "alias": "moonstar moon star 문스타 문 스타 ムーンスター 810s 에이트텐스",
-      "official": "yes"
+      "official": "yes",
+      "genre": "가방·시계·소품"
     },
     {
       "key": "G-SHOCK",
       "ko": "지샥",
       "alias": "g-shock gshock 지샥 지쇼크 카시오 casio 지샥시계",
-      "official": "yes"
+      "official": "yes",
+      "genre": "가방·시계·소품"
     },
     {
       "key": "GRAND SEIKO",
       "ko": "그랜드세이코",
       "alias": "grand seiko 그랜드세이코 그랜드 세이코 gs 그세",
-      "official": "yes"
+      "official": "yes",
+      "genre": "가방·시계·소품"
     },
     {
       "key": "SEIKO",
       "ko": "세이코",
       "alias": "seiko 세이코 프리사지 presage",
-      "official": "yes"
+      "official": "yes",
+      "genre": "가방·시계·소품"
     },
     {
       "key": "999.9",
       "ko": "포나인즈",
       "alias": "999.9 포나인즈 포 나인즈 fournines four nines 안경",
-      "official": "no"
+      "official": "no",
+      "genre": "가방·시계·소품"
     },
     {
       "key": "GANZO",
       "ko": "간조",
       "alias": "ganzo 간조 간쪼 가죽지갑 지갑",
-      "official": "no"
+      "official": "no",
+      "genre": "가방·시계·소품"
     },
     {
       "key": "NORTH WORKS",
       "ko": "노스웍스",
       "alias": "north works northworks 노스웍스 노스 웍스 실버 반지 목걸이",
-      "official": "no"
+      "official": "no",
+      "genre": "가방·시계·소품"
     }
   ],
   "items": [
