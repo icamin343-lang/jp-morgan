@@ -46,7 +46,10 @@ THRESHOLD = 0.20     # 이보다 크게 바뀌면 확인 필요
 KST = dt.timezone(dt.timedelta(hours=9))
 
 # 일본: 쇼피파이 매장 (공개 상품 정보 .js)
-JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp"}
+JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp",
+            "graphpaper-tokyo.com", "freshservice.jp"}
+# 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
+JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp"}
 # 일본: 상품 페이지의 가격 메타 태그만 읽는 매장. 같은 상품이 색상별 페이지로 나뉘어 재고는 읽지 않는다
 JP_META_HOSTS = {"store.toyo-enterprise.co.jp"}
 # 일본: 나나미카 공식몰. robots.txt 가 상품 페이지를 막지 않는다(12/27 확인). 품번이 같을 때만 믿는다
@@ -181,9 +184,10 @@ def _extract_stock(p: dict) -> list[dict]:
     out: list[dict] = []
     idx_by_s: dict[str, int] = {}
     for v in variants:
-        raw_title = " ".join(str(v.get("title") or "").split())
         o1 = " ".join(str(v.get("option1") or "").split())
         o2 = " ".join(str(v.get("option2") or "").split())
+        # 세 번째 칸은 매장 안에서 쓰는 색 묶음이라 빼고 '색 / 사이즈'만 쓴다 (그라프페이퍼 공식몰)
+        raw_title = f"{o1} / {o2}" if v.get("option3") and o2 else " ".join(str(v.get("title") or "").split())
         if not raw_title and not o1:
             continue
         if (raw_title or o1).lower() == "default title":
@@ -270,6 +274,8 @@ def check_jp(item: dict) -> dict:
     st, final, body = fetch(base + ".js")
     if st != 200 or not body.lstrip().startswith("{"):
         return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
+    if host in JP_GEO_HOSTS and urllib.parse.urlparse(final or url).netloc != host:
+        return {"error": "일본 매장이 아닌 해외용 매장으로 넘어감"}
     try:
         p = json.loads(body)
         price = round(int(p["price"]) / 100)
@@ -285,6 +291,38 @@ def check_jp(item: dict) -> dict:
         out["price"] = compare
         out["sale"] = price
     return out
+
+
+# ---------- 일본 공식몰의 한국 배송가 ----------
+
+OD_HOSTS = {"asia.graphpaper-tokyo.com", "asia.freshservice.jp"}
+
+
+def parse_od(page: str, js: str) -> dict:
+    """한국용 화면에서 관세·세금 포함 원화 가격과 재고를 읽는다. 통화가 원화가 아니면 믿지 않는다."""
+    cur = re.search(r'property="og:price:currency"\s+content="([^"]+)"', page)
+    amt = re.search(r'property="og:price:amount"\s+content="([\d.,]+)"', page)
+    if not cur or cur.group(1) != "KRW" or not amt:
+        return {"error": "한국 배송가를 원화로 읽지 못함"}
+    price = round(float(amt.group(1).replace(",", "")))
+    try:
+        ok = any(v.get("available") for v in json.loads(js).get("variants", []))
+    except Exception:
+        return {"error": "한국 배송 재고를 읽지 못함"}
+    return {"price": price, "soldOut": not ok}
+
+
+def check_od(item: dict) -> dict:
+    url = str((item.get("od") or {}).get("u") or "")
+    if urllib.parse.urlparse(url).netloc not in OD_HOSTS:
+        return {"skip": "자동 대상 아님"}
+    st, final, page = fetch(url)
+    if st == 404:
+        return {"soldOut": True}
+    if st != 200 or urllib.parse.urlparse(final or url).netloc not in OD_HOSTS:
+        return {"error": f"한국 배송 페이지 읽기 실패 (HTTP {st})"}
+    st, _final, js = fetch(url.split("?")[0] + ".js?country=KR")
+    return parse_od(page, js) if st == 200 else {"error": f"한국 배송 재고 읽기 실패 (HTTP {st})"}
 
 
 # ---------- 한국 ----------
@@ -584,12 +622,34 @@ def main() -> int:
             time.sleep(60)
             jobs = later
         # 다시 확인하지 못한 한국 할인가는 지우지 않는다. 지우면 정가로 돌아가 절약 금액이 실제보다 커진다.
+        # 일본 공식몰의 한국 배송가(od). 못 읽으면 예전 값과 날짜를 그대로 둔다(30일이 지나면 화면이 순위에서 뺀다)
+        od_ok = od_upd = od_err = 0
+        for i, it in ([] if a.jp_only else rng):
+            if not it.get("od"):
+                continue
+            r = check_od(it)
+            if "skip" in r or "error" in r:
+                od_err += 1
+                continue
+            od, new = it["od"], r.get("price")
+            if new and abs(new - od["p"]) / od["p"] > THRESHOLD:
+                review.append({"i": i, "item": f'{it["brand"]} {it["name"]}', "side": "kr", "reason": f"공식몰 한국 배송가가 {abs(new - od['p']) / od['p']:.0%} 바뀜", "old": od["p"], "new": new})
+                continue
+            od_ok += 1
+            od_upd += bool(new and new != od["p"])
+            if a.apply:
+                od["p"], od["d"] = new or od["p"], day
+                if r["soldOut"]:
+                    od["so"] = True
+                else:
+                    od.pop("so", None)
         # 확인한 지 7일이 지나면 화면(priceCheckMeta 의 saleStale)이 순위와 첫 화면 추천에서 빼고, krSaleAt 이 바뀌면 다시 넣는다.
         if not a.jp_only:
             REVIEW.write_text(json.dumps({"date": day, "items": review}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         lines += ["### 가격 확인",
                   f"- 일본 확인 {stats['jp_ok']}개 (가격 바뀜 {stats['jp_upd']}개, 일본 품절 {stats['soldout']}개, 사이즈별 재고 {stats['stock_ok']}개)",
                   f"- 한국 확인 {stats['kr_ok']}개 (가격 바뀜 {stats['kr_upd']}개)",
+                  f"- 공식몰 한국 배송가 확인 {od_ok}개 (가격 바뀜 {od_upd}개, 읽기 실패 {od_err}개)",
                   f"- 확인 필요 {len(review)}개 (20% 넘는 변동, 이름이 다름 {stats['name']}개, 읽기 실패)",
                   f"- 자동 대상 아님 {stats['skip']}개", ""]
         if review:

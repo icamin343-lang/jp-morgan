@@ -11273,9 +11273,9 @@
       "cat": "재킷",
       "yen": 93500,
       "kr": 1178000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "나일론 100%",
       "sz": [
@@ -11289,19 +11289,19 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/garment-dyed-down-jacket-6",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vgr-ju4501",
+      "urlShop": "COVERCHORD",
       "it": "down",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM263-30290_02.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27866",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
           "s": "BROWN / 1",
-          "ok": false
+          "ok": true
         },
         {
           "s": "BROWN / 2",
@@ -11313,13 +11313,21 @@
         },
         {
           "s": "BLACK / 2",
-          "ok": false
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "GARMENT DYED DOWN JACKET (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/garment-dyed-down-jacket-6",
+      "od": {
+        "p": 893000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm263-30290?country=KR",
+        "d": "2026-12-27",
+        "so": true
+      }
     },
     {
       "brand": "GRAPHPAPER",
@@ -12016,15 +12024,16 @@
       "cat": "재킷",
       "yen": 77000,
       "kr": 958000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "울 100%",
       "sz": [
         "1",
         "2",
-        "3"
+        "3",
+        "4"
       ],
       "ms": [
         [
@@ -12041,17 +12050,75 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/scale-off-wool-jacket",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://graphpaper-tokyo.com/products/gm271-20189b",
+      "urlShop": "그라프페이퍼 공식몰",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/GM251-20168B_001.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27530",
       "checkedAt": "2026-12-27",
-      "jpGone": true,
-      "jpGoneAt": "2026-12-23",
       "krTitle": "SCALE OFF WOOL JACKET (BLACK)",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/scale-off-wool-jacket",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "NAVY / 1",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 2",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 3",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 4",
+          "ok": false
+        },
+        {
+          "s": "C.GRAY / 1",
+          "ok": true
+        },
+        {
+          "s": "C.GRAY / 2",
+          "ok": true
+        },
+        {
+          "s": "C.GRAY / 3",
+          "ok": true
+        },
+        {
+          "s": "C.GRAY / 4",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 3",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 4",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "od": {
+        "p": 736000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm271-20189b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "NANAMICA",
@@ -12737,13 +12804,15 @@
       "cat": "재킷",
       "yen": 63800,
       "kr": 798000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "압축 울 스무스 (울)",
       "sz": [
-        "1"
+        "0",
+        "1",
+        "2"
       ],
       "ms": [
         [
@@ -12752,25 +12821,64 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/wool-smooth-flannel-track-blouson-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://graphpaper-tokyo.com/products/gu263-30520b",
+      "urlShop": "그라프페이퍼 공식몰",
       "it": "track",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gu253-30220b_02.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25912",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "1",
+          "s": "GRAY / 0",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 1",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 2",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 0",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 1",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 0",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 2",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "WOOL SMOOTH FLANNEL TRACK BLOUSON (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/wool-smooth-flannel-track-blouson-1",
+      "od": {
+        "p": 610000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu263-30520b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
@@ -12983,32 +13091,54 @@
       "cat": "재킷",
       "yen": 17600,
       "kr": 238000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "폴리에스터 65%, 면 35%",
       "sz": [
-        "M"
+        "S",
+        "M",
+        "L"
       ],
       "ms": [
         [
+          "S",
+          "총장66 · 가슴69 · 어깨55 · 소매56"
+        ],
+        [
           "M",
-          "총장68.5 · 가슴70 · 어깨59 · 소매59"
+          "총장69 · 가슴73 · 어깨61 · 소매59"
+        ],
+        [
+          "L",
+          "총장70 · 가슴75 · 어깨62 · 소매60.5"
         ]
       ],
-      "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/corporate-blouson-2",
-      "urlShop": "DIVERSE CITY",
+      "spSrc": "프레시 서비스 공식몰",
+      "url": "https://freshservice.jp/products/fsc263-30167b",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc-30037B_01.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25494",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "krSale": 166600,
       "checkedAt": "2026-12-27",
       "jpStock": [
+        {
+          "s": "BEIGE / S",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": true
+        },
         {
           "s": "BLACK / S",
           "ok": false
@@ -13022,15 +13152,39 @@
           "ok": false
         },
         {
-          "s": "BLACK STRIPE / S",
+          "s": "H.GRAY / S",
           "ok": false
         },
         {
-          "s": "BLACK STRIPE / M",
+          "s": "H.GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / L",
           "ok": false
         },
         {
-          "s": "BLACK STRIPE / L",
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK ST / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK ST / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK ST / L",
           "ok": false
         }
       ],
@@ -13038,7 +13192,14 @@
       "krSaleAt": "2026-12-27",
       "krTitle": "CORPORATE BLOUSON (H.GRAY)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/corporate-blouson-2",
+      "od": {
+        "p": 169000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-30167b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
@@ -13248,13 +13409,13 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE CHINO JACKET",
-      "code": "FSC261-20120B",
+      "code": "FSC263-20108",
       "cat": "재킷",
       "yen": 26400,
       "kr": 343000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -13265,47 +13426,78 @@
       "ms": [
         [
           "S",
-          "총장73 · 가슴61 · 어깨51 · 소매58"
+          "총장75 · 가슴61.5 · 어깨52 · 소매60"
         ],
         [
           "M",
-          "총장76 · 가슴69 · 어깨54 · 소매59"
+          "총장78 · 가슴67.5 · 어깨55 · 소매60"
         ],
         [
           "L",
-          "총장78 · 가슴72 · 어깨57 · 소매60"
+          "총장79 · 가슴72.5 · 어깨58 · 소매60"
         ]
       ],
-      "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/corporate-chino-jacket",
-      "urlShop": "DIVERSE CITY",
+      "spSrc": "프레시 서비스 공식몰",
+      "url": "https://freshservice.jp/products/fsc263-20108",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc_20082B_01.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24056",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "krSale": 240100,
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "S",
+          "s": "BLACK / S",
           "ok": false
         },
         {
-          "s": "M",
+          "s": "BLACK / M",
           "ok": false
         },
         {
-          "s": "L",
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
           "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
       "krSaleAt": "2026-12-27",
       "krTitle": "CORPORATE CHINO JACKET (BEIGE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/corporate-chino-jacket",
+      "od": {
+        "p": 253000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-20108?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "KAPTAIN SUNSHINE",
@@ -13611,13 +13803,14 @@
       "cat": "재킷",
       "yen": 41800,
       "kr": 518000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "나일론 100%",
       "sz": [
-        "M"
+        "M",
+        "L"
       ],
       "ms": [
         [
@@ -13626,19 +13819,55 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/corporate-down-vest-3",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://freshservice.jp/products/fsc243-10112b",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "vest",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fresh_10112_vest02.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23195",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "krSale": 362600,
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "M",
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": false
+        },
+        {
+          "s": "BROWN / M",
+          "ok": false
+        },
+        {
+          "s": "BROWN / L",
+          "ok": false
+        },
+        {
+          "s": "KHAKI / M",
+          "ok": false
+        },
+        {
+          "s": "KHAKI / L",
           "ok": false
         }
       ],
@@ -13646,7 +13875,14 @@
       "krSaleAt": "2026-12-27",
       "krTitle": "CORPORATE DOWN VEST (BROWN)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/corporate-down-vest-3",
+      "od": {
+        "p": 400000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc243-10112b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "FRESH SERVICE",
@@ -14193,44 +14429,54 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Garment Dyed Typewriter Oversized Jacket",
-      "code": "GU251-20087B",
+      "code": "GU263-20122B",
       "cat": "재킷",
       "yen": 58300,
       "kr": 768000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
         "1",
-        "2",
-        "3"
+        "2"
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/garment-dyed-typewriter-oversized-jacket",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vgr-j4501",
+      "urlShop": "COVERCHORD",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/20087_bk.jpg",
       "phs": "DIVERSE CITY",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "1",
+          "s": "NAVY / 1",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 1",
           "ok": false
         },
         {
-          "s": "2",
-          "ok": false
-        },
-        {
-          "s": "3",
-          "ok": false
+          "s": "BLACK / 2",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/garment-dyed-typewriter-oversized-jacket",
+      "od": {
+        "p": 557000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu263-20122b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "BLURHMS",
@@ -14882,9 +15128,9 @@
       "cat": "스웨트",
       "yen": 13200,
       "kr": 178000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -14907,16 +15153,52 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/classic-terry-sweat-hoodie",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://freshservice.jp/products/fsc263-70012",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "hoodie",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc_70012_01.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27832",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
+        {
+          "s": "H.GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
         {
           "s": "NAVY / S",
           "ok": false
@@ -14928,36 +15210,19 @@
         {
           "s": "NAVY / L",
           "ok": false
-        },
-        {
-          "s": "H.GRAY / S",
-          "ok": false
-        },
-        {
-          "s": "H.GRAY / M",
-          "ok": false
-        },
-        {
-          "s": "H.GRAY / L",
-          "ok": false
-        },
-        {
-          "s": "BLACK / S",
-          "ok": false
-        },
-        {
-          "s": "BLACK / M",
-          "ok": false
-        },
-        {
-          "s": "BLACK / L",
-          "ok": false
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "CLASSIC TERRY SWEAT HOODIE (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/classic-terry-sweat-hoodie",
+      "od": {
+        "p": 127000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-70012?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "FRESH SERVICE",
@@ -14966,9 +15231,9 @@
       "cat": "스웨트",
       "yen": 12100,
       "kr": 168000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -14991,26 +15256,26 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/classic-terry-sweat-shirt-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://freshservice.jp/products/fsc263-70011",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsc_70011_01.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27830",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "H.GRAY / S",
+          "s": "WHITE / S",
+          "ok": true
+        },
+        {
+          "s": "WHITE / M",
           "ok": false
         },
         {
-          "s": "H.GRAY / M",
-          "ok": false
-        },
-        {
-          "s": "H.GRAY / L",
+          "s": "WHITE / L",
           "ok": false
         },
         {
@@ -15023,7 +15288,7 @@
         },
         {
           "s": "NAVY / L",
-          "ok": false
+          "ok": true
         },
         {
           "s": "BLACK / S",
@@ -15036,12 +15301,31 @@
         {
           "s": "BLACK / L",
           "ok": false
+        },
+        {
+          "s": "H.GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / L",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "CLASSIC TERRY SWEAT SHIRT (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/classic-terry-sweat-shirt-1",
+      "od": {
+        "p": 116000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-70011?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "AURALEE",
@@ -15394,7 +15678,13 @@
       "jpStockAt": "2026-12-27",
       "krTitle": "TRI SPUN BORDER L/S TEE (BLK×WHT)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "od": {
+        "p": 211000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu263-70141b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "AURALEE",
@@ -15871,45 +16161,66 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE PRINTED S/S TEE All Day All Night",
-      "code": "FSC241-70125",
+      "code": "FSC261-70152",
       "cat": "티셔츠",
       "yen": 8250,
       "kr": 128000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
+        "S",
         "M",
         "L"
       ],
-      "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/corporate-printed-s-s-tee-all-day-all-night-1",
-      "urlShop": "DIVERSE CITY",
+      "spSrc": "프레시 서비스 공식몰",
+      "url": "https://freshservice.jp/products/fsc261-70152",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSC241-70125_03_b2bd313b-e06a-4b7f-a809-7ce0edbbf1e6.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27144",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "krSale": 89600,
       "jpStock": [
         {
-          "s": "GREEN / M",
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
           "ok": false
         },
         {
-          "s": "GREEN / L",
+          "s": "BLACK / L",
           "ok": false
         },
         {
-          "s": "RED / M",
+          "s": "H.GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / M",
           "ok": false
         },
         {
-          "s": "RED / L",
+          "s": "H.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "WHITE / L",
           "ok": false
         }
       ],
@@ -15917,7 +16228,28 @@
       "krSaleAt": "2026-12-27",
       "krTitle": "CORPORATE PRINTED S/S TEE ALL DAY ALL NIGHT (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/corporate-printed-s-s-tee-all-day-all-night-1",
+      "ms": [
+        [
+          "S",
+          "총장72 · 가슴58 · 어깨54 · 소매23"
+        ],
+        [
+          "M",
+          "총장74.5 · 가슴64 · 어깨56.5 · 소매23"
+        ],
+        [
+          "L",
+          "총장77 · 가슴70 · 어깨59 · 소매23.5"
+        ]
+      ],
+      "od": {
+        "p": 79000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc261-70152?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -16149,51 +16481,107 @@
     {
       "brand": "FRESH SERVICE",
       "name": "2-PACK CORPORATE S/S TEE",
-      "code": "FSP261-70130B",
+      "code": "FSP264-70001B",
       "cat": "티셔츠",
       "yen": 9350,
       "kr": 138000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
+        "S",
         "M",
         "L"
       ],
       "ms": [
         [
+          "S",
+          "총장72 · 가슴58 · 어깨54 · 소매23"
+        ],
+        [
           "M",
-          "총장73.5 · 가슴63 · 어깨56 · 소매22.5"
+          "총장74.5 · 가슴64 · 어깨56.5 · 소매23"
         ],
         [
           "L",
-          "총장74.5 · 가슴71 · 어깨60 · 소매23"
+          "총장77 · 가슴70 · 어깨59 · 소매23.5"
         ]
       ],
-      "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/2-pack-corporate-s-s-tee",
-      "urlShop": "DIVERSE CITY",
+      "spSrc": "프레시 서비스 공식몰",
+      "url": "https://freshservice.jp/products/fsp264-70001b",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/fsp261-70130b_03.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26829",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "krSale": 96600,
       "jpStock": [
         {
-          "s": "S",
-          "ok": false
+          "s": "WHITE / S",
+          "ok": true
+        },
+        {
+          "s": "WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
       "krSaleAt": "2026-12-27",
       "krTitle": "2-PACK CORPORATE S/S TEE (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/2-pack-corporate-s-s-tee",
+      "od": {
+        "p": 90000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsp264-70001b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "AURALEE",
@@ -16465,9 +16853,9 @@
       "cat": "셔츠",
       "yen": 23100,
       "kr": 308000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -16480,56 +16868,85 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/oxford-l-s-oversized-b-d-shirt",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://graphpaper-tokyo.com/products/gm264-50011b",
+      "urlShop": "그라프페이퍼 공식몰",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/07091108_62c8e31376314_6b29a332-c2fa-4c27-ad0b-b4ed2c236dfa.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26459",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "WHITE",
+          "s": "WHITE / O/S",
+          "ok": true
+        },
+        {
+          "s": "WHITE / O/S_INT",
           "ok": false
         },
         {
-          "s": "NAVY",
+          "s": "GRAY / O/S",
+          "ok": true
+        },
+        {
+          "s": "GRAY / O/S_INT",
           "ok": false
         },
         {
-          "s": "GRAY",
+          "s": "SAX / O/S",
+          "ok": true
+        },
+        {
+          "s": "SAX / O/S_INT",
           "ok": false
         },
         {
-          "s": "SAX",
+          "s": "NAVY / O/S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / O/S_INT",
           "ok": false
         },
         {
-          "s": "BLACK",
+          "s": "BLACK / O/S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / O/S_INT",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "OXFORD L/S OVERSIZED B.D SHIRT (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/oxford-l-s-oversized-b-d-shirt",
+      "od": {
+        "p": 221000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm264-50011b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
       "name": "High Count Regular Collar Round Cut Oversized Shirt",
-      "code": "GM263-50030B",
+      "code": "GU271-50030B",
       "cat": "셔츠",
       "yen": 28600,
       "kr": 378000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
-        "1"
+        "0",
+        "1",
+        "2"
       ],
       "ms": [
         [
@@ -16538,37 +16955,76 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/high-count-regular-collar-round-cut-oversized-shirt",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://graphpaper-tokyo.com/products/gu271-50030b",
+      "urlShop": "그라프페이퍼 공식몰",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_50030B_03_e9f50495-cbc7-4ef9-be57-4f170860b162.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26456",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "NAVY",
-          "ok": false
+          "s": "BLUE / 0",
+          "ok": true
         },
         {
-          "s": "BLACK",
-          "ok": false
+          "s": "BLUE / 1",
+          "ok": true
         },
         {
-          "s": "BLUE",
-          "ok": false
+          "s": "BLUE / 2",
+          "ok": true
         },
         {
-          "s": "WHITE",
-          "ok": false
+          "s": "WHITE / 0",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 1",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 2",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 0",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 1",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 0",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "HIGH COUNT REGULAR COLLAR ROUND CUT OVERSIZED SHIRT (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/high-count-regular-collar-round-cut-oversized-shirt",
+      "od": {
+        "p": 274000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu271-50030b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "AURALEE",
@@ -16772,7 +17228,13 @@
       "krSaleAt": "2026-12-27",
       "krTitle": "HIGH COUNT REGULAR COLLAR ROUND CUT SHIRT (BLACK STRIPE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "od": {
+        "p": 274000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm271-50032b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "BLURHMS ROOTSTOCK",
@@ -17462,9 +17924,9 @@
       "cat": "티셔츠",
       "yen": 18700,
       "kr": 248000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -17482,29 +17944,44 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/narrow-border-l-s-tee",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://graphpaper-tokyo.com/products/gu253-70121b",
+      "urlShop": "그라프페이퍼 공식몰",
       "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gp_70322B_02_c417ee12-430a-4682-b241-6141feb1ce2c.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24265",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "1",
+          "s": "NV × WHT / 1",
+          "ok": true
+        },
+        {
+          "s": "NV × WHT / 2",
+          "ok": true
+        },
+        {
+          "s": "NV × GRY / 1",
           "ok": false
         },
         {
-          "s": "2",
+          "s": "NV × GRY / 2",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "NARROW BORDER L/S TEE (NAVY×WHITE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/narrow-border-l-s-tee",
+      "od": {
+        "p": 179000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu253-70121b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "IS-NESS",
@@ -17642,7 +18119,13 @@
       "jpStockAt": "2026-12-27",
       "krTitle": "BROAD REGULAR COLLAR SHIRT (WHITE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "od": {
+        "p": 253000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm264-50017b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
@@ -17777,7 +18260,13 @@
       "jpStockAt": "2026-12-27",
       "krTitle": "BROAD L/S OVERSIZED REGULAR COLLAR SHIRT (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "od": {
+        "p": 274000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm264-50018b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "AURALEE",
@@ -18148,7 +18637,13 @@
       "jpStockAt": "2026-12-27",
       "krTitle": "BROAD L/S OVERSIZED BAND COLLAR SHIRT (BLUE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "od": {
+        "p": 274000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm264-50019b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
@@ -18157,12 +18652,13 @@
       "cat": "셔츠",
       "yen": 22000,
       "kr": 278000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
+        "1",
         "2"
       ],
       "ms": [
@@ -18172,38 +18668,62 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/oxford-l-s-b-d-box-shirt-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://graphpaper-tokyo.com/products/gm264-50010b",
+      "urlShop": "그라프페이퍼 공식몰",
       "it": "shirt",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/01141432_63c23e68806fb_cb259274-5475-44d3-bb82-3c57a3c5e95c.webp",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22282",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "NAVY / 1",
+          "s": "GRAY / 1",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 2",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 2_INT",
           "ok": false
         },
         {
+          "s": "NAVY / 1",
+          "ok": true
+        },
+        {
           "s": "NAVY / 2",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 2_INT",
           "ok": false
         },
         {
           "s": "WHITE / 1",
-          "ok": false
+          "ok": true
         },
         {
           "s": "WHITE / 2",
-          "ok": false
+          "ok": true
         },
         {
-          "s": "GRAY / 1",
-          "ok": false
+          "s": "WHITE / 2_INT",
+          "ok": true
         },
         {
-          "s": "GRAY / 2",
+          "s": "SAX / 1",
+          "ok": true
+        },
+        {
+          "s": "SAX / 2",
+          "ok": true
+        },
+        {
+          "s": "SAX / 2_INT",
           "ok": false
         },
         {
@@ -18212,21 +18732,24 @@
         },
         {
           "s": "BLACK / 2",
-          "ok": false
+          "ok": true
         },
         {
-          "s": "SAX / 1",
-          "ok": false
-        },
-        {
-          "s": "SAX / 2",
-          "ok": false
+          "s": "BLACK / 2_INT",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "OXFORD L/S B.D BOX SHIRT (WHITE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/oxford-l-s-b-d-box-shirt-1",
+      "od": {
+        "p": 211000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm264-50010b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
@@ -19897,12 +20420,13 @@
       "cat": "팬츠",
       "yen": 35200,
       "kr": 458000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "압축 울 스무스 (울)",
       "sz": [
+        "0",
         "1",
         "2"
       ],
@@ -19917,22 +20441,30 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/wool-smooth-flannel-easy-wide-pants",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://graphpaper-tokyo.com/products/gu263-40523b",
+      "urlShop": "그라프페이퍼 공식몰",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gu253-40223B_01.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27855",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "BLACK / 1",
+          "s": "BROWN / 0",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 1",
           "ok": false
         },
         {
-          "s": "BLACK / 2",
+          "s": "BROWN / 2",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 0",
           "ok": false
         },
         {
@@ -19942,12 +20474,31 @@
         {
           "s": "GRAY / 2",
           "ok": false
+        },
+        {
+          "s": "BLACK / 0",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": false
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "WOOL SMOOTH FLANNEL EASY WIDE PANTS (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/wool-smooth-flannel-easy-wide-pants",
+      "od": {
+        "p": 337000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu263-40523b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "AURALEE",
@@ -20169,9 +20720,9 @@
       "cat": "팬츠",
       "yen": 39600,
       "kr": 498000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "울 100%",
       "sz": [
@@ -20194,27 +20745,27 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/scale-off-wool-tapered-trousers-2",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://graphpaper-tokyo.com/products/gm263-40188b",
+      "urlShop": "그라프페이퍼 공식몰",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gm251-40170b_01.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27532",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "BLACK / 1",
-          "ok": false
+          "s": "NAVY / 1",
+          "ok": true
         },
         {
-          "s": "BLACK / 2",
-          "ok": false
+          "s": "NAVY / 2",
+          "ok": true
         },
         {
-          "s": "BLACK / 3",
-          "ok": false
+          "s": "NAVY / 3",
+          "ok": true
         },
         {
           "s": "C.GRAY / 1",
@@ -20222,68 +20773,127 @@
         },
         {
           "s": "C.GRAY / 2",
-          "ok": false
+          "ok": true
         },
         {
           "s": "C.GRAY / 3",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 3",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "SCALE OFF WOOL TAPERED TROUSERS (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/scale-off-wool-tapered-trousers-2",
+      "od": {
+        "p": 379000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm263-40188b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
       "name": "Scale Off Wool Wide Slacks",
-      "code": "GM261-40169B",
+      "code": "GM271-40195B",
       "cat": "팬츠",
       "yen": 41800,
       "kr": 538000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "울 개버딘",
       "sz": [
         "1",
-        "2"
+        "2",
+        "3"
       ],
       "ms": [
         [
           "1",
-          "허리78 · 총길이75 · 허벅지36 · 밑단27"
+          "허리39~42 · 밑위32 · 인심76 · 밑단27"
         ],
         [
           "2",
-          "허리82 · 총길이80 · 허벅지38 · 밑단27.5"
+          "허리41~44 · 밑위33 · 인심80 · 밑단27.5"
+        ],
+        [
+          "3",
+          "허리42~45 · 밑위35 · 인심81 · 밑단28"
         ]
       ],
-      "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/scale-off-wool-wide-slacks-1",
-      "urlShop": "DIVERSE CITY",
+      "spSrc": "슬로우스테디클럽",
+      "url": "https://graphpaper-tokyo.com/products/gm271-40195b",
+      "urlShop": "그라프페이퍼 공식몰",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/gm261-40169b_01.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27531",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "1",
-          "ok": false
+          "s": "C.GRAY / 1",
+          "ok": true
         },
         {
-          "s": "2",
-          "ok": false
+          "s": "C.GRAY / 2",
+          "ok": true
+        },
+        {
+          "s": "C.GRAY / 3",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 1",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 2",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 3",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 3",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "SCALE OFF WOOL WIDE SLACKS (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/scale-off-wool-wide-slacks-1",
+      "od": {
+        "p": 400000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm271-40195b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
@@ -21435,12 +22045,13 @@
       "cat": "팬츠",
       "yen": 13200,
       "kr": 193000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "폴리에스터 65%, 면 35%",
       "sz": [
+        "S",
         "M",
         "L"
       ],
@@ -21455,17 +22066,53 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/corporate-easy-pants-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://freshservice.jp/products/fsc263-40168b",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/s-IMG_3821.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24047",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "krSale": 135100,
       "checkedAt": "2026-12-27",
       "jpStock": [
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": true
+        },
         {
           "s": "BLACK / S",
           "ok": false
@@ -21495,18 +22142,25 @@
       "krSaleAt": "2026-12-27",
       "krTitle": "CORPORATE EASY PANTS (H.GRAY)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/corporate-easy-pants-1",
+      "od": {
+        "p": 127000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-40168b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE EASY CHINO PANTS",
-      "code": "FSC261-40121B",
+      "code": "FSC263-40109",
       "cat": "팬츠",
       "yen": 14300,
       "kr": 198000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -21517,39 +22171,63 @@
       "ms": [
         [
           "S",
-          "허리72~ · 총길이68 · 허벅지37 · 밑단18.5"
+          "허리~94 · 밑위35 · 인심68 · 밑단19"
         ],
         [
           "M",
-          "허리76~ · 총길이70 · 허벅지38 · 밑단19"
+          "허리~96 · 밑위36 · 인심71 · 밑단20"
         ],
         [
           "L",
-          "허리78~ · 총길이73 · 허벅지39 · 밑단20"
+          "허리~100 · 밑위37 · 인심73 · 밑단21"
         ]
       ],
-      "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/corporate-easy-chino-pants",
-      "urlShop": "DIVERSE CITY",
+      "spSrc": "프레시 서비스 공식몰",
+      "url": "https://freshservice.jp/products/fsc263-40109",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/FSW-23-PT_180_01_72f69783-0540-4b96-ae8f-4c2eb969ce10.webp",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=24043",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "krSale": 138600,
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "S",
+          "s": "NAVY / S",
           "ok": false
         },
         {
-          "s": "M",
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
           "ok": false
         },
         {
-          "s": "L",
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / L",
           "ok": false
         }
       ],
@@ -21557,7 +22235,14 @@
       "krSaleAt": "2026-12-27",
       "krTitle": "CORPORATE EASY CHINO PANTS (BEIGE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/corporate-easy-chino-pants",
+      "od": {
+        "p": 137000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-40109?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "FRESH SERVICE",
@@ -22131,9 +22816,9 @@
       "cat": "스웨트",
       "yen": 15400,
       "kr": 198000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -22151,31 +22836,39 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/light-oz-sweat-joggers",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://freshservice.jp/products/fsc261-70223b",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/2_e1ecc0c5-58c4-401a-b475-ed5c5cdd6c2f.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=20586",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "krSale": 138600,
       "checkedAt": "2026-12-27",
       "jpStock": [
+        {
+          "s": "WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
         {
           "s": "NAVY / M",
           "ok": false
         },
         {
           "s": "NAVY / L",
-          "ok": false
-        },
-        {
-          "s": "BLACK / M",
-          "ok": false
-        },
-        {
-          "s": "BLACK / L",
           "ok": false
         },
         {
@@ -22191,7 +22884,14 @@
       "krSaleAt": "2026-12-27",
       "krTitle": "LIGHT OZ SWEAT JOGGERS (WHITE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/light-oz-sweat-joggers",
+      "od": {
+        "p": 148000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc261-70223b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
@@ -22567,12 +23267,13 @@
       "cat": "팬츠",
       "yen": 9350,
       "kr": 118000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "폴리에스터 92%, 폴리우레탄 8%",
       "sz": [
+        "S",
         "M",
         "L",
         "XL"
@@ -22592,21 +23293,88 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/all-weather-shorts-2",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://freshservice.jp/products/fsp262-90027",
+      "urlShop": "프레시 서비스 공식몰",
       "it": "shorts",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/90246B_05.jpg",
       "phs": "DIVERSE CITY",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "XL",
+          "s": "KHAKI / S",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / M",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / L",
+          "ok": false
+        },
+        {
+          "s": "KHAKI / XL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        },
+        {
+          "s": "GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "GRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-27",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "phu": "https://www.diverse-web.com/products/all-weather-shorts-2",
+      "od": {
+        "p": 90000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsp262-90027?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "FRESH SERVICE",
@@ -23122,7 +23890,13 @@
       "krTitle": "SCALE OFF WOOL NECKTIE (BLACK)",
       "krSoldOut": true,
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "od": {
+        "p": 137000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu263-90193b?country=KR",
+        "d": "2026-12-27"
+      }
     },
     {
       "brand": "GRAPHPAPER",
@@ -31901,6 +32675,1677 @@
       ],
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VRLW-C4602_019_01_07f4c1e6-cc05-48c2-8ca2-97268ab5e348.jpg",
       "phs": "COVERCHORD"
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Melange Herringbone Trench Coat",
+      "code": "GM261-10330",
+      "cat": "코트",
+      "yen": 93500,
+      "kr": 1198000,
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://graphpaper-tokyo.com/products/gm261-10330",
+      "urlShop": "그라프페이퍼 공식몰",
+      "sz": [
+        "1",
+        "2"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        },
+        {
+          "s": "GREGE / 1",
+          "ok": false
+        },
+        {
+          "s": "GREGE / 2",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 1",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 2",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "울 50%, 폴리에스터 50%",
+      "it": "coat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26793",
+      "krTitle": "MELANGE HERRINGBONE TRENCH COAT (BLACK)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "1",
+          "총장120 · 가슴70 · 어깨46.5 · 소매63"
+        ]
+      ],
+      "spSrc": "슬로우스테디클럽",
+      "krSale": 838600,
+      "krSaleAt": "2026-12-27",
+      "od": {
+        "p": 893000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm261-10330?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Melange Herringbone Sack Jacket",
+      "code": "GM261-20331",
+      "cat": "재킷",
+      "yen": 74800,
+      "kr": 979000,
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://graphpaper-tokyo.com/products/gm261-20331",
+      "urlShop": "그라프페이퍼 공식몰",
+      "sz": [
+        "1",
+        "2"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GRAY / 1",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 2",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 2_INT",
+          "ok": true
+        },
+        {
+          "s": "GREGE / 1",
+          "ok": false
+        },
+        {
+          "s": "GREGE / 2",
+          "ok": false
+        },
+        {
+          "s": "GREGE / 2_INT",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2_INT",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "울 50%, 폴리에스터 50%",
+      "it": "jacket",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26795",
+      "krTitle": "MELANGE HERRINGBONE SACK JACKET (GREGE)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "1",
+          "총장76 · 가슴65 · 어깨52 · 소매60"
+        ],
+        [
+          "2",
+          "총장81 · 가슴72.5 · 어깨58 · 소매62"
+        ]
+      ],
+      "spSrc": "슬로우스테디클럽",
+      "krSale": 685300,
+      "krSaleAt": "2026-12-27",
+      "od": {
+        "p": 715000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm261-20331?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Solotex Twill Oversized Coat",
+      "code": "GU263-10175B",
+      "cat": "코트",
+      "yen": 74800,
+      "kr": 948000,
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://graphpaper-tokyo.com/products/gu263-10175b",
+      "urlShop": "그라프페이퍼 공식몰",
+      "sz": [
+        "1",
+        "2"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 1",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 2",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 1",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 2",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 70%, 폴리에스터 30%",
+      "it": "coat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25456",
+      "krTitle": "SOLOTEX TWILL OVERSIZED COAT (BLACK)",
+      "checkedAt": "2026-12-27",
+      "od": {
+        "p": 715000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu263-10175b?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "High Density Drivers Knit Vest",
+      "code": "GU253-80262B",
+      "cat": "니트",
+      "yen": 50600,
+      "kr": 618000,
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://graphpaper-tokyo.com/products/gu253-80262b",
+      "urlShop": "그라프페이퍼 공식몰",
+      "sz": [
+        "1",
+        "2",
+        "3"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 3",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 1",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 2",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 3",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 1",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 2",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 3",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "울 100%",
+      "it": "vest",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22813",
+      "krTitle": "HIGH DENSITY DRIVERS KNIT VEST (GRAY)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "1",
+          "총장70 · 가슴60 · 어깨46"
+        ],
+        [
+          "2",
+          "총장72 · 가슴61 · 어깨46"
+        ]
+      ],
+      "spSrc": "슬로우스테디클럽",
+      "od": {
+        "p": 484000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu253-80262b?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "AZUMA Terry Pullover Polo Sweat",
+      "code": "GU263-70251B",
+      "cat": "스웨트",
+      "yen": 33000,
+      "kr": 428000,
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://graphpaper-tokyo.com/products/gu263-70251b",
+      "urlShop": "그라프페이퍼 공식몰",
+      "sz": [
+        "1",
+        "2",
+        "3"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GRAY / 1",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 2",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 3",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 1",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 2",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 3",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 3",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "sweat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27854",
+      "krTitle": "AZUMA TERRY PULLOVER POLO SWEAT (BLACK)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "0",
+          "총장72 · 가슴63 · 어깨62 · 소매57"
+        ],
+        [
+          "1",
+          "총장72.5 · 가슴66.5 · 어깨63 · 소매57"
+        ],
+        [
+          "2",
+          "총장75.5 · 가슴69.5 · 어깨64 · 소매57"
+        ]
+      ],
+      "spSrc": "슬로우스테디클럽",
+      "od": {
+        "p": 316000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu263-70251b?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Hard Terry Crew Neck Sweat",
+      "code": "GM263-70208B",
+      "cat": "스웨트",
+      "yen": 28600,
+      "kr": 373000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vgr-c4502",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GRAY",
+          "ok": true
+        },
+        {
+          "s": "BLACK",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "sweat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27534",
+      "krTitle": "HARD TERRY CREW NECK SWEAT (BLACK)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "FREE",
+          "총장77 · 가슴74 · 화장88.5"
+        ]
+      ],
+      "spSrc": "슬로우스테디클럽",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VGR-C4502_016_02_19a05248-791d-4a47-b18f-d25b697a9ab0.jpg",
+      "phs": "COVERCHORD",
+      "od": {
+        "p": 274000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm263-70208b?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Hard Terry Sweat Pants",
+      "code": "GM263-70209B",
+      "cat": "팬츠",
+      "yen": 31900,
+      "kr": 413000,
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://graphpaper-tokyo.com/products/gm263-70209b",
+      "urlShop": "그라프페이퍼 공식몰",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GRAY",
+          "ok": true
+        },
+        {
+          "s": "BLACK",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "trackpant",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27535",
+      "krTitle": "HARD TERRY SWEAT PANTS (GRAY)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "FREE",
+          "허리41 · 밑위36 · 인심76 · 밑단21"
+        ]
+      ],
+      "spSrc": "슬로우스테디클럽",
+      "od": {
+        "p": 305000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gm263-70209b?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Dry Westpoint Barrel-Fit Belted Pants",
+      "code": "CC-DRY-WESTPOINT-BARREL-FIT",
+      "cat": "팬츠",
+      "yen": 34100,
+      "kr": 438000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vgr-p4501",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "1",
+        "2"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GRAY / 1",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 2",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        },
+        {
+          "s": "ASH / 1",
+          "ok": true
+        },
+        {
+          "s": "ASH / 2",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "trousers",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27548",
+      "krTitle": "DRY WESTPOINT BARREL-FIT BELTED PANTS (BLACK)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "1",
+          "허리40 · 밑위35.5 · 인심72 · 밑단25.5"
+        ],
+        [
+          "2",
+          "허리41.5 · 밑위36.5 · 인심73.5 · 밑단26.5"
+        ]
+      ],
+      "spSrc": "슬로우스테디클럽",
+      "krSale": 306600,
+      "krSaleAt": "2026-12-27",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VGR-P4501_016_02_63d7deeb-743f-4f63-a699-7314f095a924.jpg",
+      "phs": "COVERCHORD"
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Westpoint Chino Wide Straight Trousers",
+      "code": "CC-WESTPOINT-WIDE-STRAIGHT",
+      "cat": "팬츠",
+      "yen": 26400,
+      "kr": 338000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vgr-p4504",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "1",
+        "2"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / 1",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 1",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 2",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / 1",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / 2",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "trousers",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27526",
+      "krTitle": "WESTPOINT CHINO WIDE STRAIGHT TROUSERS (BLACK)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "1",
+          "허리39 · 밑위31.5 · 인심71.5 · 밑단27.5"
+        ],
+        [
+          "2",
+          "허리41 · 밑위32 · 인심73 · 밑단28"
+        ]
+      ],
+      "spSrc": "슬로우스테디클럽",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VGR-P4504_019_01_85ccb7d4-62f3-4a02-b319-cc89f94a0e83.jpg",
+      "phs": "COVERCHORD"
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "REPRODUCTION OF FOUND for GP US NAVY MILITARY TRAINER",
+      "code": "GU261-90501",
+      "cat": "신발",
+      "yen": 35200,
+      "kr": 458000,
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://graphpaper-tokyo.com/products/gu261-90501",
+      "urlShop": "그라프페이퍼 공식몰",
+      "sz": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GRAY / 36",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 37",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 38",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 39",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 40",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 41",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 42",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 43",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 44",
+          "ok": false
+        },
+        {
+          "s": "GRAY / 45",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 36",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 37",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 38",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 39",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 40",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 41",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 42",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 43",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 44",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 45",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "소가죽, 고무",
+      "it": "sneaker",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27017",
+      "krTitle": "REPRODUCTION OF FOUND FOR GP US NAVY MILITARY TRAINER (GRAY)",
+      "checkedAt": "2026-12-27",
+      "od": {
+        "p": 337000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu261-90501?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Graphpaper Rib Socks",
+      "code": "GU271-90312B",
+      "cat": "액세서리",
+      "yen": 1980,
+      "kr": 30000,
+      "js": "그라프페이퍼 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://graphpaper-tokyo.com/products/gu271-90312b",
+      "urlShop": "그라프페이퍼 공식몰",
+      "sz": [
+        "23-25",
+        "25-27",
+        "27-29"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GRAY / 23-25",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 25-27",
+          "ok": true
+        },
+        {
+          "s": "GRAY / 27-29",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 23-25",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 25-27",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 27-29",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 23-25",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 25-27",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 27-29",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 80%, 폴리에스터 20%",
+      "it": "socks",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27520",
+      "krTitle": "GRAPHPAPER RIB SOCKS (GRAY)",
+      "checkedAt": "2026-12-27",
+      "od": {
+        "p": 19000,
+        "s": 29000,
+        "u": "https://asia.graphpaper-tokyo.com/products/gu271-90312b?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "PERTEX QUANTUM FUSION DOWN JACKET",
+      "code": "FSC263-10100",
+      "cat": "재킷",
+      "yen": 48400,
+      "kr": 598000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsc263-10100",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "D.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "D.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "TEAL BLUE / M",
+          "ok": false
+        },
+        {
+          "s": "TEAL BLUE / L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "겉감 나일론 100% / 충전재 다운 50%, 폴리에스터 50%",
+      "it": "down",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28145",
+      "krTitle": "PERTEX® QUANTUM FUSION DOWN JACKET (TEAL BLUE)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "M",
+          "총장66 · 가슴73 · 어깨56 · 소매60"
+        ],
+        [
+          "L",
+          "총장70 · 가슴75 · 어깨60 · 소매61"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "od": {
+        "p": 463000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-10100?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "PRESWARM RIBBED CUFF SHIRT",
+      "code": "FSC263-50052",
+      "cat": "셔츠",
+      "yen": 35200,
+      "kr": 448000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsc263-50052",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BROWN / M",
+          "ok": false
+        },
+        {
+          "s": "BROWN / L",
+          "ok": true
+        },
+        {
+          "s": "HOUNDSTOOTH / M",
+          "ok": true
+        },
+        {
+          "s": "HOUNDSTOOTH / L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "폴리에스터 50%, 레이온 35%, 아크릴 15%",
+      "it": "shirt",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27841",
+      "krTitle": "PRESWARM® RIBBED CUFF SHIRT (BLACK)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "M",
+          "총장78 · 가슴67 · 어깨59 · 소매57"
+        ],
+        [
+          "L",
+          "총장79 · 가슴71 · 어깨62 · 소매56"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "od": {
+        "p": 337000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-50052?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "PRESWARM TRACK PANTS",
+      "code": "FSC263-40053",
+      "cat": "팬츠",
+      "yen": 28600,
+      "kr": 368000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsc263-40053",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BROWN / M",
+          "ok": false
+        },
+        {
+          "s": "BROWN / L",
+          "ok": true
+        },
+        {
+          "s": "HOUNDSTOOTH / M",
+          "ok": false
+        },
+        {
+          "s": "HOUNDSTOOTH / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "폴리에스터 50%, 레이온 35%, 아크릴 15%",
+      "it": "trackpant",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27843",
+      "krTitle": "PRESWARM® TRACK PANTS (BROWN)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "M",
+          "허리~98 · 밑위38 · 인심69 · 밑단~26"
+        ],
+        [
+          "L",
+          "허리~104 · 밑위40 · 인심72 · 밑단~27"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "od": {
+        "p": 274000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-40053?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "PERTEX QUANTUM ATHLETIC PULLOVER",
+      "code": "FSC263-30039",
+      "cat": "재킷",
+      "yen": 30800,
+      "kr": 398000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsc263-30039",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "D.GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "D.GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "TEAL BLUE / M",
+          "ok": true
+        },
+        {
+          "s": "TEAL BLUE / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "폴리에스터 100%",
+      "it": "sweat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27570",
+      "krTitle": "PERTEX® QUANTUM ATHLETIC PULLOVER (TEAL BLUE)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "M",
+          "총장73.5 · 가슴72 · 어깨60 · 소매56"
+        ],
+        [
+          "L",
+          "총장76.5 · 가슴74 · 어깨61 · 소매57"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "od": {
+        "p": 295000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-30039?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "PERTEX QUANTUM ATHLETIC EASY PANTS",
+      "code": "FSC263-40041",
+      "cat": "팬츠",
+      "yen": 29700,
+      "kr": 388000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsc263-40041",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "TEAL BLUE / M",
+          "ok": true
+        },
+        {
+          "s": "TEAL BLUE / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "D.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "D.GRAY / L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "폴리에스터 100%",
+      "it": "trackpant",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27572",
+      "krTitle": "PERTEX® QUANTUM ATHLETIC EASY PANTS (TEAL BLUE)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "M",
+          "허리~94 · 밑위37 · 인심66 · 밑단24"
+        ],
+        [
+          "L",
+          "허리~100 · 밑위38 · 인심68 · 밑단25"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "od": {
+        "p": 284000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-40041?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "CLASSIC TERRY SWEAT JOGGERS",
+      "code": "FSC263-70014",
+      "cat": "팬츠",
+      "yen": 15400,
+      "kr": 208000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsc263-70014",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "S",
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "WHITE / S",
+          "ok": true
+        },
+        {
+          "s": "WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "trackpant",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27833",
+      "krTitle": "CLASSIC TERRY SWEAT JOGGERS (H.GRAY)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "S",
+          "허리~84 · 밑위40 · 인심70 · 밑단~22"
+        ],
+        [
+          "M",
+          "허리~90 · 밑위41 · 인심71 · 밑단~23"
+        ],
+        [
+          "L",
+          "허리~100 · 밑위42 · 인심74 · 밑단~24"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "od": {
+        "p": 148000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc263-70014?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "WAXED OXFORD UTILITY JACKET",
+      "code": "FSC261-30260",
+      "cat": "재킷",
+      "yen": 37400,
+      "kr": 498000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsc261-30260",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "KHAKI / M",
+          "ok": false
+        },
+        {
+          "s": "KHAKI / L",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 70%, 나일론 30%",
+      "it": "jacket",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26826",
+      "krTitle": "WAXED OXFORD UTILITY JACKET (KHAKI)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "M",
+          "총장69 · 가슴68 · 어깨59 · 소매56"
+        ],
+        [
+          "L",
+          "총장73 · 가슴71 · 어깨61 · 소매57"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "krSale": 348600,
+      "krSaleAt": "2026-12-27",
+      "od": {
+        "p": 358000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc261-30260?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "CLASSIC CHINO TROUSERS",
+      "code": "FSC261-40213",
+      "cat": "팬츠",
+      "yen": 24200,
+      "kr": 328000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsc261-40213",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "S",
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "trousers",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26824",
+      "krTitle": "CLASSIC CHINO TROUSERS (NAVY)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "S",
+          "허리80 · 밑위35 · 인심70 · 밑단23"
+        ],
+        [
+          "M",
+          "허리84 · 밑위36 · 인심73 · 밑단24"
+        ],
+        [
+          "L",
+          "허리88 · 밑위37 · 인심75 · 밑단25.5"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "krSale": 229600,
+      "krSaleAt": "2026-12-27",
+      "od": {
+        "p": 232000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsc261-40213?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "CORPORATE DECK SHOES",
+      "code": "FSP253-90002B",
+      "cat": "신발",
+      "yen": 9350,
+      "kr": 138000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsp253-90002b",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "23",
+        "23.5",
+        "24",
+        "24.5",
+        "25",
+        "25.5",
+        "26",
+        "26.5",
+        "27",
+        "27.5",
+        "28.5"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / 23",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 23.5",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 24",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 24.5",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 25",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 25.5",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 26",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 26.5",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 27",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 27.5",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 28.5",
+          "ok": false
+        },
+        {
+          "s": "WHITE / 23",
+          "ok": false
+        },
+        {
+          "s": "WHITE / 23.5",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 24",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 24.5",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 25",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 25.5",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 26",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 26.5",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 27",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 27.5",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 28.5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 캔버스",
+      "it": "sneaker",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25920",
+      "krTitle": "CORPORATE DECK SHOES (BLACK)",
+      "checkedAt": "2026-12-27",
+      "krSale": 96600,
+      "krSaleAt": "2026-12-27",
+      "od": {
+        "p": 90000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsp253-90002b?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "PERTEX QUANTUM QUILTED CUBE BAG S",
+      "code": "FSP263-90020",
+      "cat": "가방",
+      "yen": 11000,
+      "kr": 158000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsp263-90020",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "TEAL BLUE",
+          "ok": true
+        },
+        {
+          "s": "D.GRAY",
+          "ok": true
+        },
+        {
+          "s": "BLACK",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "나일론 100%",
+      "it": "bag",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28149",
+      "krTitle": "PERTEX® QUANTUM QUILTED CUBE BAG S (TEAL BLUE)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "FREE",
+          "가로12.5 · 높이19"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "od": {
+        "p": 106000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsp263-90020?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "PERTEX QUANTUM QUILTED CUBE BAG M",
+      "code": "FSP263-90021",
+      "cat": "가방",
+      "yen": 12100,
+      "kr": 173000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsp263-90021",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK",
+          "ok": true
+        },
+        {
+          "s": "TEAL BLUE",
+          "ok": true
+        },
+        {
+          "s": "D.GRAY",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "나일론 100%",
+      "it": "bag",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28152",
+      "krTitle": "PERTEX® QUANTUM QUILTED CUBE BAG M (BLACK)",
+      "checkedAt": "2026-12-27",
+      "ms": [
+        [
+          "FREE",
+          "가로22.5 · 높이14"
+        ]
+      ],
+      "spSrc": "프레시 서비스 공식몰",
+      "od": {
+        "p": 116000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsp263-90021?country=KR",
+        "d": "2026-12-27"
+      }
+    },
+    {
+      "brand": "FRESH SERVICE",
+      "name": "SIGNATURE 3-PACK SOCKS",
+      "code": "FSP263-90200B",
+      "cat": "액세서리",
+      "yen": 3850,
+      "kr": 56000,
+      "js": "프레시 서비스 일본 공식몰 정가 (세금 포함) · 한국에서 열면 해외용 원화 가격이 보일 수 있어요",
+      "jsrc": null,
+      "url": "https://freshservice.jp/products/fsp263-90200b",
+      "urlShop": "프레시 서비스 공식몰",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "IVxGRYxBLU",
+          "ok": true
+        },
+        {
+          "s": "WHTxYELxNVY",
+          "ok": true
+        },
+        {
+          "s": "WHTxGRYxBLK",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 75%, 폴리에스터 20%, 폴리우레탄 5%",
+      "it": "socks",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26471",
+      "krTitle": "SIGNATURE 3-PACK SOCKS (IV x GRY x BLU)",
+      "checkedAt": "2026-12-27",
+      "od": {
+        "p": 37000,
+        "s": 29000,
+        "u": "https://asia.freshservice.jp/products/fsp263-90200b?country=KR",
+        "d": "2026-12-27"
+      }
     }
   ],
   "checkedFrom": "2026-11-18"
