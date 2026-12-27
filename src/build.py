@@ -1039,11 +1039,11 @@ def write_hashed(assets_dir: Path, prefix: str, ext: str, content: str) -> str:
 # 주소 끝에 ?intro=1 을 붙이면 언제든 다시 볼 수 있다. 파일이 늦거나 없으면 어두운 덮개가 저절로 걷힌다.
 INTRO_HEAD = """<script>(function(){var q=/[?&]intro=1/.test(location.search),L;if(!/^\\/(index\\.html)?$/.test(location.pathname)||!/^(#\\/?)?$/.test(location.hash))return;if(!q){try{L=localStorage;if(L.getItem('jp_intro')||L.getItem('jp_hi'))return}catch(e){return}if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches||/bot|crawl|spider|slurp|yeti|lighthouse|preview/i.test(navigator.userAgent))return}
 var d=document.documentElement,A=window.__jpIntro={on:1};function off(){if(A.go)return;A.done=true;d.classList.remove('intro-on');window.dispatchEvent(new Event('jp-intro-end'))}d.classList.add('intro-on');var s=document.createElement('script');s.src='__SRC__';s.onload=function(){A.go=1};s.onerror=off;document.head.appendChild(s);setTimeout(off,2500)})();</script>
-<style>html.intro-on body::before{content:"";position:fixed;inset:0;z-index:9998;background:#1E1A2E}html.intro-on header.top .logo,html.intro-logo header.top .logo{opacity:0}
+<style>html.intro-on body::before{content:"";position:fixed;inset:0;z-index:9998;background:#0B0918}html.intro-on header.top .logo,html.intro-logo header.top .logo{opacity:0}
 #intro{position:fixed;inset:0;z-index:9999;overflow:hidden;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent}
 #intro canvas{display:block;width:100%;height:100%}
-#intro p{position:absolute;left:0;right:0;margin:0;padding:0 20px;text-align:center;color:#1E1A2E;font:700 20px/28px var(--font-system,sans-serif);letter-spacing:-.02em;pointer-events:none}
-#intro button{position:absolute;right:max(16px,env(safe-area-inset-right));top:max(16px,env(safe-area-inset-top));min-height:40px;padding:0 16px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(30,26,46,.72);color:#fff;font:600 14px/20px var(--font-system,sans-serif);cursor:pointer;transition:opacity .2s}
+#intro p{position:absolute;left:0;right:0;margin:0;padding:0 20px;text-align:center;color:#fff;font:600 20px/28px var(--font-system,sans-serif);letter-spacing:-.02em;pointer-events:none}
+#intro button{position:absolute;right:max(16px,env(safe-area-inset-right));top:max(16px,env(safe-area-inset-top));min-height:40px;padding:0 16px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(11,9,24,.55);color:#fff;font:600 14px/20px var(--font-system,sans-serif);cursor:pointer;transition:opacity .2s}
 #intro button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media (min-width:761px){#intro p{font-size:28px;line-height:36px}}</style>
 """
