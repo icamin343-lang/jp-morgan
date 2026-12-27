@@ -46,7 +46,10 @@ THRESHOLD = 0.20     # 이보다 크게 바뀌면 확인 필요
 KST = dt.timezone(dt.timedelta(hours=9))
 
 # 일본: 쇼피파이 매장 (공개 상품 정보 .js)
-JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp"}
+JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp",
+            "graphpaper-tokyo.com", "freshservice.jp"}
+# 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
+JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp"}
 # 일본: 상품 페이지의 가격 메타 태그만 읽는 매장. 같은 상품이 색상별 페이지로 나뉘어 재고는 읽지 않는다
 JP_META_HOSTS = {"store.toyo-enterprise.co.jp"}
 # 일본: 나나미카 공식몰. robots.txt 가 상품 페이지를 막지 않는다(12/27 확인). 품번이 같을 때만 믿는다
@@ -181,9 +184,10 @@ def _extract_stock(p: dict) -> list[dict]:
     out: list[dict] = []
     idx_by_s: dict[str, int] = {}
     for v in variants:
-        raw_title = " ".join(str(v.get("title") or "").split())
         o1 = " ".join(str(v.get("option1") or "").split())
         o2 = " ".join(str(v.get("option2") or "").split())
+        # 세 번째 칸은 매장 안에서 쓰는 색 묶음이라 빼고 '색 / 사이즈'만 쓴다 (그라프페이퍼 공식몰)
+        raw_title = f"{o1} / {o2}" if v.get("option3") and o2 else " ".join(str(v.get("title") or "").split())
         if not raw_title and not o1:
             continue
         if (raw_title or o1).lower() == "default title":
@@ -270,6 +274,8 @@ def check_jp(item: dict) -> dict:
     st, final, body = fetch(base + ".js")
     if st != 200 or not body.lstrip().startswith("{"):
         return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
+    if host in JP_GEO_HOSTS and urllib.parse.urlparse(final or url).netloc != host:
+        return {"error": "일본 매장이 아닌 해외용 매장으로 넘어감"}
     try:
         p = json.loads(body)
         price = round(int(p["price"]) / 100)
