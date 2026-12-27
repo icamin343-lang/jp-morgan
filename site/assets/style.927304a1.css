@@ -2832,3 +2832,19 @@ html body .tabbar .fc{top:0;left:calc(50% + 8px);min-width:18px;height:18px;padd
   .cb .pct.lg small{flex-direction:row}
   .bt{padding:12px}.bt .ct{letter-spacing:-.02em;white-space:nowrap}
 }
+/* 1227 · 종류로 보기 */
+.kinds{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:16px}
+.kinds button{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 4px;border:1px solid var(--n-line);border-radius:16px;background:#fff;color:var(--n-ink);font:600 var(--t-subhead)/var(--t-subhead-lh) var(--font-system);white-space:nowrap;cursor:pointer}
+.kinds button:hover{background:var(--n-fill)}
+.kinds svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-kind{margin-top:12px}
+.rk-kind .frow{gap:8px;margin:0;padding:0}
+.rk-sub{margin-top:8px!important}
+.rk-kind .chip:hover{transform:none!important}
+html body .rk-sub .chip{min-height:32px;padding:0 12px!important;background:#fff!important;border:1px solid var(--n-lt)!important;color:var(--n-2)!important;font-weight:400!important}
+html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink)!important;font-weight:600!important}
+@media (max-width:760px){
+  .kinds{grid-template-columns:repeat(4,1fr) 1.3fr;gap:6px;margin-top:12px}
+  .kinds button{flex-direction:column;gap:4px;min-height:64px;padding:8px 0;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);letter-spacing:-.02em}
+}
+@media (max-width:350px){.kinds{grid-template-columns:repeat(4,1fr) 1.45fr;gap:4px}}
