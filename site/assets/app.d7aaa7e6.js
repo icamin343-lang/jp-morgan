@@ -795,7 +795,7 @@ function cardBrandItem(d, note){
     var krTxt = d.official === 'jp' ? '판매처 없음' : '확인 중';
     body = '<div class="rows">' +
       '<div class="row r-kr"><span class="rl"><span class="rl-pc">한국가</span><span class="rl-mb">한국가</span></span><strong class="rv-p" style="color:' + (d.official === 'jp' ? 'var(--n-ink)' : '#636366') + '">' + krTxt + '</strong></div>' +
-      (d.yen ? '<div class="row"><span class="rl"><span class="rl-pc">일본 정가</span><span class="rl-mb">일본 정가</span></span><span class="rv-p">¥' + d.yen.toLocaleString('ja-JP') + '</span></div>' : '') +
+      (d.yen ? '<div class="row' + (d.yen >= 1e6 ? ' r-long' : '') + '"><span class="rl"><span class="rl-pc">일본 정가</span><span class="rl-mb">일본 정가</span></span><span class="rv-p">¥' + d.yen.toLocaleString('ja-JP') + '</span></div>' : '') +
       (d.jp ? '<div class="row r-sv"><span class="rl" style="font-weight:600"><span class="rl-pc">' + jpcLabel(d) + '</span><span class="rl-mb">일본가' + (jpSub ? '<small class="rl-src">' + esc(jpSub) + '</small>' : '') + '</span></span><strong class="rv-p" style="font-weight:600">' + fmt(d.jp) + '원</strong></div>' : '') +
       '</div>';
   }
