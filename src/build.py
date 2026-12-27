@@ -1035,6 +1035,20 @@ def write_hashed(assets_dir: Path, prefix: str, ext: str, content: str) -> str:
     return f"/assets/{fname}"
 
 
+# 처음 온 사람에게만 한 번. 다시 온 사람(jp_intro·jp_hi 기록), 움직임을 줄인 기기, 검색 로봇, 다른 화면 주소는 건너뛴다.
+# 주소 끝에 ?intro=1 을 붙이면 언제든 다시 볼 수 있다. 파일이 늦거나 없으면 어두운 덮개가 저절로 걷힌다.
+INTRO_HEAD = """<script>(function(){var q=/[?&]intro=1/.test(location.search),L;if(!/^\\/(index\\.html)?$/.test(location.pathname)||!/^(#\\/?)?$/.test(location.hash))return;if(!q){try{L=localStorage;if(L.getItem('jp_intro')||L.getItem('jp_hi'))return}catch(e){return}if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches||/bot|crawl|spider|slurp|yeti|lighthouse|preview/i.test(navigator.userAgent))return}
+var d=document.documentElement,A=window.__jpIntro={on:1};function off(){if(A.go)return;A.done=true;d.classList.remove('intro-on');window.dispatchEvent(new Event('jp-intro-end'))}d.classList.add('intro-on');var s=document.createElement('script');s.src='__SRC__';s.onload=function(){A.go=1};s.onerror=off;document.head.appendChild(s);setTimeout(off,2500)})();</script>
+<style>html.intro-on body::before{content:"";position:fixed;inset:0;z-index:9998;background:#0B0918}html.intro-on header.top .logo,html.intro-logo header.top .logo{opacity:0}
+#intro{position:fixed;inset:0;z-index:9999;overflow:hidden;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent}
+#intro canvas{display:block;width:100%;height:100%}
+#intro p{position:absolute;left:0;right:0;margin:0;padding:0 20px;text-align:center;color:#fff;font:600 20px/28px var(--font-system,sans-serif);letter-spacing:-.02em;pointer-events:none}
+#intro button{position:absolute;right:max(16px,env(safe-area-inset-right));top:max(16px,env(safe-area-inset-top));min-height:40px;padding:0 16px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(11,9,24,.55);color:#fff;font:600 14px/20px var(--font-system,sans-serif);cursor:pointer;transition:opacity .2s}
+#intro button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (min-width:761px){#intro p{font-size:28px;line-height:36px}}</style>
+"""
+
+
 def build(skip_seo: bool = False) -> None:
     tpl = (SRC_DIR / "template.html").read_text(encoding="utf-8")
     sb_js = (SRC_DIR / "vendor" / "supabase.umd.js").read_text(encoding="utf-8")
@@ -1188,9 +1202,13 @@ def build(skip_seo: bool = False) -> None:
     if leftover:
         raise RuntimeError(f"치환되지 않은 플레이스홀더가 남아 있습니다: {leftover}")
 
-    (SITE_DIR / "index.html").write_text(
-        out.replace('<main id="app"></main>', f'<main id="app">{home_static_html(pj)}</main>', 1), encoding="utf-8"
-    )
+    # 첫 방문 인트로는 첫 화면(index.html)에만 넣는다. 스타일이 오기 전에 정해야 화면이 번쩍이지 않아 머리에 바로 적는다.
+    intro_url = write_hashed(assets_dir, "intro", "js", (SRC_DIR / "intro.js").read_text(encoding="utf-8"))
+    home = out.replace('<main id="app"></main>', f'<main id="app">{home_static_html(pj)}</main>', 1)
+    home = home.replace('<link rel="manifest"', INTRO_HEAD.replace("__SRC__", intro_url) + '<link rel="manifest"', 1)
+    if intro_url not in home:
+        raise RuntimeError("첫 화면에 인트로를 넣지 못했습니다.")
+    (SITE_DIR / "index.html").write_text(home, encoding="utf-8")
 
     # /p/{id}/ 통합 상세 페이지가 메인과 동일한 헤더·푸터·부트 스크립트를 공유하도록 추출
     m_body = re.search(r"<body>\s*(.*?)<main id=\"app\"></main>(.*?)\s*</body>", out, flags=re.S)

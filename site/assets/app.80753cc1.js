@@ -3550,6 +3550,7 @@ route(); favDot();
 var hiDone = /[?&](code|error|error_description)=/.test(location.search); /* 로그인하고 돌아온 때에는 띄우지 않는다 */
 function hiToday(){ var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
 function welcome(){
+  if (window.__jpIntro && !window.__jpIntro.done) return; /* 인트로가 끝난 뒤에 연다 */
   if (hiDone || routeKey() !== '#/' || document.querySelector('dialog[open], .drawer.open')) return;
   var seen = ''; try { seen = localStorage.getItem('jp_hi') || ''; } catch (e) {}
   if (seen === 'off' || seen === hiToday()) { hiDone = true; return; }
@@ -3584,6 +3585,7 @@ var hiReady = (function(){
   return Promise.race([fetch(hiPic()).then(function(r){ return r.blob(); }).catch(function(){}), new Promise(function(ok){ setTimeout(ok, 2500); })]);
 })();
 setTimeout(function(){ hiReady.then(welcome); }, 900);
+window.addEventListener('jp-intro-end', function(){ setTimeout(function(){ hiReady.then(welcome); }, 1200); });
 window.addEventListener('hashchange', function(){ setTimeout(welcome, 900); });
 window.__jpApplyFx = function(newFx){
   if (!newFx || !(Number(newFx.rate) >= 500 && Number(newFx.rate) <= 1500)) return;
