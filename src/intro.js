@@ -183,7 +183,7 @@
   }
   function start() {
     if (done || !P || !P.addPath || !window.DOMMatrix) { root.classList.remove('intro-on'); API.done = true; window.dispatchEvent(new Event('jp-intro-end')); return; }
-    box = document.createElement('div'); box.id = 'intro'; box.setAttribute('role', 'region'); box.setAttribute('aria-label', '키라키라 시작 화면');
+    API.played = true; box = document.createElement('div'); box.id = 'intro'; box.setAttribute('role', 'region'); box.setAttribute('aria-label', '키라키라 시작 화면');
     box.innerHTML = '<canvas aria-hidden="true"></canvas><p><span class="ib">일본에서 사면</span> <span class="ib">얼마나 아낄까요?</span></p><button type="button">건너뛰기</button>';
     cv = box.firstChild; c = cv.getContext('2d'); cap = box.querySelector('p'); skip = box.querySelector('button'); document.body.appendChild(box);
     build(); cap.style.opacity = 0;
