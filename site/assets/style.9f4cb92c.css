@@ -1174,7 +1174,9 @@ small{font-size:var(--t-caption);line-height:var(--t-caption-lh)}
 .gd .n{font-size:var(--t-large);line-height:var(--t-large-lh)}
 .dname{font-size:clamp(var(--t-large),3.2vw,32px);line-height:max(var(--t-large-lh),1.1em);font-family:var(--font-system)!important;font-weight:600 !important}
 .cb .nm{font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:600;color:var(--n-ink)}
-.cb .nm-orig{display:block;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:400;color:var(--n-3);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cb .nm-orig{display:block;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:400;color:var(--n-3);margin-top:2px}
+/* 휴대폰의 좁은 카드에서는 한글 이름만. 영어 원래 이름은 상품 화면에 모두 나온다 */
+@media (max-width:600px){.cb .nm-orig{display:none}}
 .band .cb .nm-orig{color:var(--n-lt)}
 .cb .pct{font-size:var(--t-large);line-height:var(--t-large-lh);color:var(--red-txt)}
 .cb .pct small{font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}

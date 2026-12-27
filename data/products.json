@@ -11269,6 +11269,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Garment Dyed Down Jacket",
+      "name_ko": "가먼트 다이드 다운 재킷",
       "code": "GM263-30290",
       "cat": "재킷",
       "yen": 93500,
@@ -11332,6 +11333,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Fulled Wool Twill Flight Jacket",
+      "name_ko": "축융 울 트윌 플라이트 재킷",
       "code": "GU263-30411",
       "cat": "재킷",
       "yen": 82500,
@@ -11970,6 +11972,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Cow Leather Raglan Blouson",
+      "name_ko": "소가죽 래글런 블루종",
       "code": "GU263-30320",
       "cat": "재킷",
       "yen": 143000,
@@ -12020,6 +12023,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Scale Off Wool Jacket",
+      "name_ko": "스케일 오프 울 재킷",
       "code": "GM263-20186B",
       "cat": "재킷",
       "yen": 77000,
@@ -12655,6 +12659,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Lamb Leather Track Jacket",
+      "name_ko": "램 레더 트랙 재킷",
       "code": "GM261-30404",
       "cat": "재킷",
       "yen": 132000,
@@ -12800,6 +12805,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Wool Smooth Flannel Track Blouson",
+      "name_ko": "울 스무스 플란넬 트랙 블루종",
       "code": "GU253-30220B",
       "cat": "재킷",
       "yen": 63800,
@@ -12883,6 +12889,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "PERTEX UNLIMITED Quilted Liner Jacket",
+      "name_ko": "퍼텍스 언리미티드 퀼팅 라이너 재킷",
       "code": "GM253-30394",
       "cat": "재킷",
       "yen": 39600,
@@ -12936,6 +12943,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Wool Boa Zip-Up Blouson",
+      "name_ko": "울 보아 집업 블루종",
       "code": "GU253-30474",
       "cat": "재킷",
       "yen": 57200,
@@ -13204,6 +13212,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Sheep Leather Track Blouson",
+      "name_ko": "양가죽 트랙 블루종",
       "code": "GM253-30445",
       "cat": "재킷",
       "yen": 132000,
@@ -13599,6 +13608,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Scale Off Wool Balmacaan Coat",
+      "name_ko": "스케일 오프 울 발마칸 코트",
       "code": "GM253-10170B",
       "cat": "코트",
       "yen": 107800,
@@ -13646,6 +13656,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "PERTEX-SHIELD Reversible Hooded Down",
+      "name_ko": "퍼텍스 쉴드 리버시블 후드 다운",
       "code": "GM233-20274C",
       "cat": "재킷",
       "yen": 90200,
@@ -14061,6 +14072,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Wooly Cotton Twill Single Jacket",
+      "name_ko": "울리 코튼 트윌 싱글 재킷",
       "code": "GM251-20072B",
       "cat": "재킷",
       "yen": 59400,
@@ -14294,6 +14306,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Cotton Double Serge Jacket",
+      "name_ko": "코튼 더블 서지 재킷",
       "code": "GM263-20450",
       "cat": "재킷",
       "yen": 45100,
@@ -14429,6 +14442,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Garment Dyed Typewriter Oversized Jacket",
+      "name_ko": "가먼트 다이드 타이프라이터 오버사이즈 재킷",
       "code": "GU263-20122B",
       "cat": "재킷",
       "yen": 58300,
@@ -15022,6 +15036,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Sheep Mouton Aviator Jacket",
+      "name_ko": "양털 무통 에이비에이터 재킷",
       "code": "GU243-20080",
       "cat": "재킷",
       "yen": 209000,
@@ -15513,6 +15528,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "SIDOGRAS Stripe L/S Oversized Regular Collar Shirt",
+      "name_ko": "시도그라스 스트라이프 긴소매 오버사이즈 셔츠",
       "code": "GM254-50025STB",
       "cat": "셔츠",
       "yen": 28600,
@@ -15555,6 +15571,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Pique Velour Jersey Half Zip Sweatshirt",
+      "name_ko": "피케 벨루어 저지 하프집 스웨트셔츠",
       "code": "GM263-70254",
       "cat": "스웨트",
       "yen": 27500,
@@ -15616,6 +15633,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Tri Spun Border L/S Tee",
+      "name_ko": "트라이스펀 보더 긴소매 티셔츠",
       "code": "GU261-70121B",
       "cat": "티셔츠",
       "yen": 22000,
@@ -16849,6 +16867,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Oxford L/S Oversized B.D Shirt",
+      "name_ko": "옥스퍼드 긴소매 오버사이즈 버튼다운 셔츠",
       "code": "GM263-50021B",
       "cat": "셔츠",
       "yen": 23100,
@@ -16934,6 +16953,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "High Count Regular Collar Round Cut Oversized Shirt",
+      "name_ko": "하이 카운트 라운드 컷 오버사이즈 셔츠",
       "code": "GU271-50030B",
       "cat": "셔츠",
       "yen": 28600,
@@ -17101,6 +17121,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Wool Smooth Flannel Oversized Regular Collar Shirt",
+      "name_ko": "울 스무스 플란넬 오버사이즈 셔츠",
       "code": "GU263-50521B",
       "cat": "셔츠",
       "yen": 33000,
@@ -17151,6 +17172,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "High Count Regular Collar Round Cut Shirt",
+      "name_ko": "하이 카운트 라운드 컷 셔츠",
       "code": "GM263-50032B",
       "cat": "셔츠",
       "yen": 28600,
@@ -17867,6 +17889,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Cotton Pique Jersey S/S Skipper Polo",
+      "name_ko": "코튼 피케 저지 반소매 스키퍼 폴로",
       "code": "GU261-70416",
       "cat": "티셔츠",
       "yen": 19800,
@@ -17920,6 +17943,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Narrow Border L/S Tee",
+      "name_ko": "내로 보더 긴소매 티셔츠",
       "code": "GU253-70121B",
       "cat": "티셔츠",
       "yen": 18700,
@@ -18041,6 +18065,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Broad Regular Collar Shirt",
+      "name_ko": "브로드 레귤러 칼라 셔츠",
       "code": "GM263-50005B",
       "cat": "셔츠",
       "yen": 26400,
@@ -18130,6 +18155,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Ultra Compact Terry Crew Neck Sweater",
+      "name_ko": "울트라 콤팩트 테리 크루넥 스웨터",
       "code": "GM233-70142",
       "cat": "스웨트",
       "yen": 26400,
@@ -18182,6 +18208,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Broad L/S Oversized Regular Collar Shirt",
+      "name_ko": "브로드 긴소매 오버사이즈 레귤러 칼라 셔츠",
       "code": "GM263-50001B",
       "cat": "셔츠",
       "yen": 28600,
@@ -18577,6 +18604,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Broad L/S Oversized Band Collar Shirt",
+      "name_ko": "브로드 긴소매 오버사이즈 밴드 칼라 셔츠",
       "code": "GM263-50002B",
       "cat": "셔츠",
       "yen": 28600,
@@ -18648,6 +18676,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Oxford L/S B.D Box Shirt",
+      "name_ko": "옥스퍼드 긴소매 버튼다운 박스 셔츠",
       "code": "GM261-50020B",
       "cat": "셔츠",
       "yen": 22000,
@@ -18754,6 +18783,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Linen L/S Oversized Band Collar Shirt",
+      "name_ko": "리넨 긴소매 오버사이즈 밴드 칼라 셔츠",
       "code": "GM242-50031B",
       "cat": "셔츠",
       "yen": 27500,
@@ -18803,6 +18833,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "PERTEX QUANTUM AIR Ripstop Regular Collar Pullover",
+      "name_ko": "퍼텍스 퀀텀 에어 립스톱 풀오버 셔츠",
       "code": "GM241-50056",
       "cat": "티셔츠",
       "yen": 30800,
@@ -19097,6 +19128,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Oxford Oversized B.D Pullover Shirt",
+      "name_ko": "옥스퍼드 오버사이즈 버튼다운 풀오버 셔츠",
       "code": "GM233-50025B",
       "cat": "셔츠",
       "yen": 22000,
@@ -19339,6 +19371,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Silicon Poplin Oversized Regular Collar Shirt",
+      "name_ko": "실리콘 포플린 오버사이즈 셔츠",
       "code": "GM261-50180",
       "cat": "셔츠",
       "yen": 30800,
@@ -20416,6 +20449,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Wool Smooth Flannel Easy Wide Pants",
+      "name_ko": "울 스무스 플란넬 이지 와이드 팬츠",
       "code": "GU263-40523B",
       "cat": "팬츠",
       "yen": 35200,
@@ -20654,6 +20688,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Cotton Double Serge Two Tuck Pants",
+      "name_ko": "코튼 더블 서지 투턱 팬츠",
       "code": "GM263-40452",
       "cat": "팬츠",
       "yen": 37400,
@@ -20716,6 +20751,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Scale Off Wool Tapered Trousers",
+      "name_ko": "스케일 오프 울 테이퍼드 트라우저",
       "code": "GM253-40173B",
       "cat": "팬츠",
       "yen": 39600,
@@ -20807,6 +20843,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Scale Off Wool Wide Slacks",
+      "name_ko": "스케일 오프 울 와이드 슬랙스",
       "code": "GM271-40195B",
       "cat": "팬츠",
       "yen": 41800,
@@ -20898,6 +20935,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Westpoint Chino Wide Tapered Trousers",
+      "name_ko": "웨스트포인트 치노 와이드 테이퍼드 트라우저",
       "code": "GM263-40166B",
       "cat": "팬츠",
       "yen": 26400,
@@ -22554,6 +22592,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Wooly Cotton Twill Wide Tapered Slacks",
+      "name_ko": "울리 코튼 트윌 와이드 테이퍼드 슬랙스",
       "code": "GM251-40073B",
       "cat": "팬츠",
       "yen": 37400,
@@ -22600,6 +22639,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Selvage Denim Two Tuck Wide Pants",
+      "name_ko": "셀비지 데님 투턱 와이드 팬츠",
       "code": "GL233-40189RB",
       "cat": "데님",
       "yen": 26400,
@@ -22896,6 +22936,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Colorfast Denim Two Tuck Tapered Pants",
+      "name_ko": "컬러패스트 데님 투턱 테이퍼드 팬츠",
       "code": "GU241-40216B",
       "cat": "데님",
       "yen": 29700,
@@ -23468,6 +23509,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "PUMA for Graphpaper H-STREET",
+      "name_ko": "푸마 × 그라프페이퍼 H-스트리트",
       "code": "GU263-90500",
       "cat": "신발",
       "yen": 16500,
@@ -23528,6 +23570,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "REPRODUCTION OF FOUND For GP RUSSIAN MILITARY TRAINER",
+      "name_ko": "러시안 밀리터리 트레이너",
       "code": "GU251-90340",
       "cat": "신발",
       "yen": 35200,
@@ -23594,6 +23637,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Blankof for GP Medium Crescent Bag",
+      "name_ko": "블랭코브 미디엄 크레센트 백",
       "code": "GU263-90513",
       "cat": "가방",
       "yen": 28600,
@@ -23631,6 +23675,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Blankof for GP Large Crescent Bag",
+      "name_ko": "블랭코브 라지 크레센트 백",
       "code": "GU263-90512",
       "cat": "가방",
       "yen": 30800,
@@ -23853,6 +23898,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Scale Off Wool Necktie",
+      "name_ko": "스케일 오프 울 넥타이",
       "code": "GU261-90178B",
       "cat": "액세서리",
       "yen": 14300,
@@ -23901,6 +23947,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "PERTEX QUANTUM AIR Neck Warmer",
+      "name_ko": "퍼텍스 퀀텀 에어 넥워머",
       "code": "GU253-90438",
       "cat": "액세서리",
       "yen": 11000,
@@ -23944,6 +23991,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Mercerized Fine Wool Snood",
+      "name_ko": "머서라이즈드 파인 울 스누드",
       "code": "GU253-90468",
       "cat": "액세서리",
       "yen": 13200,
@@ -26902,6 +26950,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "LIGHT MELTON OVERSIZED COAT",
+      "name_ko": "라이트 멜턴 오버사이즈 코트",
       "code": "CC-LIGHT-MELTON-OVERSIZED-COAT",
       "cat": "코트",
       "yen": 107800,
@@ -32679,6 +32728,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Melange Herringbone Trench Coat",
+      "name_ko": "멜란지 헤링본 트렌치코트",
       "code": "GM261-10330",
       "cat": "코트",
       "yen": 93500,
@@ -32746,6 +32796,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Melange Herringbone Sack Jacket",
+      "name_ko": "멜란지 헤링본 쌕 재킷",
       "code": "GM261-20331",
       "cat": "재킷",
       "yen": 74800,
@@ -32829,6 +32880,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Solotex Twill Oversized Coat",
+      "name_ko": "솔로텍스 트윌 오버사이즈 코트",
       "code": "GU263-10175B",
       "cat": "코트",
       "yen": 74800,
@@ -32887,6 +32939,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "High Density Drivers Knit Vest",
+      "name_ko": "하이 덴시티 드라이버스 니트 베스트",
       "code": "GU253-80262B",
       "cat": "니트",
       "yen": 50600,
@@ -32969,6 +33022,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "AZUMA Terry Pullover Polo Sweat",
+      "name_ko": "아즈마 테리 폴로 스웨트",
       "code": "GU263-70251B",
       "cat": "스웨트",
       "yen": 33000,
@@ -33055,6 +33109,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Hard Terry Crew Neck Sweat",
+      "name_ko": "하드 테리 크루넥 스웨트",
       "code": "GM263-70208B",
       "cat": "스웨트",
       "yen": 28600,
@@ -33105,6 +33160,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Hard Terry Sweat Pants",
+      "name_ko": "하드 테리 스웨트팬츠",
       "code": "GM263-70209B",
       "cat": "팬츠",
       "yen": 31900,
@@ -33153,6 +33209,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Dry Westpoint Barrel-Fit Belted Pants",
+      "name_ko": "드라이 웨스트포인트 배럴핏 벨티드 팬츠",
       "code": "CC-DRY-WESTPOINT-BARREL-FIT",
       "cat": "팬츠",
       "yen": 34100,
@@ -33220,6 +33277,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Westpoint Chino Wide Straight Trousers",
+      "name_ko": "웨스트포인트 치노 와이드 스트레이트 트라우저",
       "code": "CC-WESTPOINT-WIDE-STRAIGHT",
       "cat": "팬츠",
       "yen": 26400,
@@ -33285,6 +33343,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "REPRODUCTION OF FOUND for GP US NAVY MILITARY TRAINER",
+      "name_ko": "US 네이비 밀리터리 트레이너",
       "code": "GU261-90501",
       "cat": "신발",
       "yen": 35200,
@@ -33407,6 +33466,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Graphpaper Rib Socks",
+      "name_ko": "립 삭스",
       "code": "GU271-90312B",
       "cat": "액세서리",
       "yen": 1980,

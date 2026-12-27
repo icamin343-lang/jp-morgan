@@ -278,7 +278,7 @@ def write_posts(posts: list[dict], pj: dict, spa_ctx: dict[str, str]) -> list[tu
     for p in posts:
         url = f"{SITE_URL}/read/{p['slug']}/"
         links = "".join(
-            f'<li><a href="/p/{i}/">{esc(ko[pj["items"][i]["brand"]])} {esc(pj["items"][i]["name"])}</a></li>' for i in p["items"]
+            f'<li><a href="/p/{i}/">{esc(ko[pj["items"][i]["brand"]])} {esc(title_of(pj["items"][i]))}</a></li>' for i in p["items"]
         )
         body = (
             f'<div class="wrap rdpg"><article><header class="rd-h"><h1>{esc(p["title"])}</h1></header>'
@@ -443,6 +443,11 @@ def is_fair(it: dict, cv: dict, today: str, updated: str) -> bool:
     except ValueError:
         return True
     return not (days >= 30 or (on_sale and days > 7))
+
+
+def title_of(it: dict) -> str:
+    """화면과 검색 결과에 크게 보여 줄 이름. 한글 이름(name_ko)이 있으면 그것, 없으면 매장 이름(name)."""
+    return str(it.get("name_ko") or it["name"])
 
 
 def code_of(it: dict) -> str:
@@ -685,7 +690,7 @@ def generate_seo_pages(
             elif it.get("jpSoldOut") is True:
                 sub_txt += " · 일본 온라인 품절"
             rows_html.append(
-                f'<a class="it" href="/p/{idx}/"><div><strong>{esc(it["name"])}</strong>'
+                f'<a class="it" href="/p/{idx}/"><div><strong>{esc(title_of(it))}</strong>'
                 f'<small>{"품번 " + esc(code_of(it)) + " · " if code_of(it) else ""}{esc(sub_txt)}</small></div>{badge}</a>'
             )
 
@@ -759,7 +764,7 @@ def generate_seo_pages(
         out_dir.mkdir(parents=True, exist_ok=True)
         if spa_ctx:
             ssr_rows = "".join(
-                f'<li><a href="/p/{idx}/">{esc(it["name"])}</a> — {"품번 " + esc(code_of(it)) + " · " if code_of(it) else ""}'
+                f'<li><a href="/p/{idx}/">{esc(title_of(it))}</a> — {"품번 " + esc(code_of(it)) + " · " if code_of(it) else ""}'
                 + (
                     f"한국 {fmt_won(compare_vals(it, rate, usd)['krb'])}원 → 일본 {fmt_won(jp)}원"
                     if (jp and it.get("kr"))
@@ -841,20 +846,20 @@ def generate_seo_pages(
 
         if both and save is not None and pct is not None:
             if save > 0:
-                title = f"{bko} {it['name']} 일본 면세가 {fmt_won(jp)}원 ({js_round(pct)}% 절약) — 키라키라"
-                desc = f"{bko} {it['name']}{code_txt} 한국가 {fmt_won(krb)}원 vs 일본 면세 환급가 {fmt_won(jp)}원(¥{yen:,} ÷ 1.1){duty_note}. 일본에서 사면 {fmt_won(save)}원({js_round(pct)}%) 절약."
+                title = f"{bko} {title_of(it)} 일본 면세가 {fmt_won(jp)}원 ({js_round(pct)}% 절약) — 키라키라"
+                desc = f"{bko} {title_of(it)}{code_txt} 한국가 {fmt_won(krb)}원 vs 일본 면세 환급가 {fmt_won(jp)}원(¥{yen:,} ÷ 1.1){duty_note}. 일본에서 사면 {fmt_won(save)}원({js_round(pct)}%) 절약."
                 ban = f'<div class="ban win"><b>일본에서 사면 {fmt_won(save)}원 절약{duty_note}</b><span>{js_round(pct)}% 절약</span></div>'
             else:
-                title = f"{bko} {it['name']} 한국·일본 가격 비교 — 키라키라"
-                desc = f"{bko} {it['name']}{code_txt} 한국가 {fmt_won(krb)}원 vs 일본 면세 환급가 {fmt_won(jp)}원{duty_note}. 한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다."
+                title = f"{bko} {title_of(it)} 한국·일본 가격 비교 — 키라키라"
+                desc = f"{bko} {title_of(it)}{code_txt} 한국가 {fmt_won(krb)}원 vs 일본 면세 환급가 {fmt_won(jp)}원{duty_note}. 한국에서 사는 편이 {fmt_won(-save)}원 저렴합니다."
                 ban = f'<div class="ban lose"><b>한국에서 사는 편이 {fmt_won(-save)}원 저렴해요</b><span>한국 저렴</span></div>'
         elif jp:
-            title = f"{bko} {it['name']} 일본 면세 환급가 {fmt_won(jp)}원 — 키라키라"
-            desc = f"{bko} {it['name']}{code_txt} 일본 정가 ¥{yen:,}, 면세 환급 후 {fmt_won(jp)}원. 국내 판매처 및 일본 매장 안내."
+            title = f"{bko} {title_of(it)} 일본 면세 환급가 {fmt_won(jp)}원 — 키라키라"
+            desc = f"{bko} {title_of(it)}{code_txt} 일본 정가 ¥{yen:,}, 면세 환급 후 {fmt_won(jp)}원. 국내 판매처 및 일본 매장 안내."
             ban = f'<div class="ban jp"><b>일본가 {fmt_won(jp)}원</b><span>면세 환급 후</span></div>'
         else:
-            title = f"{bko} {it['name']} 가격 비교 — 키라키라"
-            desc = f"{bko} {it['name']}{code_txt} 한국 판매가 {fmt_won(kr or 0)}원 및 일본 매장 정보."
+            title = f"{bko} {title_of(it)} 가격 비교 — 키라키라"
+            desc = f"{bko} {title_of(it)}{code_txt} 한국 판매가 {fmt_won(kr or 0)}원 및 일본 매장 정보."
             ban = '<div class="ban jp"><b>일본가 확인 중</b><span>정보 안내</span></div>'
 
         is_jp_only_item = (b.get("official") == "jp") and not kr
@@ -917,7 +922,7 @@ def generate_seo_pages(
             )
             photo_html = (
                 f'<div class="pframe hasph{bg_cls}">'
-                f'<img class="pimg" src="{esc(shopify_sized(ph_url, 900))}" alt="{esc(bko)} {esc(it["name"])}" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'fb-on\')">'
+                f'<img class="pimg" src="{esc(shopify_sized(ph_url, 900))}" alt="{esc(bko)} {esc(title_of(it))}" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'fb-on\')">'
                 f"{cap_html}{fb_inner}</div>"
             )
         else:
@@ -930,7 +935,7 @@ def generate_seo_pages(
             for sidx, sit in siblings:
                 spct = compare_vals(sit, rate, usd)["pct"]
                 sib_rows.append(
-                    f'<a class="it" href="/p/{sidx}/"><div><strong>{esc(sit["name"])}</strong>'
+                    f'<a class="it" href="/p/{sidx}/"><div><strong>{esc(title_of(sit))}</strong>'
                     f'<small>{"품번 " + esc(code_of(sit)) if code_of(sit) else esc(sit.get("cat", ""))}</small></div>'
                     + (f"<em>{js_round(spct)}% 절약</em>" if (spct and spct > 0) else '<em style="color:#595959">비교 보기</em>')
                     + "</a>"
@@ -944,12 +949,12 @@ def generate_seo_pages(
         )
 
         body = (
-            f'<div class="bc"><a href="/">홈</a> › <a href="/b/{esc(bslug)}/">{esc(bko)}</a> › {esc(it["name"])}</div>'
+            f'<div class="bc"><a href="/">홈</a> › <a href="/b/{esc(bslug)}/">{esc(bko)}</a> › {esc(title_of(it))}</div>'
             '<article class="dtop">'
             '<div class="card">'
             f"{photo_html}"
             + (f'<div class="brand-row"><img src="/{esc(logo_path)}" alt="{esc(bkey)} 로고"><span class="pill">{esc(it.get("cat",""))}</span></div>' if logo_path else f'<div class="brand-row"><span class="pill">{esc(bko)} · {esc(it.get("cat",""))}</span></div>')
-            + f'<h1>{esc(it["name"])}</h1>'
+            + f'<h1>{esc(title_of(it))}</h1>'
             f'<div class="meta">{esc(bko)} · {esc(bkey)}{" · 품번 " + esc(code_of(it).upper()) if code_of(it) else ""}'
             + (f' · 소재 {esc(it["mat"])}' if it.get("mat") else "")
             + "</div></div>"
@@ -980,7 +985,7 @@ def generate_seo_pages(
         product_ld: dict = {
             "@context": "https://schema.org",
             "@type": "Product",
-            "name": f"{bko} {it['name']}",
+            "name": f"{bko} {title_of(it)}",
             **({"sku": code_of(it)} if code_of(it) else {}),
             "brand": {"@type": "Brand", "name": bkey},
             "category": it.get("cat") or "의류",
@@ -1003,7 +1008,7 @@ def generate_seo_pages(
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "홈", "item": f"{SITE_URL}/"},
                     {"@type": "ListItem", "position": 2, "name": bko, "item": f"{SITE_URL}/b/{bslug}/"},
-                    {"@type": "ListItem", "position": 3, "name": it["name"], "item": purl},
+                    {"@type": "ListItem", "position": 3, "name": title_of(it), "item": purl},
                 ],
             },
         ]
@@ -1011,7 +1016,7 @@ def generate_seo_pages(
         if spa_ctx:
             # 검색봇·JS 미실행 환경용 시맨틱 정적 요약 (브라우저에서는 즉시 동일 주소 /p/{idx}/에서 전체 인터랙티브 상세로 교체됨)
             sib_links = "".join(
-                f'<li><a href="/p/{sidx}/">{esc(sit["name"])}{" (" + esc(code_of(sit).upper()) + ")" if code_of(sit) else ""}</a></li>'
+                f'<li><a href="/p/{sidx}/">{esc(title_of(sit))}{" (" + esc(code_of(sit).upper()) + ")" if code_of(sit) else ""}</a></li>'
                 for sidx, sit in siblings
             )
             kr_txt = (
@@ -1035,15 +1040,15 @@ def generate_seo_pages(
                 )
             )
             ssr_img = (
-                f'<img src="{esc(shopify_sized(ph_url, 900))}" alt="{esc(bko)} {esc(it["name"])}" loading="eager" decoding="async" referrerpolicy="no-referrer" style="max-width:360px;width:100%;height:auto;border-radius:16px;background:#F4F4F4;object-fit:contain;margin:12px 0">'
+                f'<img src="{esc(shopify_sized(ph_url, 900))}" alt="{esc(bko)} {esc(title_of(it))}" loading="eager" decoding="async" referrerpolicy="no-referrer" style="max-width:360px;width:100%;height:auto;border-radius:16px;background:#F4F4F4;object-fit:contain;margin:12px 0">'
                 if ph_url
                 else ""
             )
             ssr_body = (
                 '<div class="wrap" style="padding-top:24px;padding-bottom:48px">'
-                f'<p style="font-size:14px;color:#595959;margin:0 0 12px"><a href="/">홈</a> › <a href="/b/{esc(bslug)}/">{esc(bko)}</a> › {esc(it["name"])}</p>'
-                f'<article><h1 style="margin:0 0 8px;font-size:28px;line-height:1.25">{esc(bko)} {esc(it["name"])}</h1>'
-                f'<p style="margin:0 0 12px;color:#595959">{esc(bko)} · {esc(bkey)}{" · 품번 " + esc(code_of(it).upper()) if code_of(it) else ""}</p>'
+                f'<p style="font-size:14px;color:#595959;margin:0 0 12px"><a href="/">홈</a> › <a href="/b/{esc(bslug)}/">{esc(bko)}</a> › {esc(title_of(it))}</p>'
+                f'<article><h1 style="margin:0 0 8px;font-size:28px;line-height:1.25">{esc(bko)} {esc(title_of(it))}</h1>'
+                f'<p style="margin:0 0 12px;color:#595959">{esc(bko)} · {esc(bkey)}{" · " + esc(it["name"]) if it.get("name_ko") else ""}{" · 품번 " + esc(code_of(it).upper()) if code_of(it) else ""}</p>'
                 f"{ssr_img}"
                 f'<p style="font-size:18px;font-weight:700;margin:12px 0">{esc(sum_txt)}</p>'
                 f'<ul style="padding-left:18px;line-height:1.8"><li>{kr_txt}</li><li>{jp_txt}</li></ul>'
