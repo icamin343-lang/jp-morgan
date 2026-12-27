@@ -864,7 +864,7 @@ def generate_seo_pages(
 
         is_jp_only_item = (b.get("official") == "jp") and not kr
         kr_lbl = "한국가"
-        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"일본 공식몰 한국 배송가 · 배송비 약 {fmt_won(it['od'].get('s') or 0)}원 포함 · 국내 매장보다 쌈" if cv["od_low"] else f"한국 {'편집샵' if '편집샵' in str(it.get('ks') or '') else '공식몰'} 할인가{' (' + fmt_date_kr(str(it['krSaleAt'])) + ' 확인)' if it.get('krSaleAt') else ''} · 정가 {fmt_won(kr)}원{' · ' + it['krSaleNote'] if it.get('krSaleNote') else ''}" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준")) + (f" · {kr_color(it)} 색상 기준" if kr_color(it) and not cv["km_low"] and not cv["od_low"] else "") + (" · 국내 품절" if it.get("krSoldOut") and not cv["km_low"] and not cv["od_low"] else "")
+        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"일본 공식몰 한국 배송가 · 배송비 약 {fmt_won(it['od'].get('s') or 0)}원 포함 · 국내 매장보다 쌈" if cv["od_low"] else f"{kr_source(it)[0]} 할인가{' (' + fmt_date_kr(str(it['krSaleAt'])) + ' 확인)' if it.get('krSaleAt') else ''} · 정가 {fmt_won(kr)}원{' · ' + it['krSaleNote'] if it.get('krSaleNote') else ''}" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준") + (" · 지금 파는 가격과 다를 수 있어요" if kr_source(it)[1] else "")) + (f" · {kr_color(it)} 색상 기준" if kr_color(it) and not cv["km_low"] and not cv["od_low"] else "") + (" · 국내 품절" if it.get("krSoldOut") and not cv["km_low"] and not cv["od_low"] else "")
         kr_box = (
             f'<div class="box"><div class="lb">{esc(kr_lbl)}</div><div class="vl">{fmt_won(krb or 0)}원</div>'
             f'<div class="src">{esc(kr_src)}</div></div>'
@@ -1085,6 +1085,21 @@ def write_hashed(assets_dir: Path, prefix: str, ext: str, content: str) -> str:
 
 # 처음 온 사람에게만 한 번. 다시 온 사람(jp_intro·jp_hi 기록), 움직임을 줄인 기기, 검색 로봇, 다른 화면 주소는 건너뛴다.
 # 주소 끝에 ?intro=1 을 붙이면 언제든 다시 볼 수 있다. 파일이 늦거나 없으면 어두운 덮개가 저절로 걷힌다.
+def kr_source(it):
+    """한국가 출처의 짧은 이름과 지난 판매가(발매가)인지. template.html krSource 와 같은 규칙"""
+    ks = str(it.get("ks") or "")
+    for key, name in (("슬로우스테디", "슬로우스테디"), ("아이엠샵", "아이엠샵"), ("스컬프", "스컬프"), ("편집샵", "편집샵")):
+        if key in ks:
+            return name, False
+    if "KREAM" in ks:
+        if "발매가" in ks:
+            return "KREAM 발매가", True
+        return ("KREAM 스토어" if "스토어" in ks or "브랜드샵" in ks else "KREAM"), False
+    if "코오롱몰" in ks:
+        return "코오롱몰", False
+    return ("공식몰" if "공식" in ks else "국내 판매처"), False
+
+
 INTRO_HEAD = """<script>(function(){var q=/[?&]intro=1/.test(location.search),L;if(!/^\\/(index\\.html)?$/.test(location.pathname)||!/^(#\\/?)?$/.test(location.hash))return;if(!q){try{L=localStorage;if(L.getItem('jp_intro')||L.getItem('jp_hi'))return}catch(e){return}if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches||/bot|crawl|spider|slurp|yeti|lighthouse|preview/i.test(navigator.userAgent))return}
 var d=document.documentElement,A=window.__jpIntro={on:1};function off(){if(A.go)return;A.done=true;d.classList.remove('intro-on');window.dispatchEvent(new Event('jp-intro-end'))}d.classList.add('intro-on');var s=document.createElement('script');s.src='__SRC__';s.onload=function(){A.go=1};s.onerror=off;document.head.appendChild(s);setTimeout(off,2500)})();</script>
 <style>html.intro-on body::before{content:"";position:fixed;inset:0;z-index:9998;background:#0B0918}html.intro-on header.top .logo,html.intro-logo header.top .logo{opacity:0}
