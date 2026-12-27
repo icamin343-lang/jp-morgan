@@ -1779,7 +1779,7 @@ nav.menu a.has-new::after{content:"";position:absolute;top:0;right:-9px;width:7p
 .rd-i{margin-top:16px}
 /* 여러 브랜드가 섞이는 화면(글, 내 여행, 받은 리스트)에서만 카드에 브랜드 이름을 적는다 */
 .cbn{display:none}
-.rdpg .cbn,.trippg .bp-cell .cbn{display:block;margin-bottom:2px;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;color:var(--n-2)}
+.kr-picks .cbn,.rdpg .cbn,.trippg .bp-cell .cbn{display:block;margin-bottom:2px;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;color:var(--n-2)}
 .rdpg .bp-cell .bk,.trippg .bp-cell .bk{display:none}
 .rd-a{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:32px}
 .rdh .rd-c{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:32px;border-radius:22px;background:var(--n-fill);color:var(--n-ink);text-decoration:none}
@@ -2957,6 +2957,26 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
 .gn-bar + .brands{margin-top:16px}
 .gn-bar + .brands:empty{display:none}
 /* 비교 카드: 판매처 길이와 무관하게 금액의 오른쪽 끝을 맞춘다. */
+.kr-picks{border-top:1px solid var(--n-line)}
+.kr-picks .bp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:940px}
+.kr-picks .note{margin-top:14px;word-break:keep-all}
+.kr-picks .morebtn{margin-top:22px}
+.kr-picks .home-calc{max-width:600px;margin-top:8px}
+.kr-picks .home-calc p{margin:4px 0;line-height:1.6;word-break:keep-all}
+.kr-picks:not(.kr-preview){padding-bottom:40px}
+.kr-picks .kr-check{margin-top:auto;padding-top:6px}
+.kr-check{display:block;color:var(--n-3);font-size:var(--t-caption);line-height:1.5;margin-top:6px;word-break:keep-all}
+.bp-grid .card .cb>.price-result{margin-top:auto;padding-top:8px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;color:var(--n-ink);font-weight:600;font-size:var(--t-footnote);line-height:1.45;word-break:keep-all}
+.price-result b{font-weight:600;font-size:var(--t-subhead);font-variant-numeric:tabular-nums}
+.price-result.muted,.price-result.muted b{color:var(--n-2);font-weight:500}
+.price-result span{padding:3px 7px;background:var(--n-fill);border-radius:8px}
+.price-result.muted span{padding:0;background:transparent}
+.price-hint{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--n-line);color:var(--n-2);font-size:var(--t-footnote);line-height:1.55;word-break:keep-all}
+.price-hint:empty{display:none}
+@media(max-width:760px){
+  .kr-picks .bp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kr-preview .bp-cell:nth-child(n+3){display:none}
+}
 .bp-grid .bp-cell{min-width:0;container-type:inline-size}
 .bp-grid .bp-cell .cb .nm{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
 .bp-grid .bp-cell .cb .rows{margin-top:8px;padding-top:8px;border-top:1px solid var(--n-line);gap:6px;font-variant-numeric:tabular-nums}
