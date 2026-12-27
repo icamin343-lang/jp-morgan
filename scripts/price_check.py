@@ -49,6 +49,8 @@ KST = dt.timezone(dt.timedelta(hours=9))
 JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp"}
 # 일본: 상품 페이지의 가격 메타 태그만 읽는 매장. 같은 상품이 색상별 페이지로 나뉘어 재고는 읽지 않는다
 JP_META_HOSTS = {"store.toyo-enterprise.co.jp"}
+# 일본: 나나미카 공식몰. robots.txt 가 상품 페이지를 막지 않는다(12/27 확인). 품번이 같을 때만 믿는다
+JP_NANAMICA = "www.nanamica.com"
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부"}
@@ -224,9 +226,42 @@ def check_jp_meta(item: dict) -> dict:
     return {"price": _num(m.group(1)), "soldOut": None}
 
 
+def parse_nanamica(body: str, code: str) -> dict:
+    """나나미카 공식몰 상품 페이지에서 세금 포함 가격과 색상·사이즈별 재고를 읽는다."""
+    m = re.search(r">\s*NUMBER\s*</dt>\s*<dd[^>]*>\s*([A-Z0-9-]+)\s*</dd>", body)
+    if not m or norm(m.group(1)) != norm(code):
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    m = re.search(r'id="price02_default">\s*([\d,]+)\s*</span>.{0,120}?tax included', body, re.S)
+    if not m:
+        return {"error": "일본 가격을 찾지 못함"}
+    out: dict = {"price": _num(m.group(1))}
+    stock: list[dict] = []
+    # 색상 이름 다음에 그 색상의 사이즈 목록이 이어진다
+    for part in re.split(r'variation_cart_pulldown-image_body_text">', body)[1:]:
+        color = re.match(r"\s*(?:[A-Z0-9]+\()?([^<()]+)\)?\s*<", part)
+        sel = re.search(r"<select[^>]*>(.*?)</select>", part, re.S)
+        if not color or not sel:
+            continue
+        for attrs, label in re.findall(r"<option([^>]*)>([^<]*)", sel.group(1)):
+            size = (label.split() or [""])[0]
+            if 'value=""' in attrs or not size or size == "SIZE":
+                continue
+            stock.append({"s": f"{htmlmod.unescape(color.group(1)).strip().upper()} / {size}", "ok": 'data-stock="on"' in attrs})
+    if not stock:
+        return {"error": "일본 재고 형식 이상"}
+    out["soldOut"] = not any(x["ok"] for x in stock)
+    out["stock"] = stock
+    return out
+
+
 def check_jp(item: dict) -> dict:
     url = item.get("url") or ""
     host = urllib.parse.urlparse(url).netloc
+    if host == JP_NANAMICA:
+        st, _final, body = fetch(url)
+        if st != 200:
+            return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
+        return parse_nanamica(body, item.get("code") or "")
     if host in JP_META_HOSTS and "/shopdetail/" in url:
         return check_jp_meta(item)
     if host not in JP_HOSTS:

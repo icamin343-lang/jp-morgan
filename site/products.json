@@ -3208,9 +3208,9 @@
       "cat": "셔츠",
       "yen": 39600,
       "kr": 558000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "IA",
       "mat": "면 100%",
       "sz": [
@@ -3233,8 +3233,8 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/finx-light-weather-chambray-shirt-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-s4503",
+      "urlShop": "COVERCHORD",
       "it": "shirt",
       "km": {
         "id": 819164,
@@ -3254,22 +3254,30 @@
         },
         {
           "s": "OLIVE BROWN / 4",
-          "ok": false
+          "ok": true
         },
         {
           "s": "OLIVE BROWN / 5",
+          "ok": true
+        },
+        {
+          "s": "OLIVE BROWN / 6",
           "ok": false
         },
         {
-          "s": "SAX BLUE / 3",
+          "s": "SAX / 3",
           "ok": false
         },
         {
-          "s": "SAX BLUE / 4",
+          "s": "SAX / 4",
           "ok": false
         },
         {
-          "s": "SAX BLUE / 5",
+          "s": "SAX / 5",
+          "ok": true
+        },
+        {
+          "s": "SAX / 6",
           "ok": false
         }
       ],
@@ -3547,14 +3555,14 @@
       "cat": "가방",
       "yen": 60500,
       "kr": 918000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "IA",
       "mat": "나일론 100%",
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/backpack-made-by-aeta-3",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-bg4503",
+      "urlShop": "COVERCHORD",
       "it": "backpack",
       "km": {
         "id": 601450,
@@ -3566,19 +3574,19 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/zz-A26AB09AE_7054-1.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-27",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpStock": [
         {
-          "s": "ROYAL BLUE × LIGHT BLUE",
-          "ok": false
+          "s": "BLUE",
+          "ok": true
         },
         {
-          "s": "IVORY×BEIGE",
-          "ok": false
+          "s": "IVORY",
+          "ok": true
         },
         {
           "s": "DARK NAVY",
-          "ok": false
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
@@ -3792,9 +3800,9 @@
       "cat": "데님",
       "yen": 37400,
       "kr": 568000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "IA",
       "mat": "면 100%",
       "sz": [
@@ -3823,8 +3831,8 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/hard-twist-denim-5p-pants",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-p4602",
+      "urlShop": "COVERCHORD",
       "it": "jeans",
       "km": {
         "id": 57090,
@@ -3835,14 +3843,32 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/01171624_63c64d37c0b1a_240ce118-4207-4b36-9a96-3fb453573be6.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "jpGone": true,
-      "jpGoneAt": "2026-12-23",
+      "jpCheckedAt": "2026-12-27",
       "krUrl": "https://iamshop-online.com/product/detail.html?product_no=66900",
       "krTitle": "AURALEE 오라리 HARD TWIST DENIM 5P PANTS (INDIGO) - AURALEE | IAMSHOP-ONLINE",
       "checkedAt": "2026-12-24",
       "krSoldOut": true,
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "jpSoldOut": false,
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27"
     },
     {
       "brand": "AURALEE",
@@ -3985,9 +4011,9 @@
       "cat": "재킷",
       "yen": 99000,
       "kr": 1588000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "IA",
       "mat": "울 100%",
       "sz": [
@@ -4006,25 +4032,37 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/bluefaced-wool-jacket",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-j4514",
+      "urlShop": "COVERCHORD",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AURALEE-A26AJ01BS-1.jpg",
       "phs": "DIVERSE CITY",
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-16",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpStock": [
         {
-          "s": "3",
+          "s": "CHARCOAL / 3",
           "ok": false
         },
         {
-          "s": "4",
+          "s": "CHARCOAL / 4",
           "ok": false
         },
         {
-          "s": "5",
+          "s": "CHARCOAL / 5",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / 3",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 4",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 5",
           "ok": false
         }
       ],
@@ -11106,9 +11144,9 @@
       "cat": "코트",
       "yen": 154000,
       "kr": 2162000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "울 100%",
       "sz": [
@@ -11127,27 +11165,39 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/wool-herringbone-shawl-collar-coat-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-ju4508",
+      "urlShop": "COVERCHORD",
       "it": "coat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/AULAREE-A26AC02WH-1.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28034",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "3",
+          "s": "BLUE / 3",
           "ok": false
         },
         {
-          "s": "4",
+          "s": "BLUE / 4",
           "ok": false
         },
         {
-          "s": "5",
+          "s": "BLUE / 5",
           "ok": false
+        },
+        {
+          "s": "CHARCOAL / 3",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / 4",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / 5",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
@@ -11537,9 +11587,9 @@
       "cat": "재킷",
       "yen": 176000,
       "kr": 2471000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "울 53%, 캐시미어 47%",
       "sz": [
@@ -11562,24 +11612,48 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/wool-cashmere-corduroy-zip-blouson-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-j4501",
+      "urlShop": "COVERCHORD",
       "it": "jacket",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27699",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "3",
+          "s": "BROWN / 3",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 4",
           "ok": false
         },
         {
-          "s": "4",
+          "s": "BROWN / 5",
           "ok": false
         },
         {
-          "s": "5",
+          "s": "CAMEL BEIGE / 3",
+          "ok": true
+        },
+        {
+          "s": "CAMEL BEIGE / 4",
+          "ok": false
+        },
+        {
+          "s": "CAMEL BEIGE / 5",
+          "ok": false
+        },
+        {
+          "s": "BLUE / 3",
+          "ok": false
+        },
+        {
+          "s": "BLUE / 4",
+          "ok": false
+        },
+        {
+          "s": "BLUE / 5",
           "ok": false
         }
       ],
@@ -11981,15 +12055,17 @@
       "cat": "코트",
       "yen": 96800,
       "kr": 1286000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "겉감 코튼 코듀라 치노 / 라이너 윈드스토퍼 (면 70%, 나일론 30%)",
       "sz": [
+        "XS",
         "S",
         "M",
-        "L"
+        "L",
+        "XL"
       ],
       "ms": [
         [
@@ -12002,26 +12078,38 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/cotton-cordura-windstopper-balmacaan-coat-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://www.nanamica.com/item/8776/",
+      "urlShop": "나나미카 공식몰",
       "it": "shell",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69dc74318ab9f.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27508",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
+          "s": "KHAKI / XS",
+          "ok": true
+        },
+        {
           "s": "KHAKI / S",
-          "ok": false
+          "ok": true
         },
         {
           "s": "KHAKI / M",
-          "ok": false
+          "ok": true
         },
         {
           "s": "KHAKI / L",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
           "ok": false
         },
         {
@@ -12034,6 +12122,10 @@
         },
         {
           "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
           "ok": false
         }
       ],
@@ -12266,50 +12358,77 @@
       "cat": "재킷",
       "yen": 51700,
       "kr": 696000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "아크릴 38%, 울 38%, 나일론 14%, 모헤어 10%",
       "sz": [
+        "XXS",
+        "XS",
+        "S",
         "M",
         "L",
         "XL"
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/ooal-zip-up-mohair-jacket-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://www.nanamica.com/item/8757/",
+      "urlShop": "나나미카 공식몰",
       "it": "jacket",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69d8c090f0255.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27489",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "BEIGE / M",
+          "s": "BEIGE / XXS",
           "ok": false
+        },
+        {
+          "s": "BEIGE / XS",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": true
         },
         {
           "s": "BEIGE / L",
-          "ok": false
+          "ok": true
         },
         {
           "s": "BEIGE / XL",
+          "ok": true
+        },
+        {
+          "s": "MIX CHARCOAL / XXS",
           "ok": false
+        },
+        {
+          "s": "MIX CHARCOAL / XS",
+          "ok": true
+        },
+        {
+          "s": "MIX CHARCOAL / S",
+          "ok": true
         },
         {
           "s": "MIX CHARCOAL / M",
-          "ok": false
+          "ok": true
         },
         {
           "s": "MIX CHARCOAL / L",
-          "ok": false
+          "ok": true
         },
         {
           "s": "MIX CHARCOAL / XL",
-          "ok": false
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
@@ -14924,9 +15043,9 @@
       "cat": "스웨트",
       "yen": 38500,
       "kr": 540000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -14949,28 +15068,16 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/smooth-soft-sweat-p-o-3",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-c4508",
+      "urlShop": "COVERCHORD",
       "it": "sweat",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0315_7b63f8a8-5776-45f8-b7d6-6b3a79cda670.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27769",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
-        {
-          "s": "DARK BROWN / 3",
-          "ok": false
-        },
-        {
-          "s": "DARK BROWN / 4",
-          "ok": false
-        },
-        {
-          "s": "DARK BROWN / 5",
-          "ok": false
-        },
         {
           "s": "BLACK / 3",
           "ok": false
@@ -14981,6 +15088,18 @@
         },
         {
           "s": "BLACK / 5",
+          "ok": false
+        },
+        {
+          "s": "DARK BROWN / 3",
+          "ok": true
+        },
+        {
+          "s": "DARK BROWN / 4",
+          "ok": true
+        },
+        {
+          "s": "DARK BROWN / 5",
           "ok": false
         }
       ],
@@ -15436,9 +15555,9 @@
       "cat": "티셔츠",
       "yen": 11550,
       "kr": 162000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -15458,8 +15577,8 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/seamless-l-s-tee-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-t4602",
+      "urlShop": "COVERCHORD",
       "it": "tee",
       "km": {
         "id": 214961,
@@ -15472,11 +15591,78 @@
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27369",
       "checkedAt": "2026-12-27",
-      "jpGone": true,
-      "jpGoneAt": "2026-12-23",
       "krTitle": "SEAMLESS L/S TEE (TOP GRAY)",
       "krSoldOut": true,
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "TOP BROWN / 3",
+          "ok": false
+        },
+        {
+          "s": "TOP BROWN / 4",
+          "ok": false
+        },
+        {
+          "s": "TOP BROWN / 5",
+          "ok": true
+        },
+        {
+          "s": "TOP BROWN / 6",
+          "ok": false
+        },
+        {
+          "s": "TOP GRAY / 3",
+          "ok": false
+        },
+        {
+          "s": "TOP GRAY / 4",
+          "ok": false
+        },
+        {
+          "s": "TOP GRAY / 5",
+          "ok": false
+        },
+        {
+          "s": "TOP GRAY / 6",
+          "ok": false
+        },
+        {
+          "s": "WHITE / 3",
+          "ok": false
+        },
+        {
+          "s": "WHITE / 4",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 5",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 6",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 3",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 4",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 5",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 6",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27"
     },
     {
       "brand": "AURALEE",
@@ -18750,9 +18936,9 @@
       "cat": "티셔츠",
       "yen": 9900,
       "kr": 148000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -18775,8 +18961,8 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/seamless-crew-neck-tee-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-t4601",
+      "urlShop": "COVERCHORD",
       "it": "tee",
       "km": {
         "id": 197976,
@@ -18787,9 +18973,75 @@
       },
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/A00T01ST_02_8cbf31a9-a0db-47a5-a1a5-afc31611eb63.jpg",
       "phs": "DIVERSE CITY",
-      "jpCheckedAt": "2026-12-16",
-      "jpGone": true,
-      "jpGoneAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-27",
+      "jpSoldOut": false,
+      "jpStock": [
+        {
+          "s": "TOP GRAY / 3",
+          "ok": false
+        },
+        {
+          "s": "TOP GRAY / 4",
+          "ok": false
+        },
+        {
+          "s": "TOP GRAY / 5",
+          "ok": false
+        },
+        {
+          "s": "TOP GRAY / 6",
+          "ok": false
+        },
+        {
+          "s": "WHITE / 3",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 4",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 5",
+          "ok": true
+        },
+        {
+          "s": "WHITE / 6",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 3",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 4",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 5",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 6",
+          "ok": true
+        },
+        {
+          "s": "TOP BROWN / 3",
+          "ok": false
+        },
+        {
+          "s": "TOP BROWN / 4",
+          "ok": true
+        },
+        {
+          "s": "TOP BROWN / 5",
+          "ok": false
+        },
+        {
+          "s": "TOP BROWN / 6",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27"
     },
     {
       "brand": "AURALEE",
@@ -18798,9 +19050,9 @@
       "cat": "니트",
       "yen": 44000,
       "kr": 617000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "모헤어 60%, 울 40%",
       "sz": [
@@ -18819,8 +19071,8 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/brushed-super-kid-mohair-knit-p-o",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-k4513",
+      "urlShop": "COVERCHORD",
       "it": "knit",
       "km": {
         "id": 197924,
@@ -18832,7 +19084,7 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0402_368b5b88-6b33-4846-915f-96fbd7e7e73f.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27764",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
@@ -18849,12 +19101,24 @@
           "ok": false
         },
         {
+          "s": "LIME / 3",
+          "ok": true
+        },
+        {
+          "s": "LIME / 4",
+          "ok": true
+        },
+        {
+          "s": "LIME / 5",
+          "ok": true
+        },
+        {
           "s": "INK BLACK / 3",
-          "ok": false
+          "ok": true
         },
         {
           "s": "INK BLACK / 4",
-          "ok": false
+          "ok": true
         },
         {
           "s": "INK BLACK / 5",
@@ -18873,9 +19137,9 @@
       "cat": "니트",
       "yen": 48400,
       "kr": 679000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "모헤어 60%, 울 40%",
       "sz": [
@@ -18894,8 +19158,8 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/brushed-super-kid-mohair-knit-polo",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-k4512",
+      "urlShop": "COVERCHORD",
       "it": "polo",
       "km": {
         "id": 358391,
@@ -18907,22 +19171,10 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0419_15fde14b-19f0-40b8-b498-cca12ac89ccb.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27761",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
-        {
-          "s": "INK BLACK / 3",
-          "ok": false
-        },
-        {
-          "s": "INK BLACK / 4",
-          "ok": false
-        },
-        {
-          "s": "INK BLACK / 5",
-          "ok": false
-        },
         {
           "s": "LIGHT NAVY / 3",
           "ok": false
@@ -18934,6 +19186,30 @@
         {
           "s": "LIGHT NAVY / 5",
           "ok": false
+        },
+        {
+          "s": "INK BLACK / 3",
+          "ok": false
+        },
+        {
+          "s": "INK BLACK / 4",
+          "ok": true
+        },
+        {
+          "s": "INK BLACK / 5",
+          "ok": false
+        },
+        {
+          "s": "LIME / 3",
+          "ok": false
+        },
+        {
+          "s": "LIME / 4",
+          "ok": false
+        },
+        {
+          "s": "LIME / 5",
+          "ok": false
         }
       ],
       "jpStockAt": "2026-12-27",
@@ -18944,39 +19220,91 @@
     {
       "brand": "NANAMICA",
       "name": "Crew Neck Sweater",
-      "code": "S25FJ014",
+      "code": "S26FJ078",
       "cat": "니트",
       "yen": 34100,
       "kr": 454000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "폴리에스터 100%",
       "sz": [
+        "XXS",
         "XS",
         "S",
         "M",
-        "L"
+        "L",
+        "XL"
       ],
-      "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/crew-neck-sweater-1",
-      "urlShop": "DIVERSE CITY",
+      "spSrc": "나나미카 공식몰",
+      "url": "https://www.nanamica.com/item/8849/",
+      "urlShop": "나나미카 공식몰",
       "it": "knit",
-      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/680704473fe10.jpg",
-      "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27505",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "BLACK / XS",
+          "s": "IVORY / XXS",
           "ok": false
         },
         {
-          "s": "BLACK / S",
+          "s": "IVORY / XS",
+          "ok": true
+        },
+        {
+          "s": "IVORY / S",
+          "ok": true
+        },
+        {
+          "s": "IVORY / M",
           "ok": false
+        },
+        {
+          "s": "IVORY / L",
+          "ok": false
+        },
+        {
+          "s": "IVORY / XL",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / XXS",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / XS",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XXS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
         },
         {
           "s": "BLACK / M",
@@ -18984,45 +19312,31 @@
         },
         {
           "s": "BLACK / L",
-          "ok": false
+          "ok": true
         },
         {
-          "s": "DARK NAVY / XS",
-          "ok": false
-        },
-        {
-          "s": "DARK NAVY / S",
-          "ok": false
-        },
-        {
-          "s": "DARK NAVY / M",
-          "ok": false
-        },
-        {
-          "s": "DARK NAVY / L",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / XS",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / S",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / M",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / L",
-          "ok": false
+          "s": "BLACK / XL",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
       "krTitle": "CREW NECK SWEATER (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "ms": [
+        [
+          "S",
+          "총장66 · 가슴59 · 화장82"
+        ],
+        [
+          "M",
+          "총장68 · 가슴61.5 · 화장85"
+        ],
+        [
+          "L",
+          "총장70 · 가슴64 · 화장88"
+        ]
+      ]
     },
     {
       "brand": "AURALEE",
@@ -19627,9 +19941,9 @@
       "cat": "팬츠",
       "yen": 41800,
       "kr": 586000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -19648,27 +19962,39 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/smooth-soft-sweat-pants-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-p4512",
+      "urlShop": "COVERCHORD",
       "it": "trackpant",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0366_2d37a6cc-36af-4fc9-9637-4ac7d1a4eaaf.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27770",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "3",
-          "ok": false
+          "s": "BLACK / 3",
+          "ok": true
         },
         {
-          "s": "4",
-          "ok": false
+          "s": "BLACK / 4",
+          "ok": true
         },
         {
-          "s": "5",
-          "ok": false
+          "s": "BLACK / 5",
+          "ok": true
+        },
+        {
+          "s": "DARK BROWN / 3",
+          "ok": true
+        },
+        {
+          "s": "DARK BROWN / 4",
+          "ok": true
+        },
+        {
+          "s": "DARK BROWN / 5",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
@@ -19683,9 +20009,9 @@
       "cat": "팬츠",
       "yen": 48400,
       "kr": 679000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": "CC",
       "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
@@ -19709,13 +20035,13 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/garment-dyed-finx-chino-one-tuck-wide-pants-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://coverchord.com/products/vrl-p4508",
+      "urlShop": "COVERCHORD",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_0465.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27711",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
@@ -19729,7 +20055,7 @@
         },
         {
           "s": "BLACK / 5",
-          "ok": false
+          "ok": true
         },
         {
           "s": "BLACK / 6",
@@ -19741,11 +20067,11 @@
         },
         {
           "s": "LIGHT BEIGE / 4",
-          "ok": false
+          "ok": true
         },
         {
           "s": "LIGHT BEIGE / 5",
-          "ok": false
+          "ok": true
         },
         {
           "s": "LIGHT BEIGE / 6",
@@ -20016,38 +20342,68 @@
       "cat": "팬츠",
       "yen": 47300,
       "kr": 620000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "울 90%, 나일론 10%",
       "sz": [
+        "28",
         "30",
         "32",
-        "34"
+        "34",
+        "36"
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/wool-nylon-melton-pants-1",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://www.nanamica.com/item/8789/",
+      "urlShop": "나나미카 공식몰",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69dc87ce898f7.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27499",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "30",
+          "s": "BROWN / 28",
           "ok": false
         },
         {
-          "s": "32",
+          "s": "BROWN / 30",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 32",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 34",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 36",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / 28",
           "ok": false
         },
         {
-          "s": "34",
+          "s": "CHARCOAL / 30",
           "ok": false
+        },
+        {
+          "s": "CHARCOAL / 32",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / 34",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / 36",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
@@ -20058,16 +20414,17 @@
     {
       "brand": "NANAMICA",
       "name": "Cargo Pants",
-      "code": "SUCS303",
+      "code": "S25SC089",
       "cat": "팬츠",
-      "yen": 34100,
+      "yen": 36300,
       "kr": 454000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 70%, 나일론 30%",
       "sz": [
+        "0",
         "30",
         "32",
         "34",
@@ -20092,31 +20449,77 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/cargo-pants-3",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://www.nanamica.com/item/8823/",
+      "urlShop": "나나미카 공식몰",
       "it": "trousers",
-      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/654dbe64d84d0_a2ebf5bc-6d20-4ab1-b65d-90622441ed70.jpg",
-      "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27384",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
+          "s": "BEIGE / 0",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / 30",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / 32",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / 34",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / 36",
+          "ok": true
+        },
+        {
+          "s": "OLIVE DRAB / 0",
+          "ok": true
+        },
+        {
+          "s": "OLIVE DRAB / 30",
+          "ok": true
+        },
+        {
+          "s": "OLIVE DRAB / 32",
+          "ok": true
+        },
+        {
+          "s": "OLIVE DRAB / 34",
+          "ok": true
+        },
+        {
+          "s": "OLIVE DRAB / 36",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 0",
+          "ok": true
+        },
+        {
           "s": "NAVY / 30",
-          "ok": false
+          "ok": true
         },
         {
           "s": "NAVY / 32",
-          "ok": false
+          "ok": true
         },
         {
           "s": "NAVY / 34",
-          "ok": false
+          "ok": true
         },
         {
           "s": "NAVY / 36",
-          "ok": false
+          "ok": true
+        },
+        {
+          "s": "BLACK / 0",
+          "ok": true
         },
         {
           "s": "BLACK / 30",
@@ -20124,47 +20527,15 @@
         },
         {
           "s": "BLACK / 32",
-          "ok": false
+          "ok": true
         },
         {
           "s": "BLACK / 34",
-          "ok": false
+          "ok": true
         },
         {
           "s": "BLACK / 36",
-          "ok": false
-        },
-        {
-          "s": "KHAKi / 30",
-          "ok": false
-        },
-        {
-          "s": "KHAKi / 32",
-          "ok": false
-        },
-        {
-          "s": "KHAKi / 34",
-          "ok": false
-        },
-        {
-          "s": "KHAKi / 36",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / 30",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / 32",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / 34",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / 36",
-          "ok": false
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
@@ -20179,15 +20550,18 @@
       "cat": "팬츠",
       "yen": 28600,
       "kr": 365000,
-      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
-      "jsrc": "DV",
+      "jsrc": null,
       "ksrc": "SS",
       "mat": "면 65%, 폴리에스터 35%",
       "sz": [
+        "0",
+        "1",
         "30",
         "32",
-        "34"
+        "34",
+        "36"
       ],
       "ms": [
         [
@@ -20204,20 +20578,104 @@
         ]
       ],
       "spSrc": "DIVERSE CITY",
-      "url": "https://www.diverse-web.com/products/wide-chino-pants-3",
-      "urlShop": "DIVERSE CITY",
+      "url": "https://www.nanamica.com/item/8814/",
+      "urlShop": "나나미카 공식몰",
       "it": "trousers",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/68f873609b6c1.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26654",
-      "jpSoldOut": true,
+      "jpSoldOut": false,
       "jpCheckedAt": "2026-12-27",
       "krSale": 255500,
       "checkedAt": "2026-12-27",
       "jpStock": [
         {
-          "s": "30",
-          "ok": false
+          "s": "KHAKI / 0",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 1",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 30",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 32",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 34",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 36",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / 30",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / 32",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / 34",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / 36",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 0",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 1",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 30",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 32",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 34",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 36",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 0",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 30",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 32",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 34",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 36",
+          "ok": true
         }
       ],
       "jpStockAt": "2026-12-27",
@@ -29314,6 +29772,2101 @@
       "urlShop": "컨버스 재팬 공식몰",
       "it": "sneaker",
       "jpCheckedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "Down Cardigan",
+      "code": "S26FA048",
+      "cat": "재킷",
+      "yen": 47300,
+      "kr": 620000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8784/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XXS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BROWN / XXS",
+          "ok": true
+        },
+        {
+          "s": "BROWN / XS",
+          "ok": true
+        },
+        {
+          "s": "BROWN / S",
+          "ok": true
+        },
+        {
+          "s": "BROWN / M",
+          "ok": true
+        },
+        {
+          "s": "BROWN / L",
+          "ok": true
+        },
+        {
+          "s": "BROWN / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XXS",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XS",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XXS",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XS",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / S",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / M",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / L",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XXS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "겉감 폴리에스터 65%, 면 35% / 충전재 다운 72%, 레이온 20%, 기타 8%",
+      "ms": [
+        [
+          "S",
+          "총장71 · 가슴63 · 어깨51 · 소매60.5"
+        ],
+        [
+          "M",
+          "총장73 · 가슴65.5 · 어깨53 · 소매62.5"
+        ],
+        [
+          "L",
+          "총장75 · 가슴68.5 · 어깨55 · 소매64.5"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "cardigan",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27495",
+      "krTitle": "DOWN CARDIGAN (BLACK)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "Packable Balmacaan Coat",
+      "code": "S26SB063",
+      "cat": "코트",
+      "yen": 63800,
+      "kr": 817000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8763/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "DARK NAVY / XS",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "나일론 100%",
+      "ms": [
+        [
+          "S",
+          "총장100 · 가슴64 · 화장85.5"
+        ],
+        [
+          "M",
+          "총장102.5 · 가슴66.5 · 화장88.5"
+        ],
+        [
+          "L",
+          "총장105 · 가슴69.5 · 화장92"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "coat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27492",
+      "krTitle": "PACKABLE BALMACAAN COAT (BLACK)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "OOAL Quilting Bench Coat",
+      "code": "S26FB025",
+      "cat": "코트",
+      "yen": 73700,
+      "kr": 984000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8753/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XXS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "SAGE GREEN / XXS",
+          "ok": false
+        },
+        {
+          "s": "SAGE GREEN / XS",
+          "ok": true
+        },
+        {
+          "s": "SAGE GREEN / S",
+          "ok": true
+        },
+        {
+          "s": "SAGE GREEN / M",
+          "ok": true
+        },
+        {
+          "s": "SAGE GREEN / L",
+          "ok": true
+        },
+        {
+          "s": "SAGE GREEN / XL",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / XXS",
+          "ok": false
+        },
+        {
+          "s": "DARK NAVY / XS",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "DARK NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XXS",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "겉감 재생 나일론 100% / 충전재 프리마로프트",
+      "ms": [
+        [
+          "S",
+          "총장113 · 가슴67 · 어깨56 · 소매57.5"
+        ],
+        [
+          "M",
+          "총장115.5 · 가슴69.5 · 어깨58 · 소매59.5"
+        ],
+        [
+          "L",
+          "총장118 · 가슴72.5 · 어깨60 · 소매62"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "coat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27487",
+      "krTitle": "OOAL QUILTING BENCH COAT (BLACK)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "Packable Field Jacket",
+      "code": "S26SA064",
+      "cat": "재킷",
+      "yen": 49500,
+      "kr": 636000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8764/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "DARK NAVY / XS",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "DARK NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "나일론 100%",
+      "ms": [
+        [
+          "S",
+          "총장71 · 가슴64 · 어깨50 · 소매61"
+        ],
+        [
+          "M",
+          "총장73 · 가슴66.5 · 어깨52 · 소매63"
+        ],
+        [
+          "L",
+          "총장75 · 가슴69.5 · 어깨54 · 소매65"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "jacket",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27493",
+      "krTitle": "PACKABLE FIELD JACKET (BLACK)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "2L PERTEX UNLIMITED Cruiser Jacket",
+      "code": "S26FA072",
+      "cat": "재킷",
+      "yen": 59400,
+      "kr": 787000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8833/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XXS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "DARK OLIVE / XXS",
+          "ok": true
+        },
+        {
+          "s": "DARK OLIVE / XS",
+          "ok": false
+        },
+        {
+          "s": "DARK OLIVE / S",
+          "ok": false
+        },
+        {
+          "s": "DARK OLIVE / M",
+          "ok": false
+        },
+        {
+          "s": "DARK OLIVE / L",
+          "ok": false
+        },
+        {
+          "s": "DARK OLIVE / XL",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XXS",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XS",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / S",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / M",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / L",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XXS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "나일론 100% (2L 퍼텍스 언리미티드)",
+      "ms": [
+        [
+          "S",
+          "총장70 · 가슴64 · 어깨50 · 소매61"
+        ],
+        [
+          "M",
+          "총장72 · 가슴66.5 · 어깨52 · 소매63"
+        ],
+        [
+          "L",
+          "총장74 · 가슴69.5 · 어깨54 · 소매65"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "shell",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27503",
+      "krTitle": "2L PERTEX UNLIMITED CRUISER JACKET (DARK OLIVE)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "Wool CPO Shirt",
+      "code": "S26FG047",
+      "cat": "셔츠",
+      "yen": 49500,
+      "kr": 651000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8783/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "NAVY / XS",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "울 100%",
+      "ms": [
+        [
+          "S",
+          "총장77 · 가슴62 · 어깨54 · 소매58"
+        ],
+        [
+          "M",
+          "총장79 · 가슴64.5 · 어깨56 · 소매60"
+        ],
+        [
+          "L",
+          "총장81 · 가슴67.5 · 어깨58 · 소매62"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "shirt",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27379",
+      "krTitle": "WOOL CPO SHIRT (BLACK)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "Regular Collar Wool Plaid Shirt",
+      "code": "S26FG058",
+      "cat": "셔츠",
+      "yen": 49500,
+      "kr": 651000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8792/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BEIGE / XS",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / XL",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XS",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / S",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / M",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / L",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "울 100%",
+      "ms": [
+        [
+          "S",
+          "총장77.5 · 가슴62 · 어깨50 · 소매60"
+        ],
+        [
+          "M",
+          "총장79.5 · 가슴64.5 · 어깨52 · 소매62"
+        ],
+        [
+          "L",
+          "총장81.5 · 가슴67.5 · 어깨54 · 소매64"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "shirt",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27500",
+      "krTitle": "REGULAR COLLAR WOOL PLAID SHIRT (CHARCOAL)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "OOAL Flannel Shirt",
+      "code": "S26FG033",
+      "cat": "셔츠",
+      "yen": 37400,
+      "kr": 499000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8761/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / XS",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / S",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XS",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "레이온 70%, 면 30%",
+      "ms": [
+        [
+          "S",
+          "총장79 · 가슴65 · 어깨53 · 소매59"
+        ],
+        [
+          "M",
+          "총장81 · 가슴67.5 · 어깨55 · 소매61"
+        ],
+        [
+          "L",
+          "총장83 · 가슴70.5 · 어깨57 · 소매63"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "shirt",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27693",
+      "krTitle": "OOAL FLANNEL SHIRT (BLACK)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "OOAL Button Down Denim Shirt",
+      "code": "S26FG018",
+      "cat": "셔츠",
+      "yen": 30800,
+      "kr": 409000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8746/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "INDIGO BLEACH / XS",
+          "ok": true
+        },
+        {
+          "s": "INDIGO BLEACH / S",
+          "ok": true
+        },
+        {
+          "s": "INDIGO BLEACH / M",
+          "ok": false
+        },
+        {
+          "s": "INDIGO BLEACH / L",
+          "ok": true
+        },
+        {
+          "s": "INDIGO BLEACH / XL",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / XS",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / S",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / M",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / L",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "ms": [
+        [
+          "S",
+          "총장79 · 가슴65 · 어깨53 · 소매59"
+        ],
+        [
+          "M",
+          "총장81 · 가슴67.5 · 어깨55 · 소매61"
+        ],
+        [
+          "L",
+          "총장83 · 가슴70.5 · 어깨57 · 소매63"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "shirt",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27597",
+      "krTitle": "OOAL BUTTON DOWN DENIM SHIRT (INDIGO)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "OOAL Long Sleeve Knit Tee",
+      "code": "S26FH019",
+      "cat": "니트",
+      "yen": 39600,
+      "kr": 514000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8747/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XXS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / XXS",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XS",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / S",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": true
+        },
+        {
+          "s": "MIX GRAY / XXS",
+          "ok": true
+        },
+        {
+          "s": "MIX GRAY / XS",
+          "ok": true
+        },
+        {
+          "s": "MIX GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "MIX GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "MIX GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "MIX GRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XXS",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "울 100%",
+      "ms": [
+        [
+          "S",
+          "총장68 · 가슴58 · 어깨53 · 소매57"
+        ],
+        [
+          "M",
+          "총장70 · 가슴60.5 · 어깨55 · 소매59"
+        ],
+        [
+          "L",
+          "총장72 · 가슴63 · 어깨57 · 소매61"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "knit",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27484",
+      "krTitle": "OOAL LONG SLEEVE KNIT TEE (BLACK)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "OOAL Graphic Long Sleeve Tee",
+      "code": "S26FT003",
+      "cat": "티셔츠",
+      "yen": 22000,
+      "kr": 303000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8731/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "0",
+        "1",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / 0",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / 1",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XS",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / S",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": false
+        },
+        {
+          "s": "MIX GRAY / 0",
+          "ok": false
+        },
+        {
+          "s": "MIX GRAY / 1",
+          "ok": false
+        },
+        {
+          "s": "MIX GRAY / XS",
+          "ok": false
+        },
+        {
+          "s": "MIX GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "MIX GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "MIX GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "MIX GRAY / XL",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / 0",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / 1",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / XS",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / S",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / M",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / L",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "ms": [
+        [
+          "S",
+          "총장73 · 가슴60 · 어깨52 · 소매59"
+        ],
+        [
+          "M",
+          "총장75 · 가슴62 · 어깨54 · 소매61"
+        ],
+        [
+          "L",
+          "총장77 · 가슴64 · 어깨56 · 소매63"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "sweat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27378",
+      "krTitle": "OOAL GRAPHIC LONG SLEEVE TEE (CHARCOAL)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "Crewneck Sweatshirt",
+      "code": "S26FH080",
+      "cat": "스웨트",
+      "yen": 24200,
+      "kr": 318000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8851/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "0",
+        "1",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "HEATHER GRAY / 0",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / 1",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / XS",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 0",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 1",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XS",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 0",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 52%, 폴리에스터 48%",
+      "ms": [
+        [
+          "S",
+          "총장70 · 가슴62 · 화장86"
+        ],
+        [
+          "M",
+          "총장72 · 가슴64.5 · 화장89"
+        ],
+        [
+          "L",
+          "총장74 · 가슴67 · 화장92"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "sweat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27506",
+      "krTitle": "CREWNECK SWEATSHIRT (HEATHER GRAY)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "Sweatpants",
+      "code": "S26FC081",
+      "cat": "팬츠",
+      "yen": 24200,
+      "kr": 318000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8852/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "0",
+        "1",
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "HEATHER GRAY / 0",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / 1",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / XS",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 0",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 1",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XS",
+          "ok": false
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 0",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 52%, 폴리에스터 48%",
+      "ms": [
+        [
+          "S",
+          "허리78 · 밑위31 · 인심71 · 밑단24"
+        ],
+        [
+          "M",
+          "허리83 · 밑위31.8 · 인심75 · 밑단25"
+        ],
+        [
+          "L",
+          "허리88 · 밑위32.6 · 인심75 · 밑단26"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "trackpant",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27507",
+      "krTitle": "SWEATPANTS (HEATHER GRAY)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "Crew Neck Thermal Sweat",
+      "code": "S25SH102",
+      "cat": "스웨트",
+      "yen": 24200,
+      "kr": 318000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8854/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "0",
+        "1",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "NATURAL / 0",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / 1",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / XS",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / S",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / M",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / L",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / XL",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / 0",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / 1",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XS",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / S",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / M",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / L",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 0",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 70%, 폴리에스터 30%",
+      "ms": [
+        [
+          "S",
+          "총장73 · 가슴52 · 화장84"
+        ],
+        [
+          "M",
+          "총장75 · 가슴54 · 화장87"
+        ],
+        [
+          "L",
+          "총장77 · 가슴56 · 화장90"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "sweat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27386",
+      "krTitle": "CREW NECK THERMAL SWEAT (BLACK)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "OOAL Zip Up Mohair Vest",
+      "code": "S26FN030",
+      "cat": "니트",
+      "yen": 41800,
+      "kr": 560000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8758/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XXS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BEIGE / XXS",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / XS",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / XL",
+          "ok": false
+        },
+        {
+          "s": "MIX CHARCOAL / XXS",
+          "ok": true
+        },
+        {
+          "s": "MIX CHARCOAL / XS",
+          "ok": true
+        },
+        {
+          "s": "MIX CHARCOAL / S",
+          "ok": false
+        },
+        {
+          "s": "MIX CHARCOAL / M",
+          "ok": false
+        },
+        {
+          "s": "MIX CHARCOAL / L",
+          "ok": true
+        },
+        {
+          "s": "MIX CHARCOAL / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "아크릴 38%, 울 38%, 나일론 14%, 모헤어 10%",
+      "ms": [
+        [
+          "S",
+          "총장64 · 가슴59 · 어깨49"
+        ],
+        [
+          "M",
+          "총장66 · 가슴61.5 · 어깨51"
+        ],
+        [
+          "L",
+          "총장68 · 가슴64.5 · 어깨53"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "vest",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27491",
+      "krTitle": "OOAL ZIP UP MOHAIR VEST (MIX CHARCOAL)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "NANAMICA",
+      "name": "Wide Straight Chino Pants",
+      "code": "S25SC079",
+      "cat": "팬츠",
+      "yen": 26400,
+      "kr": 348000,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8813/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "KHAKI / 30",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 32",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 34",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 36",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / 30",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / 32",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / 34",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / 36",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 30",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 32",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 34",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 36",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 30",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 32",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 34",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 65%, 폴리에스터 35%",
+      "ms": [
+        [
+          "30",
+          "허리81 · 밑위28.2 · 인심76.3 · 밑단23"
+        ],
+        [
+          "32",
+          "허리86 · 밑위29 · 인심76.3 · 밑단24"
+        ],
+        [
+          "34",
+          "허리91 · 밑위29.8 · 인심80.3 · 밑단25"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "it": "trousers",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27383",
+      "krTitle": "WIDE STRAIGHT CHINO PANTS (BLACK)",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "brand": "AURALEE",
+      "name": "SUPER LIGHT WOOL PADDED COAT",
+      "code": "CC-SUPER-LIGHT-WOOL-PADDED-COAT",
+      "cat": "코트",
+      "yen": 143000,
+      "kr": 2007000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vrl-ju4505",
+      "urlShop": "COVERCHORD",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BROWN / 3",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 4",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 5",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / 3",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / 4",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / 5",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / 3",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / 4",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / 5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "겉감 울 100%",
+      "it": "coat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27313",
+      "krTitle": "SUPER LIGHT WOOL PADDED COAT (TOP BEIGE)",
+      "checkedAt": "2026-12-27",
+      "spSrc": "슬로우스테디클럽",
+      "sz": [
+        "3",
+        "4",
+        "5"
+      ],
+      "ms": [
+        [
+          "3",
+          "총장120 · 가슴65 · 화장83"
+        ],
+        [
+          "4",
+          "총장123 · 가슴67 · 화장85"
+        ],
+        [
+          "5",
+          "총장126 · 가슴69 · 화장87"
+        ]
+      ],
+      "krSale": 1404900,
+      "krSaleAt": "2026-12-27"
+    },
+    {
+      "brand": "AURALEE",
+      "name": "GARMENT-DYED ORGANIC COTTON HEAVY MOLESKIN PANTS",
+      "code": "CC-GARMENT-DYED-ORGANIC-COTTON",
+      "cat": "팬츠",
+      "yen": 46200,
+      "kr": 648000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vrl-p4505",
+      "urlShop": "COVERCHORD",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BROWN / 3",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 4",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 5",
+          "ok": false
+        },
+        {
+          "s": "AQUA / 3",
+          "ok": false
+        },
+        {
+          "s": "AQUA / 4",
+          "ok": false
+        },
+        {
+          "s": "AQUA / 5",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 3",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 4",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 5",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "trousers",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27439",
+      "krTitle": "GARMENT-DYED ORGANIC COTTON HEAVY MOLESKIN PANTS (FADED BROWN)",
+      "checkedAt": "2026-12-27",
+      "spSrc": "슬로우스테디클럽",
+      "sz": [
+        "3",
+        "4",
+        "5"
+      ],
+      "ms": [
+        [
+          "3",
+          "허리39.5 · 밑위27.5 · 인심70 · 밑단22.5"
+        ],
+        [
+          "4",
+          "허리41.5 · 밑위28 · 인심71.5 · 밑단23"
+        ],
+        [
+          "5",
+          "허리43.5 · 밑위28.5 · 인심73 · 밑단23.5"
+        ]
+      ],
+      "krSale": 453600,
+      "krSaleAt": "2026-12-27"
+    },
+    {
+      "brand": "AURALEE",
+      "name": "LEATHER BOSTON BAG MADE BY AETA",
+      "code": "CC-LEATHER-BOSTON-BAG-MADE-BY-A",
+      "cat": "가방",
+      "yen": 77000,
+      "kr": 1081000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vrlw-bg4503",
+      "urlShop": "COVERCHORD",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK",
+          "ok": true
+        },
+        {
+          "s": "RED",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "소가죽",
+      "it": "bag",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27360",
+      "krTitle": "LEATHER BOSTON BAG MADE BY AETA (BLACK)",
+      "checkedAt": "2026-12-27",
+      "spSrc": "COVERCHORD",
+      "krSale": 756700,
+      "krSaleAt": "2026-12-27"
+    },
+    {
+      "brand": "AURALEE",
+      "name": "LEATHER SHOULDER BAG - M MADE BY AETA",
+      "code": "CC-LEATHER-SHOULDER-BAG-M-MADE",
+      "cat": "가방",
+      "yen": 93500,
+      "kr": 1312000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vrl-bg4502",
+      "urlShop": "COVERCHORD",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BROWN",
+          "ok": true
+        },
+        {
+          "s": "BLACK",
+          "ok": false
+        },
+        {
+          "s": "BLUE",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "소가죽",
+      "it": "bag",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27355",
+      "krTitle": "LEATHER SHOULDER BAG - M MADE BY AETA (BROWN)",
+      "checkedAt": "2026-12-27",
+      "spSrc": "COVERCHORD",
+      "krSale": 918400,
+      "krSaleAt": "2026-12-27"
+    },
+    {
+      "brand": "AURALEE",
+      "name": "SUPER HIGH GAUGE SHEER RIB TURTLE NECK L/S TEE",
+      "code": "CC-SUPER-HIGH-GAUGE-SHEER-RIB-T",
+      "cat": "티셔츠",
+      "yen": 14300,
+      "kr": 200000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vrlw-c4603",
+      "urlShop": "COVERCHORD",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        },
+        {
+          "s": "TOP GRAY / 1",
+          "ok": false
+        },
+        {
+          "s": "TOP GRAY / 2",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "sweat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27365",
+      "krTitle": "SUPER HIGH GAUGE SHEER RIB TURTLE NECK L/S TEE (BLACK)",
+      "checkedAt": "2026-12-27",
+      "spSrc": "슬로우스테디클럽",
+      "sz": [
+        "1",
+        "2"
+      ],
+      "ms": [
+        [
+          "1",
+          "총장65 · 가슴34 · 어깨26.5 · 소매70"
+        ]
+      ]
+    },
+    {
+      "brand": "AURALEE",
+      "name": "SUPER HIGH GAUGE SHEER RIB L/S TEE",
+      "code": "CC-SUPER-HIGH-GAUGE-SHEER-RIB-L",
+      "cat": "티셔츠",
+      "yen": 13200,
+      "kr": 185000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vrlw-c4602",
+      "urlShop": "COVERCHORD",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "TOP GRAY / 1",
+          "ok": true
+        },
+        {
+          "s": "TOP GRAY / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 2",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "it": "sweat",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27361",
+      "krTitle": "SUPER HIGH GAUGE SHEER RIB L/S TEE (BLACK)",
+      "checkedAt": "2026-12-27",
+      "spSrc": "슬로우스테디클럽",
+      "sz": [
+        "1",
+        "2"
+      ],
+      "ms": [
+        [
+          "1",
+          "총장65 · 가슴34 · 어깨26.5 · 소매70"
+        ]
+      ]
     }
   ],
   "checkedFrom": "2026-11-18"
