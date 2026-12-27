@@ -1758,10 +1758,9 @@ nav.menu a.has-new::after{content:"";position:absolute;top:0;right:-9px;width:7p
 @keyframes ptHop{0%,100%{transform:none}45%{transform:translateY(-14px)}}
 @media (prefers-reduced-motion:reduce){.pt-c,.pt-c .hi-pic img{animation:none!important}}
 /* 첫 화면 상품 사진: 옷이 잘리지 않게 전체를 보여 주고 남는 칸은 사진 가장자리 색으로 채운다(lbEdge) */
-section.lbk .lbk-t{display:flex;flex-direction:column}
-section.lbk .lbk-ph{position:relative;flex:1 1 0;min-height:0;overflow:hidden;mix-blend-mode:multiply}
-section.lbk .lbk-cap{position:relative}
-@media (max-width:760px){section.lbk .lbk-t{flex:0 0 148px}section.lbk .lbk-t.big{flex:0 0 196px}}
+.lbk-grid .lbk-t{display:flex;flex-direction:column}
+.lbk-grid .lbk-ph{position:relative;flex:1 1 0;min-height:0;overflow:hidden;mix-blend-mode:multiply}
+.lbk-grid .lbk-cap{position:relative}
 /* 첫 화면 상품이 하나씩 바뀌는 효과 */
 .lbk-t>*{transition:opacity .35s ease}
 .lbk-t.sw>*{opacity:0}
@@ -2934,7 +2933,14 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
 .lbk-slot:empty{display:none}
 .lbk-slot{margin:14px 0 16px}
 @media (max-width:760px){
-  .lbk-slot .lbk-grid{margin:0 -14px;padding:0 14px;scroll-padding-inline:14px}
+  .lbk-slot{min-width:0}
+  .lbk-slot .lbk-grid{margin:0;padding:0;scroll-padding-inline:0;gap:12px}
+  .lbk-slot .lbk-t{flex:0 0 calc(50% - 6px);min-width:0;height:clamp(246px,65vw,320px)}
+  .lbk-slot .lbk-t .lbk-cap{padding:8px 8px 12px}
+  .lbk-slot .lbk-cap b{height:calc(2 * var(--t-subhead-lh));-webkit-line-clamp:2;overflow-wrap:anywhere}
+  .lbk-slot .lbk-ph .pimg{object-fit:contain}
+  .lbk-slot .lbk-ph>.pimg{width:100%;height:100%}
+  .lbk-slot .lbk-t:hover{transform:none}
   section.lbk{padding-bottom:44px}
 }
 @media (min-width:761px) and (max-width:790px){header.top .lko{display:none!important}}  /* 메뉴 끝 글자가 잘리지 않게 */
