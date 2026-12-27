@@ -451,11 +451,31 @@ document.addEventListener('click', function(e){
   e.preventDefault(); e.stopPropagation(); toggleFav(t.dataset.fav);
 }, true);
 document.addEventListener('keydown', function(e){ var t = e.target.closest && e.target.closest('.fav[data-fav]'); if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggleFav(t.dataset.fav); } }, true);
-var CG = [['전체', null], ['재킷', ['재킷']], ['코트', ['코트']], ['셔츠', ['셔츠']], ['티·스웨트·니트', ['티셔츠', '스웨트', '니트']], ['팬츠', ['팬츠']], ['데님', ['데님']], ['가방·신발·잡화', ['가방', '신발', '모자', '지갑', '액세서리', '주얼리', '안경', '시계']], ['기타 의류', ['의류']]];
+var CG = [['전체', null], ['재킷', ['재킷']], ['코트', ['코트']], ['셔츠', ['셔츠']], ['티·스웨트·니트', ['티셔츠', '스웨트', '니트']], ['팬츠', ['팬츠']], ['데님', ['데님']], ['신발', ['신발']], ['가방·잡화', ['가방', '모자', '지갑', '액세서리', '주얼리', '안경', '시계']], ['셋업', ['셋업']], ['기타 의류', ['의류']]];
+/* 큰 종류 다섯 가지: 첫 화면 단추와 순위 위쪽 줄. 고르면 그 안의 작은 종류가 한 줄 더 나온다. 새 종류(cat)를 쓰면 여기에도 넣는다 */
+var KG = [
+  ['아우터', ['재킷', '코트', '셋업', '의류'], '<path d="M9 4 5 6.5 3 13l3 .8V20h12v-6.2l3-.8-2-6.5L15 4"/><path d="M9 4l3 4 3-4M12 8v12"/>'],
+  ['상의', ['셔츠', '티셔츠', '스웨트', '니트'], '<path d="M9 4 3 7l1.8 4L7 10v10h10V10l2.2 1L21 7l-6-3a3 3 0 0 1-6 0z"/>'],
+  ['하의', ['팬츠', '데님'], '<path d="M7 4h10l1.5 16h-5L12 10l-1.5 10h-5L7 4zM6.7 7.5h10.6"/>'],
+  ['신발', ['신발'], '<path d="M3 8v9h18v-2.5c0-1.5-1-2.3-2.5-2.7L14.5 10.7 11 7 9 9C7 9.500 5 9.300 3 8z"/><path d="M3 14.5h18M11.800 11.300l1.600-1.400"/>'],
+  ['가방·잡화', ['가방', '모자', '지갑', '액세서리', '주얼리', '안경', '시계'], '<path d="M5 9h14l1 11H4L5 9z"/><path d="M9 11.500V7.500a3 3 0 0 1 6 0v4"/>']
+];
+function kgOf(n){ return KG.filter(function(g){ return g[0] === n || (g[1].length > 1 && g[1].indexOf(n) >= 0); })[0] || null; }
+function catsOf(n){ var g = KG.concat(CG).filter(function(c){ return c[0] === n; })[0]; return g ? g[1] : (kgOf(n) ? [n] : null); } // 모르는 이름(예전에 저장된 필터)이면 거르지 않는다
+function kindN(L, n){ var c = catsOf(n); return c ? L.filter(function(d){ return c.indexOf(d.cat) >= 0; }).length : L.length; }
+/* 첫 화면: 종류 단추 다섯 개 → 그 종류의 절약률 순위 */
+function kindNav(){ return '<div class="kinds" role="group" aria-label="종류로 보기">' + KG.map(function(g){ return '<button type="button" data-kind="' + g[0] + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + g[2] + '</svg>' + g[0] + '</button>'; }).join('') + '</div>'; }
+/* 순위 위쪽: 큰 종류 한 줄 + 고른 종류 안의 작은 종류 한 줄 */
+function kindBar(L){
+  var g = kgOf(S.cat), chip = function(on, v, t){ return '<button type="button" class="chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-fc="' + v + '">' + t + '</button>'; };
+  var h = '<div class="rk-kind">' + hwrap('<div class="frow" role="group" aria-label="종류">' + chip(S.cat === '전체', '전체', '전체') + KG.map(function(x){ var n = kindN(L, x[0]); return n || x === g ? chip(x === g, x[0], x[0] + ' ' + n) : ''; }).join('') + '</div>');
+  if (g && g[1].length > 1) h += hwrap('<div class="frow rk-sub" role="group" aria-label="' + g[0] + ' 안에서 고르기">' + chip(S.cat === g[0], g[0], g[0] + ' 전체') + g[1].map(function(c){ var n = L.filter(function(d){ return d.cat === c; }).length; return n || S.cat === c ? chip(S.cat === c, c, c + ' ' + n) : ''; }).join('') + '</div>');
+  return h + '</div>';
+}
 var PB = [['전체', 0, 1e12], ['10만 원 이하', 0, 100000], ['10~30만 원', 100000, 300000], ['30~50만 원', 300000, 500000], ['50만 원 이상', 500000, 1e12]];
 function passF(d){
-  var g = CG.filter(function(c){ return c[0] === S.cat; })[0], b = PB.filter(function(c){ return c[0] === S.pb; })[0];
-  if (g && g[1] && g[1].indexOf(d.cat) < 0) return false;
+  var g = S.cat === '전체' ? null : catsOf(S.cat), b = PB.filter(function(c){ return c[0] === S.pb; })[0];
+  if (g && g.indexOf(d.cat) < 0) return false;
   if (b && b[0] !== '전체') { var v = d.jp || 0; if (!d.yen || v < b[1] || v >= b[2]) return false; }
   return true;
 }
@@ -471,7 +491,7 @@ function sortF0(a, b){ return S.sort === 'low' ? (a.jp || 9e9) - (b.jp || 9e9) :
 function filterBar(list){
   var on = S.cat !== '전체' || S.pb !== '전체';
   return '<div class="fbar">' +
-    hwrap('<div class="frow" role="group" aria-label="종류"><span class="fl">종류</span>' + CG.map(function(c){ var n = c[1] ? list.filter(function(d){ return c[1].indexOf(d.cat) >= 0; }).length : list.length; return n || c[0] === S.cat ? '<button type="button" class="chip' + (S.cat === c[0] ? ' on' : '') + '" data-fc="' + c[0] + '">' + c[0] + (c[1] ? ' ' + n : '') + '</button>' : ''; }).join('') + '</div>') +
+    hwrap('<div class="frow" role="group" aria-label="종류"><span class="fl">종류</span>' + [['전체', null]].concat(KG).map(function(c){ var n = c[1] ? list.filter(function(d){ return c[1].indexOf(d.cat) >= 0; }).length : list.length, on1 = c[1] ? kgOf(S.cat) === c : S.cat === '전체'; return n || on1 ? '<button type="button" class="chip' + (on1 ? ' on' : '') + '" data-fc="' + c[0] + '">' + c[0] + (c[1] ? ' ' + n : '') + '</button>' : ''; }).join('') + '</div>') +
     hwrap('<div class="frow" role="group" aria-label="일본가"><span class="fl">가격</span>' + PB.map(function(c){ return '<button type="button" class="chip' + (S.pb === c[0] ? ' on' : '') + '" data-fp="' + c[0] + '">' + c[0] + '</button>'; }).join('') + '</div>') +
     (on ? '<div class="fsum"><span>필터 적용 중 · 가격은 일본가 기준</span><button type="button" data-act="freset">필터 지우기</button></div>' : '') + '</div>';
 }
@@ -935,6 +955,7 @@ function home(scrollTo){
   var avgAll = Math.round(bothAll.reduce(function(s,d){ return s + d.pct; }, 0) / (bothAll.length || 1));
   var isMobW = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
   h += '<div class="wrap"><div class="searchbox">' + favAlert() + '<label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (isMobW ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label>';
+  h += kindNav();
   h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','오라리 셔츠'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
   h += '<div class="howc" aria-label="계산 방법"><span><b>한국가</b>편집샵(할인 포함)·KREAM 중 싼 쪽</span><span><b>일본가</b>소비세 10%를 돌려받은 값</span><span><b>진짜 절약</b>$800 넘으면 관세까지 뺀 값</span></div>';
   h += '<p class="trust-line">평균 <b>' + avgAll + '% 절약</b> · 구매대행가 제외</p>';
@@ -950,18 +971,18 @@ function home(scrollTo){
     (SO_N ? '<p class="rank-note">※ 일본 온라인 품절 상품은 순위 뒤쪽에 둬요. 그래서 브랜드의 「최대 %」가 순위 위쪽에 안 보일 수 있어요.</p>' : '') +
     (SO_N ? '<p class="rank-note so-note">※ 온라인 품절이어도 일본 매장에는 있을 수 있어요. 상품 상세의 일본어 재고 문의 문구로 확인해 보세요.</p>' : '') +
     '<p class="rank-note">※ 상품 사진은 각 판매처의 사진이며, 출처는 상품 상세에 적어 둬요.</p>';
-  var rkFCount = (S.gap ? 1 : 0) + (S.view !== 'brand' && S.hideSo ? 1 : 0) + (S.view !== 'brand' && S.brand !== '전체' ? 1 : 0) + (S.view !== 'brand' && S.cat !== '전체' ? 1 : 0) + (S.view !== 'brand' && S.pb !== '전체' ? 1 : 0);
+  var rkFCount = (S.gap ? 1 : 0) + (S.view !== 'brand' && S.hideSo ? 1 : 0) + (S.view !== 'brand' && S.brand !== '전체' ? 1 : 0) + (S.view !== 'brand' && S.pb !== '전체' ? 1 : 0);
   var isBr = S.view === 'brand', rkSorts = isBr ? [['pct','절약률순'],['amt','절약 금액순']] : [['pct','절약률순'],['amt','절약 금액순'],['low','낮은 가격순']];
   var rkCur = rkSorts.some(function(x){ return x[0] === S.sort; }) ? S.sort : 'pct';
   var rkCurT = rkSorts.filter(function(x){ return x[0] === rkCur; })[0][1];
   // 제목 → 한 줄 설명(누르면 계산 기준) → 한 줄 도구 → 고른 필터 → 한 줄 안내 → 목록
   h += '<section class="blk" id="ranking"><div class="wrap"><div class="sh"><span class="no">01 · SAVINGS RANKING</span><h2>절약률 순위</h2></div><details class="rk-why"><summary><span>한국·일본 가격을 확인한 <b>' + ct.compared + '개</b> 비교</span><em>계산 기준</em></summary><div class="rk-whyb"><p>환율은 ' + esc(dt(FX.date)) + ' 기준 <span class="nb">100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원이에요.</span></p>' + rankNotes.replace(/※ /g, '') + '</div></details>';
+  if (!isBr) h += kindBar(rankBase);
   h += '<div class="rk-bar"><div class="seg" role="group" aria-label="보기 방식"><button type="button" data-view="item" aria-pressed="' + !isBr + '" class="' + (isBr ? '' : 'on') + '">상품별</button><button type="button" data-view="brand" aria-pressed="' + isBr + '" class="' + (isBr ? 'on' : '') + '">브랜드별</button></div>' +
     '<div class="seg rk-sseg" role="group" aria-label="정렬">' + rkSorts.map(function(x){ return '<button type="button" data-sort="' + x[0] + '" aria-pressed="' + (x[0] === rkCur) + '" class="' + (x[0] === rkCur ? 'on' : '') + '">' + x[1] + '</button>'; }).join('') + '</div>' +
     '<label class="rk-sort"><span aria-hidden="true">' + rkCurT + '</span><select data-rksort="1" aria-label="정렬">' + rkSorts.map(function(x){ return '<option value="' + x[0] + '"' + (x[0] === rkCur ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label>' +
     '<button type="button" class="rk-fbtn' + (S.rkFOpen ? ' open' : '') + '" data-act="rkFilter" aria-expanded="' + (!!S.rkFOpen) + '" aria-controls="rkPanel">필터' + (rkFCount ? ' <span class="rk-fcnt">' + rkFCount + '</span>' : '') + '</button></div>';
   var rkPick = [];
-  if (!isBr && S.cat !== '전체') rkPick.push(['cat', S.cat]);
   if (!isBr && S.pb !== '전체') rkPick.push(['pb', S.pb]);
   if (!isBr && S.brand !== '전체') rkPick.push(['brand', (B[S.brand] || {}).ko || S.brand]);
   if (S.gap) rkPick.push(['gap', '국내 공식 없음']);
@@ -971,7 +992,6 @@ function home(scrollTo){
     var rkRow = function(t, inner){ return hwrap('<div class="frow" role="group" aria-label="' + t + '"><span class="fl">' + t + '</span><div class="rk-fx">' + inner + '</div></div>'); };
     h += '<div class="rk-fpanel open" id="rkPanel">';
     if (!isBr) {
-      h += rkRow('종류', CG.map(function(c){ var n = c[1] ? rankBase.filter(function(d){ return c[1].indexOf(d.cat) >= 0; }).length : 1; return n || c[0] === S.cat ? rkChip(S.cat === c[0], 'data-fc="' + c[0] + '"', c[0] + (c[1] ? ' ' + n : '')) : ''; }).join(''));
       h += rkRow('가격', PB.map(function(c){ return rkChip(S.pb === c[0], 'data-fp="' + c[0] + '"', c[0]); }).join(''));
       h += rkRow('브랜드', ['전체'].concat(rbrands.map(function(b){ return b.key; })).map(function(k){ return rkChip(S.brand === k, 'data-brand="' + esc(k) + '"', esc(k === '전체' ? '전체' : B[k].ko)); }).join(''));
     }
@@ -988,11 +1008,11 @@ function home(scrollTo){
     var rkTop = S.sort === 'pct' && topOk(ranked), rkN = S.rankN + (rkTop ? 1 : 0); // 1~3위를 따로 보이면 두 줄 목록의 짝이 맞게 하나 더
     var rankCountLabel = ranked.length + '개 중 ' + Math.min(rkN, ranked.length) + '개를 보고 있어요' + (ranked.length === ct.compared - KR_LOSE - GONE_N - (oldHidden ? OLD_N : 0) && KR_LOSE + GONE_N ? ' · ' + [KR_LOSE ? '한국이 더 싼 ' + KR_LOSE + '개' : '', GONE_N ? '판매 페이지가 없어진 ' + GONE_N + '개' : ''].filter(Boolean).join(', ') + '는 순위에서 뺌' : (ranked.length < ct.compared ? ' · 필터 적용 중' : ''));
     var rkSay = [], rkOldOn = oldHere && S.brand === '전체';
-    if (rkPick.some(function(x){ return x[0] !== 'hideSo'; })) rkSay.push('상품 <b>' + ranked.length + '개</b>');
+    if (S.cat !== '전체' || rkPick.some(function(x){ return x[0] !== 'hideSo'; })) rkSay.push('상품 <b>' + ranked.length + '개</b>');
     if (rkOldOn) rkSay.push('확인한 지 오래된 가격 <b>' + oldHere + '개</b>' + (oldHidden ? '는 뺐어요' : '도 보여요'));
     if (!S.hideSo && ranked.some(soldOut)) rkSay.push('품절은 뒤쪽');
     if (rkSay.length) h += '<p class="rk-say"><span>' + rkSay.join(' · ') + '</span>' + (rkOldOn ? '<button type="button" data-act="showOld" aria-pressed="' + S.showOld + '">' + (oldHidden ? '함께 보기' : '빼고 보기') + '</button>' : '') + '</p>';
-    h += ranked.length ? rankList(ranked.slice(0, rkN), rkTop) + '<div class="count">' + rankCountLabel + '</div>' + (ranked.length > rkN ? '<button type="button" class="more" data-act="rankMore">순위 더 보기</button>' : '') : '<div class="empty" style="margin-top:14px">조건에 맞는 상품이 없어요. <button type="button" class="chip" data-act="rkClear">필터 지우기</button></div>';
+    h += ranked.length ? rankList(ranked.slice(0, rkN), rkTop) + '<div class="count">' + rankCountLabel + '</div>' + (ranked.length > rkN ? '<button type="button" class="more" data-act="rankMore">순위 더 보기</button>' : '') : '<div class="empty" style="margin-top:14px">조건에 맞는 상품이 없어요. <button type="button" class="chip" data-act="rkClearAll">필터 지우기</button></div>';
   }
   h += '</div></section>';
   var rankH = h; h = '';
@@ -1043,9 +1063,10 @@ function home(scrollTo){
     h = topH + prevH + jpH + brH + gdH;
   }
   // 필터 줄을 옆으로 밀어 고른 뒤에도 그 위치를 지킨다
-  var fsx = [].map.call(app.querySelectorAll('#rkPanel .frow'), function(x){ return x.scrollLeft; });
+  var fsx = [].map.call(app.querySelectorAll('#ranking .frow'), function(x){ return x.scrollLeft; });
   app.innerHTML = h;
-  if (fsx.length) [].forEach.call(app.querySelectorAll('#rkPanel .frow'), function(x, i){ if (fsx[i]) x.scrollLeft = fsx[i]; });
+  if (fsx.length) [].forEach.call(app.querySelectorAll('#ranking .frow'), function(x, i){ if (fsx[i]) x.scrollLeft = fsx[i]; });
+  [].forEach.call(app.querySelectorAll('.rk-kind .frow'), function(f){ var o = f.querySelector('.on'); if (o) { var a = o.getBoundingClientRect(), b = f.getBoundingClientRect(); if (a.right > b.right - 28 || a.left < b.left) f.scrollLeft += a.left - b.left - 60; } });
   if (scrollTo) window.scrollTo(0, 0);
 }
 function miniSearch(){
@@ -1057,7 +1078,7 @@ function tripStart(){
   var ST = [['쇼핑 리스트', '$800 면세 한도와 관세까지 계산해 드려요.'], ['관심 상품', '하트를 누르면 내려간 가격을 보여 드려요.']];
   return '<section class="tp-start" id="tpStart"><div class="tps-p"><img src="' + hiPic() + '" alt="" width="260" height="295"></div><div class="tps-b"><h2>첫 상품을 담아 볼까요?</h2><ul>' +
     ST.map(function(x){ return '<li><b>' + x[0] + '</b><span>' + x[1] + '</span></li>'; }).join('') +
-    '</ul><div class="tps-a"><a class="tps-go" href="#/ranking">순위에서 고르기</a><a class="tps-2" href="#/brands">브랜드 보기</a></div></div><p class="pf-cr">그림: Treetop의 Surface Pack을 <span class="ib">고쳐 씀 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</span></p></section>';
+    '</ul><div class="tps-a"><a class="tps-go" href="#/ranking">순위에서 고르기</a><a class="tps-2" href="#/brands">브랜드 보기</a></div></div></section>';
 }
 function tripPage(){
   var L = FAV.map(function(k){ return ALL.filter(function(d){ return ckey(d) === k; })[0]; }).filter(Boolean);
@@ -2126,7 +2147,8 @@ app.addEventListener('click', function(e){
   if (d.act === 'showOld') { S.showOld = !S.showOld; S.rankN = 8; return rerender('ranking'); }
   if (d.act === 'hideSo') { S.hideSo = !S.hideSo; S.rankN = 8; return rerender('ranking'); }
   if (d.rkx) { if (d.rkx === 'gap' || d.rkx === 'hideSo') S[d.rkx] = false; else S[d.rkx] = '전체'; S.rankN = 8; return rerender('ranking'); }
-  if (d.act === 'rkClear') { S.cat = S.pb = S.brand = '전체'; S.gap = S.hideSo = false; S.rankN = 8; return rerender('ranking'); }
+  if (d.kind) { S.cat = d.kind; S.pb = S.brand = '전체'; S.gap = S.hideSo = S.rkFOpen = false; S.view = 'item'; S.sort = 'pct'; S.rankN = 8; goHash('#/ranking'); return; }
+  if (d.act === 'rkClear' || d.act === 'rkClearAll') { if (d.act === 'rkClearAll') S.cat = '전체'; S.pb = S.brand = '전체'; S.gap = S.hideSo = false; S.rankN = 8; return rerender('ranking'); }
   if (d.act === 'rkFilter') { S.rkFOpen = !S.rkFOpen; var y0 = window.scrollY; home(); window.scrollTo({top: y0, behavior: 'instant'}); return; }
   if (d.bpsort || d.bpcat || d.act === 'bpHideSo' || d.act === 'bpMore' || d.act === 'bpReset') {
     if (d.bpsort) { S.bpSort = d.bpsort; S.bpN = 24; }
@@ -3530,7 +3552,6 @@ function guideDlg(first){
     (first ? '<h2 id="hiH" tabindex="-1" autofocus>클릭해 주셔서 감사합니다!</h2><p>매일매일 발전해 나가겠습니다!</p>' : '<h2 id="hiH" tabindex="-1" autofocus>키라키라 사용 방법</h2>') +
     '<div class="hi-what"><b>키라키라는 이런 사이트예요</b><span>일본 브랜드 옷과 가방을 일본에서 사면 한국보다 얼마나 아끼는지 비교해 드려요. <span class="ib">물건을 팔지는 않아요.</span></span></div>' +
     '<ol class="hi-how">' + ST.map(function(x, i){ return '<li><i aria-hidden="true">' + (i + 1) + '</i><div><b>' + x[0] + '</b><span>' + x[1] + '</span></div></li>'; }).join('') + '</ol>' +
-    '<p class="pf-cr">그림: Treetop의 Surface Pack을 <span class="ib">고쳐 씀 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</span></p>' +
     '<div class="pf-a' + (first ? '' : ' one') + '">' + (first ? '<button type="button" data-hi="off">다시 보지 않기</button>' : '') + '<button type="button" class="ok" data-hi="day">닫기</button></div>';
   var keep = hiToday();
   d.addEventListener('click', function(e){
