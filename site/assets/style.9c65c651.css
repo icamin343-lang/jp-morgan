@@ -658,7 +658,7 @@ footer .big{font-family:var(--font-system)!important;color:var(--red)}
 .thumb.exph .blogo,.dimg.exph .blogo,.thumb.exph .bn,.dimg.exph .bn{opacity:0}
 .thumb.exph .bk,.dimg.exph .bk{position:absolute;left:10px;top:10px;right:auto;bottom:auto;transform:none;z-index:2;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;background:rgba(255,255,255,.92);color:var(--n-ink);padding:4px 10px;border-radius:999px;opacity:1;margin:0}
 .thumb.exph .bk{max-width:calc(100% - 58px);box-sizing:border-box;padding:4px 8px;border-radius:12px;text-align:left;word-break:keep-all}
-@media (max-width:360px){.thumb.exph .bk{left:0;top:6px;padding:4px;max-width:calc(100% - 38px)}}  /* 긴 브랜드 이름이 오른쪽 위 하트에 가려지지 않게 두 줄로 */
+@media (max-width:360px){.thumb.exph .bk{left:0;top:6px;padding:4px 0 4px 4px;max-width:calc(100% - 41px);letter-spacing:-.04em;overflow-wrap:normal}}  /* 긴 브랜드 이름이 오른쪽 위 하트에 가려지지 않게 두 줄로 */
 .thumb.exph::after,.dimg.exph::after{content:"사진 없음 · 예시 그림";display:block !important;position:absolute;left:0;right:0;bottom:0;top:auto;width:auto;height:auto;border-radius:0;transform:none !important;z-index:2;background:rgba(17,17,17,.78);color:#fff;font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:600;letter-spacing:-.01em;text-align:center;padding:7px 8px;word-break:keep-all}.dimg.exph::after{content:"사진 없음 · 예시 그림\A실제 색상·디테일은 아래 판매처 사진에서 확인해 주세요.";white-space:pre-line;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;padding:12px 16px}.thumb.exph .rank{bottom:18px !important}.thumb.exph .ci,.dimg.exph .ci{display:none}
 .reallink{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:12px 16px;border-radius:16px;border:1px solid var(--n-line);background:#fff;color:var(--n-ink);text-decoration:none;font-weight:600;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .reallink small{display:block;font-weight:400;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:var(--n-3);margin-top:2px;word-break:keep-all}
@@ -2876,6 +2876,28 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
   .kinds button{flex-direction:column;gap:4px;min-height:64px;padding:8px 0;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);letter-spacing:-.02em}
 }
 @media (max-width:350px){.kinds{grid-template-columns:repeat(4,1fr) 1.45fr;gap:4px}}
+/* 1228 · 작은 휴대폰(가로 360 이하): 짧은 말이 글자 중간에서 나뉘거나 잘리지 않게 */
+@media (max-width:360px){
+  /* 이름과 가격을 한 줄에, 매장 이름은 그 아래 한 줄 전체에 둔다 */
+  .grid .card .rows .rl,.grid .card .rows .rl-mb{display:contents}
+  .grid .card .rows .row{grid-template-columns:auto minmax(0,1fr);gap:0 4px;white-space:nowrap;align-items:baseline}
+  .grid .card .rows .row>:last-child{grid-column:2;grid-row:1;text-align:right;white-space:nowrap}
+  .grid .card .rows .rl-src{grid-column:1/-1;grid-row:2;width:0;min-width:100%}
+}
+@media (max-width:360px){
+  .grid .card .cb{padding-left:4px;padding-right:4px}
+  .grid .card .rows .row,.grid .card .rows .row>*,.grid .card .rows .row .rl-mb{font-size:var(--t-footnote)!important}
+  .grid .card .rows .row .rl-src{font-size:var(--t-caption)!important}
+  .cbadge.tax{padding:2px 6px;letter-spacing:-.02em}
+  .thumb.exph::after{padding:6px 0!important;letter-spacing:-.04em;text-overflow:clip!important;text-align:center}
+  .msearch{gap:6px}.msearch label{padding:0 10px 0 14px;gap:8px}html body .msearch button{padding:0 14px!important}
+  .toolbar .seg button{padding:0 8px!important}
+  .rr-kr{white-space:normal;word-break:keep-all}
+  .search input{flex:1 1 120px!important;min-width:0!important;width:auto!important}
+}
+@media (max-width:349px){.grid .card .cb{padding-left:2px;padding-right:2px}.grid .card .rows .row{column-gap:3px}.grid .card .rows .row>:last-child{letter-spacing:-.05em}.grid .card .rows .row.r-long>:last-child{grid-column:1/-1;grid-row:2}}
+.lbk-cap b{-webkit-line-clamp:3}
+@media (min-width:761px) and (max-width:790px){header.top .lko{display:none!important}}  /* 메뉴 끝 글자가 잘리지 않게 */
 /* 1227 · 그림 출처는 바닥글에서 펼쳐 본다 */
 .f-cr{margin-top:4px;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:var(--n-3)}
 .f-cr summary{display:inline-flex;align-items:center;min-height:32px;cursor:pointer;list-style:none}
