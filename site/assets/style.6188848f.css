@@ -2553,9 +2553,12 @@ body:has(.trippg) .fab,body:has(.dtop) .fab{display:none!important}
 .rr-tag.so,.cbadge.so,.thumb .so-tag,.rr-tag.old,.cbadge.old,.rr-tag.tax,.cbadge.tax,.cbadge.min{background:var(--warn-bg)!important;color:var(--warn-ink)!important}
 .rr-tag.part,.cbadge.part{display:inline-flex;align-items:center;gap:5px;background:var(--n-fill)!important;border:0!important;color:var(--n-2)!important}
 .rr-tag.part::before,.cbadge.part::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--warn-dot)}
-.pstag,.sbtn.on .pstag{background:var(--ok-bg)!important;color:var(--ok-ink)!important}
+.stock-guide{margin:14px 0;padding:14px 16px;background:var(--n-fill);border-radius:14px;font-size:var(--t-footnote);color:var(--n-2);line-height:1.6;word-break:keep-all}
+.stock-guide strong{display:block;color:var(--n-ink);font-size:var(--t-subhead);margin-bottom:2px}
+.stock-guide a{display:table;padding:6px 0;margin:3px 0 -6px;font-weight:600;text-decoration:underline;text-underline-offset:3px;color:var(--n-ink)}
+.si-st em{flex-basis:100%;color:var(--n-2)}
 .si-st em.w{color:var(--warn-ink)}
-.pstag::before{content:"✓ "}
+
 .dec-chk svg{color:#2E9E4F}
 .dec-chk.stale,.dec-chk.stale svg{color:var(--warn-ink)!important}
 .nbx{display:flex;gap:12px;margin-top:12px;padding:12px 16px;border-radius:16px;background:var(--n-fill);color:var(--n-2);word-break:keep-all}
