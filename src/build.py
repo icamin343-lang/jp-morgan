@@ -1092,6 +1092,10 @@ def build(skip_seo: bool = False) -> None:
     sb_js = (SRC_DIR / "vendor" / "supabase.umd.js").read_text(encoding="utf-8")
 
     products_raw = (DATA_DIR / "products.json").read_text(encoding="utf-8").strip()
+    # 검색 설명의 "브랜드 N곳, N개 상품"은 늘 지금 자료의 수로 맞춘다
+    _pd = json.loads(products_raw)
+    n_text = f"브랜드 {len(_pd['brands'])}곳, {len(_pd['items'])}개 상품"
+    tpl = re.sub(r"브랜드 \d+곳, \d+개 상품", n_text, tpl)
     stores_raw = (DATA_DIR / "stores.json").read_text(encoding="utf-8").strip()
     fx_raw = (DATA_DIR / "fx.json").read_text(encoding="utf-8").strip()
     banners_path = DATA_DIR / "banners.json"
@@ -1304,7 +1308,7 @@ def build(skip_seo: bool = False) -> None:
     manifest = {
         "name": "키라키라 (KIRAKIRA) — 일본 편집샵 브랜드 가격 비교",
         "short_name": "키라키라",
-        "description": "일본 편집샵 브랜드 49곳, 536개 상품의 한국 판매가와 일본 면세 환급가를 비교합니다.",
+        "description": f"일본 편집샵 {n_text}의 한국 판매가와 일본 면세 환급가를 비교합니다.",
         "start_url": "/",
         "display": "standalone",
         "background_color": "#111111",
