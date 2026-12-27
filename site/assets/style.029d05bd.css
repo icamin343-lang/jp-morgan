@@ -2897,6 +2897,13 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
 }
 @media (max-width:349px){.grid .card .cb{padding-left:2px;padding-right:2px}.grid .card .rows .row{column-gap:3px}.grid .card .rows .row>:last-child{letter-spacing:-.05em}.grid .card .rows .row.r-long>:last-child{grid-column:1/-1;grid-row:2}}
 .lbk-cap b{-webkit-line-clamp:3}
+/* 1228 · 휴대폰 첫 화면: 검색창을 추천 상품 위에 둔다. 상품 줄은 검색 상자 안쪽 여백(14px)에 맞춰 끝까지 이어진다 */
+.lbk-slot:empty{display:none}
+.lbk-slot{margin:14px 0 16px}
+@media (max-width:760px){
+  .lbk-slot .lbk-grid{margin:0 -14px;padding:0 14px;scroll-padding-inline:14px}
+  section.lbk{padding-bottom:44px}
+}
 @media (min-width:761px) and (max-width:790px){header.top .lko{display:none!important}}  /* 메뉴 끝 글자가 잘리지 않게 */
 /* 1227 · 그림 출처는 바닥글에서 펼쳐 본다 */
 .f-cr{margin-top:4px;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:var(--n-3)}

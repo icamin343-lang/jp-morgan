@@ -2,7 +2,7 @@
    모두 코드로 직접 그린다(사진·외부 그림·소리 없음). 켜는 조건은 template.html 머리의 짧은 코드가 정한다. */
 (function () {
   var API = window.__jpIntro = window.__jpIntro || {}, root = document.documentElement;
-  var END = 5000, NIGHT = [9, 7, 20], done = false, t0 = 0, held = 0, W, H, D, L, S, box, cv, c, cap, skip;
+  var END = 5000, FROM = 1900, SPEED = (END - FROM) / 1280 /* 글자가 좁혀 들어오는 장면부터 약 1.3초, 사라지는 0.2초를 더해 1.5초 */, NIGHT = [9, 7, 20], done = false, t0 = 0, held = 0, W, H, D, L, S, box, cv, c, cap, skip;
   function clamp(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
   function seg(t, a, b) { return clamp((t - a) / (b - a)); }
   function out(x) { return 1 - Math.pow(1 - x, 3); }
@@ -157,7 +157,7 @@
       c.globalAlpha = 1;
       if (fly === 0) (S.wide ? [[0, 62, 4, 3150], [1, 300, 6, 3300], [0, 262, 92, 3450], [1, 108, 60, 3560]] : [[0, 300, 4, 3150], [1, 16, 6, 3300], [1, 268, 92, 3450], [0, 100, 88, 3560]]).forEach(function (q) { var a = seg(t, q[3], q[3] + 620); if (a > 0 && a < 1) { var o = pos[q[0]]; star(o[0] + q[1] * o[2], o[1] + q[2] * o[2], S.m * .075 * Math.sin(a * Math.PI), Math.sin(a * Math.PI) * (1 - white)); } });
     }
-    var dark = 1 - seg(t, 0, 450); if (dark > 0) { c.globalAlpha = dark; c.fillStyle = rgb(NIGHT, NIGHT, 0); c.fillRect(0, 0, W, H); c.globalAlpha = 1; }
+    var dark = 1 - seg(t, FROM, FROM + 450); if (dark > 0) { c.globalAlpha = dark; c.fillStyle = rgb(NIGHT, NIGHT, 0); c.fillRect(0, 0, W, H); c.globalAlpha = 1; }
     var ca = out(seg(t, 2850, 3350)) * (1 - seg(t, 3850, 4100)); cap.style.opacity = ca; cap.style.transform = 'translateY(' + (1 - out(seg(t, 2850, 3350))) * 12 + 'px)';
     if (t > 3850) { skip.style.opacity = 0; skip.style.pointerEvents = 'none'; }
   }
@@ -174,8 +174,8 @@
   }
   function onSize() { if (!done && Math.abs(window.innerWidth - W) > 1) { build(); S.g = null; } }
   function loop(now) {
-    if (done) return; if (!t0) t0 = now; var t = now - t0;
-    if (held && now - held > 400) { t0 += now - held - 16; t = now - t0; } held = now; // 다른 탭에 갔다 오면 이어서
+    if (done) return; if (!t0) t0 = now; var t = FROM + (now - t0) * SPEED;
+    if (held && now - held > 400) { t0 += now - held - 16; t = FROM + (now - t0) * SPEED; } held = now; // 다른 탭에 갔다 오면 이어서
     if (t > 3700 && !S.g) goal();
     if (t >= END) { finish(); return; }
     if (t > 4760) root.classList.remove('intro-logo'); // 진짜 로고로 바뀐다
@@ -192,7 +192,7 @@
     document.addEventListener('keydown', function k(e) { if (done) { document.removeEventListener('keydown', k); return; } if (e.key !== 'Tab' && e.key !== 'Shift') finish(); });
     window.addEventListener('resize', onSize); try { localStorage.setItem('jp_intro', '1'); } catch (e) {}
     API.at = function (t) { done = true; if (t > 3700 && !S.g) goal(); draw(t); }; // 검수용: 그 순간의 그림
-    draw(0); root.classList.add('intro-logo'); root.classList.remove('intro-on'); requestAnimationFrame(loop);
+    draw(FROM); root.classList.add('intro-logo'); root.classList.remove('intro-on'); requestAnimationFrame(loop);
   }
   if (API.done) return; // 너무 늦게 도착했으면 틀지 않는다
   if (document.body && document.readyState !== 'loading') start(); else document.addEventListener('DOMContentLoaded', start);
