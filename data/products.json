@@ -427,7 +427,7 @@
       "ko": "문스타",
       "alias": "moonstar moon star 문스타 문 스타 ムーンスター 810s 에이트텐스",
       "official": "yes",
-      "genre": "가방·시계·소품"
+      "genre": "스니커즈"
     },
     {
       "key": "G-SHOCK",
@@ -470,6 +470,44 @@
       "alias": "north works northworks 노스웍스 노스 웍스 실버 반지 목걸이",
       "official": "no",
       "genre": "가방·시계·소품"
+    },
+    {
+      "key": "ONITSUKA TIGER",
+      "ko": "오니츠카 타이거",
+      "alias": "onitsuka tiger onitsukatiger 오니츠카타이거 오니츠카 닛폰메이드 nippon made オニツカタイガー",
+      "official": "yes",
+      "genre": "스니커즈"
+    },
+    {
+      "key": "CONVERSE JAPAN",
+      "ko": "컨버스 재팬",
+      "alias": "converse japan converse 컨버스 컨버스재팬 올스타 all star コンバース",
+      "official": "jp",
+      "genre": "스니커즈",
+      "intro": {
+        "lead": "일본에서만 만들고 파는 권리를 가진 회사가 따로 운영하는 컨버스예요.",
+        "more": "그래서 한국 컨버스에는 없는 모양과 색이 나와요. 올스타 J는 일본에서 만드는 시리즈예요.",
+        "facts": [
+          [
+            "운영",
+            "이토추 상사(일본)"
+          ],
+          [
+            "특징",
+            "일본에서만 파는 상품, 일본 생산 시리즈"
+          ]
+        ],
+        "src": [
+          [
+            "SNKRDUNK",
+            "https://snkrdunk.com/en/magazine/2024/12/24/converse-usa-vs-converse-japan-whats-the-difference/"
+          ],
+          [
+            "컨버스 재팬 공식몰",
+            "https://converse.co.jp/collections/all-star-j"
+          ]
+        ]
+      }
     }
   ],
   "items": [
@@ -29201,6 +29239,70 @@
       "jpCheckedAt": "2026-12-23",
       "krSoldOut": true,
       "checkedAt": "2026-12-24"
+    },
+    {
+      "brand": "ONITSUKA TIGER",
+      "name": "콜레스니 NM 블랙",
+      "code": "1183C321",
+      "cat": "신발",
+      "yen": 29700,
+      "kr": 420000,
+      "js": "오니츠카 타이거 일본 공식몰 정가 (세금 포함)",
+      "ks": "오니츠카타이거 한국 공식몰 판매가",
+      "jsrc": null,
+      "ksrc": null,
+      "mat": "겉감 천연 가죽 / 밑창 고무",
+      "url": "https://www.onitsukatiger.com/jp/ja-jp/product/colesne-nm/1183c321_001.html",
+      "urlShop": "오니츠카 타이거 공식몰",
+      "it": "sneaker",
+      "jpCheckedAt": "2026-12-27",
+      "checkedAt": "2026-12-27",
+      "note": "일본 공식 온라인몰에서는 회원만 살 수 있어요. 일본 매장에서 사는 편이 쉬워요."
+    },
+    {
+      "brand": "CONVERSE JAPAN",
+      "name": "캔버스 올스타 J 하이 클래식 레드",
+      "code": "31318870",
+      "cat": "신발",
+      "yen": 17050,
+      "kr": null,
+      "js": "컨버스 재팬 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "mat": "겉감 캔버스 / 밑창 고무",
+      "url": "https://converse.co.jp/products/31318870",
+      "urlShop": "컨버스 재팬 공식몰",
+      "it": "sneaker",
+      "jpCheckedAt": "2026-12-27"
+    },
+    {
+      "brand": "CONVERSE JAPAN",
+      "name": "캔버스 올스타 J 로우 클래식 레드",
+      "code": "31318660",
+      "cat": "신발",
+      "yen": 16500,
+      "kr": null,
+      "js": "컨버스 재팬 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "mat": "겉감 캔버스 / 밑창 고무",
+      "url": "https://converse.co.jp/products/31318660",
+      "urlShop": "컨버스 재팬 공식몰",
+      "it": "sneaker",
+      "jpCheckedAt": "2026-12-27"
+    },
+    {
+      "brand": "CONVERSE JAPAN",
+      "name": "레더 올스타 J 로우 빈티지 블랙",
+      "code": "31318880",
+      "cat": "신발",
+      "yen": 30250,
+      "kr": null,
+      "js": "컨버스 재팬 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "mat": "겉감 가죽 / 밑창 고무",
+      "url": "https://converse.co.jp/products/31318880",
+      "urlShop": "컨버스 재팬 공식몰",
+      "it": "sneaker",
+      "jpCheckedAt": "2026-12-27"
     }
   ],
   "checkedFrom": "2026-11-18"

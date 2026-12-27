@@ -547,7 +547,7 @@ def generate_seo_pages(
     ga_id: str,
     spa_ctx: dict[str, str] | None = None,
 ) -> list[tuple[str, str, str]]:
-    """532개 상품(/p/{id}/) + 47개 브랜드(/b/{slug}/) 정적 SEO 페이지를 생성하고 sitemap 항목을 반환합니다."""
+    """536개 상품(/p/{id}/) + 49개 브랜드(/b/{slug}/) 정적 SEO 페이지를 생성하고 sitemap 항목을 반환합니다."""
     rate = float(fx.get("rate") or 833.0)
     try:
         usd = float(fx.get("usd")) if fx.get("usd") else None
@@ -577,7 +577,7 @@ def generate_seo_pages(
     for idx, item in enumerate(items):
         by_brand.setdefault(item["brand"], []).append((idx, item))
 
-    # 1) 47개 브랜드 페이지 (/b/{slug}/)
+    # 1) 49개 브랜드 페이지 (/b/{slug}/)
     for b in pj.get("brands", []):
         bkey = b["key"]
         bko = b.get("ko") or bkey
@@ -776,7 +776,7 @@ def generate_seo_pages(
         (out_dir / "index.html").write_text(b_html, encoding="utf-8")
         sitemap_urls.append((burl, fx_date, "0.8"))
 
-    # 2) 532개 상품 페이지 (/p/{id}/)
+    # 2) 536개 상품 페이지 (/p/{id}/)
     for idx, it in enumerate(items):
         bkey = it["brand"]
         b = brands_map.get(bkey) or {"ko": bkey, "official": "no"}
@@ -1246,7 +1246,7 @@ def build(skip_seo: bool = False) -> None:
     manifest = {
         "name": "키라키라 (KIRAKIRA) — 일본 편집샵 브랜드 가격 비교",
         "short_name": "키라키라",
-        "description": "일본 편집샵 브랜드 47곳, 532개 상품의 한국 판매가와 일본 면세 환급가를 비교합니다.",
+        "description": "일본 편집샵 브랜드 49곳, 536개 상품의 한국 판매가와 일본 면세 환급가를 비교합니다.",
         "start_url": "/",
         "display": "standalone",
         "background_color": "#111111",
@@ -1265,7 +1265,7 @@ def build(skip_seo: bool = False) -> None:
     for name in ("products.json", "stores.json", "fx.json"):
         shutil.copyfile(DATA_DIR / name, SITE_DIR / name)
 
-    # robots.txt + 한국어 404.html + 정적 SEO 페이지(532 상품 + 47 브랜드) + sitemap.xml
+    # robots.txt + 한국어 404.html + 정적 SEO 페이지(536 상품 + 49 브랜드) + sitemap.xml
     (SITE_DIR / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n",
         encoding="utf-8",

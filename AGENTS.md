@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 47개, 상품 532개(비교 가능 468), 일본 매장 64곳(주소 기준) |
+| 데이터 규모 | 브랜드 49개, 상품 536개(비교 가능 469), 일본 매장 64곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(532개)·/b/slug/(47개) 검색엔진용 페이지 + sitemap.xml(580 URL)
+src/build.py        site/ 생성. /p/N/(536개)·/b/slug/(49개) 검색엔진용 페이지 + sitemap.xml(580 URL)
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -247,6 +247,7 @@ save = krb − jpc,   pct = save / krb
 - **상품 화면의 안내는 `noteBox(kind, 제목, 본문, 버튼)`** 하나로 만든다. `warn` 은 헛걸음이나 손해를 막는 내용만, 버튼은 하나만.
 - **상품 화면 첫 화면(휴대폰):** 사진 → 브랜드 → 이름 → 품번 → 절약률 순서. 사진과 절약 카드 사이에 새 줄을 넣지 않는다. 관심·공유·뒤로 단추는 사진 위에 둔다. 세로 664px 화면에서도 일본 가격이 아래 버튼에 가려지지 않는지 잰다. 사진 높이는 `clamp(100px, 80svh + 40vw - 556px, 254px)` 로 화면이 낮을수록 줄어든다. 사진 출처는 휴대폰에서 「사진: 매장」으로 짧게 적는다.
 - **장르(12/27):** 브랜드마다 하나, `brands[].genre` 에 적는다. 이름과 한 줄 설명은 `GN`. 브랜드 화면(`#/brands`) 위쪽 줄(`genreBar`)에서만 고른다. 첫 화면에는 넣지 않는다(종류 단추와 겹쳐 복잡해짐). 새 브랜드를 넣으면 `genre` 도 꼭 적는다(없으면 「전체」에서만 보임).
+- **스니커즈(12/27):** 컨버스 재팬(`CONVERSE JAPAN`)은 한국 컨버스와 권리가 다른 일본 상품이라 `official: "jp"`. 두 브랜드 모두 공식 사진·문구는 쓰지 않는다(그림으로 표시). 가격은 자동 확인 대상이 아니라 손으로 본다.
 - **종류(12/27):** 큰 종류는 `KG`(아우터·상의·하의·신발·가방·잡화) 다섯 가지, 작은 종류는 상품의 `cat`. 첫 화면 검색창 아래 단추(`kindNav`)를 누르면 그 종류의 절약률 순위로 간다. 순위 화면은 「필터」가 아니라 위쪽 줄(`kindBar`)에서 고른다(브랜드별 보기에는 없음). 새 `cat` 을 쓰면 `KG` 와 `CG`(브랜드 화면)에 모두 넣는다. 상·하의 한 벌은 `셋업`(아우터 안). `의류` 는 더 쓰지 않는다.
 - 홈의 「일본에서만」 검은 띠는 일부러 남긴 강조 구간.
 - 위쪽 로그인 버튼은 테두리만 있는 「카카오 로그인」.

@@ -469,7 +469,8 @@ var GN = [
   ['미니멀', '장식을 줄이고 소재와 모양을 살렸어요.'],
   ['디자이너', '무늬나 모양에 개성이 뚜렷해요.'],
   ['아웃도어·기능성', '기능성 소재로 활동하기 편해요.'],
-  ['가방·시계·소품', '옷보다 가방, 시계, 신발이 중심이에요.']
+  ['스니커즈', '편하게 신는 운동화가 중심이에요.'],
+  ['가방·시계·소품', '옷보다 가방, 시계, 소품이 중심이에요.']
 ];
 function genreIn(L){ return S.bGen === '전체' ? L : L.filter(function(b){ return b.genre === S.bGen; }); }
 function genreBar(){
@@ -1034,7 +1035,7 @@ function home(scrollTo){
   var mainBrands = PJ.brands.filter(function(b){ return b.official === 'jp' || ALL.some(function(d){ return d.brand === b.key && d.both; }); });
   // jp only
   var jpPg = scrollTo === 'jponly';
-  h += '<section class="' + (jpPg ? 'blk jp-pg' : 'band') + '" id="jponly"><div class="wrap"><div class="band-top"><div><div class="sh"><span class="no">02 · JAPAN ONLY</span><h2>일본에서만 구할 수 있는 상품</h2></div><p class="lead">한국에서는 새 상품을 파는 곳이 없는 브랜드의 일본 전용 상품 ' + ct.jpOnly + '개예요. <span class="ib">면세 환급 후 아래 가격으로 살 수 있어요.</span></p></div>' + ART.shop() + '</div>';
+  h += '<section class="' + (jpPg ? 'blk jp-pg' : 'band') + '" id="jponly"><div class="wrap"><div class="band-top"><div><div class="sh"><span class="no">02 · JAPAN ONLY</span><h2>일본에서만 구할 수 있는 상품</h2></div><p class="lead">한국에 공식 판매처가 없는 브랜드의 일본 전용 상품 ' + ct.jpOnly + '개예요. <span class="ib">면세 환급 후 아래 가격으로 살 수 있어요.</span></p></div>' + ART.shop() + '</div>';
   h += hwrap('<div class="chips" style="margin-top:16px">' + ['전체'].concat(jpBrands.map(function(b){ return b.key; })).map(function(k){ return '<button type="button" class="chip blue' + (S.jpB===k?' on':'') + '" data-jpb="' + esc(k) + '">' + esc(k==='전체'?'전체':B[k].ko) + '</button>'; }).join('') + '</div>');
   h += jpPg ? '<div class="grid jp-grid">' + jp.map(cardJp).join('') + '</div>' : hwrap('<div class="grid">' + jp.slice(0, S.jpN).map(cardJp).join('') + '</div>') + (jp.length > 8 ? '<button type="button" class="more" data-act="jpMore">' + (S.jpN >= jp.length ? '접기' : '일본 전용 전체 ' + jp.length + '개 보기') + '</button>' : '');
   h += '</div></section>';
@@ -1332,7 +1333,7 @@ function detail(id){
   if (s.both) {
     h += decCard(s, pmTxt, pm);
   } else if (jpOnly) {
-    h += '<div class="banner" id="dBn" style="background:var(--blue)"><b>국내에서는 새 상품을 구할 수 없어요</b><span style="color:var(--n-ink)">일본에서만</span></div>';
+    h += '<div class="banner" id="dBn" style="background:var(--blue)"><b>국내에는 공식 판매처가 없어요</b><span style="color:var(--n-ink)">일본에서만</span></div>';
   } else if (s.yen) {
     h += '<div class="banner" id="dBn" style="background:#3A3A3C"><b>일본가만 먼저 안내해요</b><span style="color:var(--n-2)">한국가 확인 중</span></div>';
   } else {
