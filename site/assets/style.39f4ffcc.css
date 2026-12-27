@@ -2999,16 +2999,36 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
   .bp-grid .bp-cell .cb .pct{align-items:baseline;column-gap:4px}
   .bp-grid .bp-cell .cb .pct small{flex-direction:row;line-height:1.45!important}
 }
-/* 짧은 화면: 금액 두 줄을 먼저, 출처는 그 아래에서 구분한다. */
-@media(max-width:760px) and (max-height:740px), (max-width:360px){
-  .dtop2 .dec-bars{grid-template-columns:minmax(0,1fr) auto;column-gap:8px;align-items:baseline}
-  .dtop2 .dec-bars .dec-r{display:contents}
-  .dtop2 .dec-bars .dec-v{order:0;justify-self:end}
-  .dtop2 .dec-bars .dec-bar{grid-column:1/-1;height:6px}
-  .dtop2 .dec-bars .dec-l small{grid-column:1/-1;text-wrap:pretty}
-  .dtop2 .dec-bars .dec-l .dec-yen{order:1;color:var(--n-2)}
-  .dtop2 .dec-bars #dKrS:before{content:"한국가 · ";font-weight:600}
-  .dtop2 .dec-bars .dec-yen+small:before{content:"일본가 · ";font-weight:600}
+/* 비교 금액을 먼저 모으고 결제액과 출처는 따로 읽도록 한다. */
+.dtop2 .dec-bars .dec-r{display:flex;align-items:baseline;gap:8px}
+.dtop2 .dec-bars .dec-l{display:block}
+.dtop2 .dec-bars .dec-bar{height:6px}
+.dtop2 .dec-bars .dec-v{color:var(--n-ink);font-variant-numeric:tabular-nums}
+.price-basis{display:grid;gap:6px;margin-top:8px;font-size:var(--t-footnote);line-height:1.5;color:var(--n-2);word-break:keep-all;overflow-wrap:anywhere}
+.price-basis .dec-yen{padding-bottom:8px;border-bottom:1px solid var(--n-line);color:var(--n-ink)}
+.price-basis>div:not(.dec-yen){display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px}
+.dpanel .jump{margin:16px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.dpanel .jump a:not([hidden]){display:flex;justify-content:center;align-items:center;text-align:center;min-height:40px;word-break:keep-all;padding:6px}
+.dtop2 .dl-b{scroll-margin-top:84px;min-width:0}
+.dtop2 .dl-b h2{font-size:var(--t-sec);margin:16px 0 0}
+.dtop2 .spec .sr{grid-template-columns:60px minmax(0,1fr)}
+.dtop2 .spec .szc i{overflow-wrap:anywhere;white-space:normal}
+.dtop2 .spec .nb{white-space:normal}
+.dpanel .tax-steps{padding-left:22px;line-height:1.6;word-break:keep-all;font-size:var(--t-subhead)}
+.dpanel .tax-steps li+li{margin-top:8px}
+@media(max-width:760px){
+  .dtop2 .dec-bars{gap:5px;margin-top:8px}
+  .dtop2 .dec-bars .dec-r{margin-top:4px}
+  .dpanel .cmp.jp1>.box{padding:10px 12px}
+  .dpanel .cmp.jp1 .box:last-child{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px}
+  .dpanel .cmp.jp1 .box:last-child>*{margin:0}
+  .dpanel .cmp.jp1 .box:last-child .src{width:100%}
+}
+@media(max-width:360px){
+  .dcta a,.dcta button{padding:0 10px;font-size:var(--t-subhead)}
+  .dtop2 .dec-top{gap:6px}
+  .dtop2 .dec-p{font-size:var(--t-page)}
+  .dtop2 .dec-h{font-size:var(--t-body);line-height:1.35}
 }
 .trip-link{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--n-line);color:var(--n-ink);text-decoration:none;word-break:keep-all}
 .trip-link svg{width:32px;height:32px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6}

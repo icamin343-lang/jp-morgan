@@ -1359,8 +1359,11 @@ function yen(v){ return '¥' + Math.round(v).toLocaleString('ja-JP'); }
 function decBarsInner(s){
   var v = discVals(s), jv = s.jp + (s.duty || 0), mx = Math.max(v.k, jv) || 1;
   var kw = Math.max(4, Math.round(v.k / mx * 100)), jw = Math.max(4, Math.round(jv / mx * 100));
-  return '<div class="dec-r"><span class="dec-l"><span id="dKl">' + krLabel(s) + '</span><small id="dKrS">' + krSub(s) + '</small></span><span class="dec-v" id="dKr">' + fmt(v.k) + '원</span></div><div class="dec-bar" aria-hidden="true"><i style="width:' + kw + '%"></i></div>' +
-    '<div class="dec-r"><span class="dec-l">일본가 · ' + (s.duty ? '환급 후 + 관세' : '면세 환급 후') + '<small class="dec-yen">' + dotSegs('매장 결제 ' + yen(s.yen) + ' (' + fmt(s.yen * RATE / 100) + '원) · 환급 후 ' + yen(s.yen / 1.1)) + '</small><small>' + esc(s.js || '') + '</small></span><b class="dec-v">' + fmt(jv) + '원</b></div><div class="dec-bar jp" aria-hidden="true"><i style="width:' + jw + '%"></i></div>';
+  return '<div class="dec-r"><span class="dec-l"><span id="dKl">' + krLabel(s) + '</span></span><span class="dec-v" id="dKr">' + fmt(v.k) + '원</span></div><div class="dec-bar" aria-hidden="true"><i style="width:' + kw + '%"></i></div>' +
+    '<div class="dec-r"><span class="dec-l">일본가 · ' + (s.duty ? '환급 후 + 관세' : '면세 환급 후') + '</span><b class="dec-v">' + fmt(jv) + '원</b></div><div class="dec-bar jp" aria-hidden="true"><i style="width:' + jw + '%"></i></div>' +
+    '<div class="price-basis"><div class="dec-yen">' + dotSegs('매장 결제 ' + yen(s.yen) + ' (' + fmt(s.yen * RATE / 100) + '원) · 환급 후 ' + yen(s.yen / 1.1)) + '</div>' +
+    '<div><b>한국가</b><span id="dKrS">' + krSub(s) + '</span></div>' +
+    (s.js ? '<div><b>일본가</b><span>' + esc(s.js) + '</span></div>' : '') + '</div>';
 }
 /* 안내 상자: warn = 헛걸음·손해를 막는 주의(호박색), info = 참고(무채색). 버튼은 하나만 */
 function alertSvg(){ return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.2M12 17v.1"/></svg>'; }
@@ -1380,7 +1383,7 @@ function decCard(s, pmTxt, pm){
   return '<div class="dec' + (v.cheap ? '' : ' lose') + '" id="dDec"><div class="dec-top" id="dBn">' + bannerInner(s) + '</div><div class="dec-bars" id="dBars">' + decBarsInner(s) + '</div>' +
     '<div class="dec-chk' + (pm.stale ? ' stale' : '') + '">' + (pm.stale ? alertSvg() : chkSvg()) + '<span>' + pmTxt + '<span class="cs">&nbsp;· </span><i class="nw">환율 ' + esc(dt(FX.date)) + ' (100엔 ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원)</i></span>' + (pm.stale ? staleBtn(s) : '') + '</div><p class="price-hint" id="dPriceHint">' + priceHint(s) + '</p></div>';
 }
-function realInner(s){ var c1 = customs([{v: s.jp, cat: s.cat}]), r = krOf(s) - s.jp - c1.self; return '<span class="' + (r >= 0 ? 'red-dk' : '') + '" style="color:' + (r >= 0 ? '#FF6B72' : '#fff') + '">' + (r >= 0 ? fmt(r) + '원' : fmt(-r) + '원 손해') + '</span>'; }
+function realInner(s){ var c1 = customs([{v: s.jp, cat: s.cat}]), r = krOf(s) - s.jp - c1.self; return '<span class="' + (r >= 0 ? 'red-dk' : '') + '" style="color:' + (r >= 0 ? 'var(--red-txt)' : 'var(--n-ink)') + '">' + (r >= 0 ? fmt(r) + '원' : fmt(-r) + '원 손해') + '</span>'; }
 /* 화면에 보여 줄 품번. 'CC-상품-이름' 꼴은 품번을 몰라 상품 이름으로 만든 값(후기·관심 상품의 열쇠로만 쓴다)이라 비운다. build.py code_of 와 같은 규칙 */
 function codeOf(d){ var c = String((d && d.code) || '').trim(); return /^CC-/.test(c) ? '' : c; }
 function qOf(d){
@@ -1436,7 +1439,8 @@ function detail(id){
   var nSt = storesOf('@' + s.id).length;
   h += '<h1 class="dname">' + titleHtml(s) + '</h1>' + (itemOrig(s) ? '<div class="meta" style="margin-bottom:2px">' + esc(itemOrig(s)) + '</div>' : '') + '<div class="meta dcode"><span>' + (codeOf(s) ? '품번 ' + esc(codeOf(s).toUpperCase()) + ' · ' : '') + esc(s.cat) + '</span>' + offBadges(s.official) + '</div><div class="dact"><button type="button" class="favbtn' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-pressed="' + isFav(s) + '">' + HEART + '<span>' + (isFav(s) ? ' 관심 상품에 저장됨' : ' 관심 상품 저장') + '</span></button><button type="button" class="sharebtn" data-shareitem="' + s.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>공유하기</span></button></div>' + (isFav(s) ? favNote(s) : '');
   h += '</div>';
-  var dlB = '<div class="panel dl-b"><div class="jump">' + (nSt ? '<a href="#buy" data-jump="buy">취급 매장 ' + nSt + '곳 · 지도</a>' : '') + '<a href="#local" data-jump="local" id="jumpLocal" hidden>현지 소식</a><a href="#reviews" data-jump="reviews">구매 후기</a>' + (simOf(s).length ? '<a href="#sim" data-jump="sim">비슷한 상품 비교</a>' : '') + '</div>' + specHtml(s) + sizeGuideHtml(s) + realLink(s) + '</div>';
+  var jumps = '<nav class="jump" aria-label="상품 정보 바로가기"><a href="#dSpec" data-jump="dSpec">소재·사이즈</a>' + (nSt ? '<a href="#buy" data-jump="buy">매장 ' + nSt + '곳 · 지도</a>' : '') + '<a href="#local" data-jump="local" id="jumpLocal" hidden>현지 소식</a><a href="#reviews" data-jump="reviews">구매 후기</a>' + (simOf(s).length ? '<a href="#sim" data-jump="sim">비슷한 상품</a>' : '') + '</nav>';
+  var dlB = '<div class="panel dl-b" id="dSpec"><h2>소재·사이즈</h2>' + specHtml(s) + sizeGuideHtml(s) + realLink(s) + '</div>';
   h += '<div class="panel dpanel">';
   var pm = priceCheckMeta(s);
   var oneDate = pm.date || pm.jpDate;
@@ -1464,27 +1468,27 @@ function detail(id){
   else if (soldOut(s)) h += noteBox('warn', '온라인 품절이어도 매장에는 있을 수 있어요', esc(onlineName(s)) + ' ' + esc(soDate(s) || '최근') + ' 확인 기준 품절이에요. <span class="ib">방문 전에 매장에 재고를 물어보세요.</span>', askBtn);
   if (s.yen && s.yen < 5500) h += noteBox('warn', '이 상품 하나만으로는 면세를 받을 수 없어요', '세금 포함 ¥' + s.yen.toLocaleString('ja-JP') + '이라 면세 기준인 세금 제외 5,000엔에 못 미쳐요. 같은 매장에서 같은 날 다른 상품과 합쳐 5,000엔 이상 사면 환급받을 수 있어요.');
   if (!s.both && s.jp && s.km && s.km.p && s.km.p < s.jp) h += noteBox('warn', 'KREAM이 일본가보다 ' + fmt(s.jp - s.km.p) + '원 더 저렴해요', 'KREAM 최저가 ' + fmt(s.km.p) + '원 · 이 상품은 한국에서 KREAM으로 사는 편이 싸요.');
+  h += jumps;
   h += histHtml(s);
   if (s.note) h += noteBox('info', '가격 안내', esc(s.note));
   if (s.rare) h += noteBox('info', '한정판', esc(s.rare));
-  h += '<details class="fold"><summary><span><b>' + (s.both ? '한국 다른 가격으로 계산하기' : '한국가 찾아보기') + '</b><small>KREAM · 네이버쇼핑 · 무신사' + (s.both ? ' · 할인 가정' : '') + '</small></span></summary>' + kCheck(s, jpOnly) + '</details>';
-  if (s.yen) h += '<details class="fold"><summary><span><b>계산 자세히 보기</b><small>결제 ' + fmt(won) + '원 − 환급 ' + fmt(won - s.jp) + '원</small></span></summary><div class="calc"><div class="row"><span>① 매장에서 결제 (세금 포함 ¥' + s.yen.toLocaleString('ja-JP') + ')</span><span>' + fmt(won) + '원</span></div><div class="row"><span>② 출국 때 세관 확인 후 돌려받는 소비세' + (s.yen < 5500 ? ' (합산 5,000엔↑ 조건)' : '') + '</span><span style="color:var(--n-ink);font-weight:600">−' + fmt(won - s.jp) + '원</span></div><div class="row tot"><span>일본가 (면세 환급 후)</span><span>' + fmt(s.jp) + '원</span></div><div class="row fee"><span>일반 신용카드로 내면 해외 결제 수수료 약 1.35%가 더 붙어요. 트래블카드는 0%예요.</span><span>+' + fmt(won * 0.0135) + '원</span></div><div class="row fee" style="border-top:0;margin-top:0;padding-top:0"><span>환율 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원 (' + dt(FX.date) + ')</span><span></span></div></div></details>';
+  h += '<details class="fold"><summary><span><b>' + (s.both ? '한국가 바꿔서 비교하기' : '한국가 찾아보기') + '</b><small>KREAM · 네이버쇼핑 · 무신사' + (s.both ? ' · 할인 가정' : '') + '</small></span></summary>' + kCheck(s, jpOnly) + '</details>';
+  if (s.yen) h += '<details class="fold"><summary><span><b>일본 결제액과 환급액</b><small>결제 ' + fmt(won) + '원 − 환급 ' + fmt(won - s.jp) + '원</small></span></summary><div class="calc"><div class="row"><span>① 매장에서 결제 (세금 포함 ¥' + s.yen.toLocaleString('ja-JP') + ')</span><span>' + fmt(won) + '원</span></div><div class="row"><span>② 출국 때 세관 확인 후 돌려받는 소비세' + (s.yen < 5500 ? ' (합산 5,000엔↑ 조건)' : '') + '</span><span style="color:var(--n-ink);font-weight:600">−' + fmt(won - s.jp) + '원</span></div><div class="row tot"><span>일본가 (면세 환급 후)</span><span>' + fmt(s.jp) + '원</span></div><div class="row fee"><span>일반 신용카드로 내면 해외 결제 수수료 약 1.35%가 더 붙어요. 트래블카드는 0%예요.</span><span>+' + fmt(won * 0.0135) + '원</span></div><div class="row fee" style="border-top:0;margin-top:0;padding-top:0"><span>환율 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원 (' + dt(FX.date) + ')</span><span></span></div></div></details>';
   if (s.yen) {
     var c1 = customs([{v: s.jp, cat: s.cat}]), inC = CART.indexOf(ckey(s)) >= 0;
     if (c1.noUsd) {
       h += '<div class="cus"><div class="ct"><span class="tag">달러 환율 확인 불가</span><b>달러 환율을 불러오지 못해 입국 관세($800 한도) 계산을 잠시 중단했어요</b></div><p class="ch">잠시 후 새로고침하거나 관세청 예상세액 조회에서 확인해 주세요.</p><button type="button" class="addc' + (inC ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC ? '✓ 쇼핑 리스트에 담김 (빼기)' : '+ 쇼핑 리스트에 담기') + '</button></div>';
     } else {
-      h += '<div class="cus' + (c1.over ? ' over' : '') + '"><div class="ct">' + (c1.over ? '<span class="tag">면세 한도 초과</span><b>이 상품 하나만으로 <span class="nb">입국 면세 한도($800)를 넘어요</span></b>' : '<b>관세 없음 · 이 상품 하나는 <span class="nb">입국 면세 한도($800) 안이에요</span></b>') + '</div>';
+      h += '<div class="cus' + (c1.over ? ' over' : '') + '"><div class="ct">' + (c1.over ? '<span class="tag">면세 한도 초과</span><b>이 상품 하나만으로 <span class="nb">입국 면세 한도($800)를 넘어요</span></b>' : '<b>이 상품만 사면 입국 관세가 없어요</b>') + '</div>';
       if (c1.over) h += '<div class="row"><span>예상 세금 (자진신고 30% 감면)</span><span>' + fmt(c1.self) + '원</span></div><div class="row"><span>신고 안 하다 적발되면</span><span>' + fmt(c1.caught) + '원</span></div>';
-      if (s.both && c1.over) h += '<div class="row tot"><span>관세까지 뺀 진짜 절약액</span><span id="dReal">' + realInner(s) + '</span></div>';
-      if (!c1.over) h += '<p class="ch">다른 상품과 합쳐 약 ' + fmt(LIMIT) + '원을 넘으면 세금이 붙어요.</p>';
+      if (s.both && c1.over) h += '<div class="row tot"><span>관세 포함 가격 차이</span><span id="dReal">' + realInner(s) + '</span></div>';
+      if (!c1.over) h += '<p class="ch">다른 상품과 합쳐 입국 면세 한도인 800달러(약 ' + fmt(LIMIT) + '원)를 넘으면 세금이 붙어요.</p>';
       h += '<button type="button" class="addc' + (inC ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC ? '✓ 쇼핑 리스트에 담김 (빼기)' : '+ 쇼핑 리스트에 담기') + '</button></div>';
     }
   }
-  var pmNote = pm.split
-    ? '<span class="nb">한국가 ' + esc(dt(pm.date)) + '</span> · <span class="nb">일본가 ' + esc(dt(pm.jpDate)) + ' 확인</span>'
-    : (oneDate ? '가격 확인일 ' + esc(dt(oneDate)) : '');
-  h += '<details class="fold"><summary><span><b>면세 받는 조건</b><small>하루 같은 매장 5,000엔 이상 · 90일 안에 출국</small></span></summary><p class="note">' + (pmNote ? pmNote + ' · ' : '') + '환율 기준 ' + esc(dt(FX.date)) + '. 2026년 11월 1일부터 일본 면세는 「매장에서 세금 포함 결제 → 출국 때 세관 확인 → 소비세 환급」 순서예요. 같은 매장에서 하루 5,000엔 이상(세금 제외) 사고, 산 날부터 90일 안에 직접 가지고 출국해야 해요. 매장에 따라 환급 수수료를 뗄 수 있어요. <a href="/#/guide">면세 안내 보기</a></p></details><a class="rp-link" href="/#/report" data-reportitem="' + s.id + '">가격·정보가 달라졌나요? 수정 제보하기 →</a></div>' + dlB + '</div>';
+  h += '<details class="fold"><summary><span><b>일본 면세 조건과 환급 순서</b><small>같은 매장에서 하루 5,000엔 이상 (세금 제외)</small></span></summary>' +
+    '<ol class="tax-steps"><li><b>매장 결제</b> · 세금이 포함된 금액을 내요.</li><li><b>출국할 때</b> · 구입 후 90일 안에 상품을 직접 가지고 나가면서 세관 확인을 받아요.</li><li><b>소비세 환급</b> · 매장에 따라 환급 수수료를 뗄 수 있어요.</li></ol>' +
+    '<p class="note">2026년 11월 1일부터 적용되는 방식이에요. <a href="/#/guide">면세 안내 보기</a></p></details><a class="rp-link" href="/#/report" data-reportitem="' + s.id + '">가격·정보가 달라졌나요? 수정 제보하기 →</a></div>' + dlB + '</div>';
   if (s.yen) { var inC2 = CART.indexOf(ckey(s)) >= 0; h += '<div class="dcta">' + (nSt ? '<a href="#buy" data-jump="buy">매장 ' + nSt + '곳</a>' : '') + '<button type="button" class="dcta-cart' + (inC2 ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC2 ? '✓ 쇼핑 리스트에 담김' : '+ 쇼핑 리스트에 담기') + '</button></div>'; }
   h += '<section class="blk lnw" id="local" data-nw="' + esc(ckey(s)) + '" hidden><div class="sh"><span class="no">LOCAL NOTES · 현지 소식</span><h2>현지 소식</h2></div><p class="lead"><span class="ib">매장에서 본 가격과 재고를 나눠요.</span> <span class="ib">궁금한 점도 물어보세요.</span></p><div id="nwBody"></div></section>';
   h += '<section class="blk rvw" id="reviews" data-rv="' + esc(ckey(s)) + '"><div class="sh"><span class="no">REVIEWS · 실구매 후기</span><h2>구매 후기</h2></div><div id="rvBody">' + reviewsHtml(s) + '</div></section>';
