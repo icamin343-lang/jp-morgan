@@ -5263,6 +5263,7 @@
     {
       "brand": "DIGAWEL",
       "name": "Distressed painter jeans",
+      "name_ko": "디스트레스드 페인터 진",
       "code": "DWAB006",
       "cat": "데님",
       "yen": 63800,
@@ -5314,6 +5315,7 @@
     {
       "brand": "DIGAWEL",
       "name": "Distressed MA-1",
+      "name_ko": "디스트레스드 MA-1",
       "code": "DWAB044",
       "cat": "재킷",
       "yen": 93500,
@@ -5383,6 +5385,7 @@
     {
       "brand": "DIGAWEL",
       "name": "Oversized shirt",
+      "name_ko": "오버사이즈 셔츠",
       "code": "DWAB045",
       "cat": "셔츠",
       "yen": 35200,
@@ -5433,6 +5436,7 @@
     {
       "brand": "KAMIYA",
       "name": "(Herc) Aged Sole Suede Vulcanized Sneaker",
+      "name_ko": "허크 에이지드 솔 스웨이드 발카나이즈드 스니커즈",
       "code": "G17FW701",
       "cat": "신발",
       "yen": 40700,
@@ -5505,6 +5509,7 @@
     {
       "brand": "KAMIYA",
       "name": "COYOTE ANGEL Pocket Tee",
+      "name_ko": "코요테 엔젤 포켓 티셔츠",
       "code": "G16TS089",
       "cat": "티셔츠",
       "yen": 29700,
@@ -5554,6 +5559,7 @@
     {
       "brand": "KAMIYA",
       "name": "(Herc) Vulcanized Sneaker",
+      "name_ko": "허크 발카나이즈드 스니커즈",
       "code": "G11FW701",
       "cat": "신발",
       "yen": 28600,
@@ -5606,6 +5612,7 @@
     {
       "brand": "KAMIYA",
       "name": "(Herc) Fire Pattern Vulcanized Sneaker",
+      "name_ko": "허크 파이어 패턴 발카나이즈드 스니커즈",
       "code": "G14FW702",
       "cat": "신발",
       "yen": 31900,
@@ -5658,6 +5665,7 @@
     {
       "brand": "KAMIYA",
       "name": "BORO Duck Painter Pants",
+      "name_ko": "보로 덕 페인터 팬츠",
       "code": "G16PT102",
       "cat": "팬츠",
       "yen": 66000,
@@ -5721,6 +5729,7 @@
     {
       "brand": "KAMIYA",
       "name": "FIRE Distressed Sweat Pants",
+      "name_ko": "파이어 디스트레스드 스웨트팬츠",
       "code": "G14PT076",
       "cat": "팬츠",
       "yen": 46200,
@@ -5767,6 +5776,7 @@
     {
       "brand": "KAMIYA",
       "name": "KMY-FIRE Distressed L/S Tee",
+      "name_ko": "KMY-파이어 디스트레스드 긴소매 티셔츠",
       "code": "G14LT079",
       "cat": "티셔츠",
       "yen": 38500,
@@ -5807,6 +5817,7 @@
     {
       "brand": "KAMIYA",
       "name": "Leather Coach Jacket",
+      "name_ko": "레더 코치 재킷",
       "code": "G15BL012",
       "cat": "재킷",
       "yen": 176000,
@@ -5847,6 +5858,7 @@
     {
       "brand": "KAPTAIN SUNSHINE",
       "name": "Shoecut Slacks",
+      "name_ko": "슈컷 슬랙스",
       "code": "KS26SPT12",
       "cat": "팬츠",
       "yen": 52800,
@@ -5915,6 +5927,7 @@
     {
       "brand": "NEEDLES",
       "name": "H.D. Track Pant - Poly Smooth",
+      "name_ko": "H.D. 트랙 팬츠 - 폴리 스무스",
       "code": "TY355",
       "cat": "팬츠",
       "yen": 23100,
@@ -6022,6 +6035,7 @@
     {
       "brand": "NEEDLES",
       "name": "Mohair Cardigan - Stripe",
+      "name_ko": "모헤어 카디건 - 스트라이프",
       "code": "TY410",
       "cat": "니트",
       "yen": 34100,
@@ -6079,6 +6093,7 @@
     {
       "brand": "NEEDLES",
       "name": "Stadium Jacket - Poly Sateen",
+      "name_ko": "스타디움 재킷 - 폴리 새틴",
       "code": "SX216",
       "cat": "재킷",
       "yen": 64900,
@@ -6131,6 +6146,7 @@
     {
       "brand": "NEEDLES",
       "name": "Coverall - Heavy Twill",
+      "name_ko": "커버올 - 헤비 트윌",
       "code": "SX178",
       "cat": "재킷",
       "yen": 42900,
@@ -6182,6 +6198,7 @@
     {
       "brand": "NEEDLES",
       "name": "S/S Papillon Emb. Pocket Tee - Cotton Jersey",
+      "name_ko": "파피용 자수 포켓 반소매 티셔츠 - 코튼 저지",
       "code": "QV357",
       "cat": "티셔츠",
       "yen": 11000,
@@ -6282,6 +6299,7 @@
     {
       "brand": "NEEDLES",
       "name": "NEEDLES × Kae Tanaka S/S One-Up Shirt - KT Papillon",
+      "name_ko": "니들스 × 카에 타나카 원업 반소매 셔츠 - KT 파피용",
       "code": "QV432",
       "cat": "셔츠",
       "yen": 20900,
@@ -6353,6 +6371,7 @@
     {
       "brand": "NEEDLES",
       "name": "NEEDLES × Kae Tanaka Track Pant - Poly Smooth",
+      "name_ko": "니들스 × 카에 타나카 트랙 팬츠 - 폴리 스무스",
       "code": "QV428",
       "cat": "팬츠",
       "yen": 23100,
@@ -6409,6 +6428,7 @@
     {
       "brand": "NEEDLES",
       "name": "Track Pant - Poly Jacquard",
+      "name_ko": "트랙 팬츠 - 폴리 자카드",
       "code": "RW313",
       "cat": "팬츠",
       "yen": 23100,
@@ -6461,6 +6481,7 @@
     {
       "brand": "NEEDLES",
       "name": "NEEDLES × Kae Tanaka Track Jacket - Poly Smooth",
+      "name_ko": "니들스 × 카에 타나카 트랙 재킷 - 폴리 스무스",
       "code": "QV427",
       "cat": "재킷",
       "yen": 28600,
@@ -6512,6 +6533,7 @@
     {
       "brand": "NEEDLES",
       "name": "Track Jacket - Poly Smooth",
+      "name_ko": "트랙 재킷 - 폴리 스무스",
       "code": "TY349",
       "cat": "재킷",
       "yen": 28600,
@@ -6609,6 +6631,7 @@
     {
       "brand": "NEEDLES",
       "name": "Track Crew Neck Shirt - Poly Smooth",
+      "name_ko": "트랙 크루넥 셔츠 - 폴리 스무스",
       "code": "TY350",
       "cat": "셔츠",
       "yen": 22000,
@@ -6706,6 +6729,7 @@
     {
       "brand": "NEEDLES",
       "name": "H.D. Pant - Fatigue",
+      "name_ko": "H.D. 팬츠 - 퍼티그",
       "code": "QV153",
       "cat": "팬츠",
       "yen": 22000,
@@ -6755,6 +6779,7 @@
     {
       "brand": "NEEDLES",
       "name": "Narrow Track Pant - Poly Smooth",
+      "name_ko": "내로 트랙 팬츠 - 폴리 스무스",
       "code": "TY352",
       "cat": "팬츠",
       "yen": 23100,
@@ -6865,6 +6890,7 @@
     {
       "brand": "NEEDLES",
       "name": "Deconstructed H.D. Sweat Pant",
+      "name_ko": "디컨스트럭티드 H.D. 스웨트팬츠",
       "code": "TY377",
       "cat": "팬츠",
       "yen": 46200,
@@ -6923,6 +6949,7 @@
     {
       "brand": "NEEDLES",
       "name": "Deconstructed H.D. Sweat Pant - Cotton French Terry",
+      "name_ko": "디컨스트럭티드 H.D. 스웨트팬츠 - 코튼 프렌치 테리",
       "code": "RW337",
       "cat": "팬츠",
       "yen": 31900,
@@ -7017,6 +7044,7 @@
     {
       "brand": "NEEDLES",
       "name": "Coverall - Brushed Sateen",
+      "name_ko": "커버올 - 브러시드 새틴",
       "code": "RW219",
       "cat": "재킷",
       "yen": 35200,
@@ -7079,6 +7107,7 @@
     {
       "brand": "NEEDLES",
       "name": "Studded Jean Jacket - 14W Corduroy",
+      "name_ko": "스터디드 진 재킷 - 14W 코듀로이",
       "code": "RW167",
       "cat": "재킷",
       "yen": 96800,
@@ -7119,6 +7148,7 @@
     {
       "brand": "NEEDLES",
       "name": "Penny Jean Jacket - Poly Twill",
+      "name_ko": "페니 진 재킷 - 폴리 트윌",
       "code": "QV212",
       "cat": "재킷",
       "yen": 30800,
@@ -7172,6 +7202,7 @@
     {
       "brand": "NEEDLES",
       "name": "Piping Cowboy Pant - Poly Double Cloth",
+      "name_ko": "파이핑 카우보이 팬츠 - 폴리 더블 클로스",
       "code": "SX224",
       "cat": "팬츠",
       "yen": 33000,
@@ -7220,6 +7251,7 @@
     {
       "brand": "OLD JOE",
       "name": "STRIPE BASQUE SHIRTS",
+      "name_ko": "스트라이프 바스크 셔츠",
       "code": "261OJ-CT18",
       "cat": "셔츠",
       "yen": 31900,
@@ -7278,6 +7310,7 @@
     {
       "brand": "OLD JOE",
       "name": "ONE POCKET JEAN JACKET",
+      "name_ko": "원 포켓 진 재킷",
       "code": "261OJ-JK27",
       "cat": "재킷",
       "yen": 56100,
@@ -7347,6 +7380,7 @@
     {
       "brand": "OLD JOE",
       "name": "FLAT-BACK JEAN TROUSER 946",
+      "name_ko": "플랫백 진 트라우저 946",
       "code": "262OJ-PT10",
       "cat": "데님",
       "yen": 48400,
@@ -7404,6 +7438,7 @@
     {
       "brand": "OLD JOE",
       "name": "PATINA HORSE-HIDE JEAN JACKET",
+      "name_ko": "파티나 호스하이드 진 재킷",
       "code": "252OJ-JK18",
       "cat": "재킷",
       "yen": 253000,
@@ -7453,6 +7488,7 @@
     {
       "brand": "OLD JOE",
       "name": "PATINA DEERSKIN HERCULES JACKET",
+      "name_ko": "파티나 디어스킨 허큘리스 재킷",
       "code": "251OJ-JK10",
       "cat": "재킷",
       "yen": 286000,
@@ -7512,6 +7548,7 @@
     {
       "brand": "OLD JOE",
       "name": "PATINA DEERSKIN AUTOMOBILE COAT",
+      "name_ko": "파티나 디어스킨 오토모빌 코트",
       "code": "241OJ-JK09",
       "cat": "코트",
       "yen": 286000,
@@ -7551,6 +7588,7 @@
     {
       "brand": "OLD JOE",
       "name": "PATINA HORSE-HIDE PERFECTO JACKET",
+      "name_ko": "파티나 호스하이드 퍼펙토 재킷",
       "code": "242OJ-JK17",
       "cat": "재킷",
       "yen": 275000,
@@ -7598,6 +7636,7 @@
     {
       "brand": "OLD JOE",
       "name": "DOUBLE CLOTH SNUGGER TROUSER (PATINA & PAINT)",
+      "name_ko": "더블 클로스 스너거 트라우저 (파티나 & 페인트)",
       "code": "242OJ-PT12",
       "cat": "팬츠",
       "yen": 50600,
@@ -7646,6 +7685,7 @@
     {
       "brand": "OLD JOE",
       "name": "NEP GABARDINE CLUB JACKET",
+      "name_ko": "넵 개버딘 클럽 재킷",
       "code": "241OJ-JK19",
       "cat": "재킷",
       "yen": 52800,
@@ -7694,6 +7734,7 @@
     {
       "brand": "OLD JOE",
       "name": "GATHERING-WAIST SPORTING TROUSER",
+      "name_ko": "개더링 웨이스트 스포팅 트라우저",
       "code": "241OJ-PT07",
       "cat": "팬츠",
       "yen": 37400,
@@ -7735,6 +7776,7 @@
     {
       "brand": "OLD JOE",
       "name": "OPEN FRONT TUBE CARDY",
+      "name_ko": "오픈 프론트 튜브 카디건",
       "code": "261OJ-CT09",
       "cat": "니트",
       "yen": 26200,
@@ -7779,6 +7821,7 @@
     {
       "brand": "OLD JOE",
       "name": "DOUBLE-PLEATED SMARTY TROUSER",
+      "name_ko": "더블 플리츠 스마티 트라우저",
       "code": "251OJ-PT02",
       "cat": "팬츠",
       "yen": 44000,
@@ -7832,6 +7875,7 @@
     {
       "brand": "OLD JOE",
       "name": "PATINA-RAYON LAWTON BUTTONED JACKET",
+      "name_ko": "파티나 레이온 로턴 버튼 재킷",
       "code": "261OJ-JK13",
       "cat": "재킷",
       "yen": 91300,
@@ -7877,6 +7921,7 @@
     {
       "brand": "OLD JOE",
       "name": "STUNNING VELVET SOUVENIR JACKET(Niwatori to Hiyoko)",
+      "name_ko": "스터닝 벨벳 스카잔 (닭과 병아리)",
       "code": "252OJ-JK12",
       "cat": "재킷",
       "yen": 137500,
@@ -7932,6 +7977,7 @@
     {
       "brand": "SOUTH2 WEST8",
       "name": "Piping Jacket - Boa Jq.",
+      "name_ko": "파이핑 재킷 - 보아 자카드",
       "code": "TY772",
       "cat": "재킷",
       "yen": 47300,
@@ -7980,6 +8026,7 @@
     {
       "brand": "SOUTH2 WEST8",
       "name": "Belted C.S. Pant - C/N Grosgrain",
+      "name_ko": "벨티드 C.S. 팬츠 - C/N 그로그랭",
       "code": "PU447",
       "cat": "팬츠",
       "yen": 22000,
@@ -8032,6 +8079,7 @@
     {
       "brand": "SOUTH2 WEST8",
       "name": "S/S Round Pocket Tee - Circle Horn",
+      "name_ko": "라운드 포켓 반소매 티셔츠 - 서클 혼",
       "code": "QV667",
       "cat": "티셔츠",
       "yen": 11000,
@@ -8088,6 +8136,7 @@
     {
       "brand": "SOUTH2 WEST8",
       "name": "Coverall - 11.5oz Cotton Canvas",
+      "name_ko": "커버올 - 11.5oz 코튼 캔버스",
       "code": "PU470",
       "cat": "재킷",
       "yen": 33000,
@@ -8143,6 +8192,7 @@
     {
       "brand": "SOUTH2 WEST8",
       "name": "Belted C.S.Pant - Poly Taffeta",
+      "name_ko": "벨티드 C.S. 팬츠 - 폴리 태피터",
       "code": "QV567",
       "cat": "팬츠",
       "yen": 20900,
@@ -8194,6 +8244,7 @@
     {
       "brand": "SOUTH2 WEST8",
       "name": "Trainer Pant - Poly Jq. / Skull&Target",
+      "name_ko": "트레이너 팬츠 - 폴리 자카드 / 스컬 & 타깃",
       "code": "NS810",
       "cat": "팬츠",
       "yen": 24200,
@@ -8253,6 +8304,7 @@
     {
       "brand": "SOUTH2 WEST8",
       "name": "Strap Back Cap - Skull & Target Emb.",
+      "name_ko": "스트랩백 캡 - 스컬 & 타깃 자수",
       "code": "QV521",
       "cat": "모자",
       "yen": 8800,
@@ -8287,6 +8339,7 @@
     {
       "brand": "VISVIM",
       "name": "BAKER UT.JKT",
+      "name_ko": "베이커 UT 재킷",
       "code": "0126205013023",
       "cat": "재킷",
       "yen": 145200,
@@ -8331,6 +8384,7 @@
     {
       "brand": "VISVIM",
       "name": "CORDURA 22L",
+      "name_ko": "코듀라 22L",
       "code": "0126203003030",
       "cat": "가방",
       "yen": 101200,
@@ -8372,6 +8426,7 @@
     {
       "brand": "VISVIM",
       "name": "SOCIAL SCULPTURE 01 WIDE DMGD-47",
+      "name_ko": "소셜 스컬프처 01 와이드 DMGD-47",
       "code": "0126205005006",
       "cat": "데님",
       "yen": 156200,
@@ -8430,6 +8485,7 @@
     {
       "brand": "VISVIM",
       "name": "SKAGWAY LO G.PATTEN",
+      "name_ko": "스캐그웨이 로우 G.패튼",
       "code": "0126201001003",
       "cat": "신발",
       "yen": 129800,
@@ -8523,6 +8579,7 @@
     {
       "brand": "VISVIM",
       "name": "WHYMPER BOOTS-FOLK",
+      "name_ko": "윔퍼 부츠 포크",
       "code": "0126102002004",
       "cat": "신발",
       "yen": 231000,
@@ -8571,6 +8628,7 @@
     {
       "brand": "VISVIM",
       "name": "JUDD SHIRT S/S",
+      "name_ko": "저드 반소매 셔츠",
       "code": "0126105011007",
       "cat": "셔츠",
       "yen": 74800,
@@ -8630,6 +8688,7 @@
     {
       "brand": "VISVIM",
       "name": "SOCIAL SCULPTURE 11 DRY-26",
+      "name_ko": "소셜 스컬프처 11 DRY-26",
       "code": "0125105005012",
       "cat": "데님",
       "yen": 149600,
@@ -8672,6 +8731,7 @@
     {
       "brand": "VISVIM",
       "name": "SS 101X JKT DMGD-1010",
+      "name_ko": "SS 101X 재킷 DMGD-1010",
       "code": "0126105006003",
       "cat": "재킷",
       "yen": 121000,
@@ -8727,6 +8787,7 @@
     {
       "brand": "VISVIM",
       "name": "OSIRIS DOWN COVERALL DMGD",
+      "name_ko": "오시리스 다운 커버올 DMGD",
       "code": "0126105013003",
       "cat": "재킷",
       "yen": 267300,
@@ -8779,6 +8840,7 @@
     {
       "brand": "VISVIM",
       "name": "DOUGLAS STADIUM DOWN JKT",
+      "name_ko": "더글라스 스타디움 다운 재킷",
       "code": "0126105013016",
       "cat": "재킷",
       "yen": 396000,
@@ -8827,6 +8889,7 @@
     {
       "brand": "VISVIM",
       "name": "SOCIAL SCULPTURE SHIRT DMGD",
+      "name_ko": "소셜 스컬프처 셔츠 DMGD",
       "code": "0125105007001",
       "cat": "셔츠",
       "yen": 75900,
@@ -8878,6 +8941,7 @@
     {
       "brand": "VISVIM",
       "name": "IRIS DOWN JKT",
+      "name_ko": "아이리스 다운 재킷",
       "code": "0125205013022",
       "cat": "재킷",
       "yen": 286000,
@@ -8925,6 +8989,7 @@
     {
       "brand": "VISVIM",
       "name": "SOCIAL SCULPTURE 01 WIDE DMGD-44",
+      "name_ko": "소셜 스컬프처 01 와이드 DMGD-44",
       "code": "0125205005010",
       "cat": "데님",
       "yen": 168300,
@@ -8968,6 +9033,7 @@
     {
       "brand": "VISVIM",
       "name": "BRIGADIER BOOTS-FOLK",
+      "name_ko": "브리가디어 부츠 포크",
       "code": "0124102002015",
       "cat": "신발",
       "yen": 169400,
@@ -9049,6 +9115,7 @@
     {
       "brand": "VISVIM",
       "name": "SKAGWAY LO",
+      "name_ko": "스캐그웨이 로우",
       "code": "0125201001002",
       "cat": "신발",
       "yen": 92400,
@@ -9089,6 +9156,7 @@
     {
       "brand": "VISVIM",
       "name": "Mondo Sweat S/L (U.D.)",
+      "name_ko": "몬도 민소매 스웨트 (U.D.)",
       "code": "0123105010013",
       "cat": "스웨트",
       "yen": 48400,
@@ -9125,6 +9193,7 @@
     {
       "brand": "VISVIM",
       "name": "STRATO SWING TOP",
+      "name_ko": "스트라토 스윙톱",
       "code": "0125105013016",
       "cat": "재킷",
       "yen": 258500,
@@ -9168,6 +9237,7 @@
     {
       "brand": "VISVIM",
       "name": "BEUYS TREKKER-FOLK",
+      "name_ko": "보이스 트레커 포크",
       "code": "0125102002004",
       "cat": "신발",
       "yen": 160600,
@@ -9210,6 +9280,7 @@
     {
       "brand": "VISVIM",
       "name": "ALCAN JKT",
+      "name_ko": "알칸 재킷",
       "code": "0124205013015",
       "cat": "재킷",
       "yen": 163900,
@@ -9255,6 +9326,7 @@
     {
       "brand": "VISVIM",
       "name": "COACH DOWN JKT",
+      "name_ko": "코치 다운 재킷",
       "code": "0125205013003",
       "cat": "재킷",
       "yen": 319000,
@@ -9297,6 +9369,7 @@
     {
       "brand": "VISVIM",
       "name": "HERITAGE TEE S/S",
+      "name_ko": "헤리티지 반소매 티셔츠",
       "code": "0124105010028",
       "cat": "티셔츠",
       "yen": 28600,
@@ -9353,6 +9426,7 @@
     {
       "brand": "VISVIM",
       "name": "COPLESTON FIELD PARKA 3L DMGD",
+      "name_ko": "코플스톤 필드 파카 3L DMGD",
       "code": "0124105013001",
       "cat": "재킷",
       "yen": 312400,
@@ -9409,6 +9483,7 @@
     {
       "brand": "VISVIM",
       "name": "KRUPA DOWN JKT",
+      "name_ko": "크루파 다운 재킷",
       "code": "0123205013009",
       "cat": "재킷",
       "yen": 473000,
@@ -9452,6 +9527,7 @@
     {
       "brand": "VISVIM",
       "name": "ULMER DOWN JKT",
+      "name_ko": "울머 다운 재킷",
       "code": "0123205013010",
       "cat": "재킷",
       "yen": 277200,
@@ -9497,6 +9573,7 @@
     {
       "brand": "VISVIM",
       "name": "COPA SHIRT S/S BATS",
+      "name_ko": "코파 반소매 셔츠 배츠",
       "code": "0123105011019",
       "cat": "셔츠",
       "yen": 62700,
@@ -9571,6 +9648,7 @@
     {
       "brand": "VISVIM",
       "name": "FLUXUS 01 WIDE G.CORDS",
+      "name_ko": "플럭서스 01 와이드 지코드",
       "code": "0126205008001",
       "cat": "팬츠",
       "yen": 115500,
@@ -9620,6 +9698,7 @@
     {
       "brand": "VISVIM",
       "name": "CORDURA 20L",
+      "name_ko": "코듀라 20L",
       "code": "0126203003029",
       "cat": "가방",
       "yen": 101200,
@@ -9661,6 +9740,7 @@
     {
       "brand": "VISVIM",
       "name": "COURT SWEAT L/S",
+      "name_ko": "COURT 긴소매 스웨트",
       "code": "0126205010027",
       "cat": "스웨트",
       "yen": 52800,
@@ -9703,6 +9783,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Time Travel Jean Wide Corduroy",
+      "name_ko": "타임 트래블 진 와이드 코듀로이",
       "code": "U26F-21-0003",
       "cat": "데님",
       "yen": 49500,
@@ -9779,6 +9860,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Grand Coach Corduroy",
+      "name_ko": "그랜드 코치 코듀로이",
       "code": "U26F-18-0009",
       "cat": "재킷",
       "yen": 77000,
@@ -9842,6 +9924,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Lazy Painter Denim",
+      "name_ko": "레이지 페인터 데님",
       "code": "U26F-24-0001",
       "cat": "데님",
       "yen": 49500,
@@ -9906,6 +9989,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Guide 2P Trousers Twill",
+      "name_ko": "가이드 2P 트라우저 트윌",
       "code": "U26F-23-0002",
       "cat": "팬츠",
       "yen": 53900,
@@ -9973,6 +10057,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Zip Hoodie",
+      "name_ko": "집업 후디",
       "code": "U26F-13-0002",
       "cat": "스웨트",
       "yen": 37400,
@@ -10071,6 +10156,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Team Cap",
+      "name_ko": "팀 캡",
       "code": "U26S-41-0001",
       "cat": "모자",
       "yen": 15400,
@@ -10111,6 +10197,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Navy Utility Pants",
+      "name_ko": "네이비 유틸리티 팬츠",
       "code": "U26S-24-0001",
       "cat": "팬츠",
       "yen": 49500,
@@ -10167,6 +10254,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Time Travel Jean Wide 1977Wash",
+      "name_ko": "타임 트래블 진 와이드 1977 워시",
       "code": "U25F-21-0001",
       "cat": "데님",
       "yen": 52800,
@@ -10224,6 +10312,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Fair Isle Duck",
+      "name_ko": "페어 아일 덕",
       "code": "U26F-15-0001",
       "cat": "니트",
       "yen": 52800,
@@ -10289,6 +10378,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Corduroy 2P Trousers",
+      "name_ko": "코듀로이 2P 트라우저",
       "code": "U25F-23-0002",
       "cat": "팬츠",
       "yen": 63800,
@@ -10360,6 +10450,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Corduroy FFA Jacket",
+      "name_ko": "코듀로이 FFA 재킷",
       "code": "U25F-18-0007",
       "cat": "재킷",
       "yen": 85800,
@@ -10421,6 +10512,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Chopped Coverall Bottoms",
+      "name_ko": "찹드 커버올 보텀스",
       "code": "U25F-24-0003",
       "cat": "팬츠",
       "yen": 36300,
@@ -10480,6 +10572,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Time Travel Trucker Jacket 1977Wash",
+      "name_ko": "타임 트래블 트러커 재킷 1977 워시",
       "code": "U25F-18-0010",
       "cat": "재킷",
       "yen": 66000,
@@ -10539,6 +10632,7 @@
     {
       "brand": "UNLIKELY",
       "name": "Souvenir Cap L.A.",
+      "name_ko": "수버니어 캡 L.A.",
       "code": "U26S-41-0003",
       "cat": "모자",
       "yen": 14300,
@@ -10570,6 +10664,7 @@
     {
       "brand": "BEAUTIFUL PEOPLE",
       "name": "double-end nylon ripstop MA-1 blouson",
+      "name_ko": "더블엔드 나일론 립스톱 MA-1 블루종",
       "code": "1525102030",
       "cat": "재킷",
       "yen": 79200,
@@ -10616,6 +10711,7 @@
     {
       "brand": "BEAUTIFUL PEOPLE",
       "name": "lamb leather coach jacket",
+      "name_ko": "램 레더 코치 재킷",
       "code": "1626402010",
       "cat": "재킷",
       "yen": 121000,
@@ -10664,6 +10760,7 @@
     {
       "brand": "BEAUTIFUL PEOPLE",
       "name": "vintage leather riders jacket",
+      "name_ko": "빈티지 레더 라이더스 재킷",
       "code": "1000402025",
       "cat": "재킷",
       "yen": 143000,
@@ -10713,6 +10810,7 @@
     {
       "brand": "DESCENTE ALLTERRAIN",
       "name": "L3L OVER SHELL JACKET",
+      "name_ko": "L3L 오버 셸 재킷",
       "code": "DO5SWB05U",
       "cat": "재킷",
       "yen": 49500,
@@ -10764,6 +10862,7 @@
     {
       "brand": "DESCENTE ALLTERRAIN",
       "name": "HARD SHELL JACKET CREAS",
+      "name_ko": "하드셸 재킷 크레아스",
       "code": "DU6FWBA1M",
       "cat": "재킷",
       "yen": 60500,
@@ -10828,6 +10927,7 @@
     {
       "brand": "DESCENTE ALLTERRAIN",
       "name": "MIZUSAWA DOWN OVERSIZED JACKET MOUNTAINEER",
+      "name_ko": "미즈사와 다운 오버사이즈 재킷 마운티니어",
       "code": "DU6FDJM2M",
       "cat": "재킷",
       "yen": 154000,
@@ -10907,6 +11007,7 @@
     {
       "brand": "DESCENTE ALLTERRAIN",
       "name": "BACK FLEECE PANTS CF",
+      "name_ko": "백 플리스 팬츠 CF",
       "code": "DO4FLP03M",
       "cat": "팬츠",
       "yen": 25300,
@@ -10951,6 +11052,7 @@
     {
       "brand": "YOKO SAKAMOTO",
       "name": "BAL COLLAR COAT",
+      "name_ko": "발 칼라 코트",
       "code": "YS-26AW-07",
       "cat": "코트",
       "yen": 132000,
@@ -11008,6 +11110,7 @@
     {
       "brand": "REFOMED",
       "name": "Castro FLEECE JAMPER",
+      "name_ko": "카스트로 플리스 점퍼",
       "code": "RECU-074",
       "cat": "재킷",
       "yen": 41800,
@@ -11064,6 +11167,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER FINE WOOL MOSSER SOUTIEN COLLAR COAT",
+      "name_ko": "슈퍼 파인 울 모서 수티앵 칼라 코트",
       "code": "A26AC01WM",
       "cat": "코트",
       "yen": 154000,
@@ -11144,6 +11248,7 @@
     {
       "brand": "AURALEE",
       "name": "WOOL HERRINGBONE SHAWL COLLAR COAT",
+      "name_ko": "울 헤링본 숄 칼라 코트",
       "code": "A26AC02WH",
       "cat": "코트",
       "yen": 154000,
@@ -11213,6 +11318,7 @@
     {
       "brand": "YOKO SAKAMOTO",
       "name": "BC WORK JACKET",
+      "name_ko": "BC 워크 재킷",
       "code": "YS-26AW-11",
       "cat": "재킷",
       "yen": 85800,
@@ -11333,7 +11439,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Fulled Wool Twill Flight Jacket",
-      "name_ko": "축융 울 트윌 플라이트 재킷",
+      "name_ko": "풀드 울 트윌 플라이트 재킷",
       "code": "GU263-30411",
       "cat": "재킷",
       "yen": 82500,
@@ -11393,6 +11499,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX QUANTUM AIR MINI RIPSTOP SNAP JACKET",
+      "name_ko": "퍼텍스 퀀텀 에어 미니 립스톱 스냅 재킷",
       "code": "FSC263-30310",
       "cat": "재킷",
       "yen": 33000,
@@ -11465,6 +11572,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX QUANTUM AIR MINI RIPSTOP ZIP-UP BLOUSON",
+      "name_ko": "퍼텍스 퀀텀 에어 미니 립스톱 집업 블루종",
       "code": "FSC263-30309",
       "cat": "재킷",
       "yen": 35200,
@@ -11537,6 +11645,7 @@
     {
       "brand": "AURALEE",
       "name": "HOMESPUN TWEED ZIP BLOUSON",
+      "name_ko": "홈스펀 트위드 집업 블루종",
       "code": "A26AB01HT",
       "cat": "재킷",
       "yen": 132000,
@@ -11598,6 +11707,7 @@
     {
       "brand": "AURALEE",
       "name": "WOOL CASHMERE CORDUROY ZIP BLOUSON",
+      "name_ko": "울 캐시미어 코듀로이 집업 블루종",
       "code": "A26AB02FC",
       "cat": "재킷",
       "yen": 176000,
@@ -11680,6 +11790,7 @@
     {
       "brand": "IS-NESS",
       "name": "Duffle Smock Coat",
+      "name_ko": "더플 스목 코트",
       "code": "1007AWCOAT02",
       "cat": "코트",
       "yen": 73700,
@@ -11739,6 +11850,7 @@
     {
       "brand": "IS-NESS",
       "name": "Wool Track Jacket",
+      "name_ko": "울 트랙 재킷",
       "code": "1008JK07",
       "cat": "재킷",
       "yen": 50600,
@@ -11798,6 +11910,7 @@
     {
       "brand": "REFOMED",
       "name": "Castro JAMPER",
+      "name_ko": "카스트로 점퍼",
       "code": "REJK-044",
       "cat": "재킷",
       "yen": 63800,
@@ -11865,6 +11978,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE TRACK SUIT",
+      "name_ko": "코퍼레이트 트랙 슈트",
       "code": "FSC263-60111",
       "cat": "셋업",
       "yen": 22000,
@@ -12127,6 +12241,7 @@
     {
       "brand": "NANAMICA",
       "name": "Cotton CORDURA WINDSTOPPER Balmacaan Coat",
+      "name_ko": "코튼 코듀라 윈드스토퍼 발마칸 코트",
       "code": "S26FB041",
       "cat": "코트",
       "yen": 96800,
@@ -12214,6 +12329,7 @@
     {
       "brand": "NANAMICA",
       "name": "2L GORE-TEX Down Jacket",
+      "name_ko": "2L 고어텍스 다운 재킷",
       "code": "S26FA061",
       "cat": "재킷",
       "yen": 121000,
@@ -12298,6 +12414,7 @@
     {
       "brand": "NANAMICA",
       "name": "2L GORE-TEX Down Coat",
+      "name_ko": "2L 고어텍스 다운 코트",
       "code": "S26FB060",
       "cat": "코트",
       "yen": 140800,
@@ -12354,6 +12471,7 @@
     {
       "brand": "NANAMICA",
       "name": "WINDSTOPPER Short Jacket",
+      "name_ko": "윈드스토퍼 쇼트 재킷",
       "code": "S26FA052",
       "cat": "재킷",
       "yen": 84700,
@@ -12431,6 +12549,7 @@
     {
       "brand": "NANAMICA",
       "name": "OOAL Zip Up Mohair Jacket",
+      "name_ko": "OOAL 집업 모헤어 재킷",
       "code": "S26FA029",
       "cat": "재킷",
       "yen": 51700,
@@ -12517,6 +12636,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER HIGH GAUGE SWEAT ZIP BLOUSON",
+      "name_ko": "슈퍼 하이게이지 스웨트 집업 블루종",
       "code": "A26AB01CU",
       "cat": "스웨트",
       "yen": 46200,
@@ -12585,6 +12705,7 @@
     {
       "brand": "BLURHMS",
       "name": "Silk-Co Voile Military Shirt",
+      "name_ko": "실크 코튼 보일 밀리터리 셔츠",
       "code": "BHS26S024SICO",
       "cat": "셔츠",
       "yen": 49500,
@@ -12709,6 +12830,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "WATERPROOF TACTICAL SHELL",
+      "name_ko": "워터프루프 택티컬 셸",
       "code": "FSC253-30075",
       "cat": "재킷",
       "yen": 28600,
@@ -12757,6 +12879,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX EQUILIBRIUM COACH JACKET",
+      "name_ko": "퍼텍스 이퀼리브리엄 코치 재킷",
       "code": "FSC253-30113",
       "cat": "재킷",
       "yen": 30800,
@@ -12994,6 +13117,7 @@
     {
       "brand": "CCU",
       "name": "COACH JKT",
+      "name_ko": "코치 재킷",
       "code": "SH-65-C-SHEEP-4",
       "cat": "재킷",
       "yen": 96800,
@@ -13046,6 +13170,7 @@
     {
       "brand": "IS-NESS",
       "name": "WOOL ZIP BLOUSON",
+      "name_ko": "울 집업 블루종",
       "code": "1006AWJKWOOL01",
       "cat": "재킷",
       "yen": 64900,
@@ -13095,6 +13220,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE BLOUSON",
+      "name_ko": "코퍼레이트 블루종",
       "code": "FSC261-30111B",
       "cat": "재킷",
       "yen": 17600,
@@ -13266,6 +13392,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "UTILITY PACKABLE SUIT",
+      "name_ko": "유틸리티 패커블 슈트",
       "code": "FSR253-60174B",
       "cat": "셋업",
       "yen": 13200,
@@ -13366,6 +13493,7 @@
     {
       "brand": "DESCENTE ALLTERRAIN",
       "name": "LIGHTWEIGHT JACKET",
+      "name_ko": "라이트웨이트 재킷",
       "code": "DU5SJKI5M",
       "cat": "재킷",
       "yen": 35200,
@@ -13418,6 +13546,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE CHINO JACKET",
+      "name_ko": "코퍼레이트 치노 재킷",
       "code": "FSC263-20108",
       "cat": "재킷",
       "yen": 26400,
@@ -13511,6 +13640,7 @@
     {
       "brand": "KAPTAIN SUNSHINE",
       "name": "Over Vest",
+      "name_ko": "오버 베스트",
       "code": "KS23FJK18",
       "cat": "재킷",
       "yen": 71500,
@@ -13554,6 +13684,7 @@
     {
       "brand": "NANAMICA",
       "name": "Reversible Coach Jacket",
+      "name_ko": "리버시블 코치 재킷",
       "code": "S25SA001",
       "cat": "재킷",
       "yen": 35200,
@@ -13708,6 +13839,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "STORMFLEECE TRACK BLOUSON",
+      "name_ko": "스톰플리스 트랙 블루종",
       "code": "FSC243-30206",
       "cat": "재킷",
       "yen": 26400,
@@ -13757,6 +13889,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "WARM CLOTH TRACK BLOUSON w/Octa",
+      "name_ko": "웜 클로스 트랙 블루종 w/옥타",
       "code": "FSC243-30174",
       "cat": "재킷",
       "yen": 37400,
@@ -13810,6 +13943,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE DOWN VEST",
+      "name_ko": "코퍼레이트 다운 베스트",
       "code": "FSC243-10112B",
       "cat": "재킷",
       "yen": 41800,
@@ -13898,6 +14032,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE DOWN JACKET",
+      "name_ko": "코퍼레이트 다운 재킷",
       "code": "FSC243-10111B",
       "cat": "재킷",
       "yen": 46200,
@@ -13954,6 +14089,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "VELOUR JERSEY BLOUSON",
+      "name_ko": "벨루어 저지 블루종",
       "code": "FSW-23-CT-189",
       "cat": "재킷",
       "yen": 26400,
@@ -14015,6 +14151,7 @@
     {
       "brand": "BLURHMS",
       "name": "PTX 69 Award Jacket",
+      "name_ko": "PTX 69 어워드 재킷",
       "code": "BHS24F019",
       "cat": "재킷",
       "yen": 56100,
@@ -14133,6 +14270,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX EQUILIBRIUM HOODED SHELL",
+      "name_ko": "퍼텍스 이퀼리브리엄 후드 셸",
       "code": "FSW-23-PB-090",
       "cat": "재킷",
       "yen": 30800,
@@ -14194,6 +14332,7 @@
     {
       "brand": "OUTIL",
       "name": "MANTEAU LOUEY",
+      "name_ko": "루에 코트",
       "code": "OV-T028",
       "cat": "코트",
       "yen": 61600,
@@ -14247,6 +14386,7 @@
     {
       "brand": "NANAMICA",
       "name": "Denim Jacket",
+      "name_ko": "데님 재킷",
       "code": "SUAS303",
       "cat": "재킷",
       "yen": 47300,
@@ -14354,6 +14494,7 @@
     {
       "brand": "AURALEE",
       "name": "GARMENT-DYED ORGANIC COTTON HEAVY MOLESKIN COVERALL",
+      "name_ko": "가먼트 다이드 오가닉 코튼 헤비 몰스킨 커버올",
       "code": "A26AB02HM",
       "cat": "재킷",
       "yen": 63800,
@@ -14396,6 +14537,7 @@
     {
       "brand": "AURALEE",
       "name": "MERINO MOUTON ZIP BLOUSON",
+      "name_ko": "메리노 무톤 집업 블루종",
       "code": "A26AB01MM",
       "cat": "재킷",
       "yen": 363000,
@@ -14495,6 +14637,7 @@
     {
       "brand": "BLURHMS",
       "name": "Hard Twist Gabardine Riding Jacket",
+      "name_ko": "하드 트위스트 개버딘 라이딩 재킷",
       "code": "BHS26S017",
       "cat": "재킷",
       "yen": 75900,
@@ -14541,6 +14684,7 @@
     {
       "brand": "REFOMED",
       "name": "FORMAN WOOL JACKET",
+      "name_ko": "포먼 울 재킷",
       "code": "REJK-034",
       "cat": "재킷",
       "yen": 71500,
@@ -14593,6 +14737,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER LIGHT NYLON RIPSTOP DOWN BLOUSON",
+      "name_ko": "슈퍼 라이트 나일론 립스톱 다운 블루종",
       "code": "A26AB01NL",
       "cat": "재킷",
       "yen": 115500,
@@ -14668,6 +14813,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "FLEECE TRACK SUIT",
+      "name_ko": "플리스 트랙 슈트",
       "code": "FSW-23-ST-261",
       "cat": "셋업",
       "yen": 19800,
@@ -14720,6 +14866,7 @@
     {
       "brand": "YOKO SAKAMOTO",
       "name": "DOWN PARKA",
+      "name_ko": "다운 파카",
       "code": "YS-26AW-01",
       "cat": "재킷",
       "yen": 132000,
@@ -14772,6 +14919,7 @@
     {
       "brand": "NANAMICA",
       "name": "Hooded Jacket",
+      "name_ko": "후드 재킷",
       "code": "S26FA073",
       "cat": "재킷",
       "yen": 48400,
@@ -14853,6 +15001,7 @@
     {
       "brand": "NANAMICA",
       "name": "Reversible Insulation Jacket",
+      "name_ko": "리버시블 인설레이션 재킷",
       "code": "S25FA018",
       "cat": "재킷",
       "yen": 64900,
@@ -14906,6 +15055,7 @@
     {
       "brand": "NANAMICA",
       "name": "Zip-Up Mohair Vest",
+      "name_ko": "집업 모헤어 베스트",
       "code": "S25FN028",
       "cat": "니트",
       "yen": 36300,
@@ -14985,6 +15135,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "WOOLY TWILL JACKET",
+      "name_ko": "울리 트윌 재킷",
       "code": "FSC253-20232B",
       "cat": "재킷",
       "yen": 37400,
@@ -15036,7 +15187,7 @@
     {
       "brand": "GRAPHPAPER",
       "name": "Sheep Mouton Aviator Jacket",
-      "name_ko": "양털 무통 에이비에이터 재킷",
+      "name_ko": "무톤 에이비에이터 재킷",
       "code": "GU243-20080",
       "cat": "재킷",
       "yen": 209000,
@@ -15079,6 +15230,7 @@
     {
       "brand": "BLURHMS",
       "name": "Pe/Silk Fleece Track Jacket",
+      "name_ko": "폴리 실크 플리스 트랙 재킷",
       "code": "BHS24F029F26",
       "cat": "재킷",
       "yen": 57200,
@@ -15139,6 +15291,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CLASSIC TERRY SWEAT HOODIE",
+      "name_ko": "클래식 테리 스웨트 후디",
       "code": "FSC263-70012",
       "cat": "스웨트",
       "yen": 13200,
@@ -15242,6 +15395,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CLASSIC TERRY SWEAT SHIRT",
+      "name_ko": "클래식 테리 스웨트셔츠",
       "code": "FSC263-70011",
       "cat": "스웨트",
       "yen": 12100,
@@ -15345,6 +15499,7 @@
     {
       "brand": "AURALEE",
       "name": "SMOOTH SOFT SWEAT P/O",
+      "name_ko": "스무스 소프트 스웨트 풀오버",
       "code": "A26AP02TU",
       "cat": "스웨트",
       "yen": 38500,
@@ -15418,6 +15573,7 @@
     {
       "brand": "IS-NESS",
       "name": "Wool CPO Shirt Jacket",
+      "name_ko": "울 CPO 셔츠 재킷",
       "code": "1003AWSH01SW",
       "cat": "셔츠",
       "yen": 58300,
@@ -15469,6 +15625,7 @@
     {
       "brand": "IS-NESS",
       "name": "Balloon Border Long-sleeve T-Shirt",
+      "name_ko": "벌룬 보더 긴소매 티셔츠",
       "code": "1004AWCS93-D",
       "cat": "티셔츠",
       "yen": 19800,
@@ -15707,6 +15864,7 @@
     {
       "brand": "AURALEE",
       "name": "SOFT SMOOTH WOOL STRIPE JERSEY L/S TEE",
+      "name_ko": "소프트 스무스 울 스트라이프 저지 긴소매 티셔츠",
       "code": "A26AP01BT",
       "cat": "티셔츠",
       "yen": 35200,
@@ -15788,6 +15946,7 @@
     {
       "brand": "NANAMICA",
       "name": "Crew Neck Sweat",
+      "name_ko": "크루넥 스웨트",
       "code": "S25SH011",
       "cat": "스웨트",
       "yen": 23760,
@@ -15867,6 +16026,7 @@
     {
       "brand": "AURALEE",
       "name": "SEAMLESS L/S TEE",
+      "name_ko": "심리스 긴소매 티셔츠",
       "code": "A00T02ST",
       "cat": "티셔츠",
       "yen": 11550,
@@ -15984,6 +16144,7 @@
     {
       "brand": "AURALEE",
       "name": "CASHMERE NEP KNIT POLO",
+      "name_ko": "캐시미어 넵 니트 폴로",
       "code": "A26AP02NE",
       "cat": "니트",
       "yen": 69300,
@@ -16058,6 +16219,7 @@
     {
       "brand": "AURALEE",
       "name": "BABY SURI ALPACA SHEER KNIT P/O",
+      "name_ko": "베이비 수리 알파카 시어 니트 풀오버",
       "code": "A24AP02AK",
       "cat": "니트",
       "yen": 48400,
@@ -16109,6 +16271,7 @@
     {
       "brand": "AURALEE",
       "name": "BABY SURI ALPACA SHEER KNIT SKIPPER POLO",
+      "name_ko": "베이비 수리 알파카 시어 니트 스키퍼 폴로",
       "code": "A26AP02AK",
       "cat": "니트",
       "yen": 48400,
@@ -16179,6 +16342,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE PRINTED S/S TEE All Day All Night",
+      "name_ko": "코퍼레이트 프린트 반소매 티셔츠 올 데이 올 나이트",
       "code": "FSC261-70152",
       "cat": "티셔츠",
       "yen": 8250,
@@ -16272,6 +16436,7 @@
     {
       "brand": "BLURHMS ROOTSTOCK",
       "name": "ARMEE 88/12 Print Tee WIDE",
+      "name_ko": "ARMEE 88/12 프린트 와이드 티셔츠",
       "code": "BROOTS25S36S26C",
       "cat": "티셔츠",
       "yen": 15950,
@@ -16324,6 +16489,7 @@
     {
       "brand": "BLURHMS ROOTSTOCK",
       "name": "RAREGROOVE Print Tee WIDE",
+      "name_ko": "레어그루브 프린트 와이드 티셔츠",
       "code": "BROOTS25S34S26B",
       "cat": "티셔츠",
       "yen": 13750,
@@ -16376,6 +16542,7 @@
     {
       "brand": "AURALEE",
       "name": "PRINTED AIRY SILK HALF-SLEEVED SHIRT",
+      "name_ko": "프린트 에어리 실크 하프 슬리브 셔츠",
       "code": "A26SS01AP",
       "cat": "셔츠",
       "yen": 55000,
@@ -16436,6 +16603,7 @@
     {
       "brand": "REFOMED",
       "name": "WRIST PATCH WIDE SHIRT",
+      "name_ko": "리스트 패치 와이드 셔츠",
       "code": "RESH-029",
       "cat": "셔츠",
       "yen": 30800,
@@ -16499,6 +16667,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "2-PACK CORPORATE S/S TEE",
+      "name_ko": "코퍼레이트 반소매 티셔츠 2팩",
       "code": "FSP264-70001B",
       "cat": "티셔츠",
       "yen": 9350,
@@ -16604,6 +16773,7 @@
     {
       "brand": "AURALEE",
       "name": "GRADIENT STRIPE JERSEY TEE",
+      "name_ko": "그라디언트 스트라이프 저지 티셔츠",
       "code": "A26ST02GJ",
       "cat": "티셔츠",
       "yen": 24200,
@@ -16678,6 +16848,7 @@
     {
       "brand": "NANAMICA",
       "name": "Regular Collar Wind Shirt",
+      "name_ko": "레귤러 칼라 윈드 셔츠",
       "code": "S26SG059",
       "cat": "셔츠",
       "yen": 36300,
@@ -16732,6 +16903,7 @@
     {
       "brand": "YOKO SAKAMOTO",
       "name": "OPEN COLLAR S/S SHIRT",
+      "name_ko": "오픈 칼라 반소매 셔츠",
       "code": "YS-26SS-49",
       "cat": "셔츠",
       "yen": 27500,
@@ -16806,6 +16978,7 @@
     {
       "brand": "YOKO SAKAMOTO",
       "name": "WORK BLOUSE",
+      "name_ko": "워크 블라우스",
       "code": "YS-26SS-28",
       "cat": "셔츠",
       "yen": 46200,
@@ -17049,6 +17222,7 @@
     {
       "brand": "AURALEE",
       "name": "SMOOTH SOFT BD SWEAT P/O PARKA",
+      "name_ko": "스무스 소프트 BD 스웨트 풀오버 파카",
       "code": "A26SP01TU",
       "cat": "스웨트",
       "yen": 44000,
@@ -17261,6 +17435,7 @@
     {
       "brand": "BLURHMS ROOTSTOCK",
       "name": "Rough&Smooth Thermal P/O",
+      "name_ko": "러프 & 스무스 서멀 풀오버",
       "code": "BROOTS24F29",
       "cat": "티셔츠",
       "yen": 18700,
@@ -17340,6 +17515,7 @@
     {
       "brand": "NANAMICA",
       "name": "Heavy Flannel Shirt",
+      "name_ko": "헤비 플란넬 셔츠",
       "code": "S25FG046",
       "cat": "셔츠",
       "yen": 37400,
@@ -17393,6 +17569,7 @@
     {
       "brand": "NANAMICA",
       "name": "Button Down Wind S/S Shirt",
+      "name_ko": "버튼다운 윈드 반소매 셔츠",
       "code": "SUGS404",
       "cat": "셔츠",
       "yen": 23100,
@@ -17459,6 +17636,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE PRINTED S/S TEE MS",
+      "name_ko": "코퍼레이트 프린트 반소매 티셔츠 MS",
       "code": "FSC251-70187",
       "cat": "티셔츠",
       "yen": 8250,
@@ -17527,6 +17705,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "UTILITY PILE SET-UP",
+      "name_ko": "유틸리티 파일 셋업",
       "code": "FSR261-60193B",
       "cat": "셋업",
       "yen": 13200,
@@ -17637,6 +17816,7 @@
     {
       "brand": "BLURHMS ROOTSTOCK",
       "name": "BRITPOP Print Tee WIDE",
+      "name_ko": "브릿팝 프린트 와이드 티셔츠",
       "code": "BROOTS25S34A",
       "cat": "티셔츠",
       "yen": 13200,
@@ -17745,6 +17925,7 @@
     {
       "brand": "BLURHMS ROOTSTOCK",
       "name": "DADAISME Print Tee WIDE",
+      "name_ko": "다다이즘 프린트 와이드 티셔츠",
       "code": "BROOTS25S34B",
       "cat": "티셔츠",
       "yen": 13200,
@@ -17797,6 +17978,7 @@
     {
       "brand": "URU",
       "name": "CREW NECK S/S TEE",
+      "name_ko": "크루넥 반소매 티셔츠",
       "code": "26SUC08",
       "cat": "티셔츠",
       "yen": 15400,
@@ -17846,6 +18028,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "DRY PIQUE JERSEY S/S POLO",
+      "name_ko": "드라이 피케 저지 반소매 폴로",
       "code": "FSC241-70119",
       "cat": "티셔츠",
       "yen": 11000,
@@ -18010,6 +18193,7 @@
     {
       "brand": "IS-NESS",
       "name": "Border Balloon T-Shirt",
+      "name_ko": "보더 벌룬 티셔츠",
       "code": "1008SST01-B",
       "cat": "티셔츠",
       "yen": 20900,
@@ -18298,6 +18482,7 @@
     {
       "brand": "AURALEE",
       "name": "WASHED FINX TYPEWRITER CHECK P/O SHIRT",
+      "name_ko": "워시드 핑크스 타이프라이터 체크 풀오버 셔츠",
       "code": "A25SS02TC",
       "cat": "셔츠",
       "yen": 44000,
@@ -18360,6 +18545,7 @@
     {
       "brand": "NANAMICA",
       "name": "Open Collar S/S Shirt",
+      "name_ko": "오픈 칼라 반소매 셔츠",
       "code": "S25SG019",
       "cat": "셔츠",
       "yen": 29700,
@@ -18414,6 +18600,7 @@
     {
       "brand": "REFOMED",
       "name": "KINCHAKU ZIPUP HOODIE",
+      "name_ko": "킨차쿠 집업 후디",
       "code": "RECU-022",
       "cat": "스웨트",
       "yen": 36300,
@@ -18471,8 +18658,9 @@
     {
       "brand": "IS-NESS",
       "name": "BALLOON LONG SLEEVE T SHIRT",
+      "name_ko": "벌룬 긴소매 티셔츠",
       "code": "1004AWCS03",
-      "cat": "셔츠",
+      "cat": "티셔츠",
       "yen": 18700,
       "kr": 248000,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
@@ -18497,7 +18685,7 @@
       "spSrc": "DIVERSE CITY",
       "url": "https://www.diverse-web.com/products/balloon-stripes-longsleeve-t-shirt-1",
       "urlShop": "DIVERSE CITY",
-      "it": "shirt",
+      "it": "tee",
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/IMG_4007_1cc6d30e-5f9b-4bb2-a115-897e893aaad4.jpg",
       "phs": "DIVERSE CITY",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=22447",
@@ -18518,6 +18706,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PIN BORDER L/S TEE",
+      "name_ko": "핀 보더 긴소매 티셔츠",
       "code": "FSC263-70089",
       "cat": "티셔츠",
       "yen": 16500,
@@ -18872,6 +19061,7 @@
     {
       "brand": "MFPEN",
       "name": "Generous Shirt",
+      "name_ko": "제너러스 셔츠",
       "code": "M124-09",
       "cat": "셔츠",
       "yen": 37400,
@@ -18921,6 +19111,7 @@
     {
       "brand": "NANAMICA",
       "name": "Half Zip-Up Sweat",
+      "name_ko": "하프집 스웨트",
       "code": "SUHS406",
       "cat": "스웨트",
       "yen": 38500,
@@ -19008,6 +19199,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "LIGHT OZ MOCK NECK SWEAT",
+      "name_ko": "라이트 온스 모크넥 스웨트",
       "code": "FSC253-70104B",
       "cat": "스웨트",
       "yen": 12100,
@@ -19076,6 +19268,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "UTILITY S/S B.D SHIRT",
+      "name_ko": "유틸리티 반소매 버튼다운 셔츠",
       "code": "FSC241-50162B",
       "cat": "셔츠",
       "yen": 15400,
@@ -19187,6 +19380,7 @@
     {
       "brand": "BLURHMS",
       "name": "Co/Silk Nep Half-Zip P/O",
+      "name_ko": "코튼 실크 넵 하프집 풀오버",
       "code": "BHS25S037F26",
       "cat": "스웨트",
       "yen": 33000,
@@ -19242,6 +19436,7 @@
     {
       "brand": "AURALEE",
       "name": "PURE SILK COMFORT FLEECE ZIP BLOUSON",
+      "name_ko": "퓨어 실크 컴포트 플리스 집업 블루종",
       "code": "A26AB01SF",
       "cat": "재킷",
       "yen": 92400,
@@ -19296,6 +19491,7 @@
     {
       "brand": "AURALEE",
       "name": "HIGH TWIST LIGHT SWEAT P/O",
+      "name_ko": "하이 트위스트 라이트 스웨트 풀오버",
       "code": "A26SP02MU",
       "cat": "스웨트",
       "yen": 30800,
@@ -19427,6 +19623,7 @@
     {
       "brand": "NANAMICA",
       "name": "S/S Polo Shirt",
+      "name_ko": "반소매 폴로 셔츠",
       "code": "S26SH089",
       "cat": "티셔츠",
       "yen": 19800,
@@ -19497,6 +19694,7 @@
     {
       "brand": "AURALEE",
       "name": "SEAMLESS CREW NECK TEE",
+      "name_ko": "심리스 크루넥 티셔츠",
       "code": "A00T01ST",
       "cat": "티셔츠",
       "yen": 9900,
@@ -19612,6 +19810,7 @@
     {
       "brand": "AURALEE",
       "name": "BRUSHED SUPER KID MOHAIR KNIT P/O",
+      "name_ko": "브러시드 슈퍼 키드 모헤어 니트 풀오버",
       "code": "A26AP02KM",
       "cat": "니트",
       "yen": 44000,
@@ -19700,6 +19899,7 @@
     {
       "brand": "AURALEE",
       "name": "BRUSHED SUPER KID MOHAIR KNIT POLO",
+      "name_ko": "브러시드 슈퍼 키드 모헤어 니트 폴로",
       "code": "A26AP01KM",
       "cat": "니트",
       "yen": 48400,
@@ -19788,6 +19988,7 @@
     {
       "brand": "NANAMICA",
       "name": "Crew Neck Sweater",
+      "name_ko": "크루넥 스웨터",
       "code": "S26FJ078",
       "cat": "니트",
       "yen": 34100,
@@ -19912,6 +20113,7 @@
     {
       "brand": "AURALEE",
       "name": "LOW-GAUGE HOMESPUN TWEED KNIT ZIP TURTLE",
+      "name_ko": "로우게이지 홈스펀 트위드 니트 집업 터틀넥",
       "code": "A26AP01HS",
       "cat": "니트",
       "yen": 59400,
@@ -19985,6 +20187,7 @@
     {
       "brand": "NANAMICA",
       "name": "Polo Sweater",
+      "name_ko": "폴로 스웨터",
       "code": "S25SH016",
       "cat": "니트",
       "yen": 31900,
@@ -20057,6 +20260,7 @@
     {
       "brand": "AURALEE",
       "name": "SILK WOOL HAND KNIT COWICHAN",
+      "name_ko": "실크 울 핸드 니트 카우친",
       "code": "A24AC01CW",
       "cat": "니트",
       "yen": 121000,
@@ -20119,6 +20323,7 @@
     {
       "brand": "BLURHMS ROOTSTOCK",
       "name": "Soft&Hard Sweat Snap Cardigan",
+      "name_ko": "소프트 & 하드 스웨트 스냅 카디건",
       "code": "BROOTS23F25",
       "cat": "니트",
       "yen": 33000,
@@ -20171,6 +20376,7 @@
     {
       "brand": "YOKO SAKAMOTO",
       "name": "WIDE EASY PANTS",
+      "name_ko": "와이드 이지 팬츠",
       "code": "YS-26AW-63",
       "cat": "팬츠",
       "yen": 49500,
@@ -20233,6 +20439,7 @@
     {
       "brand": "BLURHMS ROOTSTOCK",
       "name": "13.5oz Denim Pants Wide",
+      "name_ko": "13.5oz 데님 팬츠 와이드",
       "code": "BROOTS25S8S26USD",
       "cat": "데님",
       "yen": 44000,
@@ -20288,6 +20495,7 @@
     {
       "brand": "BLURHMS",
       "name": "Pe/Silk Fleece Pants",
+      "name_ko": "폴리 실크 플리스 팬츠",
       "code": "BHS26F033",
       "cat": "팬츠",
       "yen": 45100,
@@ -20344,6 +20552,7 @@
     {
       "brand": "AURALEE",
       "name": "FADED HEAVY DENIM CENTER-PLEATED PANTS",
+      "name_ko": "페이디드 헤비 데님 센터 플리츠 팬츠",
       "code": "A26AP02PD",
       "cat": "데님",
       "yen": 59400,
@@ -20537,6 +20746,7 @@
     {
       "brand": "AURALEE",
       "name": "SMOOTH SOFT SWEAT PANTS",
+      "name_ko": "스무스 소프트 스웨트팬츠",
       "code": "A26AP03TU",
       "cat": "팬츠",
       "yen": 41800,
@@ -20606,6 +20816,7 @@
     {
       "brand": "AURALEE",
       "name": "GARMENT-DYED FINX CHINO ONE-TUCK WIDE PANTS",
+      "name_ko": "가먼트 다이드 핑크스 치노 원턱 와이드 팬츠",
       "code": "A26AP01CP",
       "cat": "팬츠",
       "yen": 48400,
@@ -21003,6 +21214,7 @@
     {
       "brand": "NANAMICA",
       "name": "Wool Nylon Melton Pants",
+      "name_ko": "울 나일론 멜턴 팬츠",
       "code": "S26FC053",
       "cat": "팬츠",
       "yen": 47300,
@@ -21080,6 +21292,7 @@
     {
       "brand": "NANAMICA",
       "name": "Cargo Pants",
+      "name_ko": "카고 팬츠",
       "code": "S25SC089",
       "cat": "팬츠",
       "yen": 36300,
@@ -21215,6 +21428,7 @@
     {
       "brand": "NANAMICA",
       "name": "Wide Chino Pants",
+      "name_ko": "와이드 치노 팬츠",
       "code": "SUCS401",
       "cat": "팬츠",
       "yen": 28600,
@@ -21357,6 +21571,7 @@
     {
       "brand": "OUTIL",
       "name": "PANTALON BLESLE",
+      "name_ko": "블렐 팬츠",
       "code": "OU-P037",
       "cat": "팬츠",
       "yen": 48400,
@@ -21447,6 +21662,7 @@
     {
       "brand": "MFPEN",
       "name": "Classic Shorts",
+      "name_ko": "클래식 쇼츠",
       "code": "M124-77",
       "cat": "팬츠",
       "yen": 37400,
@@ -21492,6 +21708,7 @@
     {
       "brand": "IS-NESS",
       "name": "Herringbone 6-Pocket Shorts",
+      "name_ko": "헤링본 6포켓 쇼츠",
       "code": "1005SSPT04-2",
       "cat": "팬츠",
       "yen": 35200,
@@ -21567,6 +21784,7 @@
     {
       "brand": "MFPEN",
       "name": "Classic Trousers",
+      "name_ko": "클래식 트라우저",
       "code": "AW22-49A",
       "cat": "팬츠",
       "yen": 37400,
@@ -21608,6 +21826,7 @@
     {
       "brand": "NANAMICA",
       "name": "Wide Denim Pants",
+      "name_ko": "와이드 데님 팬츠",
       "code": "SUCS306",
       "cat": "데님",
       "yen": 29700,
@@ -21677,6 +21896,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "COTTON CORDUROY UTILITY PANTS",
+      "name_ko": "코튼 코듀로이 유틸리티 팬츠",
       "code": "FSC253-40125",
       "cat": "팬츠",
       "yen": 30800,
@@ -21730,6 +21950,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "UTILITY OVER PANTS",
+      "name_ko": "유틸리티 오버 팬츠",
       "code": "FSC251-40006B",
       "cat": "팬츠",
       "yen": 19800,
@@ -21791,6 +22012,7 @@
     {
       "brand": "BLURHMS ROOTSTOCK",
       "name": "13.5oz Denim Pants Classic",
+      "name_ko": "13.5oz 데님 팬츠 클래식",
       "code": "BROOTS24F9S25USD",
       "cat": "데님",
       "yen": 39600,
@@ -21843,6 +22065,7 @@
     {
       "brand": "NANAMICA",
       "name": "Corduroy Dock Pants",
+      "name_ko": "코듀로이 독 팬츠",
       "code": "S25FC061",
       "cat": "팬츠",
       "yen": 34100,
@@ -21909,6 +22132,7 @@
     {
       "brand": "AURALEE",
       "name": "ORGANIC COTTON DUCK PANTS",
+      "name_ko": "오가닉 코튼 덕 팬츠",
       "code": "A25SB02CD",
       "cat": "팬츠",
       "yen": 48400,
@@ -21969,6 +22193,7 @@
     {
       "brand": "BLURHMS",
       "name": "12.9oz Denim Narrow Belted Pants",
+      "name_ko": "12.9oz 데님 내로 벨티드 팬츠",
       "code": "BHS25S003USD",
       "cat": "데님",
       "yen": 45100,
@@ -22021,6 +22246,7 @@
     {
       "brand": "REFOMED",
       "name": "FRESH MAN DENIM WIDE PANTS USED",
+      "name_ko": "프레시 맨 데님 와이드 팬츠 유즈드",
       "code": "REPT-054U",
       "cat": "데님",
       "yen": 57200,
@@ -22079,6 +22305,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE EASY PANTS",
+      "name_ko": "코퍼레이트 이지 팬츠",
       "code": "FSC261-40112B",
       "cat": "팬츠",
       "yen": 13200,
@@ -22192,6 +22419,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE EASY CHINO PANTS",
+      "name_ko": "코퍼레이트 이지 치노 팬츠",
       "code": "FSC263-40109",
       "cat": "팬츠",
       "yen": 14300,
@@ -22285,6 +22513,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "UTILITY BAKER PANTS",
+      "name_ko": "유틸리티 베이커 팬츠",
       "code": "FSC251-40139",
       "cat": "팬츠",
       "yen": 19800,
@@ -22346,6 +22575,7 @@
     {
       "brand": "NANAMICA",
       "name": "Cargo Deck Pants",
+      "name_ko": "카고 덱 팬츠",
       "code": "S25SC006",
       "cat": "팬츠",
       "yen": 33000,
@@ -22431,6 +22661,7 @@
     {
       "brand": "NANAMICA",
       "name": "Deck Shorts",
+      "name_ko": "덱 쇼츠",
       "code": "S25SD025",
       "cat": "팬츠",
       "yen": 26400,
@@ -22491,6 +22722,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "VELOUR JERSEY PANTS",
+      "name_ko": "벨루어 저지 팬츠",
       "code": "FSW-23-PT-191",
       "cat": "팬츠",
       "yen": 19800,
@@ -22539,6 +22771,7 @@
     {
       "brand": "NANAMICA",
       "name": "Deck Pants",
+      "name_ko": "덱 팬츠",
       "code": "S25SC003",
       "cat": "팬츠",
       "yen": 24200,
@@ -22684,6 +22917,7 @@
     {
       "brand": "NANAMICA",
       "name": "Easy Pants",
+      "name_ko": "이지 팬츠",
       "code": "SUCS408",
       "cat": "팬츠",
       "yen": 39600,
@@ -22722,6 +22956,7 @@
     {
       "brand": "CIOTA",
       "name": "Jungle Fatigue Pants",
+      "name_ko": "정글 퍼티그 팬츠",
       "code": "PTLM-136",
       "cat": "팬츠",
       "yen": 37400,
@@ -22795,6 +23030,7 @@
     {
       "brand": "REFOMED",
       "name": "KATSURAGI DENIM KNICKERBOCKERS",
+      "name_ko": "카츠라기 데님 니커보커스",
       "code": "REPT-001",
       "cat": "데님",
       "yen": 30800,
@@ -22852,6 +23088,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "LIGHT OZ SWEAT JOGGERS",
+      "name_ko": "라이트 온스 스웨트 조거",
       "code": "FSC253-70103B",
       "cat": "스웨트",
       "yen": 15400,
@@ -22997,6 +23234,7 @@
     {
       "brand": "NANAMICA",
       "name": "5Pockets Straight Denim Pants",
+      "name_ko": "5포켓 스트레이트 데님 팬츠",
       "code": "SUCS305",
       "cat": "데님",
       "yen": 24200,
@@ -23084,6 +23322,7 @@
     {
       "brand": "AURALEE",
       "name": "FADED HARD TWIST BROWN DENIM 5P PANTS",
+      "name_ko": "페이디드 하드 트위스트 브라운 데님 5P 팬츠",
       "code": "A26SP01BD",
       "cat": "데님",
       "yen": 46200,
@@ -23165,6 +23404,7 @@
     {
       "brand": "BLURHMS",
       "name": "Wool Gabardine Trousers",
+      "name_ko": "울 개버딘 트라우저",
       "code": "BHS26F012",
       "cat": "팬츠",
       "yen": 50600,
@@ -23213,6 +23453,7 @@
     {
       "brand": "NANAMICA",
       "name": "ALPHADRY Club Pants",
+      "name_ko": "알파드라이 클럽 팬츠",
       "code": "S25FC032",
       "cat": "팬츠",
       "yen": 30800,
@@ -23261,6 +23502,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "WARM CLOTH TRACK PANTS w/Octa",
+      "name_ko": "웜 클로스 트랙 팬츠 w/옥타",
       "code": "FSC243-40175",
       "cat": "팬츠",
       "yen": 30800,
@@ -23304,6 +23546,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "ALL WEATHER SHORTS",
+      "name_ko": "올 웨더 쇼츠",
       "code": "FSP261-90246B",
       "cat": "팬츠",
       "yen": 9350,
@@ -23420,6 +23663,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "POLARTEC FLEECE PANTS",
+      "name_ko": "폴라텍 플리스 팬츠",
       "code": "FSW-23-PT-186",
       "cat": "팬츠",
       "yen": 24200,
@@ -23462,6 +23706,7 @@
     {
       "brand": "KAPTAIN SUNSHINE",
       "name": "Scottish Sideseemless Trousers",
+      "name_ko": "스코티시 사이드 심리스 트라우저",
       "code": "KS23FPT03",
       "cat": "팬츠",
       "yen": 50600,
@@ -23713,6 +23958,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "AS x FS CORPORATE DAYPACK 28L ADDRESS",
+      "name_ko": "AS × FS 코퍼레이트 데이팩 28L 어드레스",
       "code": "FSP251-90201",
       "cat": "가방",
       "yen": 12100,
@@ -23750,6 +23996,7 @@
     {
       "brand": "YOKO SAKAMOTO",
       "name": "WOOL LONG SCARF",
+      "name_ko": "울 롱 스카프",
       "code": "YS-26AW-SCARF-LONG-WO",
       "cat": "액세서리",
       "yen": 22000,
@@ -23781,6 +24028,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX QUANTUM AIR MINI RIPSTOP SCARF",
+      "name_ko": "퍼텍스 퀀텀 에어 미니 립스톱 스카프",
       "code": "FSP263-90312",
       "cat": "액세서리",
       "yen": 6600,
@@ -23818,6 +24066,7 @@
     {
       "brand": "AURALEE",
       "name": "CASHMERE NEP KNIT CAP",
+      "name_ko": "캐시미어 넵 니트 캡",
       "code": "A26AC08NE",
       "cat": "모자",
       "yen": 24200,
@@ -23858,6 +24107,7 @@
     {
       "brand": "AURALEE",
       "name": "CASHMERE CHECK LONG STOLE",
+      "name_ko": "캐시미어 체크 롱 스톨",
       "code": "A26AM02SL",
       "cat": "액세서리",
       "yen": 41800,
@@ -24027,6 +24277,7 @@
     {
       "brand": "NANAMICA",
       "name": "OOAL Knit Cap",
+      "name_ko": "OOAL 니트 캡",
       "code": "S25FP017",
       "cat": "모자",
       "yen": 9900,
@@ -24070,6 +24321,7 @@
     {
       "brand": "CIOTA",
       "name": "Chino Cloth Cap",
+      "name_ko": "치노 클로스 캡",
       "code": "CAP-1",
       "cat": "모자",
       "yen": 9900,
@@ -24097,6 +24349,7 @@
     {
       "brand": "AURALEE",
       "name": "BABY CASHMERE KNIT CAP",
+      "name_ko": "베이비 캐시미어 니트 캡",
       "code": "A24AC09BC",
       "cat": "모자",
       "yen": 28600,
@@ -24133,6 +24386,7 @@
     {
       "brand": "AURALEE",
       "name": "BRUSHED SUPER KID MOHAIR KNIT CAP",
+      "name_ko": "브러시드 슈퍼 키드 모헤어 니트 캡",
       "code": "A23AC08KM",
       "cat": "모자",
       "yen": 24200,
@@ -24175,6 +24429,7 @@
     {
       "brand": "NANAMICA",
       "name": "GORE-TEX Cap",
+      "name_ko": "고어텍스 캡",
       "code": "SUPF168",
       "cat": "모자",
       "yen": 12100,
@@ -24223,6 +24478,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX LIGHTWEIGHT CAP",
+      "name_ko": "퍼텍스 라이트웨이트 캡",
       "code": "FSW-21-AC-61",
       "cat": "모자",
       "yen": 8580,
@@ -24268,6 +24524,7 @@
     {
       "brand": "AURALEE",
       "name": "GARMENT-DYED FINX CHINO CAP MADE BY KIJIMA TAKAYUKI",
+      "name_ko": "가먼트 다이드 핑크스 치노 캡 메이드 바이 키지마 타카유키",
       "code": "A26SC02KT",
       "cat": "모자",
       "yen": 24200,
@@ -24308,6 +24565,7 @@
     {
       "brand": "NANAMICA",
       "name": "Down Muffler",
+      "name_ko": "다운 머플러",
       "code": "S25FK056",
       "cat": "액세서리",
       "yen": 12100,
@@ -24354,6 +24612,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER LIGHT WOOL TIE",
+      "name_ko": "슈퍼 라이트 울 타이",
       "code": "A26AT07OS",
       "cat": "액세서리",
       "yen": 26400,
@@ -24398,6 +24657,7 @@
     {
       "brand": "STILL BY HAND",
       "name": "Wool Mixed 4B Jacket",
+      "name_ko": "울 혼방 4버튼 재킷",
       "code": "BL06263",
       "cat": "재킷",
       "yen": 39600,
@@ -24458,6 +24718,7 @@
     {
       "brand": "STILL BY HAND",
       "name": "Corduroy Straight Pants",
+      "name_ko": "코듀로이 스트레이트 팬츠",
       "code": "PT03263",
       "cat": "팬츠",
       "yen": 20900,
@@ -24545,6 +24806,7 @@
     {
       "brand": "STILL BY HAND",
       "name": "W/N Wide Pants",
+      "name_ko": "W/N 와이드 팬츠",
       "code": "PT08263",
       "cat": "팬츠",
       "yen": 24200,
@@ -24632,6 +24894,7 @@
     {
       "brand": "OUTIL",
       "name": "CHEMISIER WISSANT",
+      "name_ko": "위상 셔츠",
       "code": "OV-C006",
       "cat": "셔츠",
       "yen": 39600,
@@ -24673,6 +24936,7 @@
     {
       "brand": "KAPTAIN SUNSHINE",
       "name": "Wool Poplin Zip Blouson",
+      "name_ko": "울 포플린 집업 블루종",
       "code": "KS26SJK09",
       "cat": "재킷",
       "yen": 74800,
@@ -24714,6 +24978,7 @@
     {
       "brand": "KAPTAIN SUNSHINE",
       "name": "Wool Light Gabardine Shoecut Slacks",
+      "name_ko": "울 라이트 개버딘 슈컷 슬랙스",
       "code": "KS26FPT05",
       "cat": "팬츠",
       "yen": 49500,
@@ -24781,6 +25046,7 @@
     {
       "brand": "KAPTAIN SUNSHINE",
       "name": "x Eyevol La Grande Plage (안경)",
+      "name_ko": "× 아이볼 라 그랑 플라주 (안경)",
       "code": "KSEY02",
       "cat": "안경",
       "yen": 38500,
@@ -24816,6 +25082,7 @@
     {
       "brand": "KAPTAIN SUNSHINE",
       "name": "Wool Serge Hunter Jacket",
+      "name_ko": "울 서지 헌터 재킷",
       "code": "KS25FJK06",
       "cat": "재킷",
       "yen": 132000,
@@ -24858,6 +25125,7 @@
     {
       "brand": "KAPTAIN SUNSHINE",
       "name": "Work Shirt",
+      "name_ko": "워크 셔츠",
       "code": "KSBSSH03",
       "cat": "셔츠",
       "yen": 44000,
@@ -24920,6 +25188,7 @@
     {
       "brand": "KAPTAIN SUNSHINE",
       "name": "1930 Straight Denim Pants (원 워시)",
+      "name_ko": "1930 스트레이트 데님 팬츠 (원 워시)",
       "code": "KSBS201DZ",
       "cat": "데님",
       "yen": 35200,
@@ -26108,6 +26377,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER FINE WOOL MOSSER DOUBLE-BREASTED COAT",
+      "name_ko": "슈퍼 파인 울 모서 더블 브레스티드 코트",
       "code": "CC-SUPER-FINE-WOOL-MOSSER-DOUBL",
       "cat": "코트",
       "yen": 143000,
@@ -26166,6 +26436,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER FINE WOOL MOSSER SHAWL COLLAR COAT",
+      "name_ko": "슈퍼 파인 울 모서 숄 칼라 코트",
       "code": "CC-SUPER-FINE-WOOL-MOSSER-SHAWL",
       "cat": "코트",
       "yen": 143000,
@@ -26224,6 +26495,7 @@
     {
       "brand": "AURALEE",
       "name": "WOOL HERRINGBONE DUFFLE COAT",
+      "name_ko": "울 헤링본 더플 코트",
       "code": "CC-WOOL-HERRINGBONE-DUFFLE-COAT",
       "cat": "코트",
       "yen": 176000,
@@ -26264,6 +26536,7 @@
     {
       "brand": "AURALEE",
       "name": "HAIRY WOOL MOHAIR CHAMBRAY BLOUSON",
+      "name_ko": "헤어리 울 모헤어 샴브레이 블루종",
       "code": "CC-HAIRY-WOOL-MOHAIR-CHAMBRAY-B",
       "cat": "재킷",
       "yen": 110000,
@@ -26302,6 +26575,7 @@
     {
       "brand": "AURALEE",
       "name": "LIGHT CASHMERE KNIT STOLE",
+      "name_ko": "라이트 캐시미어 니트 스톨",
       "code": "CC-LIGHT-CASHMERE-KNIT-STOLE",
       "cat": "액세서리",
       "yen": 37400,
@@ -26333,6 +26607,7 @@
     {
       "brand": "AURALEE",
       "name": "HIGH-TWIST COMPACT SWEAT P/O",
+      "name_ko": "하이 트위스트 콤팩트 스웨트 풀오버",
       "code": "CC-HIGH-TWIST-COMPACT-SWEAT-P-O",
       "cat": "스웨트",
       "yen": 36300,
@@ -26370,6 +26645,7 @@
     {
       "brand": "AURALEE",
       "name": "HIGH-TWIST COMPACT SWEAT ZIP PARKER",
+      "name_ko": "하이 트위스트 콤팩트 스웨트 집업 파카",
       "code": "CC-HIGH-TWIST-COMPACT-SWEAT-ZIP",
       "cat": "스웨트",
       "yen": 41800,
@@ -26407,6 +26683,7 @@
     {
       "brand": "AURALEE",
       "name": "HOMESPUN TWEED SHIRT BLOUSON",
+      "name_ko": "홈스펀 트위드 셔츠 블루종",
       "code": "CC-HOMESPUN-TWEED-SHIRT-BLOUSON",
       "cat": "셔츠",
       "yen": 59400,
@@ -26437,6 +26714,7 @@
     {
       "brand": "AURALEE",
       "name": "GARMENT-DYED ORGANIC COTTON HEAVY MOLESKIN COAT",
+      "name_ko": "가먼트 다이드 오가닉 코튼 헤비 몰스킨 코트",
       "code": "CC-GARMENT-DYED-ORGANIC-COTTON-",
       "cat": "코트",
       "yen": 132000,
@@ -26477,6 +26755,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER LIGHT WOOL CHECK SHIRT",
+      "name_ko": "슈퍼 라이트 울 체크 셔츠",
       "code": "CC-SUPER-LIGHT-WOOL-CHECK-SHIRT",
       "cat": "셔츠",
       "yen": 52800,
@@ -26517,6 +26796,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER FINE WOOL KNIT MOCK NECK P/O",
+      "name_ko": "슈퍼 파인 울 니트 모크넥 풀오버",
       "code": "CC-SUPER-FINE-WOOL-KNIT-MOCK-NE",
       "cat": "니트",
       "yen": 55000,
@@ -26550,6 +26830,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER FINE WOOL KNIT SHIRT CARDIGAN",
+      "name_ko": "슈퍼 파인 울 니트 셔츠 카디건",
       "code": "CC-SUPER-FINE-WOOL-KNIT-SHIRT-C",
       "cat": "니트",
       "yen": 59400,
@@ -26589,6 +26870,7 @@
     {
       "brand": "AURALEE",
       "name": "HOMESPUN TWEED PAINTER PANTS",
+      "name_ko": "홈스펀 트위드 페인터 팬츠",
       "code": "CC-HOMESPUN-TWEED-PAINTER-PANTS",
       "cat": "팬츠",
       "yen": 59400,
@@ -26659,6 +26941,7 @@
     {
       "brand": "AURALEE",
       "name": "CASHMERE MOLESKIN ZIP BLOUSON",
+      "name_ko": "캐시미어 몰스킨 집업 블루종",
       "code": "CC-CASHMERE-MOLESKIN-ZIP-BLOUSO",
       "cat": "재킷",
       "yen": 253000,
@@ -26699,6 +26982,7 @@
     {
       "brand": "AURALEE",
       "name": "WOOL CASHMERE CORDUROY 5P PANTS",
+      "name_ko": "울 캐시미어 코듀로이 5P 팬츠",
       "code": "CC-WOOL-CASHMERE-CORDUROY-5P-PA",
       "cat": "팬츠",
       "yen": 93500,
@@ -26748,6 +27032,7 @@
     {
       "brand": "AURALEE",
       "name": "WOOL CASHMERE CORDUROY SOUTIEN COLLAR COAT",
+      "name_ko": "울 캐시미어 코듀로이 수티앵 칼라 코트",
       "code": "CC-WOOL-CASHMERE-CORDUROY-SOUTI",
       "cat": "코트",
       "yen": 264000,
@@ -26805,6 +27090,7 @@
     {
       "brand": "AURALEE",
       "name": "HAIRY WOOL MOHAIR CHAMBRAY SOUTIEN COLLAR COAT",
+      "name_ko": "헤어리 울 모헤어 샴브레이 수티앵 칼라 코트",
       "code": "CC-HAIRY-WOOL-MOHAIR-CHAMBRAY-S",
       "cat": "코트",
       "yen": 143000,
@@ -26832,6 +27118,7 @@
     {
       "brand": "AURALEE",
       "name": "SHETLAND WOOL CASHMERE RIB KNIT P/O",
+      "name_ko": "셰틀랜드 울 캐시미어 립 니트 풀오버",
       "code": "CC-SHETLAND-WOOL-CASHMERE-RIB-K",
       "cat": "니트",
       "yen": 44000,
@@ -26872,6 +27159,7 @@
     {
       "brand": "AURALEE",
       "name": "WOOL FULLING FLANNEL SHIRT",
+      "name_ko": "풀드 울 플란넬 셔츠",
       "code": "CC-WOOL-FULLING-FLANNEL-SHIRT",
       "cat": "셔츠",
       "yen": 59400,
@@ -26918,6 +27206,7 @@
     {
       "brand": "BLURHMS",
       "name": "WOOL BEAVER WORK JACKET (WOMEN’S)",
+      "name_ko": "울 비버 워크 재킷 (여성용)",
       "code": "CC-WOOL-BEAVER-WORK-JACKET-WOME",
       "cat": "재킷",
       "yen": 121000,
@@ -26992,6 +27281,7 @@
     {
       "brand": "NEEDLES",
       "name": "FRISCO JACKET - HEAVY TWILL",
+      "name_ko": "프리스코 재킷 - 헤비 트윌",
       "code": "CC-FRISCO-JACKET-HEAVY-TWILL",
       "cat": "재킷",
       "yen": 42900,
@@ -30621,6 +30911,7 @@
     {
       "brand": "NANAMICA",
       "name": "Down Cardigan",
+      "name_ko": "다운 카디건",
       "code": "S26FA048",
       "cat": "재킷",
       "yen": 47300,
@@ -30764,6 +31055,7 @@
     {
       "brand": "NANAMICA",
       "name": "Packable Balmacaan Coat",
+      "name_ko": "패커블 발마칸 코트",
       "code": "S26SB063",
       "cat": "코트",
       "yen": 63800,
@@ -30850,6 +31142,7 @@
     {
       "brand": "NANAMICA",
       "name": "OOAL Quilting Bench Coat",
+      "name_ko": "OOAL 퀼팅 벤치 코트",
       "code": "S26FB025",
       "cat": "코트",
       "yen": 73700,
@@ -30969,6 +31262,7 @@
     {
       "brand": "NANAMICA",
       "name": "Packable Field Jacket",
+      "name_ko": "패커블 필드 재킷",
       "code": "S26SA064",
       "cat": "재킷",
       "yen": 49500,
@@ -31055,6 +31349,7 @@
     {
       "brand": "NANAMICA",
       "name": "2L PERTEX UNLIMITED Cruiser Jacket",
+      "name_ko": "2L 퍼텍스 언리미티드 크루저 재킷",
       "code": "S26FA072",
       "cat": "재킷",
       "yen": 59400,
@@ -31174,6 +31469,7 @@
     {
       "brand": "NANAMICA",
       "name": "Wool CPO Shirt",
+      "name_ko": "울 CPO 셔츠",
       "code": "S26FG047",
       "cat": "셔츠",
       "yen": 49500,
@@ -31260,6 +31556,7 @@
     {
       "brand": "NANAMICA",
       "name": "Regular Collar Wool Plaid Shirt",
+      "name_ko": "레귤러 칼라 울 플레이드 셔츠",
       "code": "S26FG058",
       "cat": "셔츠",
       "yen": 49500,
@@ -31346,6 +31643,7 @@
     {
       "brand": "NANAMICA",
       "name": "OOAL Flannel Shirt",
+      "name_ko": "OOAL 플란넬 셔츠",
       "code": "S26FG033",
       "cat": "셔츠",
       "yen": 37400,
@@ -31452,6 +31750,7 @@
     {
       "brand": "NANAMICA",
       "name": "OOAL Button Down Denim Shirt",
+      "name_ko": "OOAL 버튼다운 데님 셔츠",
       "code": "S26FG018",
       "cat": "셔츠",
       "yen": 30800,
@@ -31538,6 +31837,7 @@
     {
       "brand": "NANAMICA",
       "name": "OOAL Long Sleeve Knit Tee",
+      "name_ko": "OOAL 긴소매 니트 티셔츠",
       "code": "S26FH019",
       "cat": "니트",
       "yen": 39600,
@@ -31657,6 +31957,7 @@
     {
       "brand": "NANAMICA",
       "name": "OOAL Graphic Long Sleeve Tee",
+      "name_ko": "OOAL 그래픽 긴소매 티셔츠",
       "code": "S26FT003",
       "cat": "티셔츠",
       "yen": 22000,
@@ -31789,6 +32090,7 @@
     {
       "brand": "NANAMICA",
       "name": "Crewneck Sweatshirt",
+      "name_ko": "크루넥 스웨트셔츠",
       "code": "S26FH080",
       "cat": "스웨트",
       "yen": 24200,
@@ -31921,6 +32223,7 @@
     {
       "brand": "NANAMICA",
       "name": "Sweatpants",
+      "name_ko": "스웨트팬츠",
       "code": "S26FC081",
       "cat": "팬츠",
       "yen": 24200,
@@ -32040,6 +32343,7 @@
     {
       "brand": "NANAMICA",
       "name": "Crew Neck Thermal Sweat",
+      "name_ko": "크루넥 서멀 스웨트",
       "code": "S25SH102",
       "cat": "스웨트",
       "yen": 24200,
@@ -32172,6 +32476,7 @@
     {
       "brand": "NANAMICA",
       "name": "OOAL Zip Up Mohair Vest",
+      "name_ko": "OOAL 집업 모헤어 베스트",
       "code": "S26FN030",
       "cat": "니트",
       "yen": 41800,
@@ -32267,6 +32572,7 @@
     {
       "brand": "NANAMICA",
       "name": "Wide Straight Chino Pants",
+      "name_ko": "와이드 스트레이트 치노 팬츠",
       "code": "S25SC079",
       "cat": "팬츠",
       "yen": 26400,
@@ -32376,6 +32682,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER LIGHT WOOL PADDED COAT",
+      "name_ko": "슈퍼 라이트 울 패디드 코트",
       "code": "CC-SUPER-LIGHT-WOOL-PADDED-COAT",
       "cat": "코트",
       "yen": 143000,
@@ -32460,6 +32767,7 @@
     {
       "brand": "AURALEE",
       "name": "GARMENT-DYED ORGANIC COTTON HEAVY MOLESKIN PANTS",
+      "name_ko": "가먼트 다이드 오가닉 코튼 헤비 몰스킨 팬츠",
       "code": "CC-GARMENT-DYED-ORGANIC-COTTON",
       "cat": "팬츠",
       "yen": 46200,
@@ -32544,6 +32852,7 @@
     {
       "brand": "AURALEE",
       "name": "LEATHER BOSTON BAG MADE BY AETA",
+      "name_ko": "레더 보스턴백 메이드 바이 아에타",
       "code": "CC-LEATHER-BOSTON-BAG-MADE-BY-A",
       "cat": "가방",
       "yen": 77000,
@@ -32581,6 +32890,7 @@
     {
       "brand": "AURALEE",
       "name": "LEATHER SHOULDER BAG - M MADE BY AETA",
+      "name_ko": "레더 숄더백 M 메이드 바이 아에타",
       "code": "CC-LEATHER-SHOULDER-BAG-M-MADE",
       "cat": "가방",
       "yen": 93500,
@@ -32622,6 +32932,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER HIGH GAUGE SHEER RIB TURTLE NECK L/S TEE",
+      "name_ko": "슈퍼 하이게이지 시어 립 터틀넥 긴소매 티셔츠",
       "code": "CC-SUPER-HIGH-GAUGE-SHEER-RIB-T",
       "cat": "티셔츠",
       "yen": 14300,
@@ -32675,6 +32986,7 @@
     {
       "brand": "AURALEE",
       "name": "SUPER HIGH GAUGE SHEER RIB L/S TEE",
+      "name_ko": "슈퍼 하이게이지 시어 립 긴소매 티셔츠",
       "code": "CC-SUPER-HIGH-GAUGE-SHEER-RIB-L",
       "cat": "티셔츠",
       "yen": 13200,
@@ -33538,6 +33850,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX QUANTUM FUSION DOWN JACKET",
+      "name_ko": "퍼텍스 퀀텀 퓨전 다운 재킷",
       "code": "FSC263-10100",
       "cat": "재킷",
       "yen": 48400,
@@ -33607,6 +33920,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PRESWARM RIBBED CUFF SHIRT",
+      "name_ko": "프리스웜 립 커프 셔츠",
       "code": "FSC263-50052",
       "cat": "셔츠",
       "yen": 35200,
@@ -33676,6 +33990,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PRESWARM TRACK PANTS",
+      "name_ko": "프리스웜 트랙 팬츠",
       "code": "FSC263-40053",
       "cat": "팬츠",
       "yen": 28600,
@@ -33745,6 +34060,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX QUANTUM ATHLETIC PULLOVER",
+      "name_ko": "퍼텍스 퀀텀 애슬레틱 풀오버",
       "code": "FSC263-30039",
       "cat": "재킷",
       "yen": 30800,
@@ -33814,6 +34130,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX QUANTUM ATHLETIC EASY PANTS",
+      "name_ko": "퍼텍스 퀀텀 애슬레틱 이지 팬츠",
       "code": "FSC263-40041",
       "cat": "팬츠",
       "yen": 29700,
@@ -33883,6 +34200,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CLASSIC TERRY SWEAT JOGGERS",
+      "name_ko": "클래식 테리 스웨트 조거",
       "code": "FSC263-70014",
       "cat": "팬츠",
       "yen": 15400,
@@ -33981,6 +34299,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "WAXED OXFORD UTILITY JACKET",
+      "name_ko": "왁스드 옥스퍼드 유틸리티 재킷",
       "code": "FSC261-30260",
       "cat": "재킷",
       "yen": 37400,
@@ -34052,6 +34371,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CLASSIC CHINO TROUSERS",
+      "name_ko": "클래식 치노 트라우저",
       "code": "FSC261-40213",
       "cat": "팬츠",
       "yen": 24200,
@@ -34128,6 +34448,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "CORPORATE DECK SHOES",
+      "name_ko": "코퍼레이트 덱 슈즈",
       "code": "FSP253-90002B",
       "cat": "신발",
       "yen": 9350,
@@ -34261,6 +34582,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX QUANTUM QUILTED CUBE BAG S",
+      "name_ko": "퍼텍스 퀀텀 퀼팅 큐브백 S",
       "code": "FSP263-90020",
       "cat": "가방",
       "yen": 11000,
@@ -34313,6 +34635,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "PERTEX QUANTUM QUILTED CUBE BAG M",
+      "name_ko": "퍼텍스 퀀텀 퀼팅 큐브백 M",
       "code": "FSP263-90021",
       "cat": "가방",
       "yen": 12100,
@@ -34365,6 +34688,7 @@
     {
       "brand": "FRESH SERVICE",
       "name": "SIGNATURE 3-PACK SOCKS",
+      "name_ko": "시그니처 삭스 3팩",
       "code": "FSP263-90200B",
       "cat": "액세서리",
       "yen": 3850,

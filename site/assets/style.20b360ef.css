@@ -1103,7 +1103,7 @@ nav.menu a .fc{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px
 }
 /* v37 — 1순위 오류 수정: 카드 높이 정렬 · 404 안내 · 가격 확인일 배지 */
 .card .cb{flex:1;display:flex;flex-direction:column}
-.cb .nm{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em;line-height:1.4}
+.cb .nm{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em;line-height:1.4}
 .cb .rows{margin-top:auto;padding-top:8px}
 #jponly .grid{align-items:stretch;padding:12px 24px 24px 4px}
 #jponly .grid .card{display:flex;flex-direction:column;height:auto}
