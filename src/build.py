@@ -259,6 +259,43 @@ def load_legal() -> dict[str, str]:
     raise FileNotFoundError(f"법적 고지 파일이 없습니다: {legal_json}")
 
 
+def load_posts(n_items: int) -> list[dict]:
+    """읽을거리(/read/<slug>/). 주소와 상품 번호가 맞는지 확인한다."""
+    posts = json.loads((DATA_DIR / "posts.json").read_text(encoding="utf-8"))["posts"]
+    for p in posts:
+        if not re.fullmatch(r"[a-z0-9-]+", p["slug"]) or any(i >= n_items for i in p["items"]):
+            raise SystemExit(f"[build.py] data/posts.json 을 확인해 주세요: {p['slug']}")
+    return posts
+
+
+def write_posts(posts: list[dict], pj: dict, spa_ctx: dict[str, str]) -> list[tuple[str, str, str]]:
+    """글마다 검색봇이 읽을 수 있는 정적 본문을 넣은 페이지를 만든다."""
+    target = SITE_DIR / "read"
+    if target.exists():
+        shutil.rmtree(target)
+    ko = {b["key"]: b.get("ko") or b["key"] for b in pj["brands"]}
+    urls = []
+    for p in posts:
+        url = f"{SITE_URL}/read/{p['slug']}/"
+        links = "".join(
+            f'<li><a href="/p/{i}/">{esc(ko[pj["items"][i]["brand"]])} {esc(pj["items"][i]["name"])}</a></li>' for i in p["items"]
+        )
+        body = (
+            f'<div class="wrap rdpg"><article><header class="rd-h"><h1>{esc(p["title"])}</h1></header>'
+            f'<div class="rd-b">{p["body"].replace("{{items}}", f"<ul>{links}</ul>")}</div></article></div>'
+        )
+        ld = [{
+            "@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"],
+            "datePublished": p["date"], "mainEntityOfPage": url, "image": f"{SITE_URL}/og.png",
+            "author": {"@type": "Organization", "name": "키라키라"}, "publisher": {"@type": "Organization", "name": "키라키라"},
+        }]
+        out = target / p["slug"]
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(item_spa_shell(f"{p['title']} — 키라키라", p["desc"], url, ld, body, spa_ctx), encoding="utf-8")
+        urls.append((url, p["date"], "0.8"))
+    return urls
+
+
 def collect_logos() -> dict[str, str]:
     logo_dir = SITE_DIR / "img" / "logo"
     logos: dict[str, str] = {}
@@ -1106,6 +1143,7 @@ def build(skip_seo: bool = False) -> None:
         raise SystemExit(f"[build.py] 지도에 표시할 동네(zone)가 없는 매장: {bad} · data/stores.json의 zone을 data/store_map.json의 '도시:동네'로 적어 주세요.")
     fx = json.loads(fx_raw)
     legal = load_legal()
+    posts = load_posts(len(pj["items"]))
 
     logos = collect_logos()
     catimg = collect_catimg()
@@ -1148,6 +1186,7 @@ def build(skip_seo: bool = False) -> None:
             "stores": sj,
             "storeMap": smap,
             "legal": legal,
+            "posts": posts,
             "logos": logos,
             "logoRatio": logo_ratio,
             "catimg": catimg,
@@ -1316,7 +1355,7 @@ def build(skip_seo: bool = False) -> None:
 
     seo_count = 0
     if not skip_seo:
-        urls = generate_seo_pages(pj, sj, fx, logos, ga_id, spa_ctx=spa_ctx)
+        urls = generate_seo_pages(pj, sj, fx, logos, ga_id, spa_ctx=spa_ctx) + write_posts(posts, pj, spa_ctx)
         seo_count = len(urls)
         url_xml = "\n".join(
             f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{esc(d)}</lastmod>\n"
