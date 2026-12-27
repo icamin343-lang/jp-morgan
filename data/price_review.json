@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "items": [
   {
    "i": 51,
@@ -107,38 +107,224 @@
    "title": "AURALEE [12/24 - 12/27 추가쿠폰] AURALEE 오라리 WASHED FINX TWILL BIG HALF SLEEVED SHIRT (WHITE) - AURALEE | IAMSHOP-ONLINE"
   },
   {
+   "i": 204,
+   "item": "NANAMICA Cotton CORDURA WINDSTOPPER Balmacaan Coat",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 208,
+   "item": "NANAMICA OOAL Zip Up Mohair Jacket",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 319,
+   "item": "NANAMICA Crew Neck Sweater",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 335,
+   "item": "NANAMICA Wool Nylon Melton Pants",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 336,
+   "item": "NANAMICA Cargo Pants",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 337,
+   "item": "NANAMICA Wide Chino Pants",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 536,
+   "item": "NANAMICA Down Cardigan",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 537,
+   "item": "NANAMICA Packable Balmacaan Coat",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 538,
+   "item": "NANAMICA OOAL Quilting Bench Coat",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 539,
+   "item": "NANAMICA Packable Field Jacket",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 540,
+   "item": "NANAMICA 2L PERTEX UNLIMITED Cruiser Jacket",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 541,
+   "item": "NANAMICA Wool CPO Shirt",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 542,
+   "item": "NANAMICA Regular Collar Wool Plaid Shirt",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 543,
+   "item": "NANAMICA OOAL Flannel Shirt",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 544,
+   "item": "NANAMICA OOAL Button Down Denim Shirt",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 545,
+   "item": "NANAMICA OOAL Long Sleeve Knit Tee",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 546,
+   "item": "NANAMICA OOAL Graphic Long Sleeve Tee",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 547,
+   "item": "NANAMICA Crewneck Sweatshirt",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 548,
+   "item": "NANAMICA Sweatpants",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 549,
+   "item": "NANAMICA Crew Neck Thermal Sweat",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 550,
+   "item": "NANAMICA OOAL Zip Up Mohair Vest",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 551,
+   "item": "NANAMICA Wide Straight Chino Pants",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 602,
+   "item": "THE NORTH FACE PURPLE LABEL Corduroy Field Down Jacket",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 603,
+   "item": "THE NORTH FACE PURPLE LABEL WINDSTOPPER Wool Mohair Denali Jacket",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 604,
+   "item": "THE NORTH FACE PURPLE LABEL Field Steep Knit Jacket",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 605,
+   "item": "THE NORTH FACE PURPLE LABEL Corduroy Field Insulation Shirt Jacket",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 606,
+   "item": "THE NORTH FACE PURPLE LABEL Cotton Nylon Weather Mountain Wind Jacket",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 607,
+   "item": "THE NORTH FACE PURPLE LABEL Double Peak Field Sierra Vest",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 608,
+   "item": "THE NORTH FACE PURPLE LABEL Garment Dyed Field Half Zip Sweatshirts",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 609,
+   "item": "THE NORTH FACE PURPLE LABEL Flannel Plaid Field Shirt",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 610,
+   "item": "THE NORTH FACE PURPLE LABEL Corduroy Wide Straight Field Pants",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 611,
+   "item": "THE NORTH FACE PURPLE LABEL Ripstop Field Cargo Pants",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 612,
+   "item": "THE NORTH FACE PURPLE LABEL Field Day Pack",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 613,
+   "item": "THE NORTH FACE PURPLE LABEL WINDSTOPPER Field Cap",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
+   "i": 614,
+   "item": "THE NORTH FACE PURPLE LABEL Corduroy Field Cap",
+   "side": "jp",
+   "reason": "일본 페이지의 품번이 우리 상품과 다름"
+  },
+  {
    "i": 56,
    "item": "AURALEE 라이트 울 맥스 개버딘 슬랙스",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
-   "i": 63,
-   "item": "AURALEE 하드 트위스트 데님 5P 팬츠",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
-  },
-  {
    "i": 155,
    "item": "VISVIM BEUYS TREKKER-FOLK",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
-  },
-  {
-   "i": 203,
-   "item": "GRAPHPAPER Scale Off Wool Jacket",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
-  },
-  {
-   "i": 263,
-   "item": "AURALEE SEAMLESS L/S TEE",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
-  },
-  {
-   "i": 316,
-   "item": "AURALEE SEAMLESS CREW NECK TEE",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
