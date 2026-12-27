@@ -1807,6 +1807,10 @@ section.lbk .lbk-cap{position:relative}
 .rd-b .rd-src{font-size:var(--t-footnote);color:var(--n-2)}
 .rd-b a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .rd-i{margin-top:16px}
+/* 여러 브랜드가 섞이는 화면(글, 내 여행, 받은 리스트)에서만 카드에 브랜드 이름을 적는다 */
+.cbn{display:none}
+.rdpg .cbn,.trippg .bp-cell .cbn{display:block;margin-bottom:2px;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;color:var(--n-2)}
+.rdpg .bp-cell .bk,.trippg .bp-cell .bk{display:none}
 .rd-a{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:32px}
 .rdh .rd-c{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:32px;border-radius:22px;background:var(--n-fill);color:var(--n-ink);text-decoration:none}
 .rd-t b{display:block;margin-top:8px;font:600 var(--t-title1)/var(--t-title1-lh) var(--font-system);letter-spacing:-.02em;word-break:keep-all;text-wrap:balance}
@@ -3724,7 +3728,7 @@ function cardBrandItem(d, note){
       '</div>';
   }
   var cbtn = d.yen ? '<button type="button" class="bp-cbtn' + (inC ? ' on' : '') + '" data-cart="' + d.id + '">' + (inC ? '✓ 쇼핑 리스트 담김' : '+ 쇼핑 리스트') + '</button>' : '';
-  return '<div class="bp-cell"><a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb"' + (d.pf ? ' data-edge="1"' : '') + ' data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + body + '</div></a>' + (typeof note === 'string' ? note : '') + cbtn + '</div>';
+  return '<div class="bp-cell"><a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb"' + (d.pf ? ' data-edge="1"' : '') + ' data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="cbn">' + esc(d.ko) + '</span><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d) + body + '</div></a>' + (typeof note === 'string' ? note : '') + cbtn + '</div>';
 }
 function brandIntroHtml(b){
   var n = b.intro; if (!n) return '';
