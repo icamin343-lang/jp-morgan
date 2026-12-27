@@ -2852,3 +2852,7 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
 .f-cr p{margin:0}
 .f-cr a{color:inherit}
 .hi .hi-how{margin-bottom:20px}
+/* 1227 · 브랜드 화면의 장르 줄 */
+.gn-say{margin:12px 0 0;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:var(--n-2)}
+.gn-bar + .brands{margin-top:16px}
+.gn-bar + .brands:empty{display:none}
