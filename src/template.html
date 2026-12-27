@@ -1758,10 +1758,9 @@ nav.menu a.has-new::after{content:"";position:absolute;top:0;right:-9px;width:7p
 @keyframes ptHop{0%,100%{transform:none}45%{transform:translateY(-14px)}}
 @media (prefers-reduced-motion:reduce){.pt-c,.pt-c .hi-pic img{animation:none!important}}
 /* 첫 화면 상품 사진: 옷이 잘리지 않게 전체를 보여 주고 남는 칸은 사진 가장자리 색으로 채운다(lbEdge) */
-section.lbk .lbk-t{display:flex;flex-direction:column}
-section.lbk .lbk-ph{position:relative;flex:1 1 0;min-height:0;overflow:hidden;mix-blend-mode:multiply}
-section.lbk .lbk-cap{position:relative}
-@media (max-width:760px){section.lbk .lbk-t{flex:0 0 148px}section.lbk .lbk-t.big{flex:0 0 196px}}
+.lbk-grid .lbk-t{display:flex;flex-direction:column}
+.lbk-grid .lbk-ph{position:relative;flex:1 1 0;min-height:0;overflow:hidden;mix-blend-mode:multiply}
+.lbk-grid .lbk-cap{position:relative}
 /* 첫 화면 상품이 하나씩 바뀌는 효과 */
 .lbk-t>*{transition:opacity .35s ease}
 .lbk-t.sw>*{opacity:0}
@@ -2934,7 +2933,14 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
 .lbk-slot:empty{display:none}
 .lbk-slot{margin:14px 0 16px}
 @media (max-width:760px){
-  .lbk-slot .lbk-grid{margin:0 -14px;padding:0 14px;scroll-padding-inline:14px}
+  .lbk-slot{min-width:0}
+  .lbk-slot .lbk-grid{margin:0;padding:0;scroll-padding-inline:0;gap:12px}
+  .lbk-slot .lbk-t{flex:0 0 calc(50% - 6px);min-width:0;height:clamp(246px,65vw,320px)}
+  .lbk-slot .lbk-t .lbk-cap{padding:8px 8px 12px}
+  .lbk-slot .lbk-cap b{height:calc(2 * var(--t-subhead-lh));-webkit-line-clamp:2;overflow-wrap:anywhere}
+  .lbk-slot .lbk-ph .pimg{object-fit:contain}
+  .lbk-slot .lbk-ph>.pimg{width:100%;height:100%}
+  .lbk-slot .lbk-t:hover{transform:none}
   section.lbk{padding-bottom:44px}
 }
 @media (min-width:761px) and (max-width:790px){header.top .lko{display:none!important}}  /* 메뉴 끝 글자가 잘리지 않게 */
@@ -2950,6 +2956,51 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
 .gn-say{margin:12px 0 0;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:var(--n-2)}
 .gn-bar + .brands{margin-top:16px}
 .gn-bar + .brands:empty{display:none}
+/* 비교 카드: 판매처 길이와 무관하게 금액의 오른쪽 끝을 맞춘다. */
+.bp-grid .bp-cell{min-width:0;container-type:inline-size}
+.bp-grid .bp-cell .cb .nm{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
+.bp-grid .bp-cell .cb .rows{margin-top:8px;padding-top:8px;border-top:1px solid var(--n-line);gap:6px;font-variant-numeric:tabular-nums}
+.bp-grid .bp-cell .cb .rows .row{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;gap:0 4px}
+.bp-grid .bp-cell .rows .rl,.bp-grid .bp-cell .rows .rl-mb{display:contents}
+.bp-grid .bp-cell .rows .rl-pc{display:none}
+.bp-grid .bp-cell .rows .row .rv-p{grid-column:2;grid-row:1;white-space:nowrap;text-align:right;justify-self:end}
+.bp-grid .bp-cell .rows .row .rl-src{grid-column:1/-1;grid-row:2;white-space:normal;word-break:keep-all;width:auto}
+.bp-grid .bp-cell .rows .row strong.rv-p{color:var(--n-ink);font-weight:600}
+.bp-grid .bp-cell .rows .row .strike{color:var(--n-3)}
+.bp-grid:has(.r-jp .rl-src) .bp-cell .r-jp{min-height:40px;align-content:start}
+.bp-grid .bp-cell .cb .rows .row.r-kr{min-height:40px;align-content:start}
+@media(max-width:760px){
+  .bp-grid .bp-cell .cb .rows .row .rl-src{line-height:1.45}
+  .bp-grid .bp-cell .card .cb>.pct{min-height:36px}
+}
+@container (max-width:165px){
+  .bp-grid .bp-cell .cb .rows .row,.bp-grid .bp-cell .cb .rows .row .rv-p{font-size:var(--t-footnote)!important}
+  .bp-grid .bp-cell .cb .rows .row.r-long .rv-p{grid-column:1/-1;grid-row:2}
+  .bp-grid .bp-cell .cb .pct{align-items:baseline;column-gap:4px}
+  .bp-grid .bp-cell .cb .pct small{flex-direction:row;line-height:1.45!important}
+}
+/* 짧은 화면: 금액 두 줄을 먼저, 출처는 그 아래에서 구분한다. */
+@media(max-width:760px) and (max-height:740px), (max-width:360px){
+  .dtop2 .dec-bars{grid-template-columns:minmax(0,1fr) auto;column-gap:8px;align-items:baseline}
+  .dtop2 .dec-bars .dec-r{display:contents}
+  .dtop2 .dec-bars .dec-v{order:0;justify-self:end}
+  .dtop2 .dec-bars .dec-bar{grid-column:1/-1;height:6px}
+  .dtop2 .dec-bars .dec-l small{grid-column:1/-1;text-wrap:pretty}
+  .dtop2 .dec-bars .dec-l .dec-yen{order:1;color:var(--n-2)}
+  .dtop2 .dec-bars #dKrS:before{content:"한국가 · ";font-weight:600}
+  .dtop2 .dec-bars .dec-yen+small:before{content:"일본가 · ";font-weight:600}
+}
+.trip-link{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--n-line);color:var(--n-ink);text-decoration:none;word-break:keep-all}
+.trip-link svg{width:32px;height:32px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6}
+.trip-link span{flex:1;font-size:var(--t-subhead);line-height:1.5}
+.trip-link small{display:block;color:var(--n-3);font-size:var(--t-footnote);margin-top:4px;text-wrap:pretty}
+.trip-link strong{font-size:var(--t-footnote);font-weight:600;white-space:nowrap}
+.trip-link:hover strong{text-decoration:underline}
+@media(max-width:600px){
+  .trip-link{display:grid;grid-template-columns:24px 1fr;gap:8px 12px;align-items:start}
+  .trip-link svg{width:24px;height:24px}
+  .trip-link strong{grid-column:2;line-height:32px}
+}
 </style>
 </head>
 <body>
@@ -3978,6 +4029,7 @@ function home(scrollTo){
   h += '<div class="howc" aria-label="계산 방법"><span><b>한국가</b>편집샵(할인 포함)·공식몰 직배송·KREAM 중 싼 쪽</span><span><b>일본가</b>소비세 10%를 돌려받은 값</span><span><b>진짜 절약</b>$800 넘으면 관세까지 뺀 값</span></div>';
   h += '<p class="trust-line">평균 <b>' + avgAll + '% 절약</b> · 구매대행가 제외</p>';
   h += '<div id="res">' + resultsHtml() + '</div></div>';
+  h += '<a class="trip-link" href="#/trip"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="8" width="22" height="20" rx="4"/><path d="M12 8V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M10 8v20M22 8v20M10 28v2M22 28v2"/></svg><span id="tripHint">' + tripHint(cartSummary()) + '</span><strong>내 여행 보기 →</strong></a>';
   h += dropHtml();
   h += recentHtml(2, false);
   h += '</div>';
@@ -5360,9 +5412,15 @@ function homeCartInner(){
   }).join('') + (s.its.length > 3 ? '<button type="button" class="hcart-more" data-open-cart="1">+' + (s.its.length - 3) + '개 더 보기</button>' : '');
   return '<div class="hcart-top"><div class="hcart-l"><div class="hcart-ttl">' + s.its.length + '개 담음 · <span class="hcart-save">' + saveTxt + '</span></div><p class="hcart-desc">살 수 있는 일본 매장과 $800 면세 한도를 함께 확인할 수 있어요.</p></div><button type="button" class="hcart-btn" data-open-cart="1">쇼핑 리스트 열기</button><button type="button" class="hcart-btn snd" data-sharecart="1">친구에게 보내기</button></div><div class="hcart-list">' + preview + '</div>' + zoneBox(s.its);
 }
+function tripHint(s){
+  return s.its.length
+    ? '<b>쇼핑 리스트에 ' + s.its.length + '개 담았어요</b><small>도시별 취급 매장과 예상 세금을 확인해 보세요.</small>'
+    : '<b>일본에서 어디로 쇼핑을 갈까요?</b><small>상품을 쇼핑 리스트에 담으면 취급 매장을 동네별로 모아 볼 수 있어요.</small>';
+}
 function drawCartBtn(){
   var fb = document.getElementById('cartFab');
   var s = cartSummary();
+  var hint = document.getElementById('tripHint'); if (hint) hint.innerHTML = tripHint(s);
   if (fb) {
     fb.hidden = !s.its.length;
     fb.innerHTML = '<span class="cn">' + s.its.length + '</span><span>내 쇼핑 리스트</span>' + (s.nKr ? '<b>' + (s.real >= 0 ? '진짜 절약 ' + fmt(s.real) + '원' : fmt(-s.real) + '원 손해') + '</b>' : '');
