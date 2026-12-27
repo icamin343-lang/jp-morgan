@@ -925,7 +925,16 @@ function lbNow(){
 function lbInner(d, i){ return '<span class="lbk-ph"><img class="pimg" src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"></span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b><span class="lbk-pct"><em>' + Math.round(d.pct) + '%</em> 절약</span></span>'; }
 function lbTile(d, i){ return '<a class="lbk-t' + (i === 0 ? ' big' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + lbInner(d, i) + '</a>'; }
 /* 옷이 잘리지 않게 사진 전체를 보여 주고, 남는 칸은 사진의 가장자리 색으로 채운다 */
-function lbEdge(el){ [].forEach.call(el.querySelectorAll('.lbk-ph > img'), function(im){ edgeWrap(im.parentNode, im, im.src); }); }
+function lbEdge(el){
+  [].forEach.call(el.querySelectorAll('.lbk-ph > img'), function(im){
+    var box = im.parentNode, d = ALL[+box.closest('[data-item]').dataset.item];
+    edgeWrap(box, im, im.src);
+    watchPhoto(box, im, function(){
+      clearPhoto(box);
+      showExample(box, d, true);
+    });
+  });
+}
 var lbTimer = null, lbTouch = 0, lbStep = 0;
 /* 휴대폰은 검색창 바로 아래, 넓은 화면은 소개 글 옆. 화면을 돌리거나 창 크기를 바꾸면 자리를 옮긴다 */
 function lbPlace(){
@@ -3105,13 +3114,48 @@ function setSrc(el, text, href){
   a.hidden = !text; a.innerHTML = esc(text || '').replace(/^사진 출처:/, '사진<i> 출처</i>:'); if (text) a.setAttribute('aria-label', text); else a.removeAttribute('aria-label');
   if (text && href && href !== '#') a.href = href; else a.removeAttribute('href');
 }
-function clearPhoto(el){ Array.prototype.slice.call(el.children).forEach(function(c){ if (/(^| )(egw|pimg|dgal|dgal-cnt|dgal-dots)( |$)/.test(c.className)) c.remove(); }); }
+function clearPhoto(el){ Array.prototype.slice.call(el.children).forEach(function(c){ if (/(^| )(egw|pimg|dgal|dgal-cnt|dgal-dots|photo-wait)( |$)/.test(c.className)) c.remove(); }); }
+/* 캐시에 이미 들어 있는 사진과 나중에 도착하는 사진에 똑같이 적용한다. */
+function watchPhoto(box, img, fail){
+  var wait = document.createElement('span'), ended = false;
+  wait.className = 'photo-wait'; wait.setAttribute('aria-hidden','true');
+  function end(ok){
+    if (ended) return;
+    ended = true; wait.remove();
+    if (!box.contains(img)) return;
+    if (!ok) fail();
+  }
+  img.addEventListener('load', function(){ end(true); }, {once:true});
+  img.addEventListener('error', function(){ end(false); }, {once:true});
+  if (img.complete) end(img.naturalWidth > 0);
+  else box.appendChild(wait);
+}
+/* 제품을 재현하지 않고 가방 종류만 구별하는 선 아이콘. */
+function bagExample(d){
+  if (!d || d.it !== 'bag') return '';
+  var name = d.name_ko || d.name || '', line = '';
+  if (/헬멧백/.test(name)) line = 'M36 53V37Q36 15 60 15T84 37V53M42 53V36Q42 21 60 21T78 36V53 M19 46Q60 49 101 46L104 120Q103 135 90 136H30Q17 135 16 120Z M22 53H98M24 68H55V123Q39 129 24 123ZM65 68H96V123Q81 129 65 123ZM24 76H55M65 76H96M38 68V82H42V68M78 68V82H82V68';
+  else if (/도큐먼트백/.test(name)) line = 'M39 55V44Q39 34 50 34H70Q81 34 81 44V55M44 54V45Q44 39 50 39H70Q76 39 76 45V54M12 54H108Q115 54 115 62V116Q115 124 107 124H13Q5 124 5 116V62Q5 54 12 54ZM9 116V64Q9 59 15 59H105Q111 59 111 64V116Q111 120 105 120H15Q9 120 9 116ZM16 78H104M16 81H104M88 81V92H92V81';
+  else if (/롤백/.test(name)) line = 'M22 65Q56 1 97 62M28 65Q57 12 91 62M22 64L91 60C121 56 123 118 94 122L27 127C0 130 -3 70 22 64ZM25 69C46 66 50 117 29 121C9 123 5 73 25 69ZM25 64C55 60 57 125 27 127M40 70L103 66M44 74L106 70M84 72V83H88V72';
+  else if (/버티컬백/.test(name)) line = 'M30 63Q31 12 60 12T90 63M35 63Q36 17 60 17T85 63M30 59H90Q93 59 93 65V133Q93 139 87 139H33Q27 139 27 133V65Q27 59 30 59ZM32 66H88M34 89H86V130H34ZM34 95H86M46 95V104';
+  else if (/큐브백/.test(name)) line = 'M38 47V37Q38 19 56 19H64Q82 19 82 37V45M44 47V36Q44 25 56 25H64Q76 25 76 36V45M14 60L33 44H105V115L86 132H14ZM14 60H86V132M86 60L105 44M14 70H86L105 54M65 70V83H69V70';
+  if (!line) return '';
+  return 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 152"><path d="' + line + '" fill="none" stroke="#525257" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></svg>');
+}
+function showExample(el, d, failed){
+  var kind = d && d.cat, art = CATIMG[el.dataset.cat || (d && d.it)] || (kind === '니트' && CATIMG.knit);
+  art = bagExample(d) || art;
+  var label = art ? (kind ? kind + ' 예시 그림' : '예시 그림') : '사진을 불러오지 못했어요';
+  if (el.classList.contains('dimg') && art) label = failed ? '사진을 불러오지 못했어요 · 예시 그림' : label + ' · 실물과 다를 수 있어요';
+  el.dataset.example = label;
+  el.classList.add('exph');
+  el.style.backgroundImage = art ? 'url("' + absAsset(art) + '")' : '';
+}
 function applyFallbackPhoto(el){
-  el.classList.remove('hasph', 'shopph', 'rkph');
+  el.classList.remove('hasph', 'shopph', 'rkph', 'bg-gray', 'bg-soft');
   clearPhoto(el); setSrc(el, '');
   if (el.dataset.nodraw) { el.classList.remove('exph'); el.style.backgroundImage = ''; }
-  else if (CATIMG[el.dataset.cat]) { el.classList.add('exph'); el.style.backgroundImage = 'url("' + absAsset(CATIMG[el.dataset.cat]) + '")'; }
-  else { el.classList.remove('exph'); el.style.backgroundImage = ''; }
+  else showExample(el, itemByKey(el.dataset.rk), !!(el.dataset.imgErr || el.dataset.failedGallery));
 }
 /* 사진과 칸의 비율이 다를 때 남는 빈칸(양옆 또는 위아래)을 사진 맨 가장자리(1%)로 이어 채워, 사진의 네모 경계가 비치지 않게 한다. 사진은 자르지 않는다 */
 function edgeWrap(el, img, url){
@@ -3139,9 +3183,9 @@ function mountImg(el, url, alt, cls, capText, capHref){
   img.loading = el.classList.contains('dimg') ? 'eager' : 'lazy';
   img.decoding = 'async';
   img.referrerPolicy = 'no-referrer';
-  img.onerror = function(){ el.dataset.imgErr = url; applyFallbackPhoto(el); };
   if (el.dataset.edge) edgeWrap(el, img, url); else el.insertBefore(img, el.firstChild);
   setSrc(el, capText, capHref);
+  watchPhoto(el, img, function(){ el.dataset.imgErr = url; applyFallbackPhoto(el); });
 }
 /* items: {url, cls(배경 처리), fill(빈칸 채우기), cap, href}. 장마다 한 장짜리 사진과 똑같이 처리한다 */
 function mountGallery(el, items, alt){
@@ -3164,14 +3208,16 @@ function mountGallery(el, items, alt){
     img.loading = idx === 0 ? 'eager' : 'lazy';
     img.decoding = 'async';
     img.referrerPolicy = 'no-referrer';
-    img.onerror = function(){
+    function failedSlide(){
+      if (el.dataset.galKey !== key || !el.contains(gal)) return;
       sl.remove();
       var left = gal.querySelectorAll('.dgal-slide').length;
-      if (!left) { applyFallbackPhoto(el); return; }
+      if (!left) { el.dataset.failedGallery = key; applyFallbackPhoto(el); return; }
       updateDots();
-    };
+    }
     if (it.fill) edgeWrap(sl, img, it.url); else sl.appendChild(img);
     gal.appendChild(sl);
+    sl._watch = function(){ watchPhoto(sl, img, failedSlide); };
   });
   el.insertBefore(gal, el.firstChild);
   var cnt = document.createElement('span'); cnt.className = 'dgal-cnt'; cnt.textContent = '1 / ' + items.length; el.appendChild(cnt);
@@ -3190,6 +3236,7 @@ function mountGallery(el, items, alt){
   }
   gal.addEventListener('scroll', updateDots, {passive: true});
   updateDots();
+  Array.prototype.slice.call(gal.children).forEach(function(sl){ sl._watch(); delete sl._watch; });
 }
 function shopBgClass(d){
   var sh = String((d && (d.phs || d.urlShop)) || '');
@@ -3222,7 +3269,11 @@ function paintPhotos(){
       if (d && d.ph && (ALLOW_SHOP_PHOTO || (d.phs && ALLOWED_PHOTO_SHOPS[d.phs]))) addP(d.ph, {cls: shopBgClass(d), fill: d.pf, cap: '사진 출처: ' + (d.phs || '판매처'), href: d.phu || d.url});
       if (rk && rk.img) addP(rk.img, {cls: 'rkph', cap: '사진: ' + (rk.source === 'rakuten' ? '楽天市場' : 'Yahoo!ショッピング') + (rk.shop ? ' · ' + rk.shop : ''), href: rk.url});
       if (!rk) rkWant(el.dataset.rk, true);
-      if (list.length > 1) { mountGallery(el, list, alt); return; }
+      if (list.length > 1) {
+        if (el.dataset.failedGallery === list.map(function(x){ return x.url; }).join('|')) applyFallbackPhoto(el);
+        else mountGallery(el, list, alt);
+        return;
+      }
       if (list.length === 1) {
         var o1 = list[0]; if (o1.fill) el.dataset.edge = '1'; else delete el.dataset.edge;
         mountImg(el, o1.url, alt, o1.cls, o1.cap, o1.href);
