@@ -893,7 +893,7 @@ function brandPage(b, keepScroll){
   var stKey = '#' + bkey, bStores = storesOf(stKey);
   if (bStores.length) {
     S.mapB = stKey;
-    h += '<section class="blk" id="buy"><div class="sh"><span class="no">STORE MAP</span><h2>일본 취급 매장</h2></div><p class="lead">' + esc(b.ko) + ' 취급 매장 ' + bStores.length + '곳이에요. 상품별 재고는 방문 전에 매장에 문의해 주세요.</p><div id="mapsec">' + mapSection([stKey]) + '</div></section>';
+    h += '<section class="blk" id="buy"><div class="sh"><span class="no">STORE MAP</span><h2>일본 취급 매장</h2></div><p class="lead">' + esc(b.ko) + ' 취급 매장 ' + bStores.length + '곳이에요. 찾는 상품이 있는지 가기 전에 매장에 물어보세요.</p><div id="mapsec">' + mapSection([stKey]) + '</div></section>';
   }
   var otherBrands = PJ.brands.filter(function(x){ return x.key !== bkey && (x.official === 'jp' || ALL.some(function(d){ return d.brand === x.key && d.both; })); });
   h += '<section class="blk bp-others"><div class="sh"><span class="no">OTHER BRANDS</span><h2>다른 브랜드 바로가기</h2></div>' + brandStoriesHtml(otherBrands, '다른 브랜드 바로가기') + '</section>';
@@ -1232,7 +1232,7 @@ function specHtml(s){
   if (s.mat) h += '<div class="sr"><span>소재</span><b>' + esc(s.mat).replace(/ (\d+(\.\d+)?%)/g, '\u00a0$1') + '</b></div>';
   if (hasStock) {
     var stDt = dt(s.jpStockAt || s.jpCheckedAt);
-    h += '<div class="sr"><span>사이즈</span><div>' + stockChips(s.jpStock) + '<p class="sz-stock-note"><span class="nb">일본 온라인 재고' + (stDt ? ' · ' + esc(stDt) + ' 확인' : '') + ' ·</span> <span class="nb">매장 재고는 미확인이에요</span></p></div></div>' + sizeHelp(s);
+    h += '<div class="sr"><span>사이즈</span><div>' + stockChips(s.jpStock) + '<p class="sz-stock-note"><span class="nb">일본 온라인 재고' + (stDt ? ' · ' + esc(stDt) + ' 확인' : '') + ' ·</span> <span class="nb">매장 재고는 따로 확인해 주세요</span></p></div></div>' + sizeHelp(s);
   } else if (s.sz && s.sz.length) {
     h += '<div class="sr"><span>사이즈</span><div class="szc">' + s.sz.map(function(z){ return '<i>' + esc(z) + '</i>'; }).join('') + '</div></div>' + sizeHelp(s);
   }
@@ -1412,7 +1412,7 @@ function detail(id){
   var mk = '@' + s.id, sh0 = shopOf(s), psN = shopStores(s).length;
   S.mapKeys = [mk]; if (S.mapB !== mk) { S.mapB = mk; S.mapI = 0; }
   var buyLead = (psN || (sh0 && sh0.online)) ? '<p class="lead">일본 가격은 ' + esc(shopName(s)) + ' 기준이에요. 매장 가격은 다를 수 있어요.</p>' : '';
-  var guide = nSt ? '<div class="stock-guide"><strong>매장 재고 미확인</strong>이 브랜드를 취급해도 이 상품이나 원하는 사이즈가 없을 수 있어요. 방문 전에 매장에 문의해 주세요.' + (s.code ? '<a href="#jpAsk" data-jump="jpAsk">일본어로 재고 묻기 ↓</a>' : '') + '</div>' : '';
+  var guide = nSt ? '<div class="stock-guide"><strong>가기 전에 매장에 물어보세요</strong>이 브랜드를 파는 곳이지만, 이 상품은 없을 수도 있어요. 원하는 색상과 사이즈가 있는지 먼저 확인해 보세요.' + (s.code ? '<a href="#jpAsk" data-jump="jpAsk">일본어로 재고 묻기 ↓</a>' : '') + '</div>' : '';
 
   h += '<section class="blk" id="buy"><h2>브랜드 취급 매장</h2>' + guide + buyLead + '<div id="mapsec">' + mapSection([mk]) + '</div>';
   h += jpAskHtml(s);
@@ -1552,7 +1552,7 @@ function siStock(d){
   var when = date ? ' · ' + esc(dt(date)) + ' 확인' : '';
   if (soldOut(d)) return '<span class="si-st"><em class="w">' + (gone(d) ? '온라인 판매 페이지 없음' : '온라인 품절') + when + '</em></span>';
   var L = (d.jpStock || []).filter(function(x){ return x && x.s; });
-  if (!L.length) return '<span class="si-st"><em>온라인 재고 미확인</em></span>';
+  if (!L.length) return '<span class="si-st"><em>온라인 재고 정보가 없어요</em></span>';
   var ok = L.filter(function(x){ return x.ok; }).length;
   if (L.length > 6 || L.some(function(x){ return String(x.s).length > 6; })) return '<span class="si-st"><em>온라인 재고' + when + '</em> ' + (L.length === 1 ? (ok ? '있음' : '없음') : L.length + '개 옵션 중 ' + ok + '개 있음') + '</span>';
   return '<span class="si-st"><em>온라인 재고' + when + '</em>' + L.map(function(x){ return '<i class="' + (x.ok ? 'ok' : 'out') + '">' + esc(x.s) + (x.ok ? '' : '<u> 품절</u>') + '</i>'; }).join('') + '</span>';
@@ -1572,7 +1572,7 @@ function storeItemsHtml(st){
 
   var nm = st.name.replace(/\s*\(.*?\)\s*/g, ' ').trim();
   var h = '<section class="si" id="stItems"><h2>' + esc(nm) + ' · 관련 상품 <span>' + all.length + '개</span></h2>';
-  h += '<p class="si-lead"><strong>매장 재고 미확인</strong> · 취급 브랜드의 상품을 모았어요. ' + (nOwn ? (nOwn === all.length ? '모두' : '이 중 ' + nOwn + '개는') + ' 이 매장의 온라인몰에서 가격을 확인했어요. ' : '') + '아래 재고는 일본 온라인몰 기준이에요. 매장에 문의하려면 「재고 묻기」를 눌러 주세요.</p>';
+  h += '<p class="si-lead"><strong>아래 재고는 일본 온라인몰 기준이에요.</strong> 매장에 있는지는 확인하지 못했어요. ' + (nOwn ? (nOwn === all.length ? '모두' : '이 중 ' + nOwn + '개는') + ' 이 매장의 온라인몰에서 가격을 확인했어요. ' : '') + '「재고 묻기」를 누르면 매장에 물어볼 때 쓸 일본어가 나와요.</p>';
   if (opts.length > 1 && (byB || all.length > 8)) h += '<div class="chips si-chips" role="group" aria-label="' + (byB ? '브랜드' : '종류') + ' 선택">' + ['전체'].concat(opts).map(function(k){ return '<button type="button" class="chip' + (S.stF === k ? ' on' : '') + '" data-sif="' + esc(k) + '" aria-pressed="' + (S.stF === k) + '">' + esc(k === '전체' ? k : (byB ? ((B[k] && B[k].ko) || k) : k)) + ' ' + (k === '전체' ? all.length : cnt[k]) + '</button>'; }).join('') + '</div>';
   h += '<ul class="si-list">' + L.slice(0, S.stN).map(function(x){
     var d = x.d, open = S.stAsk === d.id;
@@ -1873,7 +1873,7 @@ function searchPage(q){
   if (!both.length && !allJpOnly) h += '<div class="nokr-note"><span>국내 판매가 확인 전이라 일본가와 매장 위치만 먼저 안내해요.</span><a href="/#/report">한국가 제보하기 →</a></div>';
   h += '<div class="toolbar" style="margin-bottom:4px">' + sortSeg() + '</div>' + filterBar(r0);
   h += jpNote(r.slice(0, S.srN)) + '<div class="grid bp-grid">' + r.slice(0, S.srN).map(cardBrandItem).join('') + '</div>' + (r.length > S.srN ? '<button type="button" class="more" data-act="srMore">' + (r.length - S.srN) + '개 더 보기</button>' : '');
-  h += '<section class="blk" id="buy" style="padding-top:48px"><div class="sh"><span class="no">STORE MAP</span><h2>일본 취급 매장</h2></div><p class="lead">검색한 브랜드를 파는 직영점과 취급 편집샵이에요. 상품별 재고는 방문 전에 매장에 문의해 주세요.</p><div id="mapsec">' + mapSection(keys) + '</div></section>';
+  h += '<section class="blk" id="buy" style="padding-top:48px"><div class="sh"><span class="no">STORE MAP</span><h2>일본 취급 매장</h2></div><p class="lead">검색한 브랜드를 파는 직영점과 취급 편집샵이에요. 찾는 상품이 있는지 가기 전에 매장에 물어보세요.</p><div id="mapsec">' + mapSection(keys) + '</div></section>';
   h += '</div>';
   S.mapKeys = keys;
   app.innerHTML = h;
@@ -2374,7 +2374,7 @@ function zoneBox(its){
   var no = its.filter(function(d){ return !M[c].ids[d.id]; });
   return '<div class="zb" id="zoneBox"><h3>브랜드 취급 매장 찾기</h3>' +
     (C.length > 1 ? '<div class="zb-c" role="group" aria-label="도시 선택">' + C.map(function(k){ return '<button type="button" class="chip" data-zc="' + k + '" aria-pressed="' + (k === c) + '">' + esc(SM.cities[k].ko) + ' ' + M[k].n + '</button>'; }).join('') + '</div>' : '') +
-    '<p class="zb-s">' + esc(ko) + '의 <em>동네 ' + G.length + '곳</em>에 있는 취급 매장이에요. 상품 재고는 방문 전에 문의해 주세요.</p>' +
+    '<p class="zb-s">' + esc(ko) + '의 <em>동네 ' + G.length + '곳</em>에 있는 취급 매장이에요. 담은 상품이 있는지 가기 전에 매장에 물어보세요.</p>' +
     '<div class="zb-g">' + G.map(function(g){
       return '<div class="zb-z"><div class="zb-h"><b>' + esc(g.n) + ' · <span class="nb">관련 상품 ' + g.its.length + '개</span>' + (g.far ? '<small>도심에서 먼 곳이에요</small>' : '') + '</b><a href="#/stores/' + c + '/' + names.indexOf(g.n) + '" aria-label="' + esc(g.n) + ' 매장 지도 보기">지도 보기</a></div><ul>' + g.its.map(function(d){
         var st = M[c].z[g.n][d.id].filter(function(x, i, a){ return a.indexOf(x) === i; }), oz = names.filter(function(n){ return n !== g.n && M[c].z[n] && M[c].z[n][d.id]; });
@@ -2570,7 +2570,7 @@ function drawDrawer(){
           : '';
         return '<li><div><small>' + esc(d.ko) + '</small><a href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + esc(itemTitle(d)) + '</a></div><div class="dp"><b>일본 ' + fmt(d.jp) + '원</b>' + (d.kr ? '<s>한국 ' + fmt(krOf(d)) + '원</s>' : '<i>한국가 없음</i>') + '</div><button type="button" class="rm" data-cx="rm" data-k="' + esc(ckey(d)) + '" aria-label="빼기">−</button>' + minNote + '</li>';
       }).join('') + '</ul>';
-      var stHtml = '<div class="dl-st"><div class="dl-stl">취급 매장 · 재고 미확인</div>';
+      var stHtml = '<div class="dl-st"><div class="dl-stl">이 브랜드를 파는 곳 · 재고는 매장에 물어보세요</div>';
       if (!sts.length) {
         stHtml += '<p class="dl-st-none">일본 매장 정보 준비 중</p>';
       } else {
