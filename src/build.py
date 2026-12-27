@@ -422,6 +422,8 @@ def check_dates(it: dict, cv: dict, updated: str) -> tuple[str, str]:
     km_d = str((it.get("km") or {}).get("d") or "")
     if it.get("kr") and km_d and (cv["km_low"] or it.get("ksrc") == "KR"):
         kr_chk = km_d  # 보여 주는 한국가가 KREAM이면 KREAM을 확인한 날
+    if cv["od_low"] and it["od"].get("d"):
+        kr_chk = str(it["od"]["d"])  # 보여 주는 한국가가 공식몰 직배송이면 그 값을 확인한 날
     if cv["sale_low"] and it.get("krSaleAt"):
         kr_chk = str(it["krSaleAt"])  # 보여 주는 한국가가 할인가면 할인가를 확인한 날
     if not it.get("kr"):
@@ -450,7 +452,7 @@ def code_of(it: dict) -> str:
 
 
 def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
-    """화면(template.html buildAll)과 같은 기준: 한국은 판매가(할인 중이면 할인가)와 KREAM 최저가 중 낮은 값,
+    """화면(template.html buildAll)과 같은 기준: 한국은 판매가(할인 중이면 할인가)와 공식몰 직배송가(od, 배송비 포함), KREAM 최저가 중 낮은 값,
     일본은 환급가 + (한 상품만으로 $800 초과 시) 자진신고 예상 세금."""
     yen = it.get("yen")
     kr = it.get("kr")
@@ -458,9 +460,12 @@ def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
     km = (it.get("km") or {}).get("p")
     sale = it.get("krSale")
     kr_now = sale if (kr and sale and sale < kr) else kr
-    km_low = bool(kr and km and km < kr_now)
-    krb = (km if km_low else kr_now) if kr else None
-    sale_low = bool(kr and not km_low and kr_now < kr)
+    od = it.get("od") or {}
+    od_p = od["p"] + (od.get("s") or 0) if kr and od.get("p") and not od.get("so") else 0
+    km_low = bool(kr and km and km < kr_now and not (od_p and od_p <= km))
+    od_low = bool(od_p and not km_low and od_p < kr_now)
+    krb = (km if km_low else od_p if od_low else kr_now) if kr else None
+    sale_low = bool(kr and not km_low and not od_low and kr_now < kr)
     duty = 0.0
     if jp and usd and 800 <= usd <= 2500:
         lim = 800 * usd
@@ -480,7 +485,7 @@ def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
     both = bool(jp and kr)
     save = (krb - jpc) if both else None
     pct = (save / krb * 100) if both else None
-    return {"jp": jp, "krb": krb, "km_low": km_low, "sale_low": sale_low, "duty": duty, "jpc": jpc, "both": both, "save": save, "pct": pct}
+    return {"jp": jp, "krb": krb, "km_low": km_low, "od_low": od_low, "sale_low": sale_low, "duty": duty, "jpc": jpc, "both": both, "save": save, "pct": pct}
 
 
 def kr_color(it: dict) -> str:
@@ -854,7 +859,7 @@ def generate_seo_pages(
 
         is_jp_only_item = (b.get("official") == "jp") and not kr
         kr_lbl = "한국가"
-        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"한국 {'편집샵' if '편집샵' in str(it.get('ks') or '') else '공식몰'} 할인가{' (' + fmt_date_kr(str(it['krSaleAt'])) + ' 확인)' if it.get('krSaleAt') else ''} · 정가 {fmt_won(kr)}원{' · ' + it['krSaleNote'] if it.get('krSaleNote') else ''}" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준")) + (f" · {kr_color(it)} 색상 기준" if kr_color(it) and not cv["km_low"] else "") + (" · 국내 품절" if it.get("krSoldOut") and not cv["km_low"] else "")
+        kr_src = (f"KREAM 최저 구매가 · 정가 {fmt_won(kr)}원보다 쌈" if cv["km_low"] else f"일본 공식몰 한국 배송가 · 배송비 약 {fmt_won(it['od'].get('s') or 0)}원 포함 · 국내 매장보다 쌈" if cv["od_low"] else f"한국 {'편집샵' if '편집샵' in str(it.get('ks') or '') else '공식몰'} 할인가{' (' + fmt_date_kr(str(it['krSaleAt'])) + ' 확인)' if it.get('krSaleAt') else ''} · 정가 {fmt_won(kr)}원{' · ' + it['krSaleNote'] if it.get('krSaleNote') else ''}" if cv["sale_low"] else (it.get("ks") or "국내 판매처 기준")) + (f" · {kr_color(it)} 색상 기준" if kr_color(it) and not cv["km_low"] and not cv["od_low"] else "") + (" · 국내 품절" if it.get("krSoldOut") and not cv["km_low"] and not cv["od_low"] else "")
         kr_box = (
             f'<div class="box"><div class="lb">{esc(kr_lbl)}</div><div class="vl">{fmt_won(krb or 0)}원</div>'
             f'<div class="src">{esc(kr_src)}</div></div>'

@@ -82,7 +82,8 @@ supabase/           DB 설정 SQL, Edge Function(product-photo)
 
 ```
 jp   = yen × rate / 100 / 1.1            # 일본 세금 포함가에서 소비세 10% 환급
-krb  = min(kr, krSale, KREAM km.p)       # 한국은 정가·지금 할인가·KREAM 최저가 중 싼 값 (12/23 운영자 결정)
+krb  = min(kr, krSale, KREAM km.p, od.p + od.s)  # 한국은 정가·지금 할인가·KREAM 최저가·공식몰 직배송가 중 싼 값
+# od: 일본 공식몰이 한국으로 보내 주는 값(12/27 운영자 결정). p=관세·세금 포함 원화, s=예상 배송비(3,500엔~ → 29,000원), so=품절이면 쓰지 않음
 duty = 한 상품이 $800 초과면 (jp − 800×usd) × 0.20 − 자진신고 감면 min(30%, 200,000원)
        (200만 원 이상 시계·가방은 개별소비세 포함 별도 식)
 jpc  = jp + duty
