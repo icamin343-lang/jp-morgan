@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(558개)·/b/slug/(49개) 검색엔진용 페이지 + sitemap.xml(580 URL)
+src/build.py        site/ 생성. /p/N/(629개)·/b/slug/(55개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -105,6 +105,8 @@ save = krb − jpc,   pct = save / krb
   저장하면 내 후기의 `nick` 도 같은 이름으로 바뀐다. 사진 올리기는 넣지 않는다(운영자 결정). 아이콘 이름(`AVATARS`)은 DB 에 저장되므로 바꾸거나 지우지 말 것.
   실제 사이트의 편집 버튼은 개인정보처리방침 시행일(`PF_FROM`, 12/31)부터 열린다. 미리보기에서는 바로 보인다.
   시행일 전에 시험할 때는 `/?pf=1#/me` 로 한 번 들어온다(그 브라우저에서만 열림).
+- **타이온·로토토 공식몰(12/27)**: `taion-wear.jp`, `www.rototo.jp` 는 쇼피파이라 `.js` 로 매일 확인한다(`JP_HOSTS`, 해외용 매장으로 넘어가면 건너뜀). 타이온의 일본어 색 이름은 `JA_LABELS` 로 바꾼다. 두 곳 모두 공식 사진은 쓰지 않는다. 색이 일곱 가지를 넘으면 상품 화면은 다섯 가지만 먼저 보이고 나머지는 접는다(`stockChips`).
+- **노스페이스 퍼플라벨(12/27)**: 한국 판매처가 없어 `official: "jp"`. 일본가는 나나미카 공식몰(품번 `N26…`)에서 읽고 매장은 나나미카 직영점을 함께 쓴다(`stores.json` 의 `alias`). 타이온은 상설 직영점이 없어 매장을 적지 않는다.
 - **나나미카 공식몰(12/27)**: `www.nanamica.com/item/<번호>/`. `price_check.py` 의 `parse_nanamica` 가 품번(NUMBER)이 같을 때만 세금 포함 가격과 색상·사이즈별 재고를 읽는다. 공식 사진은 쓰지 않는다(예시 그림). 한국은 슬로우스테디클럽과 시즌·소재·치수를 맞춰 연결했다. 다이버스는 한국에서 열면 세금 뺀 가격이 보이니 ×1.1 로 읽을 것.
 - **품절 줄이기(12/27)**: 품절 상품은 지우지 말고, 같은 품번(또는 같은 시즌·이름·가격)의 재고가 있는 다른 매장으로 `url`·`urlShop`·`js`·`jsrc`·`jpStock` 을 바꾼다. 순서는 나나미카·오라리(완료) → 그라프페이퍼·프레시 서비스 → 비즈빔.
 - **읽을거리(12/27)**: 운영자가 쓴 글. `data/posts.json` 한 곳에 적으면 `/read/<slug>/` 페이지, 첫 화면 소개 칸(맨 앞 글 하나), sitemap 이 함께 만들어진다. 상품은 `items`(상품 번호)로만 넣고 가격 숫자를 글에 적지 말 것(카드가 지금 가격으로 그린다). 한국이 더 싸지거나 가격이 오래된 상품은 글에서 저절로 빠진다. 회원 글인 「현지 소식」과 다른 것이다.

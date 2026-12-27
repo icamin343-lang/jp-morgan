@@ -47,9 +47,9 @@ KST = dt.timezone(dt.timedelta(hours=9))
 
 # 일본: 쇼피파이 매장 (공개 상품 정보 .js)
 JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp",
-            "graphpaper-tokyo.com", "freshservice.jp"}
+            "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp"}
 # 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
-JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp"}
+JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp"}
 # 일본: 상품 페이지의 가격 메타 태그만 읽는 매장. 같은 상품이 색상별 페이지로 나뉘어 재고는 읽지 않는다
 JP_META_HOSTS = {"store.toyo-enterprise.co.jp"}
 # 일본: 나나미카 공식몰. robots.txt 가 상품 페이지를 막지 않는다(12/27 확인). 품번이 같을 때만 믿는다
@@ -164,11 +164,22 @@ JA_LABELS = {
     "ネイビーライン": "네이비 라인", "オートミール": "오트밀", "ブルーグレー": "블루 그레이", "杢グレー": "멜란지 그레이", "スミクロ": "먹색",
     "ネイビー": "네이비", "ブラック": "블랙", "ストロー": "스트로", "ベージュ": "베이지", "グリーン": "그린", "ブラウン": "브라운",
     "ホワイト": "화이트", "グレー": "그레이", "ワンサイズ": "FREE", "オフ": "오프화이트",
+    # 타이온 공식몰(12/27)
+    "ダークネイビー": "다크 네이비", "ダークチャコール": "다크 차콜", "ダークグレー": "다크 그레이", "ダークチョコ": "다크 초코",
+    "ダークオリーブ": "다크 올리브", "ダークセージグリーン": "다크 세이지 그린", "D.セージグリーン": "다크 세이지 그린",
+    "ダークカーキオリーブ": "다크 카키 올리브", "ダークカーキ": "다크 카키", "ダークブラウン": "다크 브라운", "ダークパープル": "다크 퍼플",
+    "ダークブルーグリーン": "다크 블루 그린", "カーキレオパード": "카키 레오파드", "D.レオパード": "다크 레오파드", "カーキベージュ": "카키 베이지",
+    "グレーベージュ": "그레이 베이지", "オフホワイト": "오프화이트", "アイスグレー": "아이스 그레이", "ファイヤリーオレンジ": "파이어리 오렌지",
+    "ブラッシュドミードー": "브러시드 메도", "ストームタイダイ": "스톰 타이다이", "タイガーストライプ": "타이거 스트라이프", "レギュラーカモ": "레귤러 카모",
+    "ブラックゴールドタイガーカモ": "블랙 골드 타이거 카모", "デジタルカモ": "디지털 카모", "クラウドカモ": "클라우드 카모", "ペイントカモ": "페인트 카모",
+    "リアルツリー": "리얼트리", "クレイジー": "크레이지", "ノルディック": "노르딕", "コヨーテ": "코요테", "チャコール": "차콜", "オリーブ": "올리브",
+    "カーキ": "카키", "コバルト": "코발트", "アズキ": "팥색", "アンバー": "앰버", "レモン": "레몬", "バイオレット": "바이올렛", "イエロー": "옐로",
+    "ピンク": "핑크", "クリーム": "크림", "ライトモカ": "라이트 모카", "モカ": "모카", "ブルーデニム": "블루 데님", "インディゴ デニム": "인디고 데님",
 }
 
 
 def _ko_label(s: str) -> str:
-    for ja, ko in JA_LABELS.items():
+    for ja, ko in sorted(JA_LABELS.items(), key=lambda x: -len(x[0])):  # 긴 이름부터 바꿔야 「ダークネイビー」가 반만 바뀌지 않는다
         s = s.replace(ja, ko)
     return s
 
@@ -186,8 +197,9 @@ def _extract_stock(p: dict) -> list[dict]:
     for v in variants:
         o1 = " ".join(str(v.get("option1") or "").split())
         o2 = " ".join(str(v.get("option2") or "").split())
+        o1c = o1.replace(" / ", "/")   # 색 이름 안의 빗금(「YELLOW / PURPLE」)은 색과 사이즈를 나누는 빗금과 구별한다 (로토토)
         # 세 번째 칸은 매장 안에서 쓰는 색 묶음이라 빼고 '색 / 사이즈'만 쓴다 (그라프페이퍼 공식몰)
-        raw_title = f"{o1} / {o2}" if v.get("option3") and o2 else " ".join(str(v.get("title") or "").split())
+        raw_title = f"{o1c} / {o2}" if (v.get("option3") or o1c != o1) and o2 else " ".join(str(v.get("title") or "").split())
         if not raw_title and not o1:
             continue
         if (raw_title or o1).lower() == "default title":

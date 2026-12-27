@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-16",
-  "note": "브랜드 직영·공식 매장. 출처: 브랜드 공식 발표, WWD Japan, FASHIONSNAP, Houyhnhnm, Time Out 등 · 편집샵 취급점: HINOYA·SUN HOUSE 공식 매장 안내, COVERCHORD 공식 페이지 · 리얼맥코이 도쿄: Time Out Tokyo · KAMIYA: HYPEBEAST Japan·FASHIONSNAP, beautiful people: FASHION PRESS, DESCENTE TOKYO: 데상트 올테레인 공식 · DIVERSE CITY: 매장 공식 사이트, orSlow 취급점: FASHION PRESS·LOFTMAN, MOONSTAR: FASHIONSNAP · 시계·안경: 카시오·그랜드세이코·포나인즈 공식 매장 안내 · 가격 확인처 실제 매장(Amanojak.·COVERCHORD·Crouka·O.L.D): 각 매장 공식 사이트 2026-12-20 확인",
+  "note": "브랜드 직영·공식 매장. 출처: 브랜드 공식 발표, WWD Japan, FASHIONSNAP, Houyhnhnm, Time Out 등 · 편집샵 취급점: HINOYA·SUN HOUSE 공식 매장 안내, COVERCHORD 공식 페이지 · 리얼맥코이 도쿄: Time Out Tokyo · KAMIYA: HYPEBEAST Japan·FASHIONSNAP, beautiful people: FASHION PRESS, DESCENTE TOKYO: 데상트 올테레인 공식 · DIVERSE CITY: 매장 공식 사이트, orSlow 취급점: FASHION PRESS·LOFTMAN, MOONSTAR: FASHIONSNAP · 시계·안경: 카시오·그랜드세이코·포나인즈 공식 매장 안내 · 가격 확인처 실제 매장(Amanojak.·COVERCHORD·Crouka·O.L.D): 각 매장 공식 사이트 2026-12-20 확인 · 추가 매장(다이와 피어39 취급점, nanamica MOUNTAIN·D.W.S., ROTOTO STORE, ASICS 직영점): 다이와 피어39·나나미카·로토토·아식스 공식 안내, LOFTMAN 공식 블로그, 유통뉴스 2026-12-27 확인",
   "alias": {
     "SOUTH2 WEST8": "NEEDLES",
     "BLURHMS": "_DIVERSE",
@@ -13,7 +13,8 @@
     "CCU": "_DIVERSE",
     "URU": "_DIVERSE",
     "OUTIL": "_DIVERSE",
-    "SEIKO": "GRAND SEIKO"
+    "SEIKO": "GRAND SEIKO",
+    "THE NORTH FACE PURPLE LABEL": "NANAMICA"
   },
   "stores": {
     "AURALEE": [
@@ -93,6 +94,22 @@
         "area": "다이칸야마",
         "address": "東京都渋谷区猿楽町26-13",
         "hours": "11:00–20:00",
+        "zone": "tokyo:에비스·나카메구로"
+      },
+      {
+        "city": "도쿄",
+        "name": "nanamica MOUNTAIN (직영점 · 노스페이스 퍼플라벨)",
+        "area": "다이칸야마 (다이칸야마역 도보 2분)",
+        "address": "東京都渋谷区猿楽町19-6 CUBE代官山",
+        "hours": "11:00–19:00",
+        "zone": "tokyo:에비스·나카메구로"
+      },
+      {
+        "city": "도쿄",
+        "name": "nanamica D.W.S. (직영점 · 여성복)",
+        "area": "다이칸야마",
+        "address": "東京都渋谷区猿楽町26-13",
+        "hours": "방문 전 확인",
         "zone": "tokyo:에비스·나카메구로"
       },
       {
@@ -749,12 +766,196 @@
         "hours": "12:00–18:00 · 수요일 휴무 (TEL 052-893-6992)",
         "zone": "nagoya:우에다"
       }
+    ],
+    "DAIWA PIER39": [
+      {
+        "city": "도쿄",
+        "name": "COVERCHORD 中目黒 (편집샵)",
+        "area": "나카메구로",
+        "address": "東京都目黒区青葉台1-23-14 1F",
+        "hours": "11:00–19:00 (TEL 03-6452-3072)",
+        "zone": "tokyo:에비스·나카메구로"
+      },
+      {
+        "city": "도쿄",
+        "name": "LOFTMAN TOKYO (취급 편집샵)",
+        "area": "요요기우에하라",
+        "address": "東京都渋谷区上原1-35-1 ローズマンション代々木上原1F",
+        "hours": "평일 12:00–20:00 · 주말·공휴일 11:00–20:00",
+        "zone": "tokyo:신주쿠·요요기"
+      },
+      {
+        "city": "도쿄",
+        "name": "UNION TOKYO (취급 편집샵)",
+        "area": "하라주쿠·기타산도",
+        "address": "東京都渋谷区神宮前2-26-5 1F",
+        "hours": "방문 전 확인",
+        "zone": "tokyo:하라주쿠·오모테산도"
+      },
+      {
+        "city": "도쿄",
+        "name": "NUBIAN HARAJUKU (취급 편집샵)",
+        "area": "하라주쿠",
+        "address": "東京都渋谷区神宮前1-20-2",
+        "hours": "방문 전 확인",
+        "zone": "tokyo:하라주쿠·오모테산도"
+      },
+      {
+        "city": "도쿄",
+        "name": "GR8 (취급 편집샵)",
+        "area": "라포레 하라주쿠 2.5층",
+        "address": "東京都渋谷区神宮前1-11-6 ラフォーレ原宿2.5F",
+        "hours": "방문 전 확인",
+        "zone": "tokyo:하라주쿠·오모테산도"
+      },
+      {
+        "city": "도쿄",
+        "name": "UNITED ARROWS 시부야 스크램블 스퀘어점 (취급 편집샵)",
+        "area": "시부야역 바로 위 8층",
+        "address": "東京都渋谷区渋谷2-24-12 渋谷スクランブルスクエア8F",
+        "hours": "방문 전 확인",
+        "zone": "tokyo:시부야"
+      },
+      {
+        "city": "도쿄",
+        "name": "1LDK apartments. (취급 편집샵)",
+        "area": "나카메구로",
+        "address": "東京都目黒区上目黒1-7-13 B-TOWN EAST 1F",
+        "hours": "방문 전 확인",
+        "zone": "tokyo:에비스·나카메구로"
+      },
+      {
+        "city": "도쿄",
+        "name": "Bshop 루미네 유라쿠초점 (취급 편집샵)",
+        "area": "유라쿠초역 근처",
+        "address": "東京都千代田区有楽町2-5-1 ルミネ有楽町2 4F",
+        "hours": "방문 전 확인",
+        "zone": "tokyo:긴자·도쿄역"
+      },
+      {
+        "city": "오사카",
+        "name": "LOFTMAN COOP UMEDA (취급 편집샵)",
+        "area": "우메다·차야마치",
+        "address": "大阪府大阪市北区茶屋町15-22 アーバンテラス茶屋町C-2",
+        "hours": "방문 전 확인",
+        "zone": "osaka:우메다"
+      },
+      {
+        "city": "오사카",
+        "name": "Bshop 난바파크스점 (취급 편집샵)",
+        "area": "난바파크스 3층",
+        "address": "大阪府大阪市浪速区難波中2-10-70 なんばパークス3F",
+        "hours": "방문 전 확인",
+        "zone": "osaka:난바"
+      },
+      {
+        "city": "교토",
+        "name": "LOFTMAN COOP KYOTO (취급 편집샵)",
+        "area": "데라마치·시조 근처",
+        "address": "京都府京都市中京区寺町通蛸薬師下ル円福寺前町280",
+        "hours": "방문 전 확인",
+        "zone": "kyoto:시조·가라스마"
+      },
+      {
+        "city": "교토",
+        "name": "1LDK KYOTO (취급 편집샵)",
+        "area": "신푸칸 1층 (가라스마오이케역)",
+        "address": "京都府京都市中京区烏丸通姉小路下ル場之町586-2 新風館1F",
+        "hours": "방문 전 확인",
+        "zone": "kyoto:시조·가라스마"
+      },
+      {
+        "city": "후쿠오카",
+        "name": "BEAUTY&YOUTH 후쿠오카점 (취급 편집샵)",
+        "area": "텐진 솔라리아 플라자 2층",
+        "address": "福岡県福岡市中央区天神2-2-43 ソラリアプラザ2F",
+        "hours": "방문 전 확인",
+        "zone": "fukuoka:텐진·다이묘"
+      },
+      {
+        "city": "후쿠오카",
+        "name": "COVERCHORD 후쿠오카 (편집샵)",
+        "area": "게고",
+        "address": "福岡県福岡市中央区警固2-17-23 1F",
+        "hours": "11:00–19:00 (TEL 092-791-2075)",
+        "zone": "fukuoka:게고·아카사카"
+      },
+      {
+        "city": "나고야",
+        "name": "JACK IN THE BOX (취급 편집샵)",
+        "area": "오스",
+        "address": "愛知県名古屋市中区大須3-1-65",
+        "hours": "방문 전 확인",
+        "zone": "nagoya:오스"
+      }
+    ],
+    "KANEMASA PHIL.": [
+      {
+        "city": "도쿄",
+        "name": "LOFTMAN TOKYO (취급 편집샵)",
+        "area": "요요기우에하라",
+        "address": "東京都渋谷区上原1-35-1 ローズマンション代々木上原1F",
+        "hours": "평일 12:00–20:00 · 주말·공휴일 11:00–20:00",
+        "zone": "tokyo:신주쿠·요요기"
+      }
+    ],
+    "ROTOTO": [
+      {
+        "city": "도쿄",
+        "name": "ROTOTO STORE (직영점)",
+        "area": "니시하라 (하타가야역 도보 4분)",
+        "address": "東京都渋谷区西原2-28-3 クローバービル1F",
+        "hours": "11:00–19:00 · 수요일 휴무 (TEL 03-6407-1530)",
+        "zone": "tokyo:신주쿠·요요기"
+      }
+    ],
+    "ASICS": [
+      {
+        "city": "도쿄",
+        "name": "ASICS 하라주쿠 플래그십 (직영점)",
+        "area": "하라주쿠 다케시타 거리 앞",
+        "address": "東京都渋谷区神宮前1-5-8 神宮前タワービルディング1F",
+        "hours": "방문 전 확인 (TEL 03-6804-5263)",
+        "zone": "tokyo:하라주쿠·오모테산도"
+      },
+      {
+        "city": "도쿄",
+        "name": "ASICS FLAGSHIP SHINJUKU (직영점)",
+        "area": "신주쿠 3초메 · 1층이 스포츠스타일",
+        "address": "東京都新宿区新宿3-17-5",
+        "hours": "11:00–20:00 · 부정기 휴무",
+        "zone": "tokyo:신주쿠·요요기"
+      },
+      {
+        "city": "오사카",
+        "name": "ASICS 링크스 우메다 (직영점)",
+        "area": "링크스 우메다 2층",
+        "address": "大阪府大阪市北区大深町1-1 LINKS梅田2F",
+        "hours": "10:00–21:00",
+        "zone": "osaka:우메다"
+      },
+      {
+        "city": "오사카",
+        "name": "ASICS 신사이바시 (직영점)",
+        "area": "신사이바시스지",
+        "address": "大阪府大阪市中央区心斎橋筋1-8-1 心斎橋カワチビル1F",
+        "hours": "방문 전 확인 (TEL 06-6226-8506)",
+        "zone": "osaka:신사이바시·호리에"
+      },
+      {
+        "city": "후쿠오카",
+        "name": "ASICS 캐널시티 하카타 (직영점)",
+        "area": "캐널시티 오파 2층",
+        "address": "福岡県福岡市博多区住吉1-2-22 キャナルシティオーパ2F",
+        "hours": "10:00–21:00 · 부정기 휴무",
+        "zone": "fukuoka:하카타"
+      }
     ]
   },
   "groups": {
     "_DIVERSE": {
       "ko": "DIVERSE CITY (편집샵)",
-      "disp": "편집샵 (11개 브랜드 취급)"
+      "disp": "편집샵 (키라키라 브랜드 14개 취급)"
     },
     "_AMANOJAK": {
       "ko": "Amanojak. (편집샵)",
@@ -837,6 +1038,14 @@
     "아이언하트 공식몰": {
       "online": true,
       "label": "아이언하트 공식몰"
+    },
+    "타이온 공식몰": {
+      "online": true,
+      "label": "타이온 공식몰"
+    },
+    "로토토 공식몰": {
+      "online": true,
+      "label": "로토토 공식몰"
     }
   }
 }

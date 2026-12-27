@@ -1191,8 +1191,11 @@ function stockChips(L){
     return true;
   });
   if (!two || g.length < 2) return '<div class="szc">' + L.map(function(x){ return chip(x.s, x.ok); }).join('') + '</div>';
-  return g.map(function(c){ var out = by['$' + c].every(function(h){ return h.indexOf('st-out') > 0; });
-    return '<div class="stg' + (out ? ' out' : '') + '"><small>' + esc(c) + (out ? ' · 전부 품절 (' + sz['$' + c].join(', ') + ')' : '') + '</small>' + (out ? '' : '<div class="szc">' + by['$' + c].join('') + '</div>') + '</div>'; }).join('');
+  var rows = g.map(function(c){ var out = by['$' + c].every(function(h){ return h.indexOf('st-out') > 0; });
+    return '<div class="stg' + (out ? ' out' : '') + '"><small>' + esc(c) + (out ? ' · 전부 품절 (' + sz['$' + c].join(', ') + ')' : '') + '</small>' + (out ? '' : '<div class="szc">' + by['$' + c].join('') + '</div>') + '</div>'; });
+  // 색이 많으면(타이온 등) 다섯 가지만 먼저 보이고 나머지는 접어 둔다
+  if (rows.length > 7) return rows.slice(0, 5).join('') + '<details class="stmore"><summary>색상 ' + (rows.length - 5) + '개 더 보기</summary>' + rows.slice(5).join('') + '</details>';
+  return rows.join('');
 }
 function specHtml(s){
   var hasStock = !gone(s) && Array.isArray(s.jpStock) && s.jpStock.length > 0;

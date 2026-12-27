@@ -508,6 +508,204 @@
           ]
         ]
       }
+    },
+    {
+      "key": "TAION",
+      "ko": "타이온",
+      "alias": "taion 타이온 타이언 타온 이너다운 경량패딩 タイオン",
+      "official": "no",
+      "genre": "아웃도어·기능성",
+      "intro": {
+        "lead": "2016년에 시작한, 안에 받쳐 입는 얇은 다운만 만드는 일본 브랜드예요.",
+        "more": "이름은 일본어 「체온」에서 왔어요. 가볍고 접어서 주머니에 넣을 수 있는 다운이 많아요. 늘 여는 직영점은 없고, 공식 온라인몰과 BEAMS·UNITED ARROWS 같은 편집샵에서 팔아요.",
+        "facts": [
+          [
+            "시작",
+            "2016년"
+          ],
+          [
+            "대표 상품",
+            "이너 다운 조끼·재킷"
+          ],
+          [
+            "살 곳",
+            "공식 온라인몰, 취급 편집샵"
+          ]
+        ],
+        "src": [
+          [
+            "타이온 공식 도움말",
+            "https://taion.zendesk.com/hc/ja/articles/4888482055695"
+          ],
+          [
+            "타이온 공식 취급점 안내",
+            "https://taion-wear.jp/pages/shoplist"
+          ],
+          [
+            "트래블 와치",
+            "https://travel.watch.impress.co.jp/docs/news/1635503.html"
+          ]
+        ]
+      }
+    },
+    {
+      "key": "DAIWA PIER39",
+      "ko": "다이와 피어39",
+      "alias": "daiwa pier39 daiwapier39 다이와피어39 다이와 피어 피어39 ダイワピア39",
+      "official": "yes",
+      "genre": "아웃도어·기능성",
+      "intro": {
+        "lead": "낚시 용품 회사 다이와가 만든 옷 브랜드예요.",
+        "more": "낚시복의 주머니와 방수·방풍 원단을 평소에 입는 넉넉한 옷에 담아요. 일본에는 따로 낸 직영점이 없고 여러 편집샵에서 팔아요.",
+        "facts": [
+          [
+            "운영",
+            "다이와(낚시 용품)"
+          ],
+          [
+            "대표 상품",
+            "다운 재킷, 테크 셔츠·바지"
+          ],
+          [
+            "살 곳",
+            "일본 편집샵"
+          ]
+        ],
+        "src": [
+          [
+            "다이와 피어39 공식 취급점 안내",
+            "https://daiwapier39.jp/pages/dealer"
+          ]
+        ]
+      }
+    },
+    {
+      "key": "THE NORTH FACE PURPLE LABEL",
+      "ko": "노스페이스 퍼플라벨",
+      "alias": "the north face purple label tnf purple label 노스페이스퍼플라벨 퍼플라벨 노스 페이스 퍼플 라벨 노스페이스 ザ・ノース・フェイス パープルレーベル",
+      "official": "jp",
+      "genre": "아웃도어·기능성",
+      "intro": {
+        "lead": "나나미카가 노스페이스와 함께 만드는 일본 라인이에요.",
+        "more": "노스페이스의 옛 등산복을 도시에서 입기 좋은 모양과 원단으로 다시 만들어요. 나나미카 직영점과 일본 편집샵에서 팔아요.",
+        "facts": [
+          [
+            "만드는 곳",
+            "나나미카 × 노스페이스"
+          ],
+          [
+            "대표 매장",
+            "nanamica MOUNTAIN(다이칸야마)"
+          ]
+        ],
+        "src": [
+          [
+            "나나미카 공식 매장 안내",
+            "https://www.nanamica.com/store_mountain/"
+          ],
+          [
+            "WWD 재팬",
+            "https://www.wwdjapan.com/articles/1340042"
+          ]
+        ]
+      }
+    },
+    {
+      "key": "ASICS",
+      "ko": "아식스",
+      "alias": "asics 아식스 아식스재팬 젤카야노 젤 카야노 스포츠스타일 sportstyle アシックス",
+      "official": "yes",
+      "genre": "스니커즈",
+      "intro": {
+        "lead": "1949년 오니즈카 기하치로가 고베에서 시작한 스포츠 브랜드예요.",
+        "more": "2000년대 러닝화를 평소에 신는 신발로 다시 내는 「스포츠스타일」이 특히 인기예요.",
+        "facts": [
+          [
+            "시작",
+            "1949년, 고베"
+          ],
+          [
+            "만든 사람",
+            "오니즈카 기하치로"
+          ],
+          [
+            "대표 상품",
+            "젤 카야노 14, 젤 1130"
+          ]
+        ],
+        "src": [
+          [
+            "패션 프레스",
+            "https://www.fashion-press.net/brands/3034"
+          ]
+        ]
+      }
+    },
+    {
+      "key": "ROTOTO",
+      "ko": "로토토",
+      "alias": "rototo 로토토 양말 ロトト",
+      "official": "no",
+      "genre": "가방·시계·소품",
+      "intro": {
+        "lead": "일본에서 양말을 가장 많이 만드는 나라현의 양말 브랜드예요.",
+        "more": "「평생 사랑할 수 있는 소모품」이라는 생각으로 양말을 만들어요. 2025년 2월 도쿄 니시하라에 첫 직영점을 열었어요.",
+        "facts": [
+          [
+            "만드는 곳",
+            "나라현"
+          ],
+          [
+            "첫 직영점",
+            "2025년, 도쿄 니시하라"
+          ]
+        ],
+        "src": [
+          [
+            "로토토 공식 매장 안내",
+            "https://www.rototo.jp/pages/store"
+          ],
+          [
+            "PR TIMES",
+            "https://prtimes.jp/main/html/rd/p/000000002.000154007.html"
+          ]
+        ]
+      }
+    },
+    {
+      "key": "KANEMASA PHIL.",
+      "ko": "카네마사 필",
+      "alias": "kanemasa phil 카네마사필 카네마사 가네마사 カネマサフィル",
+      "official": "no",
+      "genre": "미니멀",
+      "intro": {
+        "lead": "1964년에 세운 와카야마의 편직 공장이 2021년에 시작한 옷 브랜드예요.",
+        "more": "아주 촘촘하게 짠 니트 원단으로 셔츠와 바지를 만들어요. 겉모습은 직물 셔츠인데 니트처럼 늘어나요.",
+        "facts": [
+          [
+            "시작",
+            "2021년(공장은 1964년)"
+          ],
+          [
+            "만드는 곳",
+            "와카야마현"
+          ],
+          [
+            "대표 상품",
+            "46게이지 셔츠"
+          ]
+        ],
+        "src": [
+          [
+            "카네마사 메리야스",
+            "https://kanemasa-inc.jp/"
+          ],
+          [
+            "패션 프레스",
+            "https://www.fashion-press.net/brands/5837"
+          ]
+        ]
+      }
     }
   ],
   "items": [
@@ -34730,6 +34928,6837 @@
         "u": "https://asia.freshservice.jp/products/fsp263-90200b?country=KR",
         "d": "2026-12-27"
       }
+    },
+    {
+      "brand": "TAION",
+      "name": "City Puffy Down Jacket",
+      "name_ko": "시티 퍼피 다운 재킷",
+      "code": "TAION-102PFLXCI",
+      "cat": "재킷",
+      "yen": 29700,
+      "kr": 399000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-102pflxci",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "0 (XS-S)",
+        "1 (M-L)",
+        "2 (XL-2XL)"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / 0 (XS-S)",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 1 (M-L)",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 2 (XL-2XL)",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 0 (XS-S)",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 1 (M-L)",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / 2 (XL-2XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65599",
+      "krTitle": "TAION 타이온 TAION-102PFLXCI (BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 나일론 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "City Puffy Down Coat",
+      "name_ko": "시티 퍼피 다운 롱코트",
+      "code": "TAION-102PFLXCI-LONG",
+      "cat": "코트",
+      "yen": 39600,
+      "kr": 499000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-102pflxci-long",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "0 (XS-S)",
+        "1 (M-L)",
+        "2 (XL-2XL)"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / 0 (XS-S)",
+          "ok": false
+        },
+        {
+          "s": "블랙 / 1 (M-L)",
+          "ok": false
+        },
+        {
+          "s": "블랙 / 2 (XL-2XL)",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 0 (XS-S)",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / 1 (M-L)",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / 2 (XL-2XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=66447",
+      "krTitle": "TAION 타이온 TAION-102PFLXCI-LONG (BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 나일론 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "City Puffy Down Vest",
+      "name_ko": "시티 퍼피 다운 조끼",
+      "code": "TAION-002PFLXCI",
+      "cat": "재킷",
+      "yen": 19800,
+      "kr": 249000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-002pflxci",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "0 (XS-S)",
+        "1 (M-L)",
+        "2 (XL-2XL)"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / 0 (XS-S)",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 1 (M-L)",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 2 (XL-2XL)",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 0 (XS-S)",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 1 (M-L)",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 2 (XL-2XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65640",
+      "krTitle": "TAION 타이온 TAION-002PFLXCI (BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 나일론 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "vest"
+    },
+    {
+      "brand": "TAION",
+      "name": "Military M-65 Liner W-Zip Short Down Jacket",
+      "name_ko": "밀리터리 M-65 라이너 숏 다운 재킷",
+      "code": "TAION-M65LSZBML-1SH",
+      "cat": "재킷",
+      "yen": 12980,
+      "kr": 175000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-m65lszbml-1sh",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / XS",
+          "ok": false
+        },
+        {
+          "s": "블랙 / S",
+          "ok": false
+        },
+        {
+          "s": "블랙 / M",
+          "ok": false
+        },
+        {
+          "s": "블랙 / L",
+          "ok": false
+        },
+        {
+          "s": "블랙 / XL",
+          "ok": false
+        },
+        {
+          "s": "블랙 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 차콜 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 차콜 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 차콜 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 차콜 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 차콜 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "그레이 / XS",
+          "ok": false
+        },
+        {
+          "s": "그레이 / S",
+          "ok": false
+        },
+        {
+          "s": "그레이 / M",
+          "ok": true
+        },
+        {
+          "s": "그레이 / L",
+          "ok": true
+        },
+        {
+          "s": "그레이 / XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "올리브 / M",
+          "ok": false
+        },
+        {
+          "s": "올리브 / L",
+          "ok": false
+        },
+        {
+          "s": "올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "그린 / XS",
+          "ok": false
+        },
+        {
+          "s": "그린 / S",
+          "ok": true
+        },
+        {
+          "s": "그린 / M",
+          "ok": true
+        },
+        {
+          "s": "그린 / L",
+          "ok": true
+        },
+        {
+          "s": "그린 / XL",
+          "ok": true
+        },
+        {
+          "s": "그린 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "그린 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / XL",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 카키 올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 카키 올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "카키 베이지 / S",
+          "ok": false
+        },
+        {
+          "s": "카키 베이지 / M",
+          "ok": true
+        },
+        {
+          "s": "카키 베이지 / L",
+          "ok": true
+        },
+        {
+          "s": "카키 베이지 / XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / XS",
+          "ok": false
+        },
+        {
+          "s": "그레이 베이지 / S",
+          "ok": false
+        },
+        {
+          "s": "그레이 베이지 / M",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / L",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / XS",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / S",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / M",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / L",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "코발트 / XS",
+          "ok": false
+        },
+        {
+          "s": "코발트 / S",
+          "ok": true
+        },
+        {
+          "s": "코발트 / M",
+          "ok": true
+        },
+        {
+          "s": "코발트 / L",
+          "ok": true
+        },
+        {
+          "s": "코발트 / XL",
+          "ok": true
+        },
+        {
+          "s": "코발트 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "코발트 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "팥색 / XS",
+          "ok": true
+        },
+        {
+          "s": "팥색 / S",
+          "ok": true
+        },
+        {
+          "s": "팥색 / M",
+          "ok": true
+        },
+        {
+          "s": "팥색 / L",
+          "ok": true
+        },
+        {
+          "s": "팥색 / XL",
+          "ok": true
+        },
+        {
+          "s": "팥색 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "팥색 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "크레이지-A / XS",
+          "ok": false
+        },
+        {
+          "s": "크레이지-A / S",
+          "ok": true
+        },
+        {
+          "s": "크레이지-A / M",
+          "ok": true
+        },
+        {
+          "s": "크레이지-A / L",
+          "ok": true
+        },
+        {
+          "s": "크레이지-A / XL",
+          "ok": true
+        },
+        {
+          "s": "크레이지-A / 2XL",
+          "ok": true
+        },
+        {
+          "s": "페인트 카모 / XS",
+          "ok": false
+        },
+        {
+          "s": "페인트 카모 / S",
+          "ok": false
+        },
+        {
+          "s": "페인트 카모 / M",
+          "ok": true
+        },
+        {
+          "s": "페인트 카모 / L",
+          "ok": true
+        },
+        {
+          "s": "페인트 카모 / XL",
+          "ok": true
+        },
+        {
+          "s": "페인트 카모 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "페인트 카모 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "노르딕 / XS",
+          "ok": true
+        },
+        {
+          "s": "노르딕 / S",
+          "ok": true
+        },
+        {
+          "s": "노르딕 / M",
+          "ok": true
+        },
+        {
+          "s": "노르딕 / L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65614",
+      "krTitle": "TAION 타이온 TAION-M65LSZBML-1SH (D.CHC) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 나일론 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "Military M-65 Volume Down Parka",
+      "name_ko": "밀리터리 M-65 볼륨 다운 파카",
+      "code": "TAION-M65LSVZML-1PK",
+      "cat": "재킷",
+      "yen": 22000,
+      "kr": 279000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-m65lsvzml-1pk",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / XS",
+          "ok": false
+        },
+        {
+          "s": "블랙 / S",
+          "ok": false
+        },
+        {
+          "s": "블랙 / M",
+          "ok": false
+        },
+        {
+          "s": "블랙 / L",
+          "ok": false
+        },
+        {
+          "s": "블랙 / XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / XL",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "올리브 / XL",
+          "ok": false
+        },
+        {
+          "s": "올리브 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "올리브 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 카키 올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 카키 올리브 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 카키 올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "카키 베이지 / XS",
+          "ok": false
+        },
+        {
+          "s": "카키 베이지 / S",
+          "ok": false
+        },
+        {
+          "s": "카키 베이지 / M",
+          "ok": true
+        },
+        {
+          "s": "카키 베이지 / L",
+          "ok": true
+        },
+        {
+          "s": "카키 베이지 / XL",
+          "ok": true
+        },
+        {
+          "s": "카키 베이지 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "카키 베이지 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / XS",
+          "ok": false
+        },
+        {
+          "s": "그레이 베이지 / S",
+          "ok": false
+        },
+        {
+          "s": "그레이 베이지 / M",
+          "ok": false
+        },
+        {
+          "s": "그레이 베이지 / L",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / XS",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / S",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / M",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / L",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "팥색 / XS",
+          "ok": false
+        },
+        {
+          "s": "팥색 / S",
+          "ok": true
+        },
+        {
+          "s": "팥색 / M",
+          "ok": true
+        },
+        {
+          "s": "팥색 / L",
+          "ok": false
+        },
+        {
+          "s": "팥색 / XL",
+          "ok": true
+        },
+        {
+          "s": "팥색 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "팥색 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "노르딕 / XS",
+          "ok": false
+        },
+        {
+          "s": "노르딕 / S",
+          "ok": false
+        },
+        {
+          "s": "노르딕 / M",
+          "ok": true
+        },
+        {
+          "s": "노르딕 / L",
+          "ok": true
+        },
+        {
+          "s": "노르딕 / XL",
+          "ok": false
+        },
+        {
+          "s": "노르딕 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "노르딕 / 3XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65608",
+      "krTitle": "TAION 타이온 TAION-M65LSVZML-1PK (AZUKI) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 나일론 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "Mountain Packable Volume Down Parka",
+      "name_ko": "마운틴 패커블 볼륨 다운 파카",
+      "code": "TAION-106VZMT",
+      "cat": "재킷",
+      "yen": 19800,
+      "kr": 249000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-106vzmt",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / XS",
+          "ok": false
+        },
+        {
+          "s": "블랙 / S",
+          "ok": false
+        },
+        {
+          "s": "블랙 / M",
+          "ok": true
+        },
+        {
+          "s": "블랙 / L",
+          "ok": true
+        },
+        {
+          "s": "블랙 / XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 그레이 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 그레이 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "올리브 / M",
+          "ok": false
+        },
+        {
+          "s": "올리브 / L",
+          "ok": false
+        },
+        {
+          "s": "올리브 / XL",
+          "ok": false
+        },
+        {
+          "s": "올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "카키 / XS",
+          "ok": false
+        },
+        {
+          "s": "카키 / S",
+          "ok": false
+        },
+        {
+          "s": "카키 / M",
+          "ok": false
+        },
+        {
+          "s": "카키 / L",
+          "ok": false
+        },
+        {
+          "s": "카키 / XL",
+          "ok": false
+        },
+        {
+          "s": "카키 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "카키 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "베이지 / XS",
+          "ok": false
+        },
+        {
+          "s": "베이지 / S",
+          "ok": false
+        },
+        {
+          "s": "베이지 / M",
+          "ok": false
+        },
+        {
+          "s": "베이지 / L",
+          "ok": true
+        },
+        {
+          "s": "베이지 / XL",
+          "ok": true
+        },
+        {
+          "s": "베이지 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "베이지 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "코요테 / S",
+          "ok": false
+        },
+        {
+          "s": "코요테 / M",
+          "ok": true
+        },
+        {
+          "s": "코요테 / L",
+          "ok": true
+        },
+        {
+          "s": "코요테 / XL",
+          "ok": false
+        },
+        {
+          "s": "코요테 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "코요테 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / XS",
+          "ok": false
+        },
+        {
+          "s": "아이스 그레이 / S",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / M",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / L",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / XL",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "아이스 그레이 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 퍼플 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / XL",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 퍼플 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 블루 그린 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 블루 그린 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 블루 그린 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 블루 그린 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 블루 그린 / XL",
+          "ok": false
+        },
+        {
+          "s": "다크 블루 그린 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 블루 그린 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "파이어리 오렌지 / XS",
+          "ok": true
+        },
+        {
+          "s": "파이어리 오렌지 / S",
+          "ok": false
+        },
+        {
+          "s": "파이어리 오렌지 / M",
+          "ok": false
+        },
+        {
+          "s": "파이어리 오렌지 / L",
+          "ok": false
+        },
+        {
+          "s": "파이어리 오렌지 / XL",
+          "ok": false
+        },
+        {
+          "s": "파이어리 오렌지 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "레몬 / S",
+          "ok": false
+        },
+        {
+          "s": "레몬 / M",
+          "ok": false
+        },
+        {
+          "s": "레몬 / L",
+          "ok": false
+        },
+        {
+          "s": "브러시드 메도 / XS",
+          "ok": false
+        },
+        {
+          "s": "브러시드 메도 / S",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / M",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / L",
+          "ok": false
+        },
+        {
+          "s": "브러시드 메도 / XL",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / 3XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65626",
+      "krTitle": "TAION 타이온 TAION-106VZMT (BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 나일론 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "Mountain Packable Volume Down Jacket",
+      "name_ko": "마운틴 패커블 볼륨 다운 재킷",
+      "code": "TAION-102VZMT",
+      "cat": "재킷",
+      "yen": 17930,
+      "kr": 229000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-102vzmt",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / XS",
+          "ok": true
+        },
+        {
+          "s": "블랙 / S",
+          "ok": true
+        },
+        {
+          "s": "블랙 / M",
+          "ok": true
+        },
+        {
+          "s": "블랙 / L",
+          "ok": true
+        },
+        {
+          "s": "블랙 / XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 그레이 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 그레이 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 그레이 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / XL",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / XS",
+          "ok": true
+        },
+        {
+          "s": "올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "코요테 / XS",
+          "ok": true
+        },
+        {
+          "s": "코요테 / S",
+          "ok": true
+        },
+        {
+          "s": "코요테 / M",
+          "ok": true
+        },
+        {
+          "s": "코요테 / L",
+          "ok": true
+        },
+        {
+          "s": "코요테 / XL",
+          "ok": true
+        },
+        {
+          "s": "코요테 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "베이지 / XS",
+          "ok": false
+        },
+        {
+          "s": "베이지 / S",
+          "ok": false
+        },
+        {
+          "s": "베이지 / M",
+          "ok": true
+        },
+        {
+          "s": "베이지 / L",
+          "ok": true
+        },
+        {
+          "s": "베이지 / XL",
+          "ok": false
+        },
+        {
+          "s": "베이지 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "베이지 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "카키 / XS",
+          "ok": false
+        },
+        {
+          "s": "카키 / S",
+          "ok": false
+        },
+        {
+          "s": "카키 / M",
+          "ok": true
+        },
+        {
+          "s": "카키 / L",
+          "ok": true
+        },
+        {
+          "s": "카키 / XL",
+          "ok": true
+        },
+        {
+          "s": "카키 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "카키 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "아이스 그레이 / XS",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / S",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / M",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / L",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / XL",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 퍼플 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / XL",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "다크 퍼플 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 블루 그린 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 블루 그린 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 블루 그린 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 블루 그린 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 블루 그린 / XL",
+          "ok": false
+        },
+        {
+          "s": "다크 블루 그린 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 블루 그린 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "파이어리 오렌지 / XS",
+          "ok": true
+        },
+        {
+          "s": "파이어리 오렌지 / S",
+          "ok": true
+        },
+        {
+          "s": "파이어리 오렌지 / M",
+          "ok": true
+        },
+        {
+          "s": "파이어리 오렌지 / L",
+          "ok": true
+        },
+        {
+          "s": "파이어리 오렌지 / XL",
+          "ok": true
+        },
+        {
+          "s": "파이어리 오렌지 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "레몬 / M",
+          "ok": false
+        },
+        {
+          "s": "레몬 / L",
+          "ok": false
+        },
+        {
+          "s": "레몬 / XL",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / XS",
+          "ok": false
+        },
+        {
+          "s": "브러시드 메도 / S",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / M",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / L",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / XL",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "브러시드 메도 / 3XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65618",
+      "krTitle": "TAION 타이온 TAION-102VZMT (BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 나일론 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "Work W-Zip Volume Down Jacket",
+      "name_ko": "워크 코듀라 볼륨 다운 재킷",
+      "code": "TAION-102VZWK",
+      "cat": "재킷",
+      "yen": 19800,
+      "kr": 239000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-102vzwk",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / XS",
+          "ok": true
+        },
+        {
+          "s": "블랙 / S",
+          "ok": true
+        },
+        {
+          "s": "블랙 / M",
+          "ok": true
+        },
+        {
+          "s": "블랙 / L",
+          "ok": true
+        },
+        {
+          "s": "블랙 / XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 브라운 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 브라운 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 브라운 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 브라운 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 브라운 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 브라운 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 브라운 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "카키 / XS",
+          "ok": true
+        },
+        {
+          "s": "카키 / S",
+          "ok": true
+        },
+        {
+          "s": "카키 / M",
+          "ok": false
+        },
+        {
+          "s": "카키 / L",
+          "ok": true
+        },
+        {
+          "s": "카키 / XL",
+          "ok": true
+        },
+        {
+          "s": "카키 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "카키 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "앰버 / S",
+          "ok": true
+        },
+        {
+          "s": "앰버 / M",
+          "ok": true
+        },
+        {
+          "s": "앰버 / L",
+          "ok": true
+        },
+        {
+          "s": "앰버 / XL",
+          "ok": true
+        },
+        {
+          "s": "앰버 / 2XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65624",
+      "krTitle": "TAION 타이온 TAION-102VZWK (BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 폴리에스터 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "Military W-Zip Down Parka",
+      "name_ko": "밀리터리 W지퍼 다운 파카",
+      "code": "TAION-106ALSZML-1",
+      "cat": "재킷",
+      "yen": 12980,
+      "kr": 169000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-106alszml-1",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / XS",
+          "ok": false
+        },
+        {
+          "s": "블랙 / S",
+          "ok": true
+        },
+        {
+          "s": "블랙 / M",
+          "ok": true
+        },
+        {
+          "s": "블랙 / L",
+          "ok": true
+        },
+        {
+          "s": "블랙 / XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 차콜 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 차콜 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XL",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "올리브 / S",
+          "ok": true
+        },
+        {
+          "s": "올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 카키 올리브 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키 올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / XS",
+          "ok": false
+        },
+        {
+          "s": "그레이 베이지 / S",
+          "ok": false
+        },
+        {
+          "s": "그레이 베이지 / M",
+          "ok": false
+        },
+        {
+          "s": "그레이 베이지 / L",
+          "ok": false
+        },
+        {
+          "s": "그레이 베이지 / XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "그레이 베이지 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / XS",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / S",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / M",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / L",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "노르딕 / L",
+          "ok": true
+        },
+        {
+          "s": "노르딕 / XL",
+          "ok": true
+        },
+        {
+          "s": "노르딕 / 2XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65600",
+      "krTitle": "TAION 타이온 TAION-106ALSZML-1 (BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 나일론 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "Basic Down Coach Jacket",
+      "name_ko": "베이식 다운 코치 재킷",
+      "code": "TAION-109CHJ",
+      "cat": "재킷",
+      "yen": 11880,
+      "kr": 149000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-109chj",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / XS",
+          "ok": true
+        },
+        {
+          "s": "블랙 / S",
+          "ok": true
+        },
+        {
+          "s": "블랙 / M",
+          "ok": true
+        },
+        {
+          "s": "블랙 / L",
+          "ok": true
+        },
+        {
+          "s": "블랙 / XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 차콜 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 차콜 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "네이비 / XS",
+          "ok": true
+        },
+        {
+          "s": "네이비 / S",
+          "ok": true
+        },
+        {
+          "s": "네이비 / M",
+          "ok": true
+        },
+        {
+          "s": "네이비 / L",
+          "ok": true
+        },
+        {
+          "s": "네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "네이비 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 초코 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 초코 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "카키 / XS",
+          "ok": false
+        },
+        {
+          "s": "카키 / S",
+          "ok": false
+        },
+        {
+          "s": "카키 / M",
+          "ok": false
+        },
+        {
+          "s": "카키 / L",
+          "ok": false
+        },
+        {
+          "s": "카키 / XL",
+          "ok": false
+        },
+        {
+          "s": "카키 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "카키 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / S",
+          "ok": false
+        },
+        {
+          "s": "아이스 그레이 / M",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / L",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / XL",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / S",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / M",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / L",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / XL",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "스톰 타이다이 / XS",
+          "ok": false
+        },
+        {
+          "s": "스톰 타이다이 / S",
+          "ok": true
+        },
+        {
+          "s": "스톰 타이다이 / M",
+          "ok": true
+        },
+        {
+          "s": "스톰 타이다이 / L",
+          "ok": false
+        },
+        {
+          "s": "스톰 타이다이 / XL",
+          "ok": false
+        },
+        {
+          "s": "스톰 타이다이 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "스톰 타이다이 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "카키 레오파드 / XS",
+          "ok": true
+        },
+        {
+          "s": "카키 레오파드 / S",
+          "ok": true
+        },
+        {
+          "s": "카키 레오파드 / M",
+          "ok": true
+        },
+        {
+          "s": "카키 레오파드 / L",
+          "ok": true
+        },
+        {
+          "s": "카키 레오파드 / XL",
+          "ok": true
+        },
+        {
+          "s": "카키 레오파드 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "카키 레오파드 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 레오파드 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 레오파드 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 레오파드 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 레오파드 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 레오파드 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "타이거 스트라이프 / XS",
+          "ok": true
+        },
+        {
+          "s": "타이거 스트라이프 / S",
+          "ok": true
+        },
+        {
+          "s": "타이거 스트라이프 / M",
+          "ok": true
+        },
+        {
+          "s": "타이거 스트라이프 / L",
+          "ok": true
+        },
+        {
+          "s": "타이거 스트라이프 / XL",
+          "ok": false
+        },
+        {
+          "s": "타이거 스트라이프 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "타이거 스트라이프 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "레귤러 카모 / XS",
+          "ok": true
+        },
+        {
+          "s": "레귤러 카모 / S",
+          "ok": true
+        },
+        {
+          "s": "레귤러 카모 / M",
+          "ok": true
+        },
+        {
+          "s": "레귤러 카모 / L",
+          "ok": true
+        },
+        {
+          "s": "레귤러 카모 / XL",
+          "ok": true
+        },
+        {
+          "s": "레귤러 카모 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "레귤러 카모 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 골드 타이거 카모 / XS",
+          "ok": false
+        },
+        {
+          "s": "블랙 골드 타이거 카모 / S",
+          "ok": true
+        },
+        {
+          "s": "블랙 골드 타이거 카모 / M",
+          "ok": true
+        },
+        {
+          "s": "블랙 골드 타이거 카모 / L",
+          "ok": true
+        },
+        {
+          "s": "블랙 골드 타이거 카모 / XL",
+          "ok": false
+        },
+        {
+          "s": "블랙 골드 타이거 카모 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "블랙 골드 타이거 카모 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "디지털 카모 / XS",
+          "ok": false
+        },
+        {
+          "s": "디지털 카모 / S",
+          "ok": true
+        },
+        {
+          "s": "디지털 카모 / M",
+          "ok": true
+        },
+        {
+          "s": "디지털 카모 / L",
+          "ok": true
+        },
+        {
+          "s": "디지털 카모 / XL",
+          "ok": true
+        },
+        {
+          "s": "디지털 카모 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "디지털 카모 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "리얼트리 / M",
+          "ok": true
+        },
+        {
+          "s": "리얼트리 / L",
+          "ok": true
+        },
+        {
+          "s": "리얼트리 / XL",
+          "ok": false
+        },
+        {
+          "s": "리얼트리 / 2XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65604",
+      "krTitle": "TAION 타이온 TAION-109CHJ (BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 폴리에스터 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "coach"
+    },
+    {
+      "brand": "TAION",
+      "name": "Japan Special Reversible China Button Down Jacket",
+      "name_ko": "재팬 스페셜 리버시블 차이나 버튼 다운 재킷",
+      "code": "TAION-JK01JS-1",
+      "cat": "재킷",
+      "yen": 13860,
+      "kr": 185000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-jk01js-1",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙×블랙 / XS",
+          "ok": false
+        },
+        {
+          "s": "블랙×블랙 / S",
+          "ok": false
+        },
+        {
+          "s": "블랙×블랙 / M",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / L",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / XL",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브×올리브 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브×올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / L",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 카키×다크 네이비 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 카키×다크 네이비 / M",
+          "ok": false
+        },
+        {
+          "s": "다크 카키×다크 네이비 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "베이지×차콜 / XS",
+          "ok": false
+        },
+        {
+          "s": "베이지×차콜 / S",
+          "ok": false
+        },
+        {
+          "s": "베이지×차콜 / M",
+          "ok": false
+        },
+        {
+          "s": "베이지×차콜 / L",
+          "ok": false
+        },
+        {
+          "s": "베이지×차콜 / XL",
+          "ok": true
+        },
+        {
+          "s": "베이지×차콜 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "베이지×차콜 / 3XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65631",
+      "krTitle": "TAION 타이온 TAION-JK01JS-1 (BK×BK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 폴리에스터 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "Japan Special Reversible China Button Down Vest",
+      "name_ko": "재팬 스페셜 리버시블 차이나 버튼 다운 조끼",
+      "code": "TAION-V01JS-1",
+      "cat": "재킷",
+      "yen": 11000,
+      "kr": 149000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-v01js-1",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙×블랙 / XS",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / S",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / M",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / L",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / XL",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙×블랙 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 네이비×다크 브라운 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×올리브 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / XS",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / S",
+          "ok": false
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 세이지 그린×베이지 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "다크 카키×다크 네이비 / XS",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / S",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / M",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / L",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "다크 카키×다크 네이비 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "베이지×차콜 / XS",
+          "ok": false
+        },
+        {
+          "s": "베이지×차콜 / S",
+          "ok": true
+        },
+        {
+          "s": "베이지×차콜 / M",
+          "ok": true
+        },
+        {
+          "s": "베이지×차콜 / L",
+          "ok": true
+        },
+        {
+          "s": "베이지×차콜 / XL",
+          "ok": true
+        },
+        {
+          "s": "베이지×차콜 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "베이지×차콜 / 3XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65642",
+      "krTitle": "TAION 타이온 TAION-V01JS-1 (D.OLV×OLV) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 폴리에스터 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "vest"
+    },
+    {
+      "brand": "TAION",
+      "name": "Universal Works x TAION Down Lambs Jacket",
+      "name_ko": "유니버설 웍스 × 타이온 다운 램스 재킷",
+      "code": "UW-TA-109RJ",
+      "cat": "재킷",
+      "yen": 19800,
+      "kr": 199000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/uw-ta-109rj",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL",
+        "4XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙 / S",
+          "ok": true
+        },
+        {
+          "s": "블랙 / M",
+          "ok": true
+        },
+        {
+          "s": "블랙 / L",
+          "ok": true
+        },
+        {
+          "s": "블랙 / XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "블랙 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "블랙 / 4XL",
+          "ok": false
+        },
+        {
+          "s": "네이비 / S",
+          "ok": true
+        },
+        {
+          "s": "네이비 / M",
+          "ok": true
+        },
+        {
+          "s": "네이비 / L",
+          "ok": true
+        },
+        {
+          "s": "네이비 / XL",
+          "ok": true
+        },
+        {
+          "s": "네이비 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "네이비 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "네이비 / 4XL",
+          "ok": true
+        },
+        {
+          "s": "차콜 / S",
+          "ok": true
+        },
+        {
+          "s": "차콜 / M",
+          "ok": false
+        },
+        {
+          "s": "차콜 / L",
+          "ok": false
+        },
+        {
+          "s": "차콜 / XL",
+          "ok": true
+        },
+        {
+          "s": "차콜 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "차콜 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "브라운 / S",
+          "ok": true
+        },
+        {
+          "s": "브라운 / M",
+          "ok": true
+        },
+        {
+          "s": "브라운 / L",
+          "ok": true
+        },
+        {
+          "s": "브라운 / XL",
+          "ok": false
+        },
+        {
+          "s": "브라운 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "브라운 / 3XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / S",
+          "ok": true
+        },
+        {
+          "s": "올리브 / M",
+          "ok": true
+        },
+        {
+          "s": "올리브 / L",
+          "ok": true
+        },
+        {
+          "s": "올리브 / XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "올리브 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "그린 / S",
+          "ok": true
+        },
+        {
+          "s": "그린 / M",
+          "ok": true
+        },
+        {
+          "s": "그린 / L",
+          "ok": true
+        },
+        {
+          "s": "그린 / XL",
+          "ok": true
+        },
+        {
+          "s": "그린 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "그린 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "옐로 / S",
+          "ok": true
+        },
+        {
+          "s": "옐로 / M",
+          "ok": false
+        },
+        {
+          "s": "옐로 / L",
+          "ok": true
+        },
+        {
+          "s": "옐로 / XL",
+          "ok": true
+        },
+        {
+          "s": "옐로 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "옐로 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "핑크 / S",
+          "ok": false
+        },
+        {
+          "s": "핑크 / M",
+          "ok": false
+        },
+        {
+          "s": "핑크 / L",
+          "ok": false
+        },
+        {
+          "s": "핑크 / XL",
+          "ok": false
+        },
+        {
+          "s": "핑크 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "핑크 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "아이스 그레이 / S",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / M",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / L",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / XL",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "아이스 그레이 / 3XL",
+          "ok": false
+        },
+        {
+          "s": "클라우드 카모 / S",
+          "ok": true
+        },
+        {
+          "s": "클라우드 카모 / M",
+          "ok": true
+        },
+        {
+          "s": "클라우드 카모 / L",
+          "ok": false
+        },
+        {
+          "s": "클라우드 카모 / XL",
+          "ok": false
+        },
+        {
+          "s": "클라우드 카모 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "클라우드 카모 / 3XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65635",
+      "krTitle": "TAION 타이온 UW-TA-109RJ (ICE GRAY) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 나일론 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "down"
+    },
+    {
+      "brand": "TAION",
+      "name": "Universal Works x TAION CR Down RAF Jacket",
+      "name_ko": "유니버설 웍스 × 타이온 다운 조끼 세트 RAF 재킷",
+      "code": "UW-TA-CR15RJ",
+      "cat": "재킷",
+      "yen": 29700,
+      "kr": 299000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/uw-ta-cr15rj",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙(클라우드 카모) / S",
+          "ok": true
+        },
+        {
+          "s": "블랙(클라우드 카모) / M",
+          "ok": true
+        },
+        {
+          "s": "블랙(클라우드 카모) / L",
+          "ok": false
+        },
+        {
+          "s": "블랙(클라우드 카모) / XL",
+          "ok": false
+        },
+        {
+          "s": "블랙(클라우드 카모) / 2XL",
+          "ok": true
+        },
+        {
+          "s": "블랙(클라우드 카모) / 3XL",
+          "ok": false
+        },
+        {
+          "s": "네이비(클라우드 카모) / S",
+          "ok": true
+        },
+        {
+          "s": "네이비(클라우드 카모) / M",
+          "ok": false
+        },
+        {
+          "s": "네이비(클라우드 카모) / L",
+          "ok": false
+        },
+        {
+          "s": "네이비(클라우드 카모) / XL",
+          "ok": false
+        },
+        {
+          "s": "네이비(클라우드 카모) / 2XL",
+          "ok": false
+        },
+        {
+          "s": "네이비(클라우드 카모) / 3XL",
+          "ok": false
+        },
+        {
+          "s": "올리브(올리브) / S",
+          "ok": true
+        },
+        {
+          "s": "올리브(올리브) / M",
+          "ok": true
+        },
+        {
+          "s": "올리브(올리브) / L",
+          "ok": true
+        },
+        {
+          "s": "올리브(올리브) / XL",
+          "ok": true
+        },
+        {
+          "s": "올리브(올리브) / 2XL",
+          "ok": false
+        },
+        {
+          "s": "올리브(올리브) / 3XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65638",
+      "krTitle": "TAION 타이온 UW-TA-CR15RJ (BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉옷 면 52%, 폴리에스터 48% / 조끼 폴리에스터 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "jacket"
+    },
+    {
+      "brand": "TAION",
+      "name": "Military Reversible Down Muffler",
+      "name_ko": "밀리터리 리버시블 다운 머플러",
+      "code": "TAION-R201ML-1",
+      "cat": "액세서리",
+      "yen": 3960,
+      "kr": 64000,
+      "js": "타이온 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://taion-wear.jp/products/taion-r201ml-1",
+      "urlShop": "타이온 공식몰",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "블랙×블랙",
+          "ok": true
+        },
+        {
+          "s": "블랙×베이지",
+          "ok": true
+        },
+        {
+          "s": "블랙×크림",
+          "ok": false
+        },
+        {
+          "s": "차콜×블랙",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비×블랙",
+          "ok": false
+        },
+        {
+          "s": "다크 네이비×차콜",
+          "ok": true
+        },
+        {
+          "s": "다크 초코×브라운",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브×차콜",
+          "ok": false
+        },
+        {
+          "s": "다크 올리브×올리브",
+          "ok": true
+        },
+        {
+          "s": "다크 올리브×크림",
+          "ok": true
+        },
+        {
+          "s": "올리브×올리브",
+          "ok": false
+        },
+        {
+          "s": "다크 카키×브라운",
+          "ok": false
+        },
+        {
+          "s": "차콜×크림",
+          "ok": true
+        },
+        {
+          "s": "라이트 모카×베이지",
+          "ok": false
+        },
+        {
+          "s": "코요테×베이지",
+          "ok": true
+        },
+        {
+          "s": "블루 데님×크림",
+          "ok": false
+        },
+        {
+          "s": "인디고 데님×베이지",
+          "ok": false
+        },
+        {
+          "s": "페인트 카모×모카",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65597",
+      "krTitle": "TAION 타이온 TAION-R201ML-1 (BLACK×BLACK) - TAION | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 폴리에스터 100% / 안감 폴리에스터 100% / 충전재 다운 95%, 깃털 5%",
+      "it": "scarf"
+    },
+    {
+      "brand": "DAIWA PIER39",
+      "name": "WINDSTOPPER EXPEDITION DOWN JACKET",
+      "name_ko": "윈드스토퍼 익스페디션 다운 재킷",
+      "code": "BW-15026W",
+      "cat": "재킷",
+      "yen": 95700,
+      "kr": 1050000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "jsrc": "DV",
+      "url": "https://www.diverse-web.com/products/windstopper-expedition-down-jacket-2",
+      "urlShop": "DIVERSE CITY",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "D.BROWN / S",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / M",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / L",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / XL",
+          "ok": true
+        },
+        {
+          "s": "D.NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "D.NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "D.NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "D.NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "B.GREEN / S",
+          "ok": true
+        },
+        {
+          "s": "B.GREEN / M",
+          "ok": true
+        },
+        {
+          "s": "B.GREEN / L",
+          "ok": true
+        },
+        {
+          "s": "B.GREEN / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=67645",
+      "krTitle": "DAIWA PIER39 다이와 피어39 WINDSTOPPER® EXPEDITION DOWN JACKET (BLACK) - DAIWA PIER39 | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 폴리에스터 100% / 충전재 다운 85%, 깃털 15%",
+      "it": "down",
+      "ms": [
+        [
+          "S",
+          "총장76 · 가슴65 · 어깨51 · 소매62"
+        ],
+        [
+          "M",
+          "총장78 · 가슴67 · 어깨53 · 소매64"
+        ],
+        [
+          "L",
+          "총장80 · 가슴72 · 어깨55 · 소매66"
+        ],
+        [
+          "XL",
+          "총장83 · 가슴74 · 어깨57 · 소매67"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/BW-15026W_D.BROWN_1.jpg",
+      "phs": "DIVERSE CITY"
+    },
+    {
+      "brand": "DAIWA PIER39",
+      "name": "WINDSTOPPER SHORT DOWN JACKET",
+      "name_ko": "윈드스토퍼 숏 다운 재킷",
+      "code": "BW-16026W",
+      "cat": "재킷",
+      "yen": 91300,
+      "kr": 995000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "jsrc": "DV",
+      "url": "https://www.diverse-web.com/products/windstopper-short-down-jacket-1",
+      "urlShop": "DIVERSE CITY",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "D.BROWN / S",
+          "ok": false
+        },
+        {
+          "s": "D.BROWN / M",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / L",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / XL",
+          "ok": true
+        },
+        {
+          "s": "B.GREEN / S",
+          "ok": true
+        },
+        {
+          "s": "B.GREEN / M",
+          "ok": true
+        },
+        {
+          "s": "B.GREEN / L",
+          "ok": true
+        },
+        {
+          "s": "B.GREEN / XL",
+          "ok": true
+        },
+        {
+          "s": "D.NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "D.NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "D.NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "D.NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=67648",
+      "krTitle": "DAIWA PIER39 다이와 피어39 WINDSTOPPER® SHORT DOWN JACKET (BLACK) - DAIWA PIER39 | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 안감 폴리에스터 100% / 충전재 다운 85%, 깃털 15%",
+      "it": "down",
+      "ms": [
+        [
+          "S",
+          "총장61 · 가슴64 · 어깨52 · 소매62"
+        ],
+        [
+          "M",
+          "총장62 · 가슴67 · 어깨53 · 소매64"
+        ],
+        [
+          "L",
+          "총장66 · 가슴70 · 어깨55 · 소매65"
+        ],
+        [
+          "XL",
+          "총장68 · 가슴72 · 어깨56 · 소매66"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/BW-16026W_D.BROWN_1.jpg",
+      "phs": "DIVERSE CITY"
+    },
+    {
+      "brand": "DAIWA PIER39",
+      "name": "TECH 2WAY CADET DOWN PARKA",
+      "name_ko": "테크 2웨이 카데트 다운 파카",
+      "code": "BW-42026W",
+      "cat": "코트",
+      "yen": 72600,
+      "kr": 795000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "jsrc": "DV",
+      "url": "https://www.diverse-web.com/products/tech-2way-cadet-down-parka-3",
+      "urlShop": "DIVERSE CITY",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        },
+        {
+          "s": "VIRIDIAN / S",
+          "ok": true
+        },
+        {
+          "s": "VIRIDIAN / M",
+          "ok": true
+        },
+        {
+          "s": "VIRIDIAN / L",
+          "ok": false
+        },
+        {
+          "s": "VIRIDIAN / XL",
+          "ok": false
+        },
+        {
+          "s": "D.BROWN / S",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / M",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / L",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=67637",
+      "krTitle": "DAIWA PIER39 다이와 피어39 TECH 2WAY CADET DOWN PARKA (BLACK) - DAIWA PIER39 | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 폴리에스터 100% / 안감 폴리에스터 100% / 충전재 다운 85%, 깃털 15%",
+      "it": "down",
+      "ms": [
+        [
+          "S",
+          "총장84 · 가슴67 · 어깨52 · 소매59"
+        ],
+        [
+          "M",
+          "총장86 · 가슴69 · 어깨53 · 소매61"
+        ],
+        [
+          "L",
+          "총장89 · 가슴72 · 어깨55 · 소매63"
+        ],
+        [
+          "XL",
+          "총장92 · 가슴75 · 어깨56 · 소매64"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/BW-42026W_BLACK_1.jpg",
+      "phs": "DIVERSE CITY"
+    },
+    {
+      "brand": "DAIWA PIER39",
+      "name": "TECH ULTRA LIGHT DOWN JACKET",
+      "name_ko": "테크 울트라 라이트 다운 재킷",
+      "code": "BW-45026W",
+      "cat": "재킷",
+      "yen": 63800,
+      "kr": 695000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "jsrc": "DV",
+      "url": "https://www.diverse-web.com/products/tech-ultra-light-down-jacket-2",
+      "urlShop": "DIVERSE CITY",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BRIGHT YELLOW / S",
+          "ok": true
+        },
+        {
+          "s": "BRIGHT YELLOW / M",
+          "ok": true
+        },
+        {
+          "s": "BRIGHT YELLOW / L",
+          "ok": true
+        },
+        {
+          "s": "BRIGHT YELLOW / XL",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / XL",
+          "ok": false
+        },
+        {
+          "s": "LT.GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "LT.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "LT.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "LT.GRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "LT.BLUE / S",
+          "ok": false
+        },
+        {
+          "s": "LT.BLUE / M",
+          "ok": false
+        },
+        {
+          "s": "LT.BLUE / L",
+          "ok": false
+        },
+        {
+          "s": "LT.BLUE / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=67639",
+      "krTitle": "DAIWA PIER39 다이와 피어39 TECH ULTRA LIGHT DOWN JACKET (BEIGE) - DAIWA PIER39 | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 충전재 다운 90%, 깃털 10%",
+      "it": "down",
+      "ms": [
+        [
+          "S",
+          "총장70 · 가슴65 · 어깨47 · 소매62"
+        ],
+        [
+          "M",
+          "총장72 · 가슴68 · 어깨49 · 소매64"
+        ],
+        [
+          "L",
+          "총장74 · 가슴70 · 어깨51 · 소매66"
+        ],
+        [
+          "XL",
+          "총장76 · 가슴72 · 어깨52 · 소매67"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/BW-45026W_BRIGHT-YELLOW_1.jpg",
+      "phs": "DIVERSE CITY"
+    },
+    {
+      "brand": "DAIWA PIER39",
+      "name": "TECH ULTRA LIGHT DOWN VEST",
+      "name_ko": "테크 울트라 라이트 다운 조끼",
+      "code": "BW-46026W",
+      "cat": "재킷",
+      "yen": 49500,
+      "kr": 535000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "jsrc": "DV",
+      "url": "https://www.diverse-web.com/products/tech-ultra-light-down-vest-1",
+      "urlShop": "DIVERSE CITY",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "LT.GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "LT.GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "LT.GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "LT.GRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "LT.BLUE / S",
+          "ok": false
+        },
+        {
+          "s": "LT.BLUE / M",
+          "ok": true
+        },
+        {
+          "s": "LT.BLUE / L",
+          "ok": true
+        },
+        {
+          "s": "LT.BLUE / XL",
+          "ok": false
+        },
+        {
+          "s": "BRIGHT YELLOW / S",
+          "ok": true
+        },
+        {
+          "s": "BRIGHT YELLOW / M",
+          "ok": true
+        },
+        {
+          "s": "BRIGHT YELLOW / L",
+          "ok": true
+        },
+        {
+          "s": "BRIGHT YELLOW / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=67643",
+      "krTitle": "DAIWA PIER39 다이와 피어39 TECH ULTRA LIGHT DOWN VEST (LIGHT BLUE) - DAIWA PIER39 | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 나일론 100% / 충전재 다운 90%, 깃털 10%",
+      "it": "vest",
+      "ms": [
+        [
+          "S",
+          "총장65 · 가슴63 · 어깨46"
+        ],
+        [
+          "M",
+          "총장67 · 가슴65 · 어깨47"
+        ],
+        [
+          "L",
+          "총장70 · 가슴68 · 어깨49"
+        ],
+        [
+          "XL",
+          "총장72 · 가슴71 · 어깨50"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/BW-46026W_LT.GRAY_1.jpg",
+      "phs": "DIVERSE CITY"
+    },
+    {
+      "brand": "DAIWA PIER39",
+      "name": "TECH FLEECE FLIGHT CAP",
+      "name_ko": "테크 플리스 플라이트 캡",
+      "code": "CC-TECH-FLEECE-FLIGHT-CAP",
+      "cat": "모자",
+      "yen": 9350,
+      "kr": 105000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/v39-h4501",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "NAVY",
+          "ok": true
+        },
+        {
+          "s": "LIGHT BROWN",
+          "ok": true
+        },
+        {
+          "s": "BLACK",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=67636",
+      "krTitle": "DAIWA PIER39 다이와 피어39 TECH FLEECE FLIGHT CAP (BLACK) - DAIWA PIER39 | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "폴리에스터 플리스",
+      "it": "cap",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/V39-H4501_056_01_b36ad550-6d48-4a73-b76a-6535680675e7.jpg",
+      "phs": "COVERCHORD"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Corduroy Field Down Jacket",
+      "name_ko": "코듀로이 필드 다운 재킷",
+      "code": "N26FA063",
+      "cat": "재킷",
+      "yen": 69300,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8918/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BEIGE / XS",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / XL",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / XS",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / S",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / M",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / L",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / XL",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / XS",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / S",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / M",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / L",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "겉감 면 100% / 충전재 다운 72%, 레이온 20%, 깃털 8%",
+      "it": "down",
+      "ms": [
+        [
+          "XS",
+          "총장67 · 가슴64.5 · 화장86"
+        ],
+        [
+          "S",
+          "총장69 · 가슴67 · 화장88.5"
+        ],
+        [
+          "M",
+          "총장71 · 가슴69.5 · 화장91"
+        ],
+        [
+          "L",
+          "총장73 · 가슴72 · 화장93.5"
+        ],
+        [
+          "XL",
+          "총장75 · 가슴74.5 · 화장96"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VNFP-JU4501_046_01_cb4ea586-8e6e-4436-a9f2-134049140aff.jpg",
+      "phs": "COVERCHORD",
+      "phu": "https://coverchord.com/products/vnfp-ju4501"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "WINDSTOPPER Wool Mohair Denali Jacket",
+      "name_ko": "윈드스토퍼 울 모헤어 데날리 재킷",
+      "code": "N26FA054",
+      "cat": "재킷",
+      "yen": 59400,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8909/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "CAMEL / XS",
+          "ok": true
+        },
+        {
+          "s": "CAMEL / S",
+          "ok": true
+        },
+        {
+          "s": "CAMEL / M",
+          "ok": true
+        },
+        {
+          "s": "CAMEL / L",
+          "ok": true
+        },
+        {
+          "s": "CAMEL / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "울 38%, 아크릴 36%, 나일론 16%, 모헤어 10%",
+      "it": "fleece",
+      "ms": [
+        [
+          "XS",
+          "총장62 · 가슴56.5 · 어깨55 · 소매55.5"
+        ],
+        [
+          "S",
+          "총장64 · 가슴59 · 어깨57 · 소매57"
+        ],
+        [
+          "M",
+          "총장66 · 가슴61.5 · 어깨59 · 소매58.5"
+        ],
+        [
+          "L",
+          "총장68 · 가슴64 · 어깨61 · 소매60"
+        ],
+        [
+          "XL",
+          "총장70 · 가슴66.5 · 어깨63 · 소매61.5"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VNFP-J4502_035_01_5222af7d-9397-4ade-ad88-290507baa11b.jpg",
+      "phs": "COVERCHORD",
+      "phu": "https://coverchord.com/products/vnfp-j4502"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Field Steep Knit Jacket",
+      "name_ko": "필드 스팁 니트 재킷",
+      "code": "N26FJ064",
+      "cat": "니트",
+      "yen": 42900,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8919/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "WS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "YELLOW / WS",
+          "ok": false
+        },
+        {
+          "s": "YELLOW / S",
+          "ok": true
+        },
+        {
+          "s": "YELLOW / M",
+          "ok": true
+        },
+        {
+          "s": "YELLOW / L",
+          "ok": true
+        },
+        {
+          "s": "YELLOW / XL",
+          "ok": true
+        },
+        {
+          "s": "PURPLE / WS",
+          "ok": false
+        },
+        {
+          "s": "PURPLE / S",
+          "ok": false
+        },
+        {
+          "s": "PURPLE / M",
+          "ok": false
+        },
+        {
+          "s": "PURPLE / L",
+          "ok": false
+        },
+        {
+          "s": "PURPLE / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "울 60%, 종이 섬유 15%, 폴리에스터 10%, 나일론 9%, 모헤어 6%",
+      "it": "cardigan",
+      "ms": [
+        [
+          "WS",
+          "총장60 · 가슴58 · 어깨48 · 소매56"
+        ],
+        [
+          "S",
+          "총장66.5 · 가슴64 · 어깨54 · 소매56"
+        ],
+        [
+          "M",
+          "총장68.5 · 가슴66 · 어깨56 · 소매58"
+        ],
+        [
+          "L",
+          "총장70.5 · 가슴68 · 어깨58 · 소매60"
+        ],
+        [
+          "XL",
+          "총장72.5 · 가슴70 · 어깨60 · 소매62"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VNFP-K4501_025_01_a7d12566-c0ab-4cd5-965c-92405222ff94.jpg",
+      "phs": "COVERCHORD",
+      "phu": "https://coverchord.com/products/vnfp-k4501"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Corduroy Field Insulation Shirt Jacket",
+      "name_ko": "코듀로이 필드 패딩 셔츠 재킷",
+      "code": "N26FA051",
+      "cat": "재킷",
+      "yen": 49500,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8906/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "TAUPE / XS",
+          "ok": false
+        },
+        {
+          "s": "TAUPE / S",
+          "ok": true
+        },
+        {
+          "s": "TAUPE / M",
+          "ok": true
+        },
+        {
+          "s": "TAUPE / L",
+          "ok": true
+        },
+        {
+          "s": "TAUPE / XL",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / XS",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / S",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / M",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / L",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "겉감 면 100% / 충전재 프리마로프트",
+      "it": "jacket",
+      "ms": [
+        [
+          "XS",
+          "총장72 · 가슴57.5 · 어깨46 · 소매60"
+        ],
+        [
+          "S",
+          "총장74 · 가슴60 · 어깨48 · 소매61.5"
+        ],
+        [
+          "M",
+          "총장76 · 가슴62.5 · 어깨50 · 소매63"
+        ],
+        [
+          "L",
+          "총장78 · 가슴65 · 어깨52 · 소매64.5"
+        ],
+        [
+          "XL",
+          "총장80 · 가슴67.5 · 어깨54 · 소매66"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69d7405949668.jpg",
+      "phs": "DIVERSE CITY",
+      "phu": "https://www.diverse-web.com/products/corduroy-field-insulation-shirt-jacket-1"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Cotton Nylon Weather Mountain Wind Jacket",
+      "name_ko": "코튼 나일론 웨더 마운틴 윈드 재킷",
+      "code": "N26FA072",
+      "cat": "재킷",
+      "yen": 39600,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8926/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "WS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "INDIGO BLEACH / WS",
+          "ok": false
+        },
+        {
+          "s": "INDIGO BLEACH / S",
+          "ok": true
+        },
+        {
+          "s": "INDIGO BLEACH / M",
+          "ok": false
+        },
+        {
+          "s": "INDIGO BLEACH / L",
+          "ok": false
+        },
+        {
+          "s": "INDIGO BLEACH / XL",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / WS",
+          "ok": false
+        },
+        {
+          "s": "INDIGO / S",
+          "ok": false
+        },
+        {
+          "s": "INDIGO / M",
+          "ok": false
+        },
+        {
+          "s": "INDIGO / L",
+          "ok": false
+        },
+        {
+          "s": "INDIGO / XL",
+          "ok": false
+        },
+        {
+          "s": "GRAY / WS",
+          "ok": true
+        },
+        {
+          "s": "GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "GRAY / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 70%, 나일론 30%",
+      "it": "shell",
+      "ms": [
+        [
+          "WS",
+          "총장62 · 가슴65 · 화장81"
+        ],
+        [
+          "S",
+          "총장66 · 가슴62.5 · 화장86"
+        ],
+        [
+          "M",
+          "총장68 · 가슴65 · 화장88.5"
+        ],
+        [
+          "L",
+          "총장70 · 가슴67.5 · 화장91"
+        ],
+        [
+          "XL",
+          "총장72 · 가슴70 · 화장93.5"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Double Peak Field Sierra Vest",
+      "name_ko": "더블 피크 필드 시에라 조끼",
+      "code": "N26FN050",
+      "cat": "재킷",
+      "yen": 49500,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8905/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "VINTAGE BEIGE / S",
+          "ok": true
+        },
+        {
+          "s": "VINTAGE BEIGE / M",
+          "ok": true
+        },
+        {
+          "s": "VINTAGE BEIGE / L",
+          "ok": true
+        },
+        {
+          "s": "VINTAGE BEIGE / XL",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 60%, 나일론 40%",
+      "it": "vest",
+      "ms": [
+        [
+          "S",
+          "총장66 · 가슴61 · 어깨43"
+        ],
+        [
+          "M",
+          "총장68 · 가슴63.5 · 어깨45"
+        ],
+        [
+          "L",
+          "총장70 · 가슴66 · 어깨47"
+        ],
+        [
+          "XL",
+          "총장72 · 가슴68.5 · 어깨49"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Garment Dyed Field Half Zip Sweatshirts",
+      "name_ko": "가먼트 다이드 필드 하프집 스웨트셔츠",
+      "code": "N26FH056",
+      "cat": "스웨트",
+      "yen": 27500,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8911/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BEIGE / S",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / XL",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "ASPHALT GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "ASPHALT GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "ASPHALT GRAY / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 100%",
+      "it": "sweat",
+      "ms": [
+        [
+          "S",
+          "총장66 · 가슴62 · 어깨56 · 소매55.5"
+        ],
+        [
+          "M",
+          "총장68 · 가슴64 · 어깨58 · 소매57.5"
+        ],
+        [
+          "L",
+          "총장70 · 가슴66 · 어깨60 · 소매60"
+        ],
+        [
+          "XL",
+          "총장72 · 가슴68 · 어깨62 · 소매61.5"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69d76294a104f.jpg",
+      "phs": "DIVERSE CITY",
+      "phu": "https://www.diverse-web.com/products/garment-dyed-field-half-zip-sweatshirts-1"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Flannel Plaid Field Shirt",
+      "name_ko": "플란넬 플래드 필드 셔츠",
+      "code": "N26FG048",
+      "cat": "셔츠",
+      "yen": 24200,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8903/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLUE / XS",
+          "ok": false
+        },
+        {
+          "s": "BLUE / S",
+          "ok": false
+        },
+        {
+          "s": "BLUE / M",
+          "ok": true
+        },
+        {
+          "s": "BLUE / L",
+          "ok": true
+        },
+        {
+          "s": "BLUE / XL",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / XS",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 100%",
+      "it": "shirt",
+      "ms": [
+        [
+          "XS",
+          "총장74 · 가슴59 · 어깨52 · 소매56"
+        ],
+        [
+          "S",
+          "총장76 · 가슴61.5 · 어깨54 · 소매58"
+        ],
+        [
+          "M",
+          "총장78 · 가슴64 · 어깨56 · 소매60"
+        ],
+        [
+          "L",
+          "총장80 · 가슴66.5 · 어깨58 · 소매62"
+        ],
+        [
+          "XL",
+          "총장82 · 가슴69 · 어깨60 · 소매64"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Corduroy Wide Straight Field Pants",
+      "name_ko": "코듀로이 와이드 스트레이트 필드 팬츠",
+      "code": "N26FC052",
+      "cat": "팬츠",
+      "yen": 29700,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8907/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "WS",
+        "WM",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "TAUPE / WS",
+          "ok": true
+        },
+        {
+          "s": "TAUPE / WM",
+          "ok": true
+        },
+        {
+          "s": "TAUPE / 30",
+          "ok": false
+        },
+        {
+          "s": "TAUPE / 32",
+          "ok": false
+        },
+        {
+          "s": "TAUPE / 34",
+          "ok": true
+        },
+        {
+          "s": "TAUPE / 36",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / WS",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / WM",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / 30",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 32",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 34",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 36",
+          "ok": false
+        },
+        {
+          "s": "BLACK / WS",
+          "ok": false
+        },
+        {
+          "s": "BLACK / WM",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 30",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 32",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 34",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 100%",
+      "it": "trousers",
+      "ms": [
+        [
+          "WS",
+          "허리71 · 밑위30 · 인심69.5 · 밑단25"
+        ],
+        [
+          "WM",
+          "허리75 · 밑위31 · 인심71.5 · 밑단26"
+        ],
+        [
+          "30",
+          "허리79 · 밑위32 · 인심67.6 · 밑단27"
+        ],
+        [
+          "32",
+          "허리84 · 밑위33 · 인심69.6 · 밑단28"
+        ],
+        [
+          "34",
+          "허리89 · 밑위34 · 인심71.6 · 밑단29"
+        ],
+        [
+          "36",
+          "허리94 · 밑위35 · 인심73.6 · 밑단30"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VNFP-P4502_046_03_269acbe4-6bd1-427f-bb8c-d0f0ddfe1c48.jpg",
+      "phs": "COVERCHORD",
+      "phu": "https://coverchord.com/products/vnfp-p4502"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Ripstop Field Cargo Pants",
+      "name_ko": "립스톱 필드 카고 팬츠",
+      "code": "N25FC067",
+      "cat": "팬츠",
+      "yen": 33000,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8947/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "WS",
+        "WM",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "OLIVE / WS",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / WM",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 30",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 32",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 34",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 36",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / WS",
+          "ok": false
+        },
+        {
+          "s": "ASPHALT GRAY / WM",
+          "ok": false
+        },
+        {
+          "s": "ASPHALT GRAY / 30",
+          "ok": false
+        },
+        {
+          "s": "ASPHALT GRAY / 32",
+          "ok": false
+        },
+        {
+          "s": "ASPHALT GRAY / 34",
+          "ok": false
+        },
+        {
+          "s": "ASPHALT GRAY / 36",
+          "ok": true
+        },
+        {
+          "s": "BLACK / WS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / WM",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 30",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 32",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 34",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 36",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 50%, 나일론 50%",
+      "it": "trousers",
+      "ms": [
+        [
+          "WS",
+          "허리71 · 밑위28 · 인심70.5 · 밑단24"
+        ],
+        [
+          "WM",
+          "허리75 · 밑위29 · 인심72.5 · 밑단25"
+        ],
+        [
+          "30",
+          "허리79 · 밑위31 · 인심68.2 · 밑단25"
+        ],
+        [
+          "32",
+          "허리84 · 밑위32 · 인심70.2 · 밑단26"
+        ],
+        [
+          "34",
+          "허리89 · 밑위33 · 인심72.2 · 밑단27"
+        ],
+        [
+          "36",
+          "허리94 · 밑위34 · 인심74.2 · 밑단28"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VNFP-P4504_441_01_babf7323-ed05-4e81-abb9-3fa3284ae18a.jpg",
+      "phs": "COVERCHORD",
+      "phu": "https://coverchord.com/products/vnfp-p4504"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Field Day Pack",
+      "name_ko": "필드 데이팩",
+      "code": "N25FU074",
+      "cat": "가방",
+      "yen": 25080,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8948/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "RUST / ONE",
+          "ok": false
+        },
+        {
+          "s": "ASPHALT GRAY / ONE",
+          "ok": true
+        },
+        {
+          "s": "BLACK / ONE",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "폴리에스터 100%",
+      "it": "backpack",
+      "ms": [
+        [
+          "FREE",
+          "높이44.5 · 가로32.5 · 폭16 · 23L"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "WINDSTOPPER Field Cap",
+      "name_ko": "윈드스토퍼 필드 캡",
+      "code": "N26FP070",
+      "cat": "모자",
+      "yen": 15400,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8925/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BROWN / F",
+          "ok": true
+        },
+        {
+          "s": "ASPHALT GRAY / F",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 40%, 울 38%, 폴리에스터 16%, 아크릴 3%, 레이온 2%, 나일론 1%",
+      "it": "cap",
+      "ms": [
+        [
+          "FREE",
+          "둘레59 · 높이10 · 챙5.8"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/69d769c8826a8.jpg",
+      "phs": "DIVERSE CITY",
+      "phu": "https://www.diverse-web.com/products/windstopper-field-cap-1"
+    },
+    {
+      "brand": "THE NORTH FACE PURPLE LABEL",
+      "name": "Corduroy Field Cap",
+      "name_ko": "코듀로이 필드 캡",
+      "code": "N26FP053",
+      "cat": "모자",
+      "yen": 13200,
+      "kr": null,
+      "js": "나나미카 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.nanamica.com/item/8908/",
+      "urlShop": "나나미카 공식몰",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BEIGE / F",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / F",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / F",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 100%",
+      "it": "cap",
+      "ms": [
+        [
+          "FREE",
+          "둘레53~62 · 높이11 · 챙7.5"
+        ]
+      ],
+      "spSrc": "나나미카 공식몰",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VNFP-H4501_018_01_787f5ffd-05c9-4b40-91ab-3308aa321639.jpg",
+      "phs": "COVERCHORD",
+      "phu": "https://coverchord.com/products/vnfp-h4501"
+    },
+    {
+      "brand": "ASICS",
+      "name": "GEL-TRANSCEND FJ",
+      "name_ko": "젤 트랜센드 FJ",
+      "code": "CC-GEL-TRANSCEND-FJ",
+      "cat": "신발",
+      "yen": 19800,
+      "kr": 189000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vac-f4512",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "US 8",
+        "US 8.5",
+        "US 9",
+        "US 9.5",
+        "US 10",
+        "US 11",
+        "US 11.5"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "US 8",
+          "ok": true
+        },
+        {
+          "s": "US 8.5",
+          "ok": true
+        },
+        {
+          "s": "US 9",
+          "ok": true
+        },
+        {
+          "s": "US 9.5",
+          "ok": true
+        },
+        {
+          "s": "US 10",
+          "ok": true
+        },
+        {
+          "s": "US 11",
+          "ok": true
+        },
+        {
+          "s": "US 11.5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65962",
+      "krTitle": "ASICS 아식스 GEL-TRANSCEND FJ (BLACK) - ASICS | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 가죽 / 밑창 고무",
+      "it": "sneaker",
+      "krSale": 170100,
+      "krSaleAt": "2026-12-27",
+      "krSaleNote": "10% 쿠폰을 받은 가격",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VAC-F4512_019_01_4078f978-c2e1-4a0c-a6e8-59e08b3c1045.jpg",
+      "phs": "COVERCHORD"
+    },
+    {
+      "brand": "ASICS",
+      "name": "GEL-KINETIC FR",
+      "name_ko": "젤 키네틱 FR",
+      "code": "CC-GEL-KINETIC-FR",
+      "cat": "신발",
+      "yen": 19800,
+      "kr": 189000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vac-f4504",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "US 8.5",
+        "US 9",
+        "US 9.5",
+        "US 10",
+        "US 11"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "US 8.5",
+          "ok": true
+        },
+        {
+          "s": "US 9",
+          "ok": false
+        },
+        {
+          "s": "US 9.5",
+          "ok": true
+        },
+        {
+          "s": "US 10",
+          "ok": true
+        },
+        {
+          "s": "US 11",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65540",
+      "krTitle": "ASICS 아식스 GEL-KINETIC FR (PURE SILVER/BLACK COFFEE) - ASICS | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 합성 소재 / 밑창 고무",
+      "it": "sneaker",
+      "krSale": 170100,
+      "krSaleAt": "2026-12-27",
+      "krSaleNote": "10% 쿠폰을 받은 가격",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VAC-F4504_019_01_33ba727d-c943-4a9b-9e53-fdc3b0516212.jpg",
+      "phs": "COVERCHORD"
+    },
+    {
+      "brand": "ASICS",
+      "name": "US8-S GEL-SJ33",
+      "name_ko": "US8-S 젤 SJ33",
+      "code": "CC-US8-S-GEL-SJ33",
+      "cat": "신발",
+      "yen": 24200,
+      "kr": 209000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vac-f4506",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "US 8",
+        "US 8.5",
+        "US 9",
+        "US 9.5",
+        "US 10",
+        "US 11",
+        "US 11.5"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "US 8",
+          "ok": true
+        },
+        {
+          "s": "US 8.5",
+          "ok": true
+        },
+        {
+          "s": "US 9",
+          "ok": true
+        },
+        {
+          "s": "US 9.5",
+          "ok": true
+        },
+        {
+          "s": "US 10",
+          "ok": true
+        },
+        {
+          "s": "US 11",
+          "ok": true
+        },
+        {
+          "s": "US 11.5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63913",
+      "krTitle": "ASICS 아식스 US8-S GEL-SJ33 (BLACK COFFEE/ORANGE LILY) - ASICS | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 메시, 합성 소재 / 밑창 고무",
+      "it": "sneaker",
+      "krSale": 188100,
+      "krSaleAt": "2026-12-27",
+      "krSaleNote": "10% 쿠폰을 받은 가격",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VAC-F4506_740_01_152358f1-2006-4f86-a750-51b91af0780e.jpg",
+      "phs": "COVERCHORD"
+    },
+    {
+      "brand": "ASICS",
+      "name": "GEL-SD-LYTE",
+      "name_ko": "젤 SD 라이트",
+      "code": "CC-GEL-SD-LYTE",
+      "cat": "신발",
+      "yen": 20900,
+      "kr": 189000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vac-f4517",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "US 8.5",
+        "US 9",
+        "US 9.5",
+        "US 10"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "US 8.5",
+          "ok": true
+        },
+        {
+          "s": "US 9",
+          "ok": false
+        },
+        {
+          "s": "US 9.5",
+          "ok": true
+        },
+        {
+          "s": "US 10",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26359",
+      "krTitle": "GEL-SD-LYTE (WHITE/BLACK)",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 메시, 인조 가죽 / 밑창 고무",
+      "it": "sneaker",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VAC-F4517_054_01_5645580a-8477-4ae8-ab6d-2f6e45b11037.jpg",
+      "phs": "COVERCHORD"
+    },
+    {
+      "brand": "ASICS",
+      "name": "GEL-KAYANO 14",
+      "name_ko": "젤 카야노 14",
+      "code": "CC-GEL-KAYANO-14",
+      "cat": "신발",
+      "yen": 22000,
+      "kr": 179000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vac-f4524",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "US 8",
+        "US 8.5",
+        "US 9",
+        "US 9.5",
+        "US 10",
+        "US 11",
+        "US 11.5"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "US 8",
+          "ok": true
+        },
+        {
+          "s": "US 8.5",
+          "ok": false
+        },
+        {
+          "s": "US 9",
+          "ok": true
+        },
+        {
+          "s": "US 9.5",
+          "ok": false
+        },
+        {
+          "s": "US 10",
+          "ok": false
+        },
+        {
+          "s": "US 11",
+          "ok": false
+        },
+        {
+          "s": "US 11.5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26358",
+      "krTitle": "GEL-KAYANO 14 (CREAM/BLUE COAST)",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 메시, 인조 가죽 / 밑창 고무",
+      "it": "sneaker",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VAC-F4524_379_01.jpg",
+      "phs": "COVERCHORD"
+    },
+    {
+      "brand": "ASICS",
+      "name": "GEL-KAYANO 12.1",
+      "name_ko": "젤 카야노 12.1",
+      "code": "CC-GEL-KAYANO-12-1",
+      "cat": "신발",
+      "yen": 26400,
+      "kr": 209000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "jsrc": "CC",
+      "url": "https://coverchord.com/products/vac-f4519",
+      "urlShop": "COVERCHORD",
+      "sz": [
+        "US 8.5",
+        "US 9",
+        "US 9.5",
+        "US 10",
+        "US 11"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "US 8.5",
+          "ok": false
+        },
+        {
+          "s": "US 9",
+          "ok": true
+        },
+        {
+          "s": "US 9.5",
+          "ok": true
+        },
+        {
+          "s": "US 10",
+          "ok": true
+        },
+        {
+          "s": "US 11",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "ksrc": "IA",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65539",
+      "krTitle": "ASICS 아식스 GEL-KAYANO 12.1 (WHITE/PURE SILVER) - ASICS | IAMSHOP-ONLINE",
+      "checkedAt": "2026-12-27",
+      "mat": "겉감 메시, 합성 소재 / 밑창 고무",
+      "it": "sneaker",
+      "krSale": 188100,
+      "krSaleAt": "2026-12-27",
+      "krSaleNote": "10% 쿠폰을 받은 가격",
+      "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VAC-F4519_016_01_79367128-1f73-4d1b-9f06-d42f02424325.jpg",
+      "phs": "COVERCHORD"
+    },
+    {
+      "brand": "ROTOTO",
+      "name": "RAFFY SWEAT SOCKS R LOGO",
+      "name_ko": "라피 스웨트 삭스 R 로고",
+      "code": "R1552",
+      "cat": "액세서리",
+      "yen": 2860,
+      "kr": 37000,
+      "js": "로토토 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.rototo.jp/products/r1552",
+      "urlShop": "로토토 공식몰",
+      "sz": [
+        "S(23-25cm)",
+        "M(25-27cm)",
+        "L(27-29cm)"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GOLD / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "GOLD / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "GOLD / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "BROWN / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "BROWN / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "BROWN / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "D.RED / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "D.RED / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "D.RED / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GREEN / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GREEN / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GREEN / L(27-29cm)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25740",
+      "krTitle": "RAFFY SWEAT SOCKS R LOGO (NAVY)",
+      "checkedAt": "2026-12-27",
+      "mat": "면 85%, 나일론 13%, 폴리에스터 1%, 폴리우레탄 1%",
+      "it": "socks"
+    },
+    {
+      "brand": "ROTOTO",
+      "name": "COTTON WAFFLE CREW SOCKS",
+      "name_ko": "코튼 와플 크루 삭스",
+      "code": "R1110",
+      "cat": "액세서리",
+      "yen": 2860,
+      "kr": 31000,
+      "js": "로토토 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.rototo.jp/products/r1110",
+      "urlShop": "로토토 공식몰",
+      "sz": [
+        "S(23-25cm)",
+        "M(25-27cm)",
+        "L(27-29cm)"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "D.YELLOW / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "D.YELLOW / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "D.YELLOW / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "FOREST GREEN / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "FOREST GREEN / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "FOREST GREEN / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "D.RED / S(23-25cm)",
+          "ok": false
+        },
+        {
+          "s": "D.RED / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "D.RED / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "D.BROWN / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "FADED BLUE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "FADED BLUE / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "FADED BLUE / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "SAGE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "SAGE / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "SAGE / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "RAW BEIGE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "RAW BEIGE / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "RAW BEIGE / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "D.NAVY / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "D.NAVY / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "D.NAVY / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GRAY / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GRAY / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GRAY / L(27-29cm)",
+          "ok": false
+        },
+        {
+          "s": "L.ORANGE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "L.ORANGE / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "L.ORANGE / L(27-29cm)",
+          "ok": false
+        },
+        {
+          "s": "RAW WHITE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "RAW WHITE / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "RAW WHITE / L(27-29cm)",
+          "ok": false
+        },
+        {
+          "s": "L.OLIVE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "L.OLIVE / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "L.OLIVE / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "DULL BLUE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "DULL BLUE / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "DULL BLUE / L(27-29cm)",
+          "ok": false
+        },
+        {
+          "s": "SEA GREEN / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "SEA GREEN / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "SEA GREEN / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "MUSTARD / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "MUSTARD / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "MUSTARD / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "STEEL BLUE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "STEEL BLUE / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "STEEL BLUE / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L(27-29cm)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23804",
+      "krTitle": "COTTON WAFFLE SOCKS (RAW WHITE)",
+      "checkedAt": "2026-12-27",
+      "mat": "면 94%, 폴리에스터 4%, 폴리우레탄 2%",
+      "it": "socks"
+    },
+    {
+      "brand": "ROTOTO",
+      "name": "DOUBLE FACE MINI CREW SOCKS ORGANIC COTTON",
+      "name_ko": "더블 페이스 미니 크루 삭스 오가닉 코튼",
+      "code": "R1508",
+      "cat": "액세서리",
+      "yen": 2200,
+      "kr": 28000,
+      "js": "로토토 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.rototo.jp/products/r1508",
+      "urlShop": "로토토 공식몰",
+      "sz": [
+        "S(23-25cm)",
+        "M(25-27cm)",
+        "L(27-29cm)"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "L.BLUE / S(23-25cm)",
+          "ok": false
+        },
+        {
+          "s": "L.BLUE / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "L.BLUE / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "SALMON / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "SALMON / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "SALMON / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / S(23-25cm)",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S(23-25cm)",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L(27-29cm)",
+          "ok": false
+        },
+        {
+          "s": "L.GRAY / S(23-25cm)",
+          "ok": false
+        },
+        {
+          "s": "L.GRAY / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "L.GRAY / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S(23-25cm)",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "IVORY / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "IVORY / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "IVORY / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / L(27-29cm)",
+          "ok": false
+        },
+        {
+          "s": "YELLOW / S(23-25cm)",
+          "ok": false
+        },
+        {
+          "s": "YELLOW / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "YELLOW / L(27-29cm)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25742",
+      "krTitle": "DOUBLE FACE MINI CREW SOCKS ORGANIC COTTON (NAVY)",
+      "checkedAt": "2026-12-27",
+      "mat": "면 86%, 폴리에스터 7%, 나일론 6%, 폴리우레탄 1%",
+      "it": "socks"
+    },
+    {
+      "brand": "ROTOTO",
+      "name": "COARSE RIBBED OLD SCHOOL CREW SOCKS",
+      "name_ko": "코스 리브 올드스쿨 크루 삭스",
+      "code": "R1255",
+      "cat": "액세서리",
+      "yen": 2860,
+      "kr": 33000,
+      "js": "로토토 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.rototo.jp/products/r1255",
+      "urlShop": "로토토 공식몰",
+      "sz": [
+        "S(23-25cm)",
+        "M(25-27cm)",
+        "L(27-29cm)"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GREEN/CHARCOAL / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "GREEN/CHARCOAL / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "GREEN/CHARCOAL / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY BLUE/NW GREEN / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY BLUE/NW GREEN / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "NAVY BLUE/NW GREEN / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "BORDEAUX / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "BORDEAUX / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "BORDEAUX / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "BORDEAUX/YELLOW / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "BORDEAUX/YELLOW / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "BORDEAUX/YELLOW / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "BROWN / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "BROWN / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "BROWN / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "YELLOW/PURPLE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "YELLOW/PURPLE / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "YELLOW/PURPLE / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "ECRU / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "ECRU / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "ECRU / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY/D.RED / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY/D.RED / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "NAVY/D.RED / L(27-29cm)",
+          "ok": false
+        },
+        {
+          "s": "D.GREEN / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GREEN / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GREEN / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "BLUE/ORANGE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "BLUE/ORANGE / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "BLUE/ORANGE / L(27-29cm)",
+          "ok": false
+        },
+        {
+          "s": "NAVY / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GREEN/YELLOW / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GREEN/YELLOW / M(25-27cm)",
+          "ok": true
+        },
+        {
+          "s": "D.GREEN/YELLOW / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "CHILI RED/BLUE / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "CHILI RED/BLUE / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "CHILI RED/BLUE / L(27-29cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY/YELLOW / S(23-25cm)",
+          "ok": true
+        },
+        {
+          "s": "NAVY/YELLOW / M(25-27cm)",
+          "ok": false
+        },
+        {
+          "s": "NAVY/YELLOW / L(27-29cm)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23801",
+      "krTitle": "COARSE RIBBED SOCKS (YELLOW/PURPLE)",
+      "checkedAt": "2026-12-27",
+      "mat": "면 73%, 아크릴 12%, 폴리에스터 12%, 폴리우레탄 3%",
+      "it": "socks"
+    },
+    {
+      "brand": "ROTOTO",
+      "name": "ALPACA BOUCLE SHORT MUFFLER",
+      "name_ko": "알파카 부클레 숏 머플러",
+      "code": "R5152",
+      "cat": "액세서리",
+      "yen": 11000,
+      "kr": 130000,
+      "js": "로토토 일본 공식몰 정가 (세금 포함)",
+      "jsrc": null,
+      "url": "https://www.rototo.jp/products/r5152",
+      "urlShop": "로토토 공식몰",
+      "sz": [
+        "FREE"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "GRAYGE",
+          "ok": true
+        },
+        {
+          "s": "D.PINK",
+          "ok": true
+        },
+        {
+          "s": "L.YELLOW",
+          "ok": true
+        },
+        {
+          "s": "VINTAGE GOLD",
+          "ok": true
+        },
+        {
+          "s": "SMOKE BLUE",
+          "ok": true
+        },
+        {
+          "s": "D.GRAY",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25735",
+      "krTitle": "ALPACA BOUCLE SHORT MUFFLER (D.PINK)",
+      "checkedAt": "2026-12-27",
+      "mat": "알파카 65%, 나일론 19%, 울 16%",
+      "it": "scarf",
+      "ms": [
+        [
+          "FREE",
+          "길이85 · 폭20"
+        ]
+      ],
+      "spSrc": "로토토 공식몰"
+    },
+    {
+      "brand": "KANEMASA PHIL.",
+      "name": "46G Artisan L/S Shirt",
+      "name_ko": "46G 아티산 셔츠",
+      "code": "KM26A-018",
+      "cat": "셔츠",
+      "yen": 31900,
+      "kr": 403000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "jsrc": "DV",
+      "url": "https://www.diverse-web.com/products/46g-artisan-l-s-shirt-3",
+      "urlShop": "DIVERSE CITY",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "SAX DYE / S",
+          "ok": false
+        },
+        {
+          "s": "SAX DYE / M",
+          "ok": false
+        },
+        {
+          "s": "SAX DYE / L",
+          "ok": true
+        },
+        {
+          "s": "SAX DYE / XL",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL DYE / S",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL DYE / M",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL DYE / L",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL DYE / XL",
+          "ok": false
+        },
+        {
+          "s": "BLACK DYE / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK DYE / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK DYE / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK DYE / XL",
+          "ok": false
+        },
+        {
+          "s": "PURPLE NAVY DYE / S",
+          "ok": false
+        },
+        {
+          "s": "PURPLE NAVY DYE / M",
+          "ok": false
+        },
+        {
+          "s": "PURPLE NAVY DYE / L",
+          "ok": false
+        },
+        {
+          "s": "PURPLE NAVY DYE / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "ksrc": "SS",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27468",
+      "krTitle": "ARTISAN SHIRT (SAX DYE)",
+      "checkedAt": "2026-12-27",
+      "mat": "면 100%",
+      "it": "shirt",
+      "ms": [
+        [
+          "S",
+          "총장70.5 · 가슴71 · 어깨57 · 소매58"
+        ],
+        [
+          "M",
+          "총장73 · 가슴74 · 어깨59 · 소매59"
+        ],
+        [
+          "L",
+          "총장75 · 가슴76 · 어깨61 · 소매60"
+        ],
+        [
+          "XL",
+          "총장78 · 가슴77 · 어깨63 · 소매62"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/KM26A-018_02.jpg",
+      "phs": "DIVERSE CITY"
+    },
+    {
+      "brand": "KANEMASA PHIL.",
+      "name": "46G Stripe Artisan Shirt",
+      "name_ko": "46G 스트라이프 아티산 셔츠",
+      "code": "KM26A-018A",
+      "cat": "셔츠",
+      "yen": 35200,
+      "kr": null,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "jsrc": "DV",
+      "url": "https://www.diverse-web.com/products/46g-stripe-artisan-shirt-1",
+      "urlShop": "DIVERSE CITY",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "WHITE BLUE DYE / S",
+          "ok": false
+        },
+        {
+          "s": "WHITE BLUE DYE / M",
+          "ok": false
+        },
+        {
+          "s": "WHITE BLUE DYE / L",
+          "ok": true
+        },
+        {
+          "s": "WHITE BLUE DYE / XL",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL BLACK DYE / S",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL BLACK DYE / M",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL BLACK DYE / L",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL BLACK DYE / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 100%",
+      "it": "shirt",
+      "ms": [
+        [
+          "S",
+          "총장68 · 가슴70 · 어깨55.5 · 소매56"
+        ],
+        [
+          "M",
+          "총장72 · 가슴72 · 어깨58 · 소매56"
+        ],
+        [
+          "L",
+          "총장74 · 가슴76 · 어깨60 · 소매59"
+        ],
+        [
+          "XL",
+          "총장75 · 가슴78 · 어깨62 · 소매61"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/KM26A-018A_01.jpg",
+      "phs": "DIVERSE CITY"
+    },
+    {
+      "brand": "KANEMASA PHIL.",
+      "name": "36G Trousers",
+      "name_ko": "36G 트라우저",
+      "code": "SK26A-020A",
+      "cat": "팬츠",
+      "yen": 42900,
+      "kr": null,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "jsrc": "DV",
+      "url": "https://www.diverse-web.com/products/36g-trousers-1",
+      "urlShop": "DIVERSE CITY",
+      "sz": [
+        "S",
+        "M",
+        "L"
+      ],
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-27",
+      "jpStock": [
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BROWN / S",
+          "ok": true
+        },
+        {
+          "s": "BROWN / M",
+          "ok": true
+        },
+        {
+          "s": "BROWN / L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-27",
+      "mat": "면 78%, 나일론 19%, 폴리우레탄 3%",
+      "it": "trousers",
+      "ms": [
+        [
+          "S",
+          "허리71 · 인심70.5 · 허벅지36 · 밑단26"
+        ],
+        [
+          "M",
+          "허리74 · 인심72 · 허벅지37 · 밑단26.5"
+        ],
+        [
+          "L",
+          "허리79 · 인심74 · 허벅지39.5 · 밑단27.5"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/kanemasa-SK26A-020A-1.jpg",
+      "phs": "DIVERSE CITY"
     }
   ],
   "checkedFrom": "2026-11-18"
