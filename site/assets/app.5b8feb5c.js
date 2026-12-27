@@ -1006,6 +1006,7 @@ function home(scrollTo){
   h += '<div class="howc" aria-label="계산 방법"><span><b>한국가</b>편집샵(할인 포함)·공식몰 직배송·KREAM 중 싼 쪽</span><span><b>일본가</b>소비세 10%를 돌려받은 값</span><span><b>진짜 절약</b>$800 넘으면 관세까지 뺀 값</span></div>';
   h += '<p class="trust-line">평균 <b>' + avgAll + '% 절약</b> · 구매대행가 제외</p>';
   h += '<div id="res">' + resultsHtml() + '</div></div>';
+  h += '<a class="trip-link" href="#/trip"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="8" width="22" height="20" rx="4"/><path d="M12 8V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M10 8v20M22 8v20M10 28v2M22 28v2"/></svg><span id="tripHint">' + tripHint(cartSummary()) + '</span><strong>내 여행 보기 →</strong></a>';
   h += dropHtml();
   h += recentHtml(2, false);
   h += '</div>';
@@ -2388,9 +2389,15 @@ function homeCartInner(){
   }).join('') + (s.its.length > 3 ? '<button type="button" class="hcart-more" data-open-cart="1">+' + (s.its.length - 3) + '개 더 보기</button>' : '');
   return '<div class="hcart-top"><div class="hcart-l"><div class="hcart-ttl">' + s.its.length + '개 담음 · <span class="hcart-save">' + saveTxt + '</span></div><p class="hcart-desc">살 수 있는 일본 매장과 $800 면세 한도를 함께 확인할 수 있어요.</p></div><button type="button" class="hcart-btn" data-open-cart="1">쇼핑 리스트 열기</button><button type="button" class="hcart-btn snd" data-sharecart="1">친구에게 보내기</button></div><div class="hcart-list">' + preview + '</div>' + zoneBox(s.its);
 }
+function tripHint(s){
+  return s.its.length
+    ? '<b>쇼핑 리스트에 ' + s.its.length + '개 담았어요</b><small>도시별 취급 매장과 예상 세금을 확인해 보세요.</small>'
+    : '<b>일본에서 어디로 쇼핑을 갈까요?</b><small>상품을 쇼핑 리스트에 담으면 취급 매장을 동네별로 모아 볼 수 있어요.</small>';
+}
 function drawCartBtn(){
   var fb = document.getElementById('cartFab');
   var s = cartSummary();
+  var hint = document.getElementById('tripHint'); if (hint) hint.innerHTML = tripHint(s);
   if (fb) {
     fb.hidden = !s.its.length;
     fb.innerHTML = '<span class="cn">' + s.its.length + '</span><span>내 쇼핑 리스트</span>' + (s.nKr ? '<b>' + (s.real >= 0 ? '진짜 절약 ' + fmt(s.real) + '원' : fmt(-s.real) + '원 손해') + '</b>' : '');
