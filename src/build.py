@@ -321,7 +321,8 @@ def collect_catimg() -> dict[str, str]:
             ext = f.suffix.lstrip(".").lower()
             stem = f.stem
             if ext in {"jpg", "jpeg", "webp", "png"} and stem:
-                catimg[stem] = f"img/cat/{f.name}"
+                # 그림은 브라우저가 1년 기억하므로, 고치면 주소가 바뀌게 한다
+                catimg[stem] = f"img/cat/{f.name}?v={hashlib.sha256(f.read_bytes()).hexdigest()[:8]}"
     return catimg
 
 
