@@ -2,7 +2,7 @@
    모두 코드로 직접 그린다(사진·외부 그림·소리 없음). 켜는 조건은 template.html 머리의 짧은 코드가 정한다. */
 (function () {
   var API = window.__jpIntro = window.__jpIntro || {}, root = document.documentElement;
-  var END = 5000, FROM = 1900, SPEED = (END - FROM) / 1280 /* 글자가 좁혀 들어오는 장면부터 약 1.3초, 사라지는 0.2초를 더해 1.5초 */, NIGHT = [9, 7, 20], done = false, t0 = 0, held = 0, W, H, D, L, S, box, cv, c, cap, skip;
+  var END = 5000, FROM = 0, SPEED = 1 /* 처음부터 제 속도로 약 5초. 줄일 때는 FROM(시작 장면)과 SPEED(빠르기)를 바꾼다 */, NIGHT = [9, 7, 20], done = false, t0 = 0, held = 0, W, H, D, L, S, box, cv, c, cap, skip;
   function clamp(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
   function seg(t, a, b) { return clamp((t - a) / (b - a)); }
   function out(x) { return 1 - Math.pow(1 - x, 3); }
