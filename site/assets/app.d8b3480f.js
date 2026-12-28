@@ -1144,7 +1144,8 @@ function brandPage(b, keepScroll){
   var bpCur = bpSorts.some(function(x){ return x[0] === S.bpSort; }) ? S.bpSort : 'pct';
   var bpCurT = bpSorts.filter(function(x){ return x[0] === bpCur; })[0][1];
   var fIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>';
-  h += '<div class="rk-bar sr-bar">' +
+  /* 상품이 3개 이하면 한눈에 보이므로 정렬·필터 줄을 두지 않는다 */
+  if (allItems.length > 3 || picks.length) h += '<div class="rk-bar sr-bar">' +
     (compared.length
       ? '<div class="seg rk-sseg" role="group" aria-label="정렬">' + bpSorts.map(function(x){ return '<button type="button" data-bpsort="' + x[0] + '" aria-pressed="' + (x[0] === bpCur) + '" class="' + (x[0] === bpCur ? 'on' : '') + '">' + x[1] + '</button>'; }).join('') + '</div>' +
         '<label class="rk-sort"><span aria-hidden="true">' + bpCurT + '</span><select data-bpsort-sel="1" aria-label="정렬">' + bpSorts.map(function(x){ return '<option value="' + x[0] + '"' + (x[0] === bpCur ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label>'
@@ -2275,7 +2276,7 @@ function searchPage(q, keepScroll){
   S.q = q;
   var r0 = searchRes() || [], r = r0.filter(passSearch).sort(function(a, b){ return (b.both?1:0)-(a.both?1:0) || sortF(a, b); });
   var both = r.filter(function(d){ return d.both; }), win = both.filter(jpDeal);
-  var nearN = both.filter(function(d){ return priceSide(d.krb, d.jpc) === 'near'; }).length, domesticN = both.filter(koreaPick).length;
+  var nearN = both.filter(function(d){ return priceSide(d.krb, d.jpc) === 'near'; }).length, domesticN = both.filter(function(d){ return passSrSide(d, 'kr'); }).length; /* 필터 안의 「한국이 저렴」과 같은 기준으로 센다 */
   var keys = []; r.forEach(function(d){ if (keys.indexOf(d.brand) === -1) keys.push(d.brand); });
   var picks = srFilterPicks();
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button>';
@@ -3164,6 +3165,25 @@ document.addEventListener('keydown', function(e){
 });
 window.addEventListener('hashchange', function(){ var d = document.getElementById('cartDrawer'); if (d) d.classList.remove('open'); });
 window.addEventListener('popstate', function(){ var d = document.getElementById('cartDrawer'); if (d) d.classList.remove('open'); });
+/* 휴대폰 필터 창: 열 때 방문 기록을 하나 더해, 뒤로 가기를 누르면 화면을 떠나지 않고 창만 닫힌다(고른 조건은 그대로).
+   버튼으로 닫으면 그 기록을 바로 지워, 다음 뒤로 가기는 한 번에 이전 화면으로 간다. PC 의 펼침 칸에는 쓰지 않는다 */
+var sheetHist = false;
+function sheetOpen(){ return !!(S.srFOpen || S.bpFOpen || S.rkFOpen); }
+function sheetSync(){
+  var top = !!(history.state && history.state.kkS);
+  if (sheetOpen()) {
+    if (!sheetHist && window.matchMedia && matchMedia('(max-width:760px)').matches) { try { history.pushState({kkN: S.navDepth || 0, kkS: 1}, ''); sheetHist = true; } catch (e) {} }
+  } else if (sheetHist) { sheetHist = false; if (top) history.back(); }
+}
+document.addEventListener('click', function(){ setTimeout(sheetSync, 0); });
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setTimeout(sheetSync, 0); });
+window.addEventListener('popstate', function(){
+  if (!sheetHist || (history.state && history.state.kkS)) return;
+  sheetHist = false; if (!sheetOpen()) return;
+  var y = window.scrollY, sr = S.srFOpen, bp = S.bpFOpen && BSLUG[S.bpSlug]; S.srFOpen = S.bpFOpen = S.rkFOpen = false;
+  if (sr) searchPage(S.q, true); else if (bp) brandPage(bp, true); else home();
+  window.scrollTo({top: y, behavior: 'instant'});
+});
 drawCartBtn(); drawFavNav();
 
 /* ===== 현지 소식: 매장에서 봤어요 · 물어보기 · 답글 · 신고 (supabase/local-notes.sql) =====
