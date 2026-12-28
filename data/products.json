@@ -762,7 +762,9 @@
       },
       "url": "https://www.beams.co.jp/en/item/beams/pants/11243652611/",
       "urlShop": "BEAMS",
-      "jpCheckedAt": "2026-12-22"
+      "jpCheckedAt": "2026-12-22",
+      "mat": "면 100% (9oz 백 사틴)",
+      "spSrc": "오어슬로우 공식"
     },
     {
       "brand": "orSlow",
@@ -782,7 +784,9 @@
       },
       "url": "https://pridestudy.com/SHOP/109475/158602/list.html",
       "urlShop": "O.L.D",
-      "jpCheckedAt": "2026-12-22"
+      "jpCheckedAt": "2026-12-22",
+      "mat": "면 100% (13.7oz 셀비지 데님)",
+      "spSrc": "오어슬로우 공식"
     },
     {
       "brand": "orSlow",
@@ -838,7 +842,9 @@
       "urlShop": "O.L.D",
       "jpCheckedAt": "2026-12-22",
       "checkedAt": "2026-12-27",
-      "krSoldOut": true
+      "krSoldOut": true,
+      "mat": "면 100% (13.5oz 블랙 데님)",
+      "spSrc": "오어슬로우 공식"
     },
     {
       "brand": "PORTER",
@@ -1053,7 +1059,9 @@
       "jpStockAt": "2026-12-28",
       "jpSoldOut": false,
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "면 100% (12oz 셀비지 데님)",
+      "spSrc": "웨어하우스 공식몰"
     },
     {
       "brand": "WAREHOUSE",
@@ -1159,7 +1167,9 @@
       "ksrc": "SP",
       "it": "jeans",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "면 100% (12oz 셀비지 데님)",
+      "spSrc": "웨어하우스 공식몰"
     },
     {
       "brand": "WAREHOUSE",
@@ -1173,7 +1183,9 @@
       "ksrc": "SP",
       "it": "flight",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "겉감 면 100% (정글 클로스) / 안감 알파카 울 파일 / 리브 울 100%",
+      "spSrc": "웨어하우스 공식몰"
     },
     {
       "brand": "WAREHOUSE",
@@ -1187,7 +1199,9 @@
       "ksrc": "SP",
       "it": "tee",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "면 100% (12수 천축)",
+      "spSrc": "웨어하우스 공식몰"
     },
     {
       "brand": "WAREHOUSE",
@@ -1201,7 +1215,9 @@
       "ksrc": "SP",
       "it": "tee",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "면 100% (12수 천축)",
+      "spSrc": "웨어하우스 공식몰"
     },
     {
       "brand": "WAREHOUSE",
@@ -1253,7 +1269,9 @@
       "js": "라쿠텐 정식 취급점",
       "it": "jeans",
       "jpCheckedAt": "2026-12-23",
-      "rare": "2020년에 나온 25주년 한정판이라 지금은 새 상품을 구하기 어려울 수 있어요."
+      "rare": "2020년에 나온 25주년 한정판이라 지금은 새 상품을 구하기 어려울 수 있어요.",
+      "mat": "면 100% (13.5oz 배너 셀비지 데님)",
+      "spSrc": "웨어하우스 공식몰"
     },
     {
       "brand": "WAREHOUSE",
@@ -1265,7 +1283,9 @@
       "js": "라쿠텐 정식 취급점",
       "it": "jeans",
       "jpCheckedAt": "2026-12-23",
-      "rare": "2020년에 나온 25주년 한정판이라 지금은 새 상품을 구하기 어려울 수 있어요."
+      "rare": "2020년에 나온 25주년 한정판이라 지금은 새 상품을 구하기 어려울 수 있어요.",
+      "mat": "면 100% (WWII 대전 셀비지 데님)",
+      "spSrc": "웨어하우스 공식몰"
     },
     {
       "brand": "WAREHOUSE",
@@ -1355,7 +1375,9 @@
       ],
       "jpStockAt": "2026-12-28",
       "jpSoldOut": true,
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "mat": "면 100% (셀비지 라이트 데님)",
+      "spSrc": "웨어하우스 공식몰"
     },
     {
       "brand": "WAREHOUSE",
@@ -1404,7 +1426,9 @@
       "jpStockAt": "2026-12-28",
       "jpSoldOut": false,
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "면 100% (12oz 셀비지 데님)",
+      "spSrc": "웨어하우스 공식몰"
     },
     {
       "brand": "FULLCOUNT",
@@ -3011,7 +3035,9 @@
       "kr": null,
       "js": "일본 취급점 판매가 (세금 포함)",
       "it": "flight",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "겉감 면 100% (헤비 백 사틴) / 안감 나일론 파일 / 리브 울 100%",
+      "spSrc": "버즈릭슨 공식"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -3022,7 +3048,9 @@
       "kr": null,
       "js": "일본 취급점 판매가 (세금 포함)",
       "it": "flight",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "겉감 면 100% (헤비 백 사틴) / 안감 나일론 파일 / 리브 울 100%",
+      "spSrc": "버즈릭슨 공식"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -3033,7 +3061,9 @@
       "kr": null,
       "js": "일본 취급점 판매가 (세금 포함)",
       "it": "flight",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "겉감·안감 면 100% (정글 클로스) / 리브 울 100%",
+      "spSrc": "버즈릭슨 공식"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -3045,7 +3075,9 @@
       "js": "일본 취급점 판매가 (세금 포함)",
       "it": "jacket",
       "jpCheckedAt": "2026-12-23",
-      "note": "공식몰에서는 더 이상 팔지 않아요. 취급점마다 가격이 184,800엔에서 198,000엔까지 다를 수 있어요."
+      "note": "공식몰에서는 더 이상 팔지 않아요. 취급점마다 가격이 184,800엔에서 198,000엔까지 다를 수 있어요.",
+      "mat": "겉감 말가죽 (호스하이드) / 안감 면 / 리브 울 100%",
+      "spSrc": "버즈릭슨 공식"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -5359,7 +5391,9 @@
       "krSaleAt": "2026-12-28",
       "krSoldOut": true,
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "나일론 77%, 폴리에스터 15%, 폴리우레탄 8% (아쿠아키네시스)",
+      "spSrc": "DIVERSE CITY"
     },
     {
       "brand": "TEATORA",
@@ -5403,7 +5437,8 @@
       "krSaleAt": "2026-12-28",
       "krSoldOut": true,
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "나일론 77%, 폴리에스터 15%, 폴리우레탄 8% (아쿠아키네시스)"
     },
     {
       "brand": "REMI RELIEF",
@@ -5703,7 +5738,8 @@
       ],
       "jpStockAt": "2026-12-28",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "갑피 소가죽 스웨이드 / 밑창 고무"
     },
     {
       "brand": "KAMIYA",
@@ -5806,7 +5842,8 @@
       ],
       "jpStockAt": "2026-12-28",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "갑피 면 100% (캔버스) / 밑창 고무"
     },
     {
       "brand": "KAMIYA",
@@ -5859,7 +5896,8 @@
       ],
       "jpStockAt": "2026-12-28",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "갑피 면 캔버스 / 밑창 고무"
     },
     {
       "brand": "KAMIYA",
@@ -8283,7 +8321,8 @@
         }
       ],
       "jpStockAt": "2026-12-28",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "mat": "면 60%, 나일론 40% (그로그랭)"
     },
     {
       "brand": "SOUTH2 WEST8",
@@ -8892,7 +8931,8 @@
       ],
       "jpStockAt": "2026-12-28",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "레이온 100%"
     },
     {
       "brand": "VISVIM",
@@ -8935,7 +8975,8 @@
       ],
       "jpStockAt": "2026-12-28",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "면 100% (13oz 셀비지 데님)"
     },
     {
       "brand": "VISVIM",
@@ -9360,7 +9401,8 @@
       ],
       "jpStockAt": "2026-12-28",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "갑피 면 캔버스 / 안감 가죽 / 인솔 코르크 / 밑창 비브람 고무"
     },
     {
       "brand": "VISVIM",
@@ -9397,7 +9439,8 @@
         }
       ],
       "jpStockAt": "2026-12-28",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "mat": "면 100%"
     },
     {
       "brand": "VISVIM",
@@ -9630,7 +9673,8 @@
       "jpFrom": "2026-12-24",
       "krSale": 376000,
       "krSaleAt": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "면 83%, 나일론 17%"
     },
     {
       "brand": "VISVIM",
@@ -9687,7 +9731,8 @@
       "jpFrom": "2026-12-24",
       "krSale": 4080000,
       "krSaleAt": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "면 100% (3L 라미네이트)"
     },
     {
       "brand": "VISVIM",
@@ -9731,7 +9776,8 @@
       "jpStockAt": "2026-12-28",
       "jpFrom": "2026-12-24",
       "krSoldOut": true,
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "겉감 나일론 58%, 면 42% / 충전재 화이트 구스 다운 93%, 깃털 7%"
     },
     {
       "brand": "VISVIM",
@@ -9852,7 +9898,8 @@
       "jpFrom": "2026-12-24",
       "krSale": 880000,
       "krSaleAt": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "레이온 100%"
     },
     {
       "brand": "VISVIM",
@@ -11131,7 +11178,8 @@
         }
       ],
       "jpStockAt": "2026-12-28",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "mat": "겉감 나일론 100% (더미작스 3L)"
     },
     {
       "brand": "DESCENTE ALLTERRAIN",
@@ -12290,7 +12338,8 @@
       "krTitle": "CORPORATE TRACK SUIT - SET (BLACK)",
       "checkedAt": "2026-12-28",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "폴리에스터 100%"
     },
     {
       "brand": "GRAPHPAPER",
@@ -15071,7 +15120,8 @@
         }
       ],
       "jpStockAt": "2026-12-28",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "mat": "폴리에스터 100% (마이크로 플리스)"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -17911,7 +17961,8 @@
       "krSaleAt": "2026-12-28",
       "krTitle": "CORPORATE PRINTED S/S TEE \"MS\" (WHITE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "면 100% (6.2oz)"
     },
     {
       "brand": "FRESH SERVICE",
@@ -19474,7 +19525,8 @@
       "krSaleAt": "2026-12-28",
       "krTitle": "LIGHT OZ MOCK NECK SWEAT (WHITE)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "면 100%"
     },
     {
       "brand": "FRESH SERVICE",
@@ -22783,7 +22835,8 @@
       "krTitle": "UTILITY BAKER PANTS (GREEN TAN)",
       "krSoldOut": true,
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "면 100%"
     },
     {
       "brand": "NANAMICA",
@@ -23238,7 +23291,8 @@
       "krSaleAt": "2026-12-28",
       "krTitle": "JUNGLE FATIGUE PANTS (BLACK)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "면 100% (스빈 코튼 웨더)"
     },
     {
       "brand": "REFOMED",
@@ -23962,7 +24016,8 @@
         }
       ],
       "jpStockAt": "2026-12-28",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "mat": "겉감 울 68%, 면 32% / 안감 큐프로 50%, 면 50%"
     },
     {
       "brand": "GRAPHPAPER",
@@ -24023,7 +24078,8 @@
       "jpStockAt": "2026-12-28",
       "krTitle": "PUMA FOR GRAPHPAPER H-STREET (BROWN)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "갑피 합성섬유·천연가죽 / 중창 EVA / 밑창 고무"
     },
     {
       "brand": "GRAPHPAPER",
@@ -24090,7 +24146,8 @@
       "jpStockAt": "2026-12-28",
       "krTitle": "REPRODUCTION OF FOUND FOR GP RUSSIAN MILITARY TRAINER (GRAY)",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "갑피 이탈리아 스웨이드·소가죽 / 중창 EVA / 밑창 천연고무"
     },
     {
       "brand": "GRAPHPAPER",
@@ -24204,7 +24261,8 @@
       "krSale": 117600,
       "krSaleAt": "2026-12-28",
       "jpFrom": "2026-12-24",
-      "krFrom": "2026-12-24"
+      "krFrom": "2026-12-24",
+      "mat": "폴리에스터 100%"
     },
     {
       "brand": "YOKO SAKAMOTO",
@@ -30390,7 +30448,9 @@
       "js": "HINOYA (일본 편집샵) 세금 포함가",
       "jsrc": "HN",
       "it": "jeans",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "면 100% (12oz 리사이클 코튼 데님)",
+      "spSrc": "아이언하트 공식"
     },
     {
       "brand": "IRON HEART",
@@ -30650,7 +30710,9 @@
       "js": "HINOYA (일본 편집샵) 세금 포함가",
       "jsrc": "HN",
       "it": "jeans",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "면 100% (10oz 네프 데님)",
+      "spSrc": "아이언하트 공식"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -30670,7 +30732,11 @@
         "d": "2026-12-27",
         "s": 0
       },
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "면 100% (코튼 트윌)",
+      "spSrc": "더 리얼 맥코이 공식몰",
+      "url": "https://therealmccoys.jp/products/ma23001/140-nvy",
+      "urlShop": "더 리얼 맥코이 공식몰"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -30690,7 +30756,11 @@
         "d": "2026-12-27",
         "s": 0
       },
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "면 100% (코튼 트윌)",
+      "spSrc": "더 리얼 맥코이 공식몰",
+      "url": "https://therealmccoys.jp/products/ma23001/090-red",
+      "urlShop": "더 리얼 맥코이 공식몰"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -30710,7 +30780,11 @@
         "d": "2026-12-27",
         "s": 0
       },
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "면 100% (코튼 트윌)",
+      "spSrc": "더 리얼 맥코이 공식몰",
+      "url": "https://therealmccoys.jp/products/ma23001/040-khk",
+      "urlShop": "더 리얼 맥코이 공식몰"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -30731,7 +30805,9 @@
         "d": "2026-12-27",
         "s": 0
       },
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "면 100% (헤비웨이트 저지)",
+      "spSrc": "더 리얼 맥코이 공식몰"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -30752,7 +30828,9 @@
         "d": "2026-12-27",
         "s": 0
       },
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "면 100% (헤비웨이트 저지)",
+      "spSrc": "더 리얼 맥코이 공식몰"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -30773,7 +30851,9 @@
         "d": "2026-12-27",
         "s": 0
       },
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "면 100% (헤비웨이트 저지)",
+      "spSrc": "더 리얼 맥코이 공식몰"
     },
     {
       "brand": "MOONSTAR",
@@ -30795,7 +30875,9 @@
         "s": 0
       },
       "jpCheckedAt": "2026-12-23",
-      "note": "색상에 따라 가격이 달라요. 위 가격은 다크 블루·다크 그린·베이지 멀티 기준이고, 화이트·다크 네이비는 12,100엔이에요."
+      "note": "색상에 따라 가격이 달라요. 위 가격은 다크 블루·다크 그린·베이지 멀티 기준이고, 화이트·다크 네이비는 12,100엔이에요.",
+      "mat": "갑피 면 캔버스 / 밑창 합성고무",
+      "spSrc": "문스타 공식몰"
     },
     {
       "brand": "MOONSTAR",
@@ -30810,7 +30892,11 @@
       "ksrc": "KM",
       "it": "sneaker",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-27",
+      "mat": "갑피 폴리에스터·인조가죽 / 밑창 고무",
+      "spSrc": "문스타 공식몰",
+      "url": "https://www.bymoonstar.jp/810s/product/beltedu.php",
+      "urlShop": "문스타 공식몰"
     },
     {
       "brand": "G-SHOCK",
@@ -30832,7 +30918,9 @@
         "s": 1
       },
       "jpCheckedAt": "2026-12-23",
-      "note": "제조사 희망가는 17,600엔이고, 일본 매장마다 할인 가격이 달라요. 위 가격은 일본 매장 판매가 기준이에요."
+      "note": "제조사 희망가는 17,600엔이고, 일본 매장마다 할인 가격이 달라요. 위 가격은 일본 매장 판매가 기준이에요.",
+      "mat": "케이스·베젤 카본·레진 / 밴드 레진 / 미네랄 유리",
+      "spSrc": "지샥 공식"
     },
     {
       "brand": "G-SHOCK",
@@ -30853,7 +30941,9 @@
         "d": "2026-12-27",
         "s": 1
       },
-      "note": "일본 매장마다 할인 가격이 달라 더 싸게 살 수도 있어요."
+      "note": "일본 매장마다 할인 가격이 달라 더 싸게 살 수도 있어요.",
+      "mat": "케이스·베젤 레진 / 밴드 레진 / 미네랄 유리",
+      "spSrc": "지샥 공식"
     },
     {
       "brand": "G-SHOCK",
@@ -30874,7 +30964,9 @@
       },
       "ks": "KREAM 지샥 공식 스토어 판매가",
       "checkedAt": "2026-12-27",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "케이스·베젤·밴드 바이오매스 레진 / 버튼·뒷면 스테인리스 스틸",
+      "spSrc": "지샥 공식"
     },
     {
       "brand": "GRAND SEIKO",
@@ -30886,7 +30978,11 @@
       "js": "gressive 정가 (세금 포함)",
       "jsrc": null,
       "it": "watch",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "브라이트 티타늄 / 듀얼 커브 사파이어 유리",
+      "spSrc": "그랜드세이코 공식몰",
+      "url": "https://www.grand-seiko.com/jp-ja/collections/sbga211",
+      "urlShop": "그랜드세이코 공식몰"
     },
     {
       "brand": "GRAND SEIKO",
@@ -30898,7 +30994,11 @@
       "js": "gressive 정가 (세금 포함)",
       "jsrc": null,
       "it": "watch",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "스테인리스 스틸 / 박스형 사파이어 유리",
+      "spSrc": "그랜드세이코 공식몰",
+      "url": "https://www.grand-seiko.com/jp-ja/collections/slgh005",
+      "urlShop": "그랜드세이코 공식몰"
     },
     {
       "brand": "GRAND SEIKO",
@@ -30910,7 +31010,11 @@
       "js": "gressive 정가 (세금 포함)",
       "jsrc": null,
       "it": "watch",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "스테인리스 스틸 / 듀얼 커브 사파이어 유리",
+      "spSrc": "그랜드세이코 공식몰",
+      "url": "https://www.grand-seiko.com/jp-ja/collections/sbgx361",
+      "urlShop": "그랜드세이코 공식몰"
     },
     {
       "brand": "SEIKO",
@@ -30922,7 +31026,9 @@
       "js": "The Watch Company 판매가 (세금 포함)",
       "jsrc": null,
       "it": "watch",
-      "note": "해외용 모델이라 일본 정가가 없고, 매장마다 가격이 달라요. 위 가격은 일본 병행 매장 판매가 기준이에요."
+      "note": "해외용 모델이라 일본 정가가 없고, 매장마다 가격이 달라요. 위 가격은 일본 병행 매장 판매가 기준이에요.",
+      "mat": "스테인리스 스틸 / 박스형 하드렉스 유리 / 소가죽 밴드",
+      "spSrc": "세이코 공식"
     },
     {
       "brand": "999.9",
@@ -30934,7 +31040,9 @@
       "js": "POKER FACE 라라포트 후지미 공지가 (세금 포함)",
       "jsrc": null,
       "it": "glasses",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "플라스틱·티타늄 (콤비 프레임)",
+      "spSrc": "포나인즈 공식몰"
     },
     {
       "brand": "999.9",
@@ -30946,7 +31054,11 @@
       "js": "POKER FACE 라라포트 후지미 공지가 (세금 포함)",
       "jsrc": null,
       "it": "glasses",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "플라스틱·순티타늄·β티타늄 (하이엔드 콤비 프레임)",
+      "spSrc": "포나인즈 공식몰",
+      "url": "https://ss.fournines.co.jp/collections/2025autumn/M-01H_series/",
+      "urlShop": "포나인즈 공식몰"
     },
     {
       "brand": "999.9",
@@ -30958,7 +31070,11 @@
       "js": "999.9 취급점 공지가 (2026년 5월 인상, 세금 포함)",
       "jsrc": null,
       "it": "glasses",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "플라스틱·티타늄 (플립업 써몬트 프레임)",
+      "spSrc": "포나인즈 공식몰",
+      "url": "https://ss.fournines.co.jp/collections/2022spring/en/m95/",
+      "urlShop": "포나인즈 공식몰"
     },
     {
       "brand": "GANZO",
@@ -30970,7 +31086,11 @@
       "js": "아지오카 라쿠텐점 판매가 (세금 포함)",
       "jsrc": null,
       "it": "wallet",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "겉감 말가죽 (코드반) / 안감 소가죽 (누메가죽)",
+      "spSrc": "간조 공식몰",
+      "url": "https://www.ganzo.ne.jp/fs/ganzo/57880",
+      "urlShop": "간조 공식몰"
     },
     {
       "brand": "GANZO",
@@ -30982,7 +31102,11 @@
       "js": "아지오카 라쿠텐점 판매가 (세금 포함)",
       "jsrc": null,
       "it": "wallet",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "겉감 말가죽 (코드반) / 안감 소가죽 (누메가죽)",
+      "spSrc": "간조 공식몰",
+      "url": "https://www.ganzo.ne.jp/fs/ganzo/57878",
+      "urlShop": "간조 공식몰"
     },
     {
       "brand": "GANZO",
@@ -30994,7 +31118,11 @@
       "js": "아지오카 라쿠텐점 판매가 (세금 포함)",
       "jsrc": null,
       "it": "wallet",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "소가죽 (이탈리아 GUIDI 카프)",
+      "spSrc": "간조 공식몰",
+      "url": "https://www.ganzo.ne.jp/fs/ganzo/57451",
+      "urlShop": "간조 공식몰"
     },
     {
       "brand": "GANZO",
@@ -31006,7 +31134,11 @@
       "js": "아지오카 라쿠텐점 판매가 (세금 포함)",
       "jsrc": null,
       "it": "wallet",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-23",
+      "mat": "겉감 소가죽 (영국 브라이들 레더) / 안감 소가죽 (누메가죽)",
+      "spSrc": "간조 공식몰",
+      "url": "https://www.ganzo.ne.jp/fs/ganzo/57121",
+      "urlShop": "간조 공식몰"
     },
     {
       "brand": "NORTH WORKS",
@@ -31022,7 +31154,9 @@
       "url": "https://shop.archstyle.tv/c/brand/ngrp/northworks",
       "urlShop": "ARCH",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "실버 900 (빈티지 25센트 코인)",
+      "spSrc": "노스웍스 공식"
     },
     {
       "brand": "NORTH WORKS",
@@ -31038,7 +31172,9 @@
       "url": "https://item.rakuten.co.jp/rds/c/0000001415/",
       "urlShop": "Rakuten RDS",
       "jpCheckedAt": "2026-12-23",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "펜던트 실버 900 / 체인 실버 925",
+      "spSrc": "노스웍스 공식"
     },
     {
       "brand": "NORTH WORKS",
@@ -31055,7 +31191,9 @@
       "urlShop": "GOTHIC TOKYO",
       "jpCheckedAt": "2026-12-23",
       "krSoldOut": true,
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "mat": "실버 900",
+      "spSrc": "노스웍스 공식"
     },
     {
       "brand": "ONITSUKA TIGER",

@@ -1,0 +1,20 @@
+name: Preview data-enrich-1228
+
+on:
+  push:
+    branches:
+      - feat/data-enrich-1228
+  workflow_dispatch:
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KIRAKIRA_3F0C2 }}
+          projectId: kirakira-3f0c2
+          channelId: prices-sheet-1224
+          expires: 7d
