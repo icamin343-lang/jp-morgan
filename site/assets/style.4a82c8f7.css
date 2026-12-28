@@ -2715,7 +2715,7 @@ footer .flinks :is(a,.flk){display:inline-flex;align-items:center;min-height:40p
   /* 브랜드 카드: 상품 수와 표시를 한 줄로 맞추고, 절약률은 맨 아래에 */
   .bt{padding:12px}
   html body .bt .ko{font-size:17px;line-height:22px}
-  .bt .ct{font-size:var(--t-footnote);line-height:var(--t-footnote-lh)}
+  .bt .ct{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);white-space:nowrap;letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis}
   .bt .obadges{gap:3px}.bt .obadge{padding:3px 6px}
   .bt>span:last-child{margin-top:auto !important;padding-top:6px}
 }
@@ -3155,3 +3155,6 @@ footer .flinks [data-pwa]{min-height:36px}
 .bp-fline{margin:16px 0 0;font-size:var(--t-footnote);line-height:var(--t-footnote-lh);color:var(--n-2)}
 .bp-fline b{color:var(--n-ink);font-weight:600}
 .bp-sort-lbl{font-size:var(--t-footnote);line-height:var(--t-footnote-lh);font-weight:600;color:var(--n-2)}
+.rk-bar .rk-fbtn svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.srf-chks{display:flex;flex-direction:column;gap:8px}
+@media(min-width:761px){.srf-brands{max-height:176px;overflow-y:auto;padding-right:4px}}
