@@ -3072,3 +3072,7 @@ html body .rk-sub .chip.on{border-color:var(--n-ink)!important;color:var(--n-ink
 .pwa-guide [hidden],[data-pwa][hidden],.pwa-tip[hidden]{display:none!important}
 footer .flinks [data-pwa]{min-height:36px}
 @media(max-width:360px){.pwa-tip img{display:none}.pwa-guide{padding:18px}.pwa-guide .pf-top{gap:8px}}
+.bundle-info{display:grid;gap:4px;border-radius:12px;padding:12px;background:var(--warn-bg,#fff7e6);color:var(--n-ink);font-size:var(--t-subhead);line-height:1.5;word-break:keep-all}
+.bundle-info small{font-size:var(--t-footnote);line-height:1.5;color:var(--n-2)}
+.sum .bundle-info{margin-top:12px}
+.price-basis>div.bundle-info{grid-template-columns:minmax(0,1fr);gap:4px}
