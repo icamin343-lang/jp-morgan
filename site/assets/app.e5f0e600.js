@@ -1,3 +1,80 @@
+/* 설치 창은 브라우저가 허용한 경우에만, 사용자가 직접 눌러서 연다. */
+var pwaPrompt = null, pwaDone = false, pwaLater = false;
+var pwaMode = window.matchMedia('(display-mode: standalone)');
+try { pwaLater = sessionStorage.getItem('jp_pwa_later') === '1'; } catch (e) {}
+function pwaSync(hasItems){
+  var hide = pwaDone || pwaMode.matches || navigator.standalone === true;
+  var tip = document.getElementById('pwaTip');
+  if (tip) {
+    if (typeof hasItems === 'boolean') tip.dataset.items = hasItems ? '1' : '0';
+    tip.hidden = hide || pwaLater || tip.dataset.items !== '1';
+  }
+  document.querySelectorAll('[data-pwa]').forEach(function(el){
+    el.hidden = hide || (!!tip && !tip.hidden && el.classList.contains('pwa-link'));
+  });
+  var dialog = document.getElementById('pwaGuide');
+  if (dialog && dialog.open) {
+    if (hide) dialog.close();
+    else dialog.querySelector('[data-install]').hidden = !pwaPrompt;
+  }
+}
+window.addEventListener('beforeinstallprompt',function(e){
+  if (typeof e.prompt !== 'function') return;
+  e.preventDefault(); pwaPrompt = e; pwaSync();
+});
+window.addEventListener('appinstalled',function(){ pwaPrompt = null; pwaDone = true; pwaSync(); });
+if (pwaMode.addEventListener) pwaMode.addEventListener('change',function(){ pwaSync(); });
+window.addEventListener('pageshow',function(){ pwaSync(); });
+pwaSync();
+function pwaGuide(){
+  if (document.querySelector('dialog[open]')) return;
+  var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua), embedded = /KAKAOTALK|Instagram|FBAN|FBAV|; wv\b|NAVER\(/i.test(ua);
+  var steps = ios ? [
+    'Safari에서 키라키라를 열고 <b>공유</b>를 눌러요. 안 보이면 더보기(…)를 눌러 보세요.',
+    '목록을 내려 <b>홈 화면에 추가</b>를 선택해요.',
+    '‘웹 앱으로 열기’가 보이면 켜고 <b>추가</b>를 눌러요.'
+  ] : android ? [
+    'Chrome에서 키라키라를 열고 주소창 옆 <b>더보기(⋮)</b>를 눌러요.',
+    '<b>홈 화면에 추가</b> 또는 <b>설치 및 바로가기 만들기</b>를 선택해요.',
+    '<b>설치</b> 또는 <b>바로가기 만들기</b>를 누르고 화면 안내에 따라요.'
+  ] : [
+    'Chrome이나 Edge에서 키라키라를 열어요.',
+    '주소창의 <b>설치 아이콘</b>이 보이면 누르고 <b>설치</b>를 선택해요.',
+    '휴대폰에 추가하려면 휴대폰에서 키라키라를 열고 <b>내 여행</b>에서 다시 확인해 주세요.'
+  ];
+  var d = document.createElement('dialog');
+  d.className = 'pf pwa-guide'; d.id = 'pwaGuide'; d.setAttribute('aria-labelledby','pwaTitle');
+  d.innerHTML = '<div class="pf-top"><img src="/icon-192.png" width="36" height="36" alt=""><h2 id="pwaTitle" tabindex="-1" autofocus>' +
+    (ios || android ? '홈 화면에 추가' : '키라키라 설치') + '</h2><button class="pf-x" type="button" aria-label="닫기">×</button></div>' +
+    (location.hostname.indexOf('kirakira-3f0c2--') === 0 ? '<p class="pwa-preview">미리보기 주소예요. 여기에 추가한 아이콘은 미리보기가 끝나면 사용할 수 없어요.</p>' : '') +
+    (embedded ? '<p>지금은 앱 안에서 보고 있어요. 앱 메뉴에서 <b>외부 브라우저로 열기</b>를 먼저 선택해 주세요.</p>' : '') +
+    '<ol class="hi-how">' + steps.map(function(t,i){return '<li><i aria-hidden="true">' + (i+1) + '</i><div>' + t + '</div></li>';}).join('') + '</ol>' +
+    (ios ? '<p class="pwa-note">‘홈 화면에 추가’가 없다면 공유 목록 맨 아래 ‘동작 편집’을 확인해 주세요.</p>' : '') +
+    '<p class="pwa-note">브라우저에만 저장한 쇼핑 리스트는 앱에서 보이지 않을 수 있어요.</p>' +
+    '<p class="pwa-note" role="status"></p><div class="pf-a"><button type="button" class="ok" data-install hidden>키라키라 설치</button><button type="button" data-close>닫기</button></div>';
+  d.querySelector('.pf-x').onclick = d.querySelector('[data-close]').onclick = function(){ d.close(); };
+  d.querySelector('[data-install]').onclick = async function(){
+    var event = pwaPrompt; if (!event) return;
+    pwaPrompt = null; this.hidden = true;
+    try {
+      var result = await event.prompt();
+      if (!result) result = await event.userChoice;
+      if (result && result.outcome === 'accepted' && d.open) d.close();
+      else if (d.open) d.querySelector('[role=status]').textContent = '설치를 취소했어요. 나중에 브라우저 메뉴에서도 추가할 수 있어요.';
+    } catch(e){ d.querySelector('[role=status]').textContent = '설치 창을 열지 못했어요. 위의 방법으로 추가해 주세요.'; }
+  };
+  d.onclose = function(){ d.remove(); };
+  document.body.appendChild(d); d.showModal(); pwaSync();
+}
+document.addEventListener('click',function(e){
+  if (e.target.closest('[data-pwa]')) pwaGuide();
+  if (e.target.closest('.pwa-later')) {
+    pwaLater = true;
+    try { sessionStorage.setItem('jp_pwa_later','1'); } catch (err) {}
+    pwaSync(); document.querySelector('.pwa-link').focus({preventScroll:true});
+  }
+});
 var ICONS = {
 '티셔츠': ['#FCEFE9','M22 10 L14 14 L6 24 L14 30 L18 26 L18 54 L46 54 L46 26 L50 30 L58 24 L50 14 L42 10 Q32 18 22 10 Z','M24 11 Q32 16 40 11'],
 '스웨트': ['#ECEFF7','M22 10 L12 14 L6 44 L13 46 L18 26 L18 53 L46 53 L46 26 L51 46 L58 44 L52 14 L42 10 Q32 17 22 10 Z','M18 48 H46','M7.5 39 L13.5 41','M56.5 39 L50.5 41','M25 11.5 Q32 15.5 39 11.5'],
@@ -1196,7 +1273,8 @@ function tripStart(){
 function tripPage(){
   var L = FAV.map(function(k){ return ALL.filter(function(d){ return ckey(d) === k; })[0]; }).filter(Boolean);
   var sv = L.filter(function(d){ return d.both && d.save > 0; }).reduce(function(a, d){ return a + d.save; }, 0);
-  var h = '<div class="wrap trippg">' + miniSearch() + '<div class="sr-top"><h1>내 여행</h1></div><p class="lead">담은 상품, 관심 상품, <span class="nb">출국 전 할 일</span>을 한곳에 모았어요.</p>' + syLine();
+  var h = '<div class="wrap trippg">' + miniSearch() + '<div class="sr-top"><h1>내 여행</h1><button type="button" class="pwa-link" data-pwa hidden>홈 화면에 추가</button></div><p class="lead">담은 상품, 관심 상품, <span class="nb">출국 전 할 일</span>을 한곳에 모았어요.</p>' + syLine();
+  h += '<div class="pwa-tip" id="pwaTip" hidden><img src="/icon-192.png" width="40" height="40" alt=""><button type="button" data-pwa>홈 화면에 추가하기 ›<small>여행 중에 키라키라를 바로 열어 보세요.</small></button><button class="pwa-later" type="button">나중에</button></div>';
   if (tripNone()) h += tripStart(); else {
   h += '<section class="tp-sec" id="tpCart"><div class="tp-h"><h2>쇼핑 리스트</h2></div><div class="hcart" id="homeCartBox">' + homeCartInner() + '</div></section>';
   h += '<section class="tp-sec" id="tpFav"><div class="tp-h"><h2>관심 상품</h2>' + (L.length ? '<span>저장 ' + L.length + '개' + (sv ? ' · 모두 일본에서 사면 <em>' + fmt(sv) + '원</em> 절약' : '') + '</span>' : '') + '</div>';
@@ -1210,7 +1288,7 @@ function tripPage(){
   var rcH = recentHtml(1, true); if (rcH) h += '<div class="tp-sec">' + rcH + '</div>';
   h += '<section class="tp-sec" id="tpChk">' + checklistHtml(false, true) + '</section>';
   h += '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
-  app.innerHTML = h; favSeen();
+  app.innerHTML = h; pwaSync(cartSummary().its.length > 0); favSeen();
 }
 function realLink(s){
   if (!s.url || gone(s)) return '';
@@ -2523,6 +2601,7 @@ function drawCartBtn(){
   var hc = document.getElementById('homeCartBox');
   if (hc ? tripNone() : (s.its.length && document.getElementById('tpStart'))) { var yS = window.scrollY; tripPage(); window.scrollTo(0, yS); } // 처음 담거나 마지막 하나를 빼면 첫 안내와 목록을 서로 바꾼다
   else if (hc) hc.innerHTML = homeCartInner();
+  if (hc) pwaSync(s.its.length > 0);
   var dr = document.getElementById('cartDrawer'); if (dr && dr.classList.contains('open')) drawDrawer();
   app.querySelectorAll('[data-cart]').forEach(function(b){
     var d0 = ALL[Number(b.dataset.cart)]; if (!d0) return;
