@@ -3109,6 +3109,22 @@ footer .flinks [data-pwa]{min-height:36px}
 .bundle-info small{font-size:var(--t-footnote);line-height:1.5;color:var(--n-2)}
 .sum .bundle-info{margin-top:12px}
 .price-basis>div.bundle-info{grid-template-columns:minmax(0,1fr);gap:4px}
+.sr-top h1:has(em),.sr-help{overflow-wrap:anywhere}
+.sr-help{margin:22px 0 0;max-width:640px;word-break:keep-all;color:var(--n-ink);font-size:var(--t-subhead);line-height:1.5}
+.sr-help h2{font-size:var(--t-body);line-height:1.45;margin:0;font-weight:600}
+.sr-help p{margin:6px 0 16px;color:var(--n-2);text-wrap:pretty}
+.sr-help button{font:600 var(--t-subhead)/1.45 var(--font-system);border:0;cursor:pointer;min-height:44px;word-break:keep-all;color:var(--n-ink)}
+.sr-help .sr-alt{display:block;background:var(--n-ink);color:#fff;border-radius:999px;padding:12px 20px;max-width:100%;overflow-wrap:anywhere;white-space:normal}
+.sr-help .sr-alt:hover{background:var(--n-2)}
+.sr-help .sr-report{background:none;font-size:var(--t-footnote);padding:6px 0;text-decoration:underline;text-underline-offset:4px;margin-top:10px}
+.sr-help .sr-examples{display:flex;gap:8px;flex-wrap:wrap}
+.sr-help .sr-examples button{font-size:var(--t-footnote);border-radius:999px;background:var(--n-fill);padding:8px 14px}
+.sr-help .res{justify-content:flex-start;align-items:center;background:none;border-bottom:1px solid var(--n-line);border-radius:0;padding:14px 0;color:var(--n-ink)}
+.sr-help .res:hover{background:var(--n-fill)}
+.sr-help .res strong{display:block;font-size:var(--t-subhead);font-weight:600}
+.sr-help .res:after{content:"";width:8px;height:8px;flex:none;transform:rotate(45deg);border:solid var(--n-3);border-width:2px 2px 0 0;margin:0 6px 0 auto}
+.sr-help :focus-visible{outline:2px solid var(--n-ink);outline-offset:3px}
+@media(max-width:760px){.sr-help .sr-alt{width:100%}}
 </style>
 </head>
 <body>
@@ -3383,6 +3399,15 @@ function paintFxChrome(){
 }
 paintFxChrome();
 var B = {}; PJ.brands.forEach(function(b){ B[b.key] = b; });
+/* 상품 검색 전용. 매장 검색·가격 비교에 쓰는 원본 표기는 바꾸지 않는다. */
+function searchKey(t){
+  return koSp(norm(String(t || '').normalize('NFKC').replace(/[‐‑‒–−]/g, '-')));
+}
+var brandWords = Object.create(null);
+PJ.brands.forEach(function(b){
+  var names = [b.ko, b.key].concat((b.alias || '').split(/\s+/)).map(searchKey);
+  brandWords[b.key] = names.filter(function(x,i){ return x.length >= 2 && names.indexOf(x) === i; });
+});
 var BSLUG = {}; PJ.brands.forEach(function(b){ BSLUG[brandSlug(b.key)] = b; });
 /* 일본 공식몰이 한국으로 보내 주는 값(od: p 관세·세금 포함 원화, s 예상 배송비, u 주소, d 확인일, so 품절). 배송비까지 더해 비교하고, 품절이면 쓰지 않는다 */
 function odPrice(d){ var o = d && d.od; return o && o.p && !o.so ? o.p + (o.s || 0) : 0; }
@@ -3397,7 +3422,8 @@ function buildAll(){
     var duty = jp ? dutyOne(jp, d.cat) : 0, jpc = jp ? jp + duty : null;
     var both = !!(d.yen && d.kr), save = both ? krb - jpc : null, pct = both ? save / krb * 100 : null;
     return Object.assign({}, d, {id:i, ko:b.ko, official:b.official, brandLine:b.ko + ' · ' + d.brand, jp:jp, krb:krb, kmLow:kmLow, odLow:odLow, slLow:slLow, duty:duty, jpc:jpc, both:both, save:save, pct:pct,
-      hay: koSp(norm(b.alias + ' ' + d.brand + ' ' + d.name + ' ' + (d.name_ko || '') + ' ' + d.code + ' ' + d.cat))});
+      hay: [b.ko,b.alias,d.brand,d.name,d.name_ko,d.code,d.cat].map(searchKey).join(' '),
+      searchCode: searchKey(d.code), modelWords: [d.name,d.name_ko,d.code].join(' ').normalize('NFKC').toLowerCase().split(/[^a-z0-9]+/)});
   });
 }
 /* 순위 기준: 한국은 편집샵 판매가(할인 중이면 할인가)와 공식몰 직배송가(배송비 포함), KREAM 최저가 중 낮은 값, 일본은 환급가 + (한 상품만으로 $800 초과 시) 자진신고 예상 세금 */
@@ -3770,16 +3796,77 @@ function badgeOf(d){
   if (d.yen) return ['<span class="badge" style="background:' + (d.official==='jp'?'#F4F4F4;color:var(--n-ink)':'#F6F6F6;color:var(--n-ink)') + '">일본 ' + fmt(d.jp) + '원</span>'];
   return ['<span class="badge" style="background:#F6F6F6;color:var(--n-ink)">한국 ' + fmt(d.kr) + '원</span>'];
 }
-function searchRes(){
-  var w = S.q.trim().split(/\s+/).filter(Boolean).map(norm).map(koSp);
-  if (!w.length) return null;
-  return ALL.filter(function(d){ return w.every(function(x){ return d.hay.indexOf(x) !== -1; }); })
+function searchRes(query){
+  var q = (query == null ? S.q : query).trim();
+  if (!q) return null;
+  var words = q.split(/\s+/).map(searchKey).filter(Boolean);
+  if (!words.length) return [];
+  var joined = words.slice(0,6).map(function(x,i){ return words.slice(0,i+1).join(''); });
+  var modelCode = searchKey(q);
+  var sizeWord = /^(?:xs|s|m|l|xl|xxl|2xl)$/;
+  return ALL.filter(function(d){
+    if (d.searchCode === modelCode) return true;
+    return words.every(function(x,i){
+      // 단독 S/M/L 등은 영문 브랜드나 별칭 속 한 글자가 아니라 상품명·품번의 독립 표기만 찾는다.
+      if (sizeWord.test(x)) return d.modelWords.indexOf(x) !== -1;
+      if (d.hay.indexOf(x) !== -1) return true;
+      // 포터탱커, 프레시 서비스품번: 앞 단어까지 합쳐 브랜드가 끝나는 경계를 찾는다.
+      return (brandWords[d.brand] || []).some(function(b){
+        var part = x.indexOf(b) === 0 ? x : joined[i];
+        if (!part || part.indexOf(b) !== 0 || part.length <= b.length) return false;
+        var tail = part.slice(b.length);
+        return tail.length < x.length && (sizeWord.test(tail) ? d.modelWords.indexOf(tail) !== -1 : d.hay.indexOf(tail) !== -1);
+      });
+    });
+  })
     .sort(function(a,b){ return (b.both?1:0)-(a.both?1:0) || (b.pct||0)-(a.pct||0); });
+}
+function relatedSearch(q){
+  var raw = q.trim().replace(/\s+/g,' ');
+  if (raw.length > 100) return null;
+  // 결과가 없을 때만 색상·사이즈를 덜어 본다. 품번의 숫자와 끝 글자는 자르지 않는다.
+  var option = /^(?:black|white|navy|gray|grey|blue|green|red|brown|beige|khaki|ivory|xs|s|m|l|xl|xxl|2xl|[0-9]{2,3}(?:mm|cm|사이즈))$/i;
+  var less = raw.split(' ').filter(function(x){ return !option.test(x); }).map(function(x){
+    return x.replace(/(?:블랙|화이트|네이비|그레이|블루|그린|레드|브라운|베이지|카키|아이보리|검정|흰색|검은색|라지사이즈|미디엄사이즈|스몰사이즈)(?:색상|색)?$/,'');
+  }).filter(Boolean).join(' ');
+  var candidates = [];
+  if (less && less !== raw) candidates.push(less);
+  var parts = (less || raw).split(' ');
+  if (parts.length > 1) candidates.push(parts.slice(0,-1).join(' '));
+  var compact = searchKey(raw);
+  PJ.brands.forEach(function(b){
+    if ([b.ko,b.key].some(function(n){ var k = searchKey(n); return k && compact.length > k.length && compact.indexOf(k) === 0; })) candidates.push(b.ko);
+  });
+  for (var i=0; i<candidates.length; i++) {
+    var term = candidates[i];
+    if (searchKey(term).length < 2 || candidates.indexOf(term) !== i) continue;
+    var list = searchRes(term);
+    if (list && list.length) return {term:term,items:list};
+  }
+  return null;
+}
+function noSearchHtml(q, preview){
+  var alt = relatedSearch(q);
+  var h = '<div class="sr-help"><h2>정확히 일치하는 상품이 없어요</h2>';
+  if (alt) {
+    h += '<p>검색 조건을 줄인 결과예요. 색상과 사이즈는 상품 상세에서 확인해 주세요.</p>' +
+      '<button type="button" class="sr-alt" data-q="' + esc(alt.term) + '">' + esc(alt.term) + ' ' + alt.items.length + '개 보기</button>';
+    if (!preview) h += alt.items.slice(0,2).map(function(d){
+      return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + miniThumb(d) +
+        '<span><small>' + esc(d.ko) + '</small><strong>' + esc(itemTitle(d)) + '</strong></span></a>';
+    }).join('');
+  } else {
+    h += '<p>브랜드나 품번만 입력해 보세요. 예를 들어 이렇게 검색할 수 있어요.</p><div class="sr-examples">' +
+      ['오어슬로우 105','포터 탱커','풀카운트 1108'].map(function(x){
+        return '<button type="button" data-q="' + esc(x) + '">' + esc(x) + '</button>';
+      }).join('') + '</div>';
+  }
+  return h + '<button type="button" class="sr-report" data-reportq="' + esc(q) + '">찾는 상품 추가 요청하기</button></div>';
 }
 function resultsHtml(){
   var r = searchRes();
   if (!r) return '';
-  if (!r.length) return '<div class="results"><div class="empty"><span>검색 결과가 없어요. 찾는 상품이 없다면 제보해 주세요!</span><button type="button" class="chip on" data-reportq="' + esc(S.q) + '">‘' + esc(S.q) + '’ 상품 추가 제보하기 →</button></div></div>';
+  if (!r.length) return noSearchHtml(S.q, true);
   return '<div class="results"><div style="display:flex;justify-content:space-between;align-items:center;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:var(--n-3)"><span>' + r.length + '개 상품' + (r.length > 5 ? ' 중 5개 미리 보기' : '') + '</span><button type="button" class="chip" data-act="go" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh);padding:6px 14px">전체 비교와 매장 지도 보기 →</button></div>' + r.slice(0,5).map(function(d){
     var line = d.both ? krJp(d) : (d.yen ? (d.official==='jp' ? '국내 판매처 없음 · 일본에서만' : '한국가 확인 중') : '일본가 확인 중');
     return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong><em>' + line + '</em></div></div>' + badgeOf(d)[0] + '</a>';
@@ -5171,7 +5258,7 @@ function searchPage(q){
   if (r0.length && !r.length) { h += '<div class="toolbar">' + sortSeg() + '</div>' + filterBar(r0) + '<div class="empty" style="margin-top:14px">필터에 맞는 상품이 없어요. <button type="button" class="chip" data-act="freset">필터 지우기</button></div></div>'; app.innerHTML = h; return; }
   if (!r.length) {
     track('zero_result_search', {search_term: q});
-    h += '<div class="empty" style="margin-top:18px"><strong>‘' + esc(q) + '’ 검색 결과가 없어요</strong><span>찾는 일본 브랜드나 모델명이 아직 등록되지 않았다면 10초 만에 제보해 주세요. 출처 확인 후 반영해 드려요.</span><button type="button" class="st-cta" style="border:0;cursor:pointer" data-reportq="' + esc(q) + '">‘' + esc(q) + '’ 상품 추가 제보하기 →</button><div class="hints" style="justify-content:center">' + ['오어슬로우','포터 탱커','풀카운트','비즈빔'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div></div></div>';
+    h += noSearchHtml(q, false) + '</div>';
     app.innerHTML = h; window.scrollTo(0,0); return;
   }
   track('search', {search_term: q, result_count: r.length});
