@@ -3693,4 +3693,4 @@ html body .hello h2{margin:20px 0 0;font:700 24px/34px var(--font-system)!import
   .fv{padding:12px}.fv a{gap:12px}
   html body .trippg .tp-r .guide-chk{padding:18px 16px 20px!important;border-radius:16px!important}
 }
-header.top .logo{display:inline-flex;align-items:center;min-height:44px}
+header.top .logo{position:relative}header.top .logo::after{content:"";position:absolute;inset:-12px -6px}
