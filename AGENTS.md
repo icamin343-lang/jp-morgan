@@ -189,6 +189,7 @@ save = krb − jpc,   pct = save / krb
 ### 12/30 공유 이미지 (feat/share-image-1230)
 - 링크를 보낼 때 나오는 그림은 `site/og.png`(1200×630, 검정 바탕 + 문구 + 물결·쇼핑백 문양). 문양 원본은 `src/og/emblem.svg`, 인스타그램용 가운데 배치 그림은 `src/og/share-b.png`.
 - 그림에 상품 수·주소를 넣지 않는다(옛 숫자와 옛 주소가 남아 있던 원인). 그림을 바꾸면 `template.html`·`build.py` 의 `og.png?v=` 숫자를 함께 올린다.
+- 탭 아이콘은 `icon-192.png`(빨간 바탕 흰 K) 하나만 쓴다. 예전 ¥ 모양 SVG 아이콘은 뺐다. 아이콘 그림을 바꾸면 주소의 `?v=` 도 올린다.
 - 문양은 보조 그림이다. 사이트 로고(KIRAKIRA)와 앱 아이콘(K)은 그대로 둔다.
 
 ### 12/29 상품 화면 접기와 휴대폰 맞춤 (fix/item-fold-1229 → fix/item-fold2-1229)

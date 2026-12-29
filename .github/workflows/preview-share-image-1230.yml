@@ -23,6 +23,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Show the new share image from the preview address
+        # 공유 카드는 실제 사이트의 그림을 부르므로, 미리보기에서만 미리보기 주소로 바꿔 카카오톡으로 시험할 수 있게 한다
+        run: |
+          P=https://kirakira-3f0c2--prices-sheet-1224-fdz8wz7r.web.app
+          sed -i "s#https://kirakira-jp.shop/og.png?v=4#$P/og.png?v=4#g; s#property=\"og:url\" content=\"https://kirakira-jp.shop/\"#property=\"og:url\" content=\"$P/\"#" site/index.html
+          grep -c "$P/og.png?v=4" site/index.html
+
       - name: Deploy to Firebase preview channel
         id: deploy
         uses: FirebaseExtended/action-hosting-deploy@v0
