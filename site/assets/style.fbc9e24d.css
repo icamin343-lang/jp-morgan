@@ -3555,13 +3555,12 @@ footer .f-brand .lgw svg{display:block;height:17px;width:auto}
 .jm{grid-template-columns:minmax(0,38fr) minmax(0,60fr);gap:28px;margin-top:24px}
 .jm-l{order:2;position:sticky;top:88px}
 .jm-map{border-radius:16px}
-.jm-p,.jm-p.md,.jm-p.lg{display:inline-flex;align-items:center;gap:6px;width:auto;height:34px;margin:0;padding:0 14px;transform:translate(-50%,-50%);border-radius:999px;background:#fff;color:var(--n-ink);font:700 15px/20px var(--font-system);letter-spacing:-.02em;white-space:nowrap}
-.jm-p::before{display:none}
-.jm-p b{font-weight:600;color:var(--n-3)}
-.jm-p.on{z-index:4;height:38px;background:var(--k-red);color:#fff}
-.jm-p.on b{color:#fff}
-@media (hover:hover){.jm-p:not(.on):hover{background:var(--n-ink);box-shadow:0 0 0 1.5px #fff;color:#fff}.jm-p:not(.on):hover b{color:#fff}}
-.jm-p:focus-visible{border-radius:999px}
+/* 고른 동네: 동그라미는 흰색으로 뒤집고 이름표를 빨갛게 */
+.jm-p.on{z-index:5}
+.jm-p.on::before{inset:-9px;background:rgba(229,9,20,.5)}
+.jm-p.on i{background:#fff;border-color:var(--k-red);border-width:3px;color:var(--k-red-t);font-weight:800}
+.jm-p.on span{margin:0 11px;padding:5px 11px;border-radius:10px;background:var(--k-red);color:#fff;font-weight:700;text-shadow:none}
+.jm-far a b{color:var(--k-red-t)}.jm-far a.on b{color:#fff}
 .jm-far a.on{background:var(--k-red);color:#fff}
 html body :is(.jm-side h2,.jm-head h2){font:700 25px/36px var(--font-system)!important;letter-spacing:-.03em}
 .jm-head{flex-wrap:nowrap;margin:0;padding-bottom:12px;border-bottom:1px solid var(--n-line)}
@@ -3641,13 +3640,13 @@ html body .trippg .tp-r .gc-h h3{font-size:21px!important;line-height:30px!impor
 /* 첫 방문 인사 */
 .hello{width:min(400px,calc(100vw - 40px))!important;padding:28px 24px 24px!important;border-radius:22px;text-align:center}
 .hello::backdrop{background:rgba(8,8,12,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
-.hello img{display:block;width:176px;height:auto;aspect-ratio:156/177;margin:0 auto}
+.hello img{display:block;width:auto;height:200px;aspect-ratio:448/635;margin:0 auto}
 html body .hello h2{margin:20px 0 0;font:700 24px/34px var(--font-system)!important;letter-spacing:-.03em;text-align:center;outline:0}
 .hello p{margin:8px 0 22px!important;font-size:16px;line-height:24px;color:var(--n-2);word-break:keep-all}
 .hello button{display:block;width:100%;min-height:54px;border:0;border-radius:12px;background:var(--k-red);color:#fff;font:700 18px/24px var(--font-system);cursor:pointer}
 .hello button:hover{background:#C40812}
-@media (max-height:580px){.hello{padding:18px 20px!important}.hello img{width:118px}html body .hello h2{margin-top:10px}.hello p{margin:4px 0 14px!important}}
-@media (max-height:420px){.hello img{width:70px}.hello button{min-height:46px}}
+@media (max-height:580px){.hello{padding:18px 20px!important}.hello img{height:132px}html body .hello h2{margin-top:10px}.hello p{margin:4px 0 14px!important}}
+@media (max-height:420px){.hello img{height:84px}.hello button{min-height:46px}}
 @media (max-width:359px){html body .hello h2{font-size:19px!important;line-height:28px!important}}
 @media (max-width:1024px){
   .tp-g{grid-template-columns:minmax(0,1fr) 320px;gap:28px}
@@ -3664,8 +3663,6 @@ html body .hello h2{margin:20px 0 0;font:700 24px/34px var(--font-system)!import
   .jm{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:14px}
   .jm-l{order:0;position:static}
   .jm-map{border-radius:14px}
-  .jm-p,.jm-p.md,.jm-p.lg{height:30px;padding:0 10px;gap:4px;font-size:14px}
-  .jm-p.on{height:32px}
   html body :is(.jm-side h2,.jm-head h2),html body .trippg .tp-h h2{font-size:21px!important;line-height:30px!important}
   .sw-b>b{font-size:17px;line-height:24px}
   .sw-more{width:100%;border-radius:12px;box-shadow:none;background:var(--k-gray)}
@@ -3708,3 +3705,5 @@ header.top .logo{position:relative}header.top .logo::after{content:"";position:a
 .ss-a :is(a,button){display:inline-flex;align-items:center;min-height:40px;padding:0;border:0;background:none;font:700 14px/20px var(--font-system);color:var(--k-red-t);text-decoration:none;cursor:pointer}
 .ss-a button{padding-left:12px;color:var(--n-3)}
 .ss a.tp-lk{display:inline-flex;align-items:center;text-decoration:none}
+@media (max-width:760px){.jm-p.on span{margin:0 9px;padding:3px 6px;border-radius:8px}}
+@media (max-width:359px){.jm-p{--d:26px}.jm-p.md{--d:32px}.jm-p span{padding-inline:7px;line-height:1.15;letter-spacing:-.06em}.jm-p.l span{padding-inline:7px}.jm-p.on span{margin:0 7px;padding:2px 4px}}

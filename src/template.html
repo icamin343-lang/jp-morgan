@@ -3589,13 +3589,12 @@ footer .f-brand .lgw svg{display:block;height:17px;width:auto}
 .jm{grid-template-columns:minmax(0,38fr) minmax(0,60fr);gap:28px;margin-top:24px}
 .jm-l{order:2;position:sticky;top:88px}
 .jm-map{border-radius:16px}
-.jm-p,.jm-p.md,.jm-p.lg{display:inline-flex;align-items:center;gap:6px;width:auto;height:34px;margin:0;padding:0 14px;transform:translate(-50%,-50%);border-radius:999px;background:#fff;color:var(--n-ink);font:700 15px/20px var(--font-system);letter-spacing:-.02em;white-space:nowrap}
-.jm-p::before{display:none}
-.jm-p b{font-weight:600;color:var(--n-3)}
-.jm-p.on{z-index:4;height:38px;background:var(--k-red);color:#fff}
-.jm-p.on b{color:#fff}
-@media (hover:hover){.jm-p:not(.on):hover{background:var(--n-ink);box-shadow:0 0 0 1.5px #fff;color:#fff}.jm-p:not(.on):hover b{color:#fff}}
-.jm-p:focus-visible{border-radius:999px}
+/* 고른 동네: 동그라미는 흰색으로 뒤집고 이름표를 빨갛게 */
+.jm-p.on{z-index:5}
+.jm-p.on::before{inset:-9px;background:rgba(229,9,20,.5)}
+.jm-p.on i{background:#fff;border-color:var(--k-red);border-width:3px;color:var(--k-red-t);font-weight:800}
+.jm-p.on span{margin:0 11px;padding:5px 11px;border-radius:10px;background:var(--k-red);color:#fff;font-weight:700;text-shadow:none}
+.jm-far a b{color:var(--k-red-t)}.jm-far a.on b{color:#fff}
 .jm-far a.on{background:var(--k-red);color:#fff}
 html body :is(.jm-side h2,.jm-head h2){font:700 25px/36px var(--font-system)!important;letter-spacing:-.03em}
 .jm-head{flex-wrap:nowrap;margin:0;padding-bottom:12px;border-bottom:1px solid var(--n-line)}
@@ -3675,13 +3674,13 @@ html body .trippg .tp-r .gc-h h3{font-size:21px!important;line-height:30px!impor
 /* 첫 방문 인사 */
 .hello{width:min(400px,calc(100vw - 40px))!important;padding:28px 24px 24px!important;border-radius:22px;text-align:center}
 .hello::backdrop{background:rgba(8,8,12,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
-.hello img{display:block;width:176px;height:auto;aspect-ratio:156/177;margin:0 auto}
+.hello img{display:block;width:auto;height:200px;aspect-ratio:448/635;margin:0 auto}
 html body .hello h2{margin:20px 0 0;font:700 24px/34px var(--font-system)!important;letter-spacing:-.03em;text-align:center;outline:0}
 .hello p{margin:8px 0 22px!important;font-size:16px;line-height:24px;color:var(--n-2);word-break:keep-all}
 .hello button{display:block;width:100%;min-height:54px;border:0;border-radius:12px;background:var(--k-red);color:#fff;font:700 18px/24px var(--font-system);cursor:pointer}
 .hello button:hover{background:#C40812}
-@media (max-height:580px){.hello{padding:18px 20px!important}.hello img{width:118px}html body .hello h2{margin-top:10px}.hello p{margin:4px 0 14px!important}}
-@media (max-height:420px){.hello img{width:70px}.hello button{min-height:46px}}
+@media (max-height:580px){.hello{padding:18px 20px!important}.hello img{height:132px}html body .hello h2{margin-top:10px}.hello p{margin:4px 0 14px!important}}
+@media (max-height:420px){.hello img{height:84px}.hello button{min-height:46px}}
 @media (max-width:359px){html body .hello h2{font-size:19px!important;line-height:28px!important}}
 @media (max-width:1024px){
   .tp-g{grid-template-columns:minmax(0,1fr) 320px;gap:28px}
@@ -3698,8 +3697,6 @@ html body .hello h2{margin:20px 0 0;font:700 24px/34px var(--font-system)!import
   .jm{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:14px}
   .jm-l{order:0;position:static}
   .jm-map{border-radius:14px}
-  .jm-p,.jm-p.md,.jm-p.lg{height:30px;padding:0 10px;gap:4px;font-size:14px}
-  .jm-p.on{height:32px}
   html body :is(.jm-side h2,.jm-head h2),html body .trippg .tp-h h2{font-size:21px!important;line-height:30px!important}
   .sw-b>b{font-size:17px;line-height:24px}
   .sw-more{width:100%;border-radius:12px;box-shadow:none;background:var(--k-gray)}
@@ -3742,6 +3739,8 @@ header.top .logo{position:relative}header.top .logo::after{content:"";position:a
 .ss-a :is(a,button){display:inline-flex;align-items:center;min-height:40px;padding:0;border:0;background:none;font:700 14px/20px var(--font-system);color:var(--k-red-t);text-decoration:none;cursor:pointer}
 .ss-a button{padding-left:12px;color:var(--n-3)}
 .ss a.tp-lk{display:inline-flex;align-items:center;text-decoration:none}
+@media (max-width:760px){.jm-p.on span{margin:0 9px;padding:3px 6px;border-radius:8px}}
+@media (max-width:359px){.jm-p{--d:26px}.jm-p.md{--d:32px}.jm-p span{padding-inline:7px;line-height:1.15;letter-spacing:-.06em}.jm-p.l span{padding-inline:7px}.jm-p.on span{margin:0 7px;padding:2px 4px}}
 </style>
 </head>
 <body>
@@ -3758,7 +3757,7 @@ header.top .logo{position:relative}header.top .logo::after{content:"";position:a
 <span class="f-op">가격은 확인일 기준이며 매장 사정에 따라 <span class="nb">달라질 수 있어요.</span></span><span class="f-op f-nt" id="ntc"><b>변경 예고</b> <a href="/#/privacy">개인정보처리방침</a>이 12월 31일, 1월 1일, 1월 2일에, <a href="/#/terms">이용약관</a>이 1월 2일과 1월 23일에 바뀝니다.</span>
 <span class="f-op">운영자·개인정보 보호책임자 이찬민 · 문의와 이미지 삭제 요청 <a href="mailto:icamin343@gmail.com">icamin343@gmail.com</a></span>
 <span class="flinks"><button type="button" class="flk" data-pwa hidden>홈 화면에 추가</button><button type="button" class="flk" data-guide="1">사용 방법</button><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a><a id="rkCredit" href="https://developer.yahoo.co.jp/sitemap/" target="_blank" rel="noopener" hidden>Webサービス by Yahoo! JAPAN</a><a id="rakCredit" href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener" hidden>Supported by Rakuten Developers</a></span>
-<details class="f-cr"><summary>그림 출처</summary><p>「사용 방법」 창과 「내 여행」의 그림: Treetop의 Surface Pack을 <span class="ib">고쳐 씀 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</span></p></details>
+<details class="f-cr"><summary>그림 출처</summary><p>「사용 방법」 창과 「내 여행」의 그림: Treetop의 Surface Pack을 <span class="ib">고쳐 씀 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</span> · <span class="ib">첫 방문 인사 창의 그림: AI 도구로 만듦</span></p></details>
 </div></footer>
 <!--__BOOT__-->
 <script id="jpApp">
@@ -5745,26 +5744,9 @@ function stBrands(c, z){
   if (!show.length) return '<small>' + esc(tx.slice(0, 3).join(', ')) + (tx.length > 3 ? ' 외 ' + (tx.length - 3) : '') + '</small>';
   return '<span class="jm-lg">' + show.map(function(k){ var q = LOGO_R[brandSlug(k)] || 4, h = Math.min(24, Math.max(9, Math.sqrt(1050 / q))); return '<img src="' + logoOf(k) + '" alt="' + esc(B[k].ko) + '" width="' + Math.round(h * q) + '" height="' + Math.round(h) + '" loading="lazy">'; }).join('') + (left > 0 ? '<small>외 ' + left + '개</small>' : '') + '</span>';
 }
-function jmPin(href, label, n, x, y, on){
-  return '<a class="jm-p' + (on ? ' on' : '') + '" href="' + href + '" data-x="' + x + '" data-y="' + y + '" style="left:' + x + '%;top:' + y + '%" aria-label="' + esc(label) + ' 매장 ' + n + '곳"' + (on ? ' aria-current="true"' : '') + '>' + esc(label) + '<b>' + n + '</b></a>';
+function jmPin(href, label, n, x, y, left, on){
+  return '<a class="jm-p' + (n >= 20 ? ' lg' : n >= 10 ? ' md' : '') + (left ? ' l' : '') + (on ? ' on' : '') + '" href="' + href + '" style="left:' + x + '%;top:' + y + '%" aria-label="' + esc(label) + ' 매장 ' + n + '곳"' + (on ? ' aria-current="true"' : '') + '><i>' + n + '</i><span>' + esc(label).replace('·', '·<br>') + '</span></a>';
 }
-/* 지도 이름표: 제자리에 두되 겹치면 조금씩 밀어 낸다. 몇 번을 그려도 같은 자리다 */
-function jmFit(){
-  var box = app.querySelector('.jm-map'); if (!box || !box.clientWidth) return;
-  var W = box.clientWidth, H = box.clientHeight, fix = [].map.call(box.querySelectorAll('.jm-up, .jm-far a, .jm-rn:not(.dot)'), function(e){ var r = e.getBoundingClientRect(), b = box.getBoundingClientRect(); return {x: r.left - b.left + r.width / 2, y: r.top - b.top + r.height / 2, w: r.width, h: r.height, f: 1}; });
-  var P = [].map.call(box.querySelectorAll('.jm-p'), function(e){ return {e: e, x: +e.dataset.x * W / 100, y: +e.dataset.y * H / 100, w: e.offsetWidth, h: e.offsetHeight}; }), A = P.concat(fix), G = 5;
-  for (var t = 0; t < 80; t++) {
-    var hit = false;
-    for (var i = 0; i < P.length; i++) for (var j = i + 1; j < A.length; j++) {
-      var a = P[i], b = A[j], ox = (a.w + b.w) / 2 + G - Math.abs(a.x - b.x), oy = (a.h + b.h) / 2 + G - Math.abs(a.y - b.y); if (ox <= .5 || oy <= .5) continue;
-      hit = true; var k = ox < oy ? 'x' : 'y', d = Math.min(ox, oy) / (b.f ? 1 : 2) * (a[k] < b[k] || (a[k] === b[k] && i < j) ? -1 : 1); a[k] += d; if (!b.f) b[k] -= d;
-    }
-    P.forEach(function(q){ q.x = Math.max(q.w / 2 + 6, Math.min(W - q.w / 2 - 6, q.x)); q.y = Math.max(q.h / 2 + 6, Math.min(H - q.h / 2 - 6, q.y)); });
-    if (!hit) break;
-  }
-  P.forEach(function(q){ q.e.style.left = q.x + 'px'; q.e.style.top = q.y + 'px'; });
-}
-window.addEventListener('resize', jmFit);
 function jmRow(href, name, sub, inner, n){
   return '<a class="jm-row" href="' + href + '"><span><strong>' + esc(name) + (sub ? ' <em>' + esc(sub) + '</em>' : '') + '</strong>' + inner + '</span><b>' + n + '곳</b></a>';
 }
@@ -5772,14 +5754,14 @@ function jmLand(cls){ return '<svg class="' + cls + '" viewBox="' + SM.view.join
 function jmCredit(t){ return '<p class="jm-cr">' + t + '</p>'; }
 function jmJapan(){
   var ks = Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); });
-  return '<div class="jm-l"><div class="jm-map">' + jmLand('jm-svg') + ks.map(function(k){ var c = SM.cities[k]; return jmPin('#/stores/' + k, c.ko, stCount(k), c.x, c.y); }).join('') + '</div>' + jmCredit('지도 자료 <span lang="ja">' + esc(SM.credit) + '</span>') + '</div>';
+  return '<div class="jm-l"><div class="jm-map">' + jmLand('jm-svg') + ks.map(function(k){ var c = SM.cities[k]; return jmPin('#/stores/' + k, c.ko, stCount(k), c.x, c.y, c.left); }).join('') + '</div>' + jmCredit('지도 자료 <span lang="ja">' + esc(SM.credit) + '</span>') + '</div>';
 }
 function jmCity(k, sel){
   var c = SM.cities[k], u = '#/stores/' + k + '/';
   var far = c.zones.map(function(z, i){ return z.out ? '<a href="' + u + i + '"' + (i === sel ? ' class="on" aria-current="true"' : '') + '>' + ({n: '↑', s: '↓', w: '←'})[z.out] + ' ' + esc(z.n) + ' <b>' + stCount(k, i) + '</b></a>' : ''; }).join('');
   return '<div class="jm-l"><div class="jm-map"><img class="jm-svg" src="' + absAsset(c.img) + '" alt="" width="600" height="600">' +
     c.tags.map(function(x){ return '<span class="jm-rn' + (x.dot ? ' dot' : '') + '" style="left:' + x.x + '%;top:' + x.y + '%" aria-hidden="true">' + esc(x.n) + '</span>'; }).join('') +
-    c.zones.map(function(z, i){ return z.out ? '' : jmPin(u + i, z.n, stCount(k, i), z.x, z.y, i === sel); }).join('') +
+    c.zones.map(function(z, i){ return z.out ? '' : jmPin(u + i, z.n, stCount(k, i), z.x, z.y, z.left, i === sel); }).join('') +
     (far ? '<div class="jm-far">' + far + '</div>' : '') + '</div>' + jmCredit('동네 위치는 대략적이에요. <a href="https://www.openstreetmap.org/copyright" class="nb" target="_blank" rel="noopener">© OpenStreetMap contributors</a>') + '</div>';
 }
 /* 1단계: 일본 전체 */
@@ -5857,7 +5839,7 @@ function storesPage(){
   h += '<nav class="st-cs" aria-label="도시"><a href="#/stores"' + (at0.c ? '' : ' class="on" aria-current="page"') + '>일본 전체</a>' + Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); }).map(function(k){ return '<a href="#/stores/' + k + '"' + (at0.c === k ? ' class="on" aria-current="page"' : '') + '>' + esc(SM.cities[k].ko) + '</a>'; }).join('') + '</nav>';
   h += '<div id="stBody">' + storesBody() + '</div>';
   h += '<p class="note">매장 정보 ' + dt(SJ.checkedAt) + ' 확인 · 방문 전 구글 지도에서 최신 영업시간과 휴무일을 확인해 주세요.</p></div>';
-  app.innerHTML = h; jmFit();
+  app.innerHTML = h;
   if (inside) {
     var bd = document.getElementById('stBody'), top = bd.getBoundingClientRect().top + window.scrollY - 76;
     window.scrollTo({top: Math.min(y, Math.max(0, top)), behavior: 'instant'});
@@ -6583,7 +6565,7 @@ app.addEventListener('click', function(e){
 });
 app.addEventListener('input', function(e){
   if (e.target.id === 'q') { S.q = e.target.value; document.getElementById('res').innerHTML = resultsHtml(); }
-  if (e.target.id === 'stQ') { S.stQ = e.target.value; S.stI = 0; var sb = document.getElementById('stBody'); if (sb) { sb.innerHTML = storesBody(); jmFit(); } }
+  if (e.target.id === 'stQ') { S.stQ = e.target.value; S.stI = 0; var sb = document.getElementById('stBody'); if (sb) sb.innerHTML = storesBody(); }
 });
 app.addEventListener('keydown', function(e){ if (e.key === 'Enter' && !e.isComposing && (e.target.id === 'q' || e.target.id === 'q2')) { e.preventDefault(); goSearch(e.target.value); } });
 function refreshSearch(scroll){ var y = window.scrollY; home(); var q = document.getElementById('q'); if (scroll) { q.scrollIntoView({behavior:'smooth', block:'center'}); } else window.scrollTo(0, y); }
@@ -8043,12 +8025,12 @@ function welcome(){
 }
 /* 움직임을 줄인 기기에는 이미 숙인 멈춘 그림을 준다. 그림을 고치면 파일 이름도 바꾼다(img 는 1년 저장된다) */
 function hiPic(){ return absAsset('img/hi/greet' + (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? '-still' : '') + '.svg'); }
-/* 첫 방문 인사(12/29, 피그마 시안). 그림은 운영자가 직접 그린 안내원. 「쇼핑 시작하기」를 누르면 다시 보이지 않고, 바깥을 눌러 닫으면 다음 날 한 번 더 나온다 */
-var HI_ART = 'img/hi/porter.svg';
+/* 첫 방문 인사(12/29, 피그마 시안). 그림은 운영자가 AI 도구로 만든 것이라 「그림 출처」에 적어 둔다. 「쇼핑 시작하기」를 누르면 다시 보이지 않고, 바깥을 눌러 닫으면 다음 날 한 번 더 나온다 */
+var HI_ART = 'img/hi/welcome.webp';
 function helloDlg(){
   var d = document.createElement('dialog'); if (!d.showModal || document.querySelector('dialog[open]')) return;
   hiDone = true; d.className = 'pf hi hello'; d.id = 'hiDlg'; d.setAttribute('aria-labelledby', 'hiH');
-  d.innerHTML = '<img src="' + absAsset(HI_ART) + '" alt="빨간 제복을 입은 안내원이 두 손을 모으고 인사하는 그림" width="156" height="177"><h2 id="hiH" tabindex="-1" autofocus>키라키라에 오신 걸 환영해요!</h2><p>일본에서 사고 싶은 상품을 검색하고 <span class="ib">한국보다 얼마나 저렴한지 확인해 보세요.</span></p><button type="button">쇼핑 시작하기</button>';
+  d.innerHTML = '<img src="' + absAsset(HI_ART) + '" alt="데님 재킷을 입은 사람이 손을 흔들며 인사하는 그림" width="448" height="635"><h2 id="hiH" tabindex="-1" autofocus>키라키라에 오신 걸 환영해요!</h2><p>일본에서 사고 싶은 상품을 검색하고 <span class="ib">한국보다 얼마나 저렴한지 확인해 보세요.</span></p><button type="button">쇼핑 시작하기</button>';
   var keep = hiToday();
   d.addEventListener('click', function(e){
     if (e.target.closest('button')) { keep = 'off'; d.close(); } else if (e.target === d) { var r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); }
