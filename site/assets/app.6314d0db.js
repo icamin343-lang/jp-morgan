@@ -1981,26 +1981,9 @@ function stBrands(c, z){
   if (!show.length) return '<small>' + esc(tx.slice(0, 3).join(', ')) + (tx.length > 3 ? ' 외 ' + (tx.length - 3) : '') + '</small>';
   return '<span class="jm-lg">' + show.map(function(k){ var q = LOGO_R[brandSlug(k)] || 4, h = Math.min(24, Math.max(9, Math.sqrt(1050 / q))); return '<img src="' + logoOf(k) + '" alt="' + esc(B[k].ko) + '" width="' + Math.round(h * q) + '" height="' + Math.round(h) + '" loading="lazy">'; }).join('') + (left > 0 ? '<small>외 ' + left + '개</small>' : '') + '</span>';
 }
-function jmPin(href, label, n, x, y, on){
-  return '<a class="jm-p' + (on ? ' on' : '') + '" href="' + href + '" data-x="' + x + '" data-y="' + y + '" style="left:' + x + '%;top:' + y + '%" aria-label="' + esc(label) + ' 매장 ' + n + '곳"' + (on ? ' aria-current="true"' : '') + '>' + esc(label) + '<b>' + n + '</b></a>';
+function jmPin(href, label, n, x, y, left, on){
+  return '<a class="jm-p' + (n >= 20 ? ' lg' : n >= 10 ? ' md' : '') + (left ? ' l' : '') + (on ? ' on' : '') + '" href="' + href + '" style="left:' + x + '%;top:' + y + '%" aria-label="' + esc(label) + ' 매장 ' + n + '곳"' + (on ? ' aria-current="true"' : '') + '><i>' + n + '</i><span>' + esc(label).replace('·', '·<br>') + '</span></a>';
 }
-/* 지도 이름표: 제자리에 두되 겹치면 조금씩 밀어 낸다. 몇 번을 그려도 같은 자리다 */
-function jmFit(){
-  var box = app.querySelector('.jm-map'); if (!box || !box.clientWidth) return;
-  var W = box.clientWidth, H = box.clientHeight, fix = [].map.call(box.querySelectorAll('.jm-up, .jm-far a, .jm-rn:not(.dot)'), function(e){ var r = e.getBoundingClientRect(), b = box.getBoundingClientRect(); return {x: r.left - b.left + r.width / 2, y: r.top - b.top + r.height / 2, w: r.width, h: r.height, f: 1}; });
-  var P = [].map.call(box.querySelectorAll('.jm-p'), function(e){ return {e: e, x: +e.dataset.x * W / 100, y: +e.dataset.y * H / 100, w: e.offsetWidth, h: e.offsetHeight}; }), A = P.concat(fix), G = 5;
-  for (var t = 0; t < 80; t++) {
-    var hit = false;
-    for (var i = 0; i < P.length; i++) for (var j = i + 1; j < A.length; j++) {
-      var a = P[i], b = A[j], ox = (a.w + b.w) / 2 + G - Math.abs(a.x - b.x), oy = (a.h + b.h) / 2 + G - Math.abs(a.y - b.y); if (ox <= .5 || oy <= .5) continue;
-      hit = true; var k = ox < oy ? 'x' : 'y', d = Math.min(ox, oy) / (b.f ? 1 : 2) * (a[k] < b[k] || (a[k] === b[k] && i < j) ? -1 : 1); a[k] += d; if (!b.f) b[k] -= d;
-    }
-    P.forEach(function(q){ q.x = Math.max(q.w / 2 + 6, Math.min(W - q.w / 2 - 6, q.x)); q.y = Math.max(q.h / 2 + 6, Math.min(H - q.h / 2 - 6, q.y)); });
-    if (!hit) break;
-  }
-  P.forEach(function(q){ q.e.style.left = q.x + 'px'; q.e.style.top = q.y + 'px'; });
-}
-window.addEventListener('resize', jmFit);
 function jmRow(href, name, sub, inner, n){
   return '<a class="jm-row" href="' + href + '"><span><strong>' + esc(name) + (sub ? ' <em>' + esc(sub) + '</em>' : '') + '</strong>' + inner + '</span><b>' + n + '곳</b></a>';
 }
@@ -2008,14 +1991,14 @@ function jmLand(cls){ return '<svg class="' + cls + '" viewBox="' + SM.view.join
 function jmCredit(t){ return '<p class="jm-cr">' + t + '</p>'; }
 function jmJapan(){
   var ks = Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); });
-  return '<div class="jm-l"><div class="jm-map">' + jmLand('jm-svg') + ks.map(function(k){ var c = SM.cities[k]; return jmPin('#/stores/' + k, c.ko, stCount(k), c.x, c.y); }).join('') + '</div>' + jmCredit('지도 자료 <span lang="ja">' + esc(SM.credit) + '</span>') + '</div>';
+  return '<div class="jm-l"><div class="jm-map">' + jmLand('jm-svg') + ks.map(function(k){ var c = SM.cities[k]; return jmPin('#/stores/' + k, c.ko, stCount(k), c.x, c.y, c.left); }).join('') + '</div>' + jmCredit('지도 자료 <span lang="ja">' + esc(SM.credit) + '</span>') + '</div>';
 }
 function jmCity(k, sel){
   var c = SM.cities[k], u = '#/stores/' + k + '/';
   var far = c.zones.map(function(z, i){ return z.out ? '<a href="' + u + i + '"' + (i === sel ? ' class="on" aria-current="true"' : '') + '>' + ({n: '↑', s: '↓', w: '←'})[z.out] + ' ' + esc(z.n) + ' <b>' + stCount(k, i) + '</b></a>' : ''; }).join('');
   return '<div class="jm-l"><div class="jm-map"><img class="jm-svg" src="' + absAsset(c.img) + '" alt="" width="600" height="600">' +
     c.tags.map(function(x){ return '<span class="jm-rn' + (x.dot ? ' dot' : '') + '" style="left:' + x.x + '%;top:' + x.y + '%" aria-hidden="true">' + esc(x.n) + '</span>'; }).join('') +
-    c.zones.map(function(z, i){ return z.out ? '' : jmPin(u + i, z.n, stCount(k, i), z.x, z.y, i === sel); }).join('') +
+    c.zones.map(function(z, i){ return z.out ? '' : jmPin(u + i, z.n, stCount(k, i), z.x, z.y, z.left, i === sel); }).join('') +
     (far ? '<div class="jm-far">' + far + '</div>' : '') + '</div>' + jmCredit('동네 위치는 대략적이에요. <a href="https://www.openstreetmap.org/copyright" class="nb" target="_blank" rel="noopener">© OpenStreetMap contributors</a>') + '</div>';
 }
 /* 1단계: 일본 전체 */
@@ -2093,7 +2076,7 @@ function storesPage(){
   h += '<nav class="st-cs" aria-label="도시"><a href="#/stores"' + (at0.c ? '' : ' class="on" aria-current="page"') + '>일본 전체</a>' + Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); }).map(function(k){ return '<a href="#/stores/' + k + '"' + (at0.c === k ? ' class="on" aria-current="page"' : '') + '>' + esc(SM.cities[k].ko) + '</a>'; }).join('') + '</nav>';
   h += '<div id="stBody">' + storesBody() + '</div>';
   h += '<p class="note">매장 정보 ' + dt(SJ.checkedAt) + ' 확인 · 방문 전 구글 지도에서 최신 영업시간과 휴무일을 확인해 주세요.</p></div>';
-  app.innerHTML = h; jmFit();
+  app.innerHTML = h;
   if (inside) {
     var bd = document.getElementById('stBody'), top = bd.getBoundingClientRect().top + window.scrollY - 76;
     window.scrollTo({top: Math.min(y, Math.max(0, top)), behavior: 'instant'});
@@ -2819,7 +2802,7 @@ app.addEventListener('click', function(e){
 });
 app.addEventListener('input', function(e){
   if (e.target.id === 'q') { S.q = e.target.value; document.getElementById('res').innerHTML = resultsHtml(); }
-  if (e.target.id === 'stQ') { S.stQ = e.target.value; S.stI = 0; var sb = document.getElementById('stBody'); if (sb) { sb.innerHTML = storesBody(); jmFit(); } }
+  if (e.target.id === 'stQ') { S.stQ = e.target.value; S.stI = 0; var sb = document.getElementById('stBody'); if (sb) sb.innerHTML = storesBody(); }
 });
 app.addEventListener('keydown', function(e){ if (e.key === 'Enter' && !e.isComposing && (e.target.id === 'q' || e.target.id === 'q2')) { e.preventDefault(); goSearch(e.target.value); } });
 function refreshSearch(scroll){ var y = window.scrollY; home(); var q = document.getElementById('q'); if (scroll) { q.scrollIntoView({behavior:'smooth', block:'center'}); } else window.scrollTo(0, y); }
