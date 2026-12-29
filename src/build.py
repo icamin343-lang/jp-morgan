@@ -384,13 +384,13 @@ def seo_shell(
         f'<meta property="og:title" content="{esc(title)}">\n'
         f'<meta property="og:description" content="{esc(desc)}">\n'
         f'<meta property="og:url" content="{esc(canonical)}">\n'
-        f'<meta property="og:image" content="{SITE_URL}/og.png?v=3">\n'
+        f'<meta property="og:image" content="{SITE_URL}/og.png?v=4">\n'
         '<meta property="og:image:width" content="1200">\n'
         '<meta property="og:image:height" content="630">\n'
         '<meta name="twitter:card" content="summary_large_image">\n'
         f'<meta name="twitter:title" content="{esc(title)}">\n'
         f'<meta name="twitter:description" content="{esc(desc)}">\n'
-        f'<meta name="twitter:image" content="{SITE_URL}/og.png?v=3">\n'
+        f'<meta name="twitter:image" content="{SITE_URL}/og.png?v=4">\n'
         f'<link rel="canonical" href="{esc(canonical)}">\n'
         f"<title>{esc(title)}</title>\n"
         f'<script type="application/ld+json">{ld_str}</script>\n'
@@ -510,7 +510,7 @@ def item_spa_shell(
     ld_json: list[dict],
     body_html: str,
     spa_ctx: dict[str, str],
-    og_image: str = "og.png?v=3",
+    og_image: str = "og.png?v=4",
     noindex: bool = False,
 ) -> str:
     """/p/{id}/ 상품 상세 페이지: 검색봇용 정적 메타·JSON-LD·본문과 메인 SPA 껍데기(style/app/data)를 하나로 통합합니다."""
