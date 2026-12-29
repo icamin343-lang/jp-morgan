@@ -377,6 +377,7 @@ def seo_shell(
         '<meta name="theme-color" content="#111111">\n'
         '<link rel="manifest" href="/manifest.json">\n'
         '<link rel="apple-touch-icon" href="/icon-192.png">\n'
+        '<link rel="icon" type="image/png" href="/icon-192.png">\n'
         '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Ccircle cx=\'32\' cy=\'32\' r=\'32\' fill=\'%23111\'/%3E%3Cpath d=\'M20 14 L32 32 L44 14 M32 32 V52 M22 34 H42 M22 42 H42\' fill=\'none\' stroke=\'%23fff\' stroke-width=\'6\' stroke-linecap=\'round\' stroke-linejoin=\'round\'/%3E%3C/svg%3E">\n'
         '<meta property="og:type" content="website">\n'
         '<meta property="og:site_name" content="키라키라">\n'
@@ -398,7 +399,7 @@ def seo_shell(
         "</head>\n"
         "<body>\n"
         '<header class="top"><div class="w">'
-        '<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><span>KIRA<i>KIRA</i></span><em class="lko" style="font-style:normal">키라키라</em></a>'
+        '<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><span class="lgw"><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg><i><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg></i></span></a>'
         '<nav class="menu" aria-label="주요 메뉴"><a href="/#/ranking">순위</a><a href="/#/jponly">일본에서만</a><a href="/#/stores">매장 지도</a><a href="/#/brands">브랜드</a><a href="/#/trip">내 여행</a></nav>'
         f'<div class="fx"><span>100엔 = <strong>{rate_str}원</strong><span class="fxd"> · {esc(fmt_date_kr(fx_date))} 기준</span></span></div>'
         "</div></header>\n"
@@ -525,6 +526,7 @@ def item_spa_shell(
         '<meta name="theme-color" content="#111111">\n'
         '<link rel="manifest" href="/manifest.json">\n'
         '<link rel="apple-touch-icon" href="/icon-192.png">\n'
+        '<link rel="icon" type="image/png" href="/icon-192.png">\n'
         + ('<meta name="robots" content="noindex">\n' if noindex else "")
         + f'{spa_ctx["preloads"]}\n'
         f'{spa_ctx["verify_meta"]}\n'
