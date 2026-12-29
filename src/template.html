@@ -3892,6 +3892,75 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
   .tpk .rt-add{position:static;flex:none;width:48px;height:48px;margin:0;border-radius:50%;background:var(--k-red);color:#fff;font-size:26px;box-shadow:none}
   .tp-go{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:20px;border-radius:14px;background:var(--n-ink);color:#fff;font:700 17px/1.4 var(--font-system);text-decoration:none}
 }
+/* ==== 12/30 휴대폰 상품 화면: 가격만 바로 보이고 출처·계산은 「가격 계산과 출처」 안에 ==== */
+@media (max-width:760px){
+  html body .dtop2 .dname+.meta,html body .dcode>span:first-child{font-size:16px!important;line-height:23px!important;color:var(--n-2)!important}
+  .dcode .obadge+.obadge{display:none}
+  .dcode .obadge{font-size:15px!important}
+  .dv.dv-y{display:none}
+  .dv{padding:11px 16px}
+  .dv b{font-size:17px;line-height:24px}
+  .dv strong{font-size:20px;line-height:28px}
+  .dv-j strong{font-size:23px;line-height:30px}
+  .dv small{font-size:16px;line-height:23px;color:var(--n-2)}
+  .dec .dec-top small,html body .dec .dec-top{font-size:16px}
+  .dv-b,.dv-b :is(b,span,small){font-size:16px!important;line-height:23px!important;color:var(--n-2)}
+  html body .dec .dec-chk{font-size:16px!important;line-height:23px!important;color:var(--n-2)!important}
+  html body .dec .dec-chk.stale{color:var(--warn-ink)!important}
+  .dec-chk .nw{display:none}
+  .dec-chk .pbadge,.pchk .pbadge{min-height:44px;font-size:16px}
+  html body .dec .price-hint:not(:empty){padding:12px 16px 14px;font-size:16px;line-height:24px}
+  html body .dec .dec-h.dec-h{font-size:16px!important}
+  .pchk{font-size:16px;line-height:23px;color:var(--n-2)}
+  .dtop2 .box :is(.klb,.src){font-size:16px!important;line-height:23px!important;color:var(--n-2)!important}
+  .dtop2 .spec .sr{grid-template-columns:52px minmax(0,1fr)}
+  .dtop2 .spec .szc i{font-size:16px;line-height:22px;padding:6px 13px}
+  .dtop2 .spec .stg small{font-size:16px}
+  .dtop2 .spec .stg.out{display:none}
+  .stg-x{margin:12px 0 0;font-size:16px;line-height:24px;color:var(--n-2)}
+  .sz-stock-note{font-size:16px!important;line-height:24px!important;color:var(--n-2)!important}
+  .szh{font-size:16px;line-height:24px}.szh .zz i{font-size:16px;line-height:22px}
+  .spec table{font-size:16px;line-height:23px}
+  .szg-link,.szg-jp{font-size:16px;line-height:25px}
+  :is(.szg,.spec details)>summary{min-height:52px;font-size:17px!important}
+  .reallink{min-height:54px;padding:8px 16px;font-size:17px}
+  details.fold.dfold>summary small:not(#rvSub){display:none}
+  details.fold.dfold>summary #rvSub{font-size:16px;line-height:23px;color:var(--n-2)}
+  details.fold.dfold>summary{min-height:58px;padding-top:12px;padding-bottom:12px}
+  .dfold-in :is(p,li,.note,.lead,.kh,.row,.row span,small,.stock-guide,a,.lt2){font-size:16px!important;line-height:1.5!important}
+  .dfold-in :is(.note,.kh,small,.lead){color:var(--n-2)!important}
+  .dfold-sec>h3,.dfold-in .kt{font-size:17px!important;line-height:25px!important}
+  .psrc{margin:0;padding:0;list-style:none}.psrc li{padding:8px 0;color:var(--n-2)}.psrc b{display:block;color:var(--n-ink)}
+  .nbx p,.nbx b{font-size:16px;line-height:24px}html body .nbx .nbx-go.nbx-go{min-height:44px!important;font-size:16px!important}
+  .cus,.cus .row,.cus .row span,.cus .tag{font-size:16px!important;line-height:24px!important}.cus .ct b{font-size:17px;line-height:25px}
+  .rc small,.rc em,.dsim .rc .rc-pr{font-size:16px;line-height:23px;color:var(--n-2)}
+  .rc em:not(.g){color:var(--red-txt)}
+  .rc b{font-size:16px;line-height:23px}
+  .bundle-info>span{white-space:normal!important}
+  .dfold-in .chips2 button{min-height:44px;font-size:16px!important}
+}
+@media (max-width:359px),(max-width:760px) and (max-height:700px){
+  html body .dv.dv-j small{display:block}
+  .dv{padding:5px 16px}
+  .dv b{font-size:16px;line-height:22px}.dv strong{font-size:18px;line-height:24px}.dv-j strong{font-size:21px;line-height:26px}
+  .dv small,.dv-j small{font-size:15px;line-height:20px}
+  html body .dec .dec-h.dec-h{font-size:14px!important;line-height:19px!important}
+  html body .dtop2 .dcode>span:first-child{font-size:15px!important;line-height:21px!important}
+}
+@media (max-width:359px){.dcode .obadge.obadge{padding-inline:7px;font-size:14px!important}}
+/* ==== 12/30 휴대폰 쇼핑 리스트 창: 매장은 「내 여행 > 들를 매장」에서 본다 ==== */
+@media (max-width:760px){
+  .drawer .dl li small{display:none}
+  .drawer .dl li>div>a{font-size:17px!important;line-height:24px!important}
+  .drawer :is(.dp b,.dl-gh b){font-size:17px!important;line-height:24px!important}
+  .drawer :is(.dp s,.dp i,.dl-gh small,.dl-yen,.dl-min,.lt,.lt b,.lt2,.row,.row span,.sum-sub,.hs,.tout,.bundle-info :is(b,span,small)){font-size:16px!important;line-height:23px!important}
+  .drawer :is(.dp s,.dp i,.dl-min,.lt2,.sum-sub,.hs,.bundle-info small){color:var(--n-2)!important}
+  .drawer .dr-stitle,.drawer .ht{font-size:17px!important;line-height:25px!important;color:var(--n-ink)!important}
+  .drawer .seg2 button{font-size:16px!important;line-height:23px!important}
+  .drawer .dsh{min-height:44px;font-size:16px!important}
+  .drawer .dn{font-size:15px;line-height:23px;color:var(--n-2)}
+  .dr-go.dr-go{width:100%;margin-top:14px;border:0}
+}
 </style>
 </head>
 <body>
@@ -5414,7 +5483,7 @@ function tripSumInner(){
 }
 function realLink(s){
   if (!s.url || gone(s)) return '';
-  return '<a class="reallink" href="' + esc(s.url) + '" target="_blank" rel="noopener"><span>실제 제품 사진 보기<small>' + esc(s.urlShop || '일본 판매처') + ' 상품 페이지에서 색상·디테일을 확인하세요</small></span><span aria-hidden="true">↗</span></a>';
+  return '<a class="reallink" href="' + esc(s.url) + '" target="_blank" rel="noopener"><span>실제 제품 사진 보기<small class="x-p">' + esc(s.urlShop || '일본 판매처') + ' 상품 페이지에서 색상·디테일을 확인하세요</small></span><span aria-hidden="true">↗</span></a>';
 }
 function simOf(s){ return ALL.filter(function(d){ return d.cat === s.cat && d.brand !== s.brand && jpDeal(d) && !oldKr(d) && !gone(d); }).sort(function(a, b){ return soRank(a, b) || b.pct - a.pct; }).reduce(function(o, d){ (o[0].length < 4 && !o[0].some(function(x){ return x.brand === d.brand; }) ? o[0] : o[1]).push(d); return o; }, [[], []]).reduce(function(a, x){ return a.concat(x); }, []).slice(0, 4); } /* 브랜드마다 하나씩 먼저, 모자라면 채운다 */
 document.addEventListener('click', function(e){
@@ -5461,8 +5530,8 @@ function sizeGuideHtml(s){
       : '<p class="szg-cmn">집에 있는 잘 맞는 옷을 재서 비교하세요: ' + parts + '</p>';
   }
   var linkHtml = (!hasMs && s.url && !gone(s)) ? '<a class="szg-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">판매처 페이지에서 실측표 보기 ↗</a>' : '';
-  return '<details class="szg"><summary>사이즈 고르는 법</summary><div class="szg-body">' +
-    (tip ? '<p class="szg-tip">' + esc(tip) + '</p>' : '') +
+  return '<details class="szg"><summary>사이즈 고르는 법</summary><div class="szg-body">' + (sizeHelp(s) ? '<div class="x-m">' + sizeHelp(s) + '</div>' : '') +
+    (tip ? '<p class="szg-tip' + (sizeHelp(s) ? ' x-p' : '') + '">' + esc(tip) + '</p>' : '') +
     cmnHtml +
     linkHtml +
     '<ul class="szg-jp">' +
@@ -5486,19 +5555,22 @@ function stockChips(L){
   var rows = g.map(function(c){ var out = by['$' + c].every(function(h){ return h.indexOf('st-out') > 0; });
     return '<div class="stg' + (out ? ' out' : '') + '"><small>' + esc(c) + (out ? ' · 전부 품절 (' + sz['$' + c].join(', ') + ')' : '') + '</small>' + (out ? '' : '<div class="szc">' + by['$' + c].join('') + '</div>') + '</div>'; });
   // 색이 많으면(타이온 등) 다섯 가지만 먼저 보이고 나머지는 접어 둔다
-  if (rows.length > 7) return rows.slice(0, 5).join('') + '<details class="stmore"><summary>색상 ' + (rows.length - 5) + '개 더 보기</summary>' + rows.slice(5).join('') + '</details>';
+  var gone0 = g.filter(function(c, i){ return rows[i].indexOf('stg out') > 0; }); if (gone0.length) rows.push('<p class="stg-x x-m">' + (gone0.length === g.length ? '모든 색이 온라인 품절이에요' : '온라인 품절: ' + gone0.map(function(c, i){ return '<span class="ib">' + esc(c) + (i < gone0.length - 1 ? ',' : '') + '</span>'; }).join(' ')) + '</p>');
+  if (g.length > 7) return rows.slice(0, 5).join('') + '<details class="stmore"><summary>색상 ' + (g.length - 5) + '개 더 보기</summary>' + rows.slice(5).join('') + '</details>';
   return rows.join('');
 }
+/* 한국 사이즈 환산: 컴퓨터는 사이즈 아래, 휴대폰은 「사이즈 고르는 법」 안 */
+function szhP(s){ var h = sizeHelp(s); return h ? '<div class="x-p">' + h + '</div>' : ''; }
 function specHtml(s){
   var hasStock = !gone(s) && Array.isArray(s.jpStock) && s.jpStock.length > 0;
   if (!s.mat && !s.sz && !s.ms && !hasStock) return '<div class="spec"><small>소재·사이즈 정보는 아직 확인 중이에요.</small></div>';
   var h = '<div class="spec">';
-  if (s.mat) h += '<div class="sr"><span>소재</span><b>' + esc(s.mat).replace(/ (\d+(\.\d+)?%)/g, '\u00a0$1') + '</b></div>';
+  if (s.mat) h += '<div class="sr"><span>소재</span><b>' + esc(s.mat).replace(/ (\d+(\.\d+)?%)/g, '\u00a0$1').replace(/ · /g, '\u00a0· ') + '</b></div>';
   if (hasStock) {
     var stDt = dt(s.jpStockAt || s.jpCheckedAt);
-    h += '<div class="sr"><span>사이즈</span><div>' + stockChips(s.jpStock) + '<p class="sz-stock-note"><span class="ib">일본 온라인 재고예요.' + (stDt ? ' (' + esc(stDt) + ' 확인)' : '') + '</span> <span class="ib">매장 재고는 따로 확인해 주세요.</span></p></div></div>' + sizeHelp(s);
+    h += '<div class="sr"><span>사이즈</span><div>' + stockChips(s.jpStock) + '<p class="sz-stock-note x-p"><span class="ib">일본 온라인 재고예요.' + (stDt ? ' (' + esc(stDt) + ' 확인)' : '') + '</span> <span class="ib">매장 재고는 따로 확인해 주세요.</span></p><p class="sz-stock-note x-m"><span class="ib">' + (stDt ? esc(stDt) + ' ' : '') + '온라인 재고예요.</span> <span class="ib">매장은 다를 수 있어요.</span></p></div></div>' + szhP(s);
   } else if (s.sz && s.sz.length) {
-    h += '<div class="sr"><span>사이즈</span><div class="szc">' + s.sz.map(function(z){ return '<i>' + esc(z) + '</i>'; }).join('') + '</div></div>' + sizeHelp(s);
+    h += '<div class="sr"><span>사이즈</span><div class="szc">' + s.sz.map(function(z){ return '<i>' + esc(z) + '</i>'; }).join('') + '</div></div>' + szhP(s);
   }
   if (s.ms && s.ms.length) {
     var cols = [], rows = s.ms.map(function(r){
@@ -5508,7 +5580,7 @@ function specHtml(s){
     });
     h += '<details id="msDet"><summary>실측 사이즈 보기 (cm)</summary><div class="mt"><table><thead><tr><th>사이즈</th>' + cols.map(function(c){ return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.map(function(r){ return '<tr><td>' + esc(r[0]) + '</td>' + cols.map(function(c){ return '<td>' + esc(r[1][c] || '-') + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></details>';
   }
-  h += '<small>출처: ' + esc(String(s.spSrc || '판매처').replace(/\s*상품 설명$/, '')) + ' 상품 설명을 번역해 정리했어요. 실측은 판매처 기준이며 개체마다 1~2cm 차이가 날 수 있어요.</small></div>';
+  h += '<small class="x-p">출처: ' + esc(String(s.spSrc || '판매처').replace(/\s*상품 설명$/, '')) + ' 상품 설명을 번역해 정리했어요. 실측은 판매처 기준이며 개체마다 1~2cm 차이가 날 수 있어요.</small></div>';
   return h;
 }
 var KRD = 0; try { KRD = +localStorage.getItem('jp_krd') || 0; } catch (e) {}
@@ -5522,6 +5594,11 @@ function krColor(d){ var t = String((d && d.krTitle) || '').replace(/\s+-\s+[^|(
 function krColorTxt(d){ var c = krColor(d); return c && d.krUrl && KRD !== -1 && !(KRD === 0 && (d.kmLow || d.odLow)) ? ' · ' + esc(c) + ' 색상 기준' : ''; }
 /* 작은 설명을 「 · 」 단위로 묶어, 줄이 바뀔 때 다음 줄이 「·」로 시작하거나 괄호 안에서 끊기지 않게 한다 */
 function dotSegs(h){ return h.split(/\s·\s/).map(function(x, i, a){ return '<span class="ib">' + x.replace(/(^|[\s(])([A-Z0-9]+(?:-[A-Z0-9]+)+)(?=[\s),]|$)/g, '$1<span class="nb">$2</span>') + (i < a.length - 1 ? '<i class="sd"> ·</i>' : '') + '</span>'; }).join(' '); } // 품번은 줄 끝에서 끊지 않는다
+/* 휴대폰 가격 칸의 한국가 설명 한 줄(12/30). 할인·KREAM·품절처럼 가격의 뜻이 달라지는 말은 빼지 않는다. 자세한 출처는 「가격 계산과 출처」 안에 */
+function krShort(d){
+  var k = krSource(d), t = KRD === -1 ? (d.km && d.km.p ? 'KREAM 최저가' : 'KREAM 가격이 없어 정가') : KRD === -2 ? '정가' : KRD ? '정가에서 ' + KRD + '% 할인 가정' : d.kmLow ? 'KREAM 최저가' : d.odLow ? '일본 공식몰 직배송 · 배송비 포함' : d.slLow ? k.short + (priceCheckMeta(d).saleStale ? ' 지난 할인가' : ' 할인가') + (d.krSaleNote ? ' · ' + esc(d.krSaleNote) : '') : /KREAM|공식|판매가|정가/.test(k.short) ? k.basis : k.short + ' 판매가';
+  return '<span class="ib">' + t + '</span>' + (!KRD && !d.kmLow && !d.odLow && !d.slLow && /일시품절/.test(d.ks || '') ? ' <span class="ib">· 일시품절</span>' : '') + (d.krSoldOut && KRD !== -1 && !(KRD === 0 && (d.kmLow || d.odLow)) ? ' <span class="ib">· 국내 품절</span>' : '');
+}
 function krSub(d){ return dotSegs(krSub0(d) + krColorTxt(d) + (d.krSoldOut && KRD !== -1 && !(KRD === 0 && (d.kmLow || d.odLow)) ? ' · 국내 품절' : '')); }
 function krSub0(d){ if (KRD === -1) return d.km && d.km.p ? 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원' : 'KREAM 가격이 없어 정가로 계산 · ' + esc(d.ks); if (KRD === -2) return '정가 그대로 · ' + esc(d.ks); if (!KRD && d.kmLow) return 'KREAM 최저 구매가 (' + dt(d.km.d) + ') · 정가 ' + fmt(d.kr) + '원보다 쌈'; if (!KRD && d.odLow) return '일본 공식몰 한국 배송가 · 배송비 약 ' + fmt(d.od.s) + '원 포함 · <span class="nb">' + krShopName(d) + ' ' + fmt(d.krSale && d.krSale < d.kr ? d.krSale : d.kr) + '원보다 쌈</span>'; if (!KRD && d.slLow) return krShopName(d) + (priceCheckMeta(d).saleStale ? ' 할인가' : ' 할인 중') + (d.krSaleAt ? ' (' + dt(d.krSaleAt) + ' 확인)' : '') + ' · <span class="nb">정가 ' + fmt(d.kr) + '원</span>' + (d.krSaleNote ? ' · <span class="nb">' + esc(d.krSaleNote) + '</span>' : ''); return KRD ? '정가 ' + fmt(d.kr) + '원에서 ' + KRD + '% 할인 가정 · ' + esc(d.ks) : esc(d.ks) + (krSource(d).was ? ' · 지금 파는 가격과 다를 수 있어요' : ''); }
 function odRow(s){
@@ -5541,8 +5618,8 @@ function savingLabel(value){
   return n > 0 ? fmt(n) + '원 절약' : n < 0 ? '한국이 ' + fmt(-n) + '원 저렴' : '같은 가격';
 }
 function bundleInfo(d){
-  var diff = d.both ? ' · ' + savingLabel(krOf(d) - d.jp) : '';
-  return '<div class="bundle-info"><b>다른 상품과 함께 면세를 받으면</b><span>이 상품은 ' + fmt(d.jp) + '원' + diff + '</span>' +
+  var diff = d.both ? ' · <span class="nb">' + savingLabel(krOf(d) - d.jp) + '</span>' : '';
+  return '<div class="bundle-info"><b>다른 상품과 함께 면세를 받으면</b><span><span class="nb">이 상품은 ' + fmt(d.jp) + '원</span>' + diff + '</span>' +
     '<small>같은 매장에서 같은 날 세금 제외 5,000엔 이상 구매할 때예요.</small></div>';
 }
 function qsumHtml(s, jpOnly){
@@ -5557,7 +5634,7 @@ function discVals(s){
 function priceHint(s){
   var v = discVals(s);
   if (v.cheap) return '';
-  if (v.side === 'near') return '차이가 5,000원 미만이거나 한국가의 3% 미만이에요. 원하는 색상과 사이즈가 있는 곳을 골라보세요.';
+  if (v.side === 'near') return '<span class="x-p">차이가 5,000원 미만이거나 한국가의 3% 미만이에요. </span><span class="x-m">가격 차이가 작아요. </span>원하는 색상과 사이즈가 있는 곳을 골라보세요.';
   if (KRD) return '직접 선택한 한국가 기준이에요. 구매 전에 실제 판매가를 확인해 주세요.';
   if (s.odLow) return '국내 매장 가격이 아니라 해외 공식몰에서 한국으로 배송받는 가격이에요.';
   if (s.kmLow || /KREAM/.test(s.ks || '')) return krSource(s).was && !s.kmLow ? '발매가는 지금 살 수 있는 가격과 다를 수 있어요.' : 'KREAM 기준이에요. 사이즈별 가격과 수수료를 확인해 주세요.';
@@ -5579,9 +5656,9 @@ function yen(v){ return '¥' + Math.round(v).toLocaleString('ja-JP'); }
 function decBarsInner(s){
   var v = discVals(s), jv = v.jv, nb = needsBundle(s);
   var row = function(cls, l, sub, val){ return '<div class="dv ' + cls + '"><div><b>' + l + '</b><small>' + sub + '</small></div>' + val + '</div>'; };
-  return row('', '<span id="dKl">' + krLabel(s) + '</span>', '<span id="dKrS" class="dsg">' + krSub(s) + '</span>', '<strong id="dKr">' + fmt(v.k) + '원</strong>') +
-    row('', '일본 매장 결제액', '<span class="dsg">' + (s.js ? dotSegs(esc(s.js)) + ' ' : '') + '<span class="ib dv-w">' + fmt(s.yen * RATE / 100) + '원</span></span>', '<strong>' + yen(s.yen) + '</strong>') +
-    row('dv-j', '일본가 · ' + (nb ? '세금 포함' : jpSubShort(s)), nb ? '이 상품만 사면 면세가 안 돼요' : s.duty ? '환급을 받고 예상 관세를 더한 금액이에요' : '환급을 받았을 때의 예상 금액이에요', '<strong>' + fmt(jv) + '원</strong>') +
+  return row('', '<span id="dKl">' + krLabel(s) + '</span>', '<span id="dKrS" class="dsg x-p">' + krSub(s) + '</span><span class="x-m">' + krShort(s) + '</span>', '<strong id="dKr">' + fmt(v.k) + '원</strong>') +
+    row('dv-y', '일본 매장 결제액', '<span class="dsg">' + (s.js ? dotSegs(esc(s.js)) + ' ' : '') + '<span class="ib dv-w">' + fmt(s.yen * RATE / 100) + '원</span></span>', '<strong>' + yen(s.yen) + '</strong>') +
+    row('dv-j', '일본가<span class="x-p"> · ' + (nb ? '세금 포함' : jpSubShort(s)) + '</span>', '<span class="x-p">' + (nb ? '이 상품만 사면 면세가 안 돼요' : s.duty ? '환급을 받고 예상 관세를 더한 금액이에요' : '환급을 받았을 때의 예상 금액이에요') + '</span><span class="x-m">' + (nb ? '세금 포함 ' + yen(s.yen) + ' · <span class="ib">이것만 사면 면세가 안 돼요</span>' : '<span class="ib">매장 결제 ' + yen(s.yen) + '</span> <span class="ib">→ ' + (s.duty ? '환급 후 + 관세' : '면세 환급 후') + '</span>') + '</span>', '<strong>' + fmt(jv) + '원</strong>') +
     (nb ? '<div class="dv-b">' + bundleInfo(s) + '</div>' : '');
 }
 /* 안내 상자: warn = 헛걸음·손해를 막는 주의(호박색), info = 참고(무채색). 버튼은 하나만 */
@@ -5703,7 +5780,7 @@ function detail(id){
     ? oldTxt(pm, s) + '<br><span class="nb">일본가 ' + esc(dt(pm.jpDate)) + ' 확인</span>'
     : pm.split
     ? '<span class="nb">한국가 ' + esc(dt(pm.date)) + '</span> · <span class="nb">일본가 ' + esc(dt(pm.jpDate)) + ' 확인</span>'
-    : (oneDate ? '<span class="nb">가격 확인일 ' + esc(dt(oneDate)) + '</span>' + (s.jpFrom && (s.krFrom || !s.kr) && daysAgo(oneDate) <= 3 ? ' (매일 확인)' : '') : '가격 확인일 미기록');
+    : (oneDate ? '<span class="nb">가격 확인일 ' + esc(dt(oneDate)) + '</span>' + (s.jpFrom && (s.krFrom || !s.kr) && daysAgo(oneDate) <= 3 ? ' <span class="ib">(매일 확인)</span>' : '') : '가격 확인일 미기록');
 
   /* 왼쪽(PC) / 맨 위(모바일): 사진·이름 */
   var dlA = '<div class="panel dl-a"><div class="dimg" data-rk="' + esc(ckey(s)) + '" data-cat="' + esc(s.it || '') + '" style="background:' + tileColor(s.brand) + ';color:' + tileFg(s.brand) + '">' + brandMark(s.brand, Math.round(tileSize(s.brand) * 1.5)) + '<span class="bk">' + esc(s.ko) + '</span><span class="ci">' + iconSvg(s.cat, 26) + '</span></div>' +
@@ -5759,6 +5836,7 @@ function detail(id){
   } else {
     calcIn += '<div class="dfold-sec"><h3>환율과 확인일</h3><p>' + pmTxt + ' · 환율 100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원 (' + dt(FX.date) + ')</p></div>';
   }
+  calcIn += '<div class="dfold-sec x-m"><h3>출처</h3><ul class="psrc">' + (s.kr ? '<li><b>한국가</b><span class="dsg">' + krSub(s) + '</span></li>' : '') + (s.js ? '<li><b>일본가</b>' + esc(s.js) + ' ' + yen(s.yen || 0) + '</li>' : '') + (s.mat || s.sz || s.ms ? '<li><b>소재·사이즈</b>' + esc(String(s.spSrc || '판매처').replace(/\s*상품 설명$/, '')) + ' 상품 설명을 번역했어요. 실측은 1~2cm 다를 수 있어요.</li>' : '') + '</ul></div>';
   calcIn += '<div class="dfold-sec"><h3>일본 면세 조건과 환급 순서</h3><ol class="tax-steps"><li><b>매장 결제</b> · 세금이 포함된 금액을 내요.</li><li><b>출국할 때</b> · 구입 후 90일 안에 상품을 직접 가지고 나가면서 세관 확인을 받아요.</li><li><b>소비세 환급</b> · 매장에 따라 환급 수수료를 뗄 수 있어요.</li></ol><p class="note">같은 매장에서 하루 5,000엔 이상(세금 제외), 2026년 11월 1일부터 적용되는 방식이에요. <a href="/#/guide">면세 안내 보기</a></p></div>';
   var hi = histInner(s);
   if (hi) calcIn += '<div class="dfold-sec"><h3>가격 변화 기록</h3>' + hi + '</div>';
@@ -5775,7 +5853,7 @@ function detail(id){
 
   var rm = rvFoldMeta(s);
   var folds = '<div class="panel dpanel-f" id="dFolds"><div class="dfolds">' +
-    '<details class="fold dfold" data-fold="calc"><summary><span><b>가격 계산과 확인일</b><small>' + calcSub + '</small></span></summary><div class="dfold-in">' + calcIn + '</div></details>' +
+    '<details class="fold dfold" data-fold="calc"><summary><span><b><span class="x-p">가격 계산과 확인일</span><span class="x-m">가격 계산과 출처</span></b><small>' + calcSub + '</small></span></summary><div class="dfold-in">' + calcIn + '</div></details>' +
     '<details class="fold dfold" data-fold="kr"><summary><span><b>한국 가격 더 찾아보기</b><small>KREAM · 네이버쇼핑 · 무신사' + (s.both ? ' · 할인 가정' : '') + '</small></span></summary><div class="dfold-in">' + kCheck(s, jpOnly) + '</div></details>' +
     '<details class="fold dfold" id="buy" data-fold="store"><summary><span><b>' + storeTitle + '</b><small>' + storeSub + '</small></span></summary><div class="dfold-in">' + storeIn + '</div></details>' +
     '<details class="fold dfold rvw" id="reviews" data-fold="review" data-rv="' + esc(ckey(s)) + '"><summary><span><b>구매 후기<span class="dfold-cnt" id="rvCntTag">' + (rm.n ? rm.n : '') + '</span></b><small id="rvSub">' + esc(rm.sub) + '</small></span></summary><div class="dfold-in"><div id="rvBody">' + reviewsHtml(s) + '</div></div></details>' +
@@ -7153,7 +7231,7 @@ function drawDrawer(){
       if (!gmap[d.brand]) { gmap[d.brand] = {brand: d.brand, ko: d.ko, items: []}; groups.push(gmap[d.brand]); }
       gmap[d.brand].items.push(d);
     });
-    h += '<div class="dr-sec first"><div class="dr-stitle">담은 상품 · 브랜드 취급 매장</div><div class="dl-groups">' + groups.map(function(g){
+    h += '<div class="dr-sec first"><div class="dr-stitle"><span class="x-p">담은 상품 · 브랜드 취급 매장</span><span class="x-m">담은 상품 ' + s.its.length + '개</span></div><div class="dl-groups">' + groups.map(function(g){
       var yenSum = g.items.reduce(function(a, d){ return a + (d.yen || 0); }, 0);
       var sts = cartBrandStores(g.items);
       var exp = !!CART_ST_EXP[g.brand];
@@ -7164,7 +7242,7 @@ function drawDrawer(){
           : '';
         return '<li><div><small>' + esc(d.ko) + '</small><a href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + esc(itemTitle(d)) + '</a></div><div class="dp"><b>일본 ' + fmt(singlePrice(d)) + '원</b>' + (d.kr ? '<s>한국 ' + fmt(krOf(d)) + '원</s>' : '<i>한국가 없음</i>') + '</div><button type="button" class="rm" data-cx="rm" data-k="' + esc(ckey(d)) + '" aria-label="빼기">−</button>' + minNote + '</li>';
       }).join('') + '</ul>';
-      var stHtml = '<div class="dl-st"><div class="dl-stl">이 브랜드를 파는 곳 · 재고는 매장에 물어보세요</div>';
+      var stHtml = '<div class="dl-st x-p"><div class="dl-stl">이 브랜드를 파는 곳 · 재고는 매장에 물어보세요</div>';
       if (!sts.length) {
         stHtml += '<p class="dl-st-none">일본 매장 정보 준비 중</p>';
       } else {
@@ -7183,7 +7261,7 @@ function drawDrawer(){
       }
       stHtml += '</div>';
       return '<div class="dl-grp"><div class="dl-gh"><b>' + esc(g.ko) + '<small>' + g.items.length + '개</small></b><span class="dl-yen">¥' + yenSum.toLocaleString('ja-JP') + ' (세금 포함)</span></div>' + itemsHtml + stHtml + '</div>';
-    }).join('') + '</div></div>';
+    }).join('') + '</div><button type="button" class="tp-go x-m dr-go" data-cx="shop">들를 매장 보기</button></div>';
   } else {
     h += '<p class="de">상품 상세 화면에서 「쇼핑 리스트에 담기」를 누르면 여기에 모여요.</p>';
   }
@@ -7199,7 +7277,7 @@ function drawDrawer(){
   }
   h += '</div></div>';
   if (s.nKr) h += '<div class="dr-sec"><div class="dr-stitle">여행 경비 비교</div><div class="hid"><div class="ht">여행 경비, 쇼핑으로 얼마나 돌아올까?</div><div class="hs">항공권·숙소처럼 쇼핑 말고 드는 돈을 넣어 보세요.</div><label class="trip"><input id="tripIn" type="text" inputmode="numeric" placeholder="예: 600000" value="' + (TRIP ? TRIP.toLocaleString('ko-KR') : '') + '" aria-label="항공권과 숙소 비용 (원)"><span>원</span></label><div class="tout" id="tripOut">' + tripInner(s) + '</div></div></div>';
-  h += '<div class="dr-sec"><div class="dr-stitle">출국 전 확인</div>' + checklistHtml(true) + '</div>';
+  h += '<div class="dr-sec x-p"><div class="dr-stitle">출국 전 확인</div>' + checklistHtml(true) + '</div>';
   h += '<p class="dn">' + (USD ? '달러 환율 ' + USD.toLocaleString('ko-KR') + '원 기준 · ' : '달러 환율 미확인 · ') + '일반 물품 간이세율 20%, 200만 원 이상 시계·가방은 개별소비세를 더해 계산한 예상치예요.' + (s.its.length > s.nKr ? ' 한국가가 없는 상품은 절약액 계산에서 빠져요.' : '') + ' 정확한 세액은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청 「여행자 휴대품 예상세액 조회」</a>에서 확인하세요.</p>';
   document.getElementById('cartBody').innerHTML = h;
 }
@@ -7208,6 +7286,7 @@ document.addEventListener('click', function(e){
   var dr = document.getElementById('cartDrawer');
   if (t.id === 'cartFab' || t.dataset.openCart) { drawDrawer(); dr.classList.add('open'); return; }
   if (t.dataset.cx === 'stmore') { var br = t.dataset.br || ''; CART_ST_EXP[br] = !CART_ST_EXP[br]; drawDrawer(); return; }
+  if (t.dataset.cx === 'shop') { S.tpSeg = 'shop'; dr.classList.remove('open'); if (/^#\/trip/.test(location.hash) && app.querySelector('.trippg')) { tripSegSet('shop'); window.scrollTo(0, 0); } else goHash('#/trip'); return; }
   if (t.dataset.cx === 'gostore') {
     e.preventDefault();
     dr.classList.remove('open');

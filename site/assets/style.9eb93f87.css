@@ -3859,3 +3859,72 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
   .tpk .rt-add{position:static;flex:none;width:48px;height:48px;margin:0;border-radius:50%;background:var(--k-red);color:#fff;font-size:26px;box-shadow:none}
   .tp-go{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:20px;border-radius:14px;background:var(--n-ink);color:#fff;font:700 17px/1.4 var(--font-system);text-decoration:none}
 }
+/* ==== 12/30 휴대폰 상품 화면: 가격만 바로 보이고 출처·계산은 「가격 계산과 출처」 안에 ==== */
+@media (max-width:760px){
+  html body .dtop2 .dname+.meta,html body .dcode>span:first-child{font-size:16px!important;line-height:23px!important;color:var(--n-2)!important}
+  .dcode .obadge+.obadge{display:none}
+  .dcode .obadge{font-size:15px!important}
+  .dv.dv-y{display:none}
+  .dv{padding:11px 16px}
+  .dv b{font-size:17px;line-height:24px}
+  .dv strong{font-size:20px;line-height:28px}
+  .dv-j strong{font-size:23px;line-height:30px}
+  .dv small{font-size:16px;line-height:23px;color:var(--n-2)}
+  .dec .dec-top small,html body .dec .dec-top{font-size:16px}
+  .dv-b,.dv-b :is(b,span,small){font-size:16px!important;line-height:23px!important;color:var(--n-2)}
+  html body .dec .dec-chk{font-size:16px!important;line-height:23px!important;color:var(--n-2)!important}
+  html body .dec .dec-chk.stale{color:var(--warn-ink)!important}
+  .dec-chk .nw{display:none}
+  .dec-chk .pbadge,.pchk .pbadge{min-height:44px;font-size:16px}
+  html body .dec .price-hint:not(:empty){padding:12px 16px 14px;font-size:16px;line-height:24px}
+  html body .dec .dec-h.dec-h{font-size:16px!important}
+  .pchk{font-size:16px;line-height:23px;color:var(--n-2)}
+  .dtop2 .box :is(.klb,.src){font-size:16px!important;line-height:23px!important;color:var(--n-2)!important}
+  .dtop2 .spec .sr{grid-template-columns:52px minmax(0,1fr)}
+  .dtop2 .spec .szc i{font-size:16px;line-height:22px;padding:6px 13px}
+  .dtop2 .spec .stg small{font-size:16px}
+  .dtop2 .spec .stg.out{display:none}
+  .stg-x{margin:12px 0 0;font-size:16px;line-height:24px;color:var(--n-2)}
+  .sz-stock-note{font-size:16px!important;line-height:24px!important;color:var(--n-2)!important}
+  .szh{font-size:16px;line-height:24px}.szh .zz i{font-size:16px;line-height:22px}
+  .spec table{font-size:16px;line-height:23px}
+  .szg-link,.szg-jp{font-size:16px;line-height:25px}
+  :is(.szg,.spec details)>summary{min-height:52px;font-size:17px!important}
+  .reallink{min-height:54px;padding:8px 16px;font-size:17px}
+  details.fold.dfold>summary small:not(#rvSub){display:none}
+  details.fold.dfold>summary #rvSub{font-size:16px;line-height:23px;color:var(--n-2)}
+  details.fold.dfold>summary{min-height:58px;padding-top:12px;padding-bottom:12px}
+  .dfold-in :is(p,li,.note,.lead,.kh,.row,.row span,small,.stock-guide,a,.lt2){font-size:16px!important;line-height:1.5!important}
+  .dfold-in :is(.note,.kh,small,.lead){color:var(--n-2)!important}
+  .dfold-sec>h3,.dfold-in .kt{font-size:17px!important;line-height:25px!important}
+  .psrc{margin:0;padding:0;list-style:none}.psrc li{padding:8px 0;color:var(--n-2)}.psrc b{display:block;color:var(--n-ink)}
+  .nbx p,.nbx b{font-size:16px;line-height:24px}html body .nbx .nbx-go.nbx-go{min-height:44px!important;font-size:16px!important}
+  .cus,.cus .row,.cus .row span,.cus .tag{font-size:16px!important;line-height:24px!important}.cus .ct b{font-size:17px;line-height:25px}
+  .rc small,.rc em,.dsim .rc .rc-pr{font-size:16px;line-height:23px;color:var(--n-2)}
+  .rc em:not(.g){color:var(--red-txt)}
+  .rc b{font-size:16px;line-height:23px}
+  .bundle-info>span{white-space:normal!important}
+  .dfold-in .chips2 button{min-height:44px;font-size:16px!important}
+}
+@media (max-width:359px),(max-width:760px) and (max-height:700px){
+  html body .dv.dv-j small{display:block}
+  .dv{padding:5px 16px}
+  .dv b{font-size:16px;line-height:22px}.dv strong{font-size:18px;line-height:24px}.dv-j strong{font-size:21px;line-height:26px}
+  .dv small,.dv-j small{font-size:15px;line-height:20px}
+  html body .dec .dec-h.dec-h{font-size:14px!important;line-height:19px!important}
+  html body .dtop2 .dcode>span:first-child{font-size:15px!important;line-height:21px!important}
+}
+@media (max-width:359px){.dcode .obadge.obadge{padding-inline:7px;font-size:14px!important}}
+/* ==== 12/30 휴대폰 쇼핑 리스트 창: 매장은 「내 여행 > 들를 매장」에서 본다 ==== */
+@media (max-width:760px){
+  .drawer .dl li small{display:none}
+  .drawer .dl li>div>a{font-size:17px!important;line-height:24px!important}
+  .drawer :is(.dp b,.dl-gh b){font-size:17px!important;line-height:24px!important}
+  .drawer :is(.dp s,.dp i,.dl-gh small,.dl-yen,.dl-min,.lt,.lt b,.lt2,.row,.row span,.sum-sub,.hs,.tout,.bundle-info :is(b,span,small)){font-size:16px!important;line-height:23px!important}
+  .drawer :is(.dp s,.dp i,.dl-min,.lt2,.sum-sub,.hs,.bundle-info small){color:var(--n-2)!important}
+  .drawer .dr-stitle,.drawer .ht{font-size:17px!important;line-height:25px!important;color:var(--n-ink)!important}
+  .drawer .seg2 button{font-size:16px!important;line-height:23px!important}
+  .drawer .dsh{min-height:44px;font-size:16px!important}
+  .drawer .dn{font-size:15px;line-height:23px;color:var(--n-2)}
+  .dr-go.dr-go{width:100%;margin-top:14px;border:0}
+}
