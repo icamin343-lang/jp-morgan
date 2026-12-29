@@ -45,7 +45,7 @@ function pwaGuide(){
   ];
   var d = document.createElement('dialog');
   d.className = 'pf pwa-guide'; d.id = 'pwaGuide'; d.setAttribute('aria-labelledby','pwaTitle');
-  d.innerHTML = '<div class="pf-top"><img src="/icon-192.png" width="36" height="36" alt=""><h2 id="pwaTitle" tabindex="-1" autofocus>' +
+  d.innerHTML = '<div class="pf-top"><img src="/icon-192.png?v=3" width="36" height="36" alt="" style="border-radius:8px"><h2 id="pwaTitle" tabindex="-1" autofocus>' +
     (ios || android ? '홈 화면에 추가' : '키라키라 설치') + '</h2><button class="pf-x" type="button" aria-label="닫기">×</button></div>' +
     (location.hostname.indexOf('kirakira-3f0c2--') === 0 ? '<p class="pwa-preview">미리보기 주소예요. 여기에 추가한 아이콘은 미리보기가 끝나면 사용할 수 없어요.</p>' : '') +
     (embedded ? '<p>지금은 앱 안에서 보고 있어요. 앱 메뉴에서 <b>외부 브라우저로 열기</b>를 먼저 선택해 주세요.</p>' : '') +
@@ -1463,7 +1463,7 @@ function tripPage(){
   }
   var rcH = recentHtml(1, true); if (rcH) h += '<div class="tp-sec">' + rcH + '</div>';
   h += '</div><aside class="tp-r"><section class="ss" id="tpSt">' + tripStores() + '</section><section id="tpChk">' + checklistHtml(false, true) + '</section>' + syLine() +
-    '<div class="pwa-tip" id="pwaTip" hidden><img src="/icon-192.png" width="40" height="40" alt=""><button type="button" data-pwa>홈 화면에 추가하기 ›<small>여행 중에 키라키라를 바로 열어 보세요.</small></button><button class="pwa-later" type="button">나중에</button></div></aside></div>';
+    '<div class="pwa-tip" id="pwaTip" hidden><img src="/icon-192.png?v=3" width="40" height="40" alt=""><button type="button" data-pwa>홈 화면에 추가하기 ›<small>여행 중에 키라키라를 바로 열어 보세요.</small></button><button class="pwa-later" type="button">나중에</button></div></aside></div>';
   h += '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   app.innerHTML = h; pwaSync(cartSummary().its.length > 0); favSeen();
 }

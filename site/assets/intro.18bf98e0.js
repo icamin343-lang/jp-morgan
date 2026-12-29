@@ -1,4 +1,4 @@
-/* 첫 방문 인트로(12/27). 노을 진 도쿄 풍경이 KIRAKIRA 글자 안에 담기고, 글자가 머리의 로고 자리로 들어간다.
+/* 첫 방문 인트로(12/27). 노을 진 도쿄 풍경이 KIRAKIRA 글자 안에 담기고, 글자가 머리의 문양(로고) 자리로 들어간다.
    모두 코드로 직접 그린다(사진·외부 그림·소리 없음). 켜는 조건은 template.html 머리의 짧은 코드가 정한다. */
 (function () {
   var API = window.__jpIntro = window.__jpIntro || {}, root = document.documentElement;
@@ -151,9 +151,9 @@
         if (fly > 0 && g) { var fx = i && !S.wide ? io(clamp(fly * 1.5)) : f; x = mix(x, g[0], fx); y = mix(y, g[1], i && !S.wide ? io(clamp(fly * 1.5 - .5)) : f); u = mix(u, g[2], i && !S.wide ? io(clamp(fly * 1.35)) : f); }
         pos.push([x, y, u]); all.addPath(P, new DOMMatrix([u, 0, 0, u, x, y]));
       });
-      var bg = new Path2D(all); bg.rect(-2, -2, W + 4, H + 4);
+      var bg = white < 1 ? new Path2D(all) : new Path2D(); bg.rect(-2, -2, W + 4, H + 4); // 다 하얘진 뒤에는 글자 구멍을 메워 아래 문양에 글자 자국이 비치지 않게
       c.globalAlpha = 1 - seg(t, 4700, END); c.fillStyle = rgb(NIGHT, [255, 255, 255], white); c.fill(bg, 'evenodd');
-      if (white > 0) { c.globalAlpha = white * (1 - seg(t, 4780, END - 40)); pos.forEach(function (q, i) { c.save(); c.translate(q[0], q[1]); c.scale(q[2], q[2]); c.fillStyle = i ? S.red || '#C0101E' : '#1C1C1E'; c.fill(P, 'evenodd'); c.restore(); }); }
+      if (white > 0) { c.globalAlpha = white * (1 - seg(t, 4640, 4780)); pos.forEach(function (q, i) { c.save(); c.translate(q[0], q[1]); c.scale(q[2], q[2]); c.fillStyle = i ? S.red || '#C0101E' : '#1C1C1E'; c.fill(P, 'evenodd'); c.restore(); }); }
       c.globalAlpha = 1;
       if (fly === 0) (S.wide ? [[0, 62, 4, 3150], [1, 300, 6, 3300], [0, 262, 92, 3450], [1, 108, 60, 3560]] : [[0, 300, 4, 3150], [1, 16, 6, 3300], [1, 268, 92, 3450], [0, 100, 88, 3560]]).forEach(function (q) { var a = seg(t, q[3], q[3] + 620); if (a > 0 && a < 1) { var o = pos[q[0]]; star(o[0] + q[1] * o[2], o[1] + q[2] * o[2], S.m * .075 * Math.sin(a * Math.PI), Math.sin(a * Math.PI) * (1 - white)); } });
     }
@@ -162,11 +162,11 @@
     var tl = out(seg(t, 350, 850)) * (1 - seg(t, 1650, 1950)); ttl.style.opacity = tl; ttl.style.transform = 'translateY(' + (1 - out(seg(t, 350, 850))) * 10 + 'px)'; // 첫 장면 제목. 글자로 다가가기 전에 사라진다
     if (t > 3850) { skip.style.opacity = 0; skip.style.pointerEvents = 'none'; }
   }
-  /* 머리의 로고 자리. KIRA 두 덩어리의 위치와 크기 */
+  /* 머리의 문양 자리. KIRA 두 덩어리가 도착할 위치와 크기 */
   function goal() {
-    var lg = document.querySelector('header.top .logo span'), i = lg && lg.querySelector('i'); if (!i) return;
-    S.red = getComputedStyle(i).color; var r = document.createRange(); r.selectNode(lg.firstChild);
-    S.g = [r.getBoundingClientRect(), i.getBoundingClientRect()].map(function (b) { var u = b.width / 316, h = u * 100; return [b.left, b.top + (b.height - h) / 2, u]; });
+    var lg = document.querySelector('header.top .logo .lge'); if (!lg) return;
+    var b = lg.getBoundingClientRect(), u = b.width / 644, y = b.top + b.height / 2 - u * 50; // 글자 두 덩어리가 한 줄로 모여 문양 가운데로 들어간다
+    S.g = [[b.left, y, u], [b.left + 328 * u, y, u]];
   }
   function finish() {
     if (done) return; done = true; API.done = true;
@@ -179,7 +179,7 @@
     if (held && now - held > 400) { t0 += now - held - 16; t = FROM + (now - t0) * SPEED; } held = now; // 다른 탭에 갔다 오면 이어서
     if (t > 3700 && !S.g) goal();
     if (t >= END) { finish(); return; }
-    if (t > 4760) root.classList.remove('intro-logo'); // 진짜 로고로 바뀐다
+    if (t > 4560) root.classList.remove('intro-logo'); // 글자가 사라지며 문양이 나타난다
     draw(t); requestAnimationFrame(loop);
   }
   function start() {

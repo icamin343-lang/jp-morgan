@@ -45,6 +45,7 @@ h1,h2,h3{text-wrap:balance;word-break:keep-all}
 header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #ECECEC}
 header.top .w{display:flex;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
 .logo{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--ink);flex:none}
+.logo .lge{display:block;flex:none;width:44px;height:44px;margin:-2px 0}
 .logo span{font-family:var(--font-system);font-size:var(--t-title2);line-height:var(--t-title2-lh);font-weight:900;letter-spacing:-.04em;color:#111}
 .logo span i{font-style:normal;color:var(--red)}
 .logo .lko{font-size:var(--t-caption);line-height:var(--t-caption-lh);font-weight:800;color:var(--muted);letter-spacing:-.02em}
@@ -376,8 +377,8 @@ def seo_shell(
         f'<meta name="google-site-verification" content="{GOOGLE_VERIFY}" />\n'
         '<meta name="theme-color" content="#111111">\n'
         '<link rel="manifest" href="/manifest.json">\n'
-        '<link rel="apple-touch-icon" href="/icon-192.png?v=2">\n'
-        '<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2">\n'
+        '<link rel="apple-touch-icon" href="/icon-192.png?v=3">\n'
+        '<link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png?v=1">\n'
         '<meta property="og:type" content="website">\n'
         '<meta property="og:site_name" content="키라키라">\n'
         f'<meta property="og:title" content="{esc(title)}">\n'
@@ -398,7 +399,7 @@ def seo_shell(
         "</head>\n"
         "<body>\n"
         '<header class="top"><div class="w">'
-        '<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><span class="lgw"><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg><i><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg></i></span></a>'
+        '<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><img class="lge" src="/img/brand/emblem.svg?v=1" width="52" height="52" alt=""></a>'
         '<nav class="menu" aria-label="주요 메뉴"><a href="/#/ranking">순위</a><a href="/#/jponly">일본에서만</a><a href="/#/stores">매장 지도</a><a href="/#/brands">브랜드</a><a href="/#/trip">내 여행</a></nav>'
         f'<div class="fx"><span>100엔 = <strong>{rate_str}원</strong><span class="fxd"> · {esc(fmt_date_kr(fx_date))} 기준</span></span></div>'
         "</div></header>\n"
@@ -524,8 +525,8 @@ def item_spa_shell(
         f'<meta name="description" content="{esc(desc)}">\n'
         '<meta name="theme-color" content="#111111">\n'
         '<link rel="manifest" href="/manifest.json">\n'
-        '<link rel="apple-touch-icon" href="/icon-192.png?v=2">\n'
-        '<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2">\n'
+        '<link rel="apple-touch-icon" href="/icon-192.png?v=3">\n'
+        '<link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png?v=1">\n'
         + ('<meta name="robots" content="noindex">\n' if noindex else "")
         + f'{spa_ctx["preloads"]}\n'
         f'{spa_ctx["verify_meta"]}\n'
@@ -1343,8 +1344,8 @@ def build(skip_seo: bool = False) -> None:
         "theme_color": "#111111",
         "lang": "ko",
         "icons": [
-            {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
-            {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+            {"src": "/icon-192.png?v=3", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+            {"src": "/icon-512.png?v=3", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
         ],
     }
     (SITE_DIR / "manifest.json").write_text(

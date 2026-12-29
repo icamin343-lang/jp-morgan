@@ -8,8 +8,8 @@
 <!-- 옛 주소(web.app)로 오면 대표 주소로 이동. 새 주소가 열리지 않으면 그대로 둔다 -->
 <script>(function(){var h=location.hostname;if(h!=='kirakira-3f0c2.web.app'&&h!=='kirakira-3f0c2.firebaseapp.com')return;var n='https://kirakira-jp.shop';fetch(n+'/robots.txt',{mode:'no-cors',cache:'no-store'}).then(function(){location.replace(n+location.pathname+location.search+location.hash)}).catch(function(){})})();</script>
 <link rel="manifest" href="/manifest.json">
-<link rel="apple-touch-icon" href="/icon-192.png?v=2">
-<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2">
+<link rel="apple-touch-icon" href="/icon-192.png?v=3">
+<link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png?v=1">
 <!--__PRELOADS__-->
 <meta name="google-site-verification" content="cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc" />
 <meta name="google-site-verification" content="JiFhzbQMdCujhfseFQ8vkzWFs_TJvvecTGkWZOvlYmo" />
@@ -3193,9 +3193,7 @@ footer .flinks [data-pwa]{min-height:36px}
 @media(min-width:761px){.srf-brands{max-height:176px;overflow-y:auto;padding-right:4px}}
 /* ==== 12/29 피그마 시안: 머리줄 · 하단 메뉴 · 첫 화면 · 상품 가격 칸 ==== */
 :root{--k-red:#E50914;--k-red-t:#C0101E;--k-black:#0B0B0B;--k-gray:#F3F3F5}
-html body header.top .logo .lgw{display:inline-flex!important;align-items:center;gap:2px;color:#1C1C1E}
-header.top .logo .lgw svg{display:block;width:auto;height:14px}
-header.top .logo .lgw i{color:var(--k-red);line-height:0}
+header.top .logo .lge{display:block;flex:none;width:40px;height:40px;margin:-2px 0}
 html body nav.menu a{font-weight:700!important}
 html body nav.menu a.on{color:var(--k-red-t)!important}
 html body nav.menu a.on::after{display:none!important}
@@ -3226,7 +3224,7 @@ html body nav.menu a.on::after{display:none!important}
 .hz-it b,.hz-pc b{word-break:keep-all;overflow-wrap:anywhere}
 .hz-more{margin-top:32px}
 @media (min-width:761px){
-  header.top .logo .lgw svg{height:21px}
+  header.top .logo .lge{width:52px;height:52px;margin:-4px 0}
   html body header.top .wrap{min-height:72px}
   html body nav.menu{margin-left:clamp(4px,2.4vw,30px);gap:0 clamp(14px,2vw,28px)!important}
   .hz-hero{background:var(--k-black);padding:48px 0}
@@ -3289,7 +3287,7 @@ html body nav.menu a.on::after{display:none!important}
 }
 @media (min-width:761px) and (max-width:1000px){
   .hz-in{gap:24px 28px}.hz-pick{height:360px}.hz-list,.hz-cs{gap:16px}.hz-brs a:nth-child(5),.hz-brs a:nth-child(6){display:none}
-  header.top .logo .lgw svg{height:18px}html body header.top .fx{display:none!important}
+  html body header.top .fx{display:none!important}
   .hz-foot{align-items:flex-start}.hz-cs a{padding:18px 16px}.hz-pc{padding-inline:18px}.hz-s b{font-size:20px}
 }
 @media (max-width:760px){
@@ -3391,7 +3389,6 @@ html body .dcta.dcta>button.on{background:#1C1C1E!important}
   .dv-w{display:none}
 }
 @media (max-width:359px){
-  header.top .logo .lgw svg{height:12px}
   html body .dec .dec-h em{font-size:25px;line-height:33px}
   html body .dcta.dcta{padding-inline:12px}html body .dcta.dcta>*{padding:0 9px!important;font-size:15px!important}
 }
@@ -3834,7 +3831,7 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><span class="lgw"><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg><i><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg></i></span></a>
+<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><img class="lge" src="/img/brand/emblem.svg?v=1" width="52" height="52" alt=""></a>
 <nav class="menu" aria-label="주요 메뉴"><a href="/#/ranking">순위</a><a href="/#/jponly">일본에서만</a><a href="/#/stores">매장 지도</a><a href="/#/brands">브랜드</a><a href="/#/trip" id="tripNav">내 여행</a></nav>
 <div class="fx"><i></i><span id="fxText"></span></div><a class="mybtn" id="myBtn" href="/#/me" hidden></a><button type="button" class="loginbtn" id="loginBtn" data-login="1" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg><span class="lfull">카카오 </span>로그인</button>
 </div></header>
@@ -3897,7 +3894,7 @@ function pwaGuide(){
   ];
   var d = document.createElement('dialog');
   d.className = 'pf pwa-guide'; d.id = 'pwaGuide'; d.setAttribute('aria-labelledby','pwaTitle');
-  d.innerHTML = '<div class="pf-top"><img src="/icon-192.png" width="36" height="36" alt=""><h2 id="pwaTitle" tabindex="-1" autofocus>' +
+  d.innerHTML = '<div class="pf-top"><img src="/icon-192.png?v=3" width="36" height="36" alt="" style="border-radius:8px"><h2 id="pwaTitle" tabindex="-1" autofocus>' +
     (ios || android ? '홈 화면에 추가' : '키라키라 설치') + '</h2><button class="pf-x" type="button" aria-label="닫기">×</button></div>' +
     (location.hostname.indexOf('kirakira-3f0c2--') === 0 ? '<p class="pwa-preview">미리보기 주소예요. 여기에 추가한 아이콘은 미리보기가 끝나면 사용할 수 없어요.</p>' : '') +
     (embedded ? '<p>지금은 앱 안에서 보고 있어요. 앱 메뉴에서 <b>외부 브라우저로 열기</b>를 먼저 선택해 주세요.</p>' : '') +
@@ -5315,7 +5312,7 @@ function tripPage(){
   }
   var rcH = recentHtml(1, true); if (rcH) h += '<div class="tp-sec">' + rcH + '</div>';
   h += '</div><aside class="tp-r"><section class="ss" id="tpSt">' + tripStores() + '</section><section id="tpChk">' + checklistHtml(false, true) + '</section>' + syLine() +
-    '<div class="pwa-tip" id="pwaTip" hidden><img src="/icon-192.png" width="40" height="40" alt=""><button type="button" data-pwa>홈 화면에 추가하기 ›<small>여행 중에 키라키라를 바로 열어 보세요.</small></button><button class="pwa-later" type="button">나중에</button></div></aside></div>';
+    '<div class="pwa-tip" id="pwaTip" hidden><img src="/icon-192.png?v=3" width="40" height="40" alt=""><button type="button" data-pwa>홈 화면에 추가하기 ›<small>여행 중에 키라키라를 바로 열어 보세요.</small></button><button class="pwa-later" type="button">나중에</button></div></aside></div>';
   h += '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   app.innerHTML = h; pwaSync(cartSummary().its.length > 0); favSeen();
 }
