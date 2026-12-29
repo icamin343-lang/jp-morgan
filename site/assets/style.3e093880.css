@@ -3694,3 +3694,17 @@ html body .hello h2{margin:20px 0 0;font:700 24px/34px var(--font-system)!import
   html body .trippg .tp-r .guide-chk{padding:18px 16px 20px!important;border-radius:16px!important}
 }
 header.top .logo{position:relative}header.top .logo::after{content:"";position:absolute;inset:-12px -6px}
+/* 저장한 매장 */
+.sw-a .sw-s.on{color:var(--n-3)}
+.ss:empty{display:none}
+.ss{margin-bottom:28px}
+.ss ul{list-style:none;margin:0;padding:0}
+.ss li{padding:14px 0 4px;border-bottom:1px solid var(--n-line)}
+.ss-b{display:block;width:100%;padding:0;border:0;background:none;color:var(--n-ink);text-align:left;cursor:pointer}
+.ss-b b{display:block;font:700 17px/24px var(--font-system);word-break:keep-all;overflow-wrap:anywhere}
+.ss-b>span{display:block;margin-top:2px;font:400 14px/21px var(--font-system);color:var(--n-3);word-break:keep-all}
+@media (hover:hover){.ss-b:hover b,.ss-a :is(a,button):hover{text-decoration:underline;text-underline-offset:3px}}
+.ss-a{display:flex;justify-content:space-between;gap:16px}
+.ss-a :is(a,button){display:inline-flex;align-items:center;min-height:40px;padding:0;border:0;background:none;font:700 14px/20px var(--font-system);color:var(--k-red-t);text-decoration:none;cursor:pointer}
+.ss-a button{padding-left:12px;color:var(--n-3)}
+.ss a.tp-lk{display:inline-flex;align-items:center;text-decoration:none}
