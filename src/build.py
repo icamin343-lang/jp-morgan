@@ -1110,7 +1110,10 @@ var d=document.documentElement,A=window.__jpIntro={on:1};function off(){if(A.go)
 #intro p{position:absolute;left:0;right:0;margin:0;padding:0 20px;text-align:center;color:#fff;font:600 20px/28px var(--font-system,sans-serif);letter-spacing:-.02em;pointer-events:none}
 #intro button{position:absolute;right:max(16px,env(safe-area-inset-right));top:max(16px,env(safe-area-inset-top));min-height:40px;padding:0 16px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(11,9,24,.55);color:#fff;font:600 14px/20px var(--font-system,sans-serif);cursor:pointer;transition:opacity .2s}
 #intro button:focus-visible{outline:3px solid #fff;outline-offset:2px}
-@media (min-width:761px){#intro p{font-size:28px;line-height:36px}}</style>
+#intro .intro-t{position:absolute;left:0;right:0;top:max(11.5%,84px);opacity:0;color:#fff;text-align:center;pointer-events:none}
+#intro .intro-t svg{display:block;width:min(50vw,420px);height:auto;margin:0 auto}
+#intro .intro-t span{display:block;margin-top:16px;font:600 17px/26px var(--font-system,sans-serif);letter-spacing:-.02em}
+@media (min-width:761px){#intro p{font-size:28px;line-height:36px}#intro .intro-t span{font-size:24px;line-height:34px}}</style>
 """
 
 

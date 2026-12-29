@@ -2,7 +2,7 @@
    모두 코드로 직접 그린다(사진·외부 그림·소리 없음). 켜는 조건은 template.html 머리의 짧은 코드가 정한다. */
 (function () {
   var API = window.__jpIntro = window.__jpIntro || {}, root = document.documentElement;
-  var END = 5000, FROM = 0, SPEED = 1 /* 처음부터 제 속도로 약 5초. 줄일 때는 FROM(시작 장면)과 SPEED(빠르기)를 바꾼다 */, NIGHT = [9, 7, 20], done = false, t0 = 0, held = 0, W, H, D, L, S, box, cv, c, cap, skip;
+  var END = 5000, FROM = 0, SPEED = 1 /* 처음부터 제 속도로 약 5초. 줄일 때는 FROM(시작 장면)과 SPEED(빠르기)를 바꾼다 */, NIGHT = [9, 7, 20], done = false, t0 = 0, held = 0, W, H, D, L, S, box, cv, c, cap, ttl, skip;
   function clamp(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
   function seg(t, a, b) { return clamp((t - a) / (b - a)); }
   function out(x) { return 1 - Math.pow(1 - x, 3); }
@@ -159,6 +159,7 @@
     }
     var dark = 1 - seg(t, FROM, FROM + 450); if (dark > 0) { c.globalAlpha = dark; c.fillStyle = rgb(NIGHT, NIGHT, 0); c.fillRect(0, 0, W, H); c.globalAlpha = 1; }
     var ca = out(seg(t, 2850, 3350)) * (1 - seg(t, 3850, 4100)); cap.style.opacity = ca; cap.style.transform = 'translateY(' + (1 - out(seg(t, 2850, 3350))) * 12 + 'px)';
+    var tl = out(seg(t, 350, 850)) * (1 - seg(t, 1650, 1950)); ttl.style.opacity = tl; ttl.style.transform = 'translateY(' + (1 - out(seg(t, 350, 850))) * 10 + 'px)'; // 첫 장면 제목. 글자로 다가가기 전에 사라진다
     if (t > 3850) { skip.style.opacity = 0; skip.style.pointerEvents = 'none'; }
   }
   /* 머리의 로고 자리. KIRA 두 덩어리의 위치와 크기 */
@@ -184,8 +185,8 @@
   function start() {
     if (done || !P || !P.addPath || !window.DOMMatrix) { root.classList.remove('intro-on'); API.done = true; window.dispatchEvent(new Event('jp-intro-end')); return; }
     API.played = true; box = document.createElement('div'); box.id = 'intro'; box.setAttribute('role', 'region'); box.setAttribute('aria-label', '키라키라 시작 화면');
-    box.innerHTML = '<canvas aria-hidden="true"></canvas><p><span class="ib">일본에서 사면</span> <span class="ib">얼마나 아낄까요?</span></p><button type="button">건너뛰기</button>';
-    cv = box.firstChild; c = cv.getContext('2d'); cap = box.querySelector('p'); skip = box.querySelector('button'); document.body.appendChild(box);
+    box.innerHTML = '<canvas aria-hidden="true"></canvas><p><span class="ib">일본에서 사면</span> <span class="ib">얼마나 아낄까?</span></p><div class="intro-t"><svg viewBox="0 0 644 100" aria-hidden="true"><path id="ik" fill="currentColor" fill-rule="evenodd" d="' + KIRA + '"/><use href="#ik" x="328"/></svg><span>일본에서 사면 얼마나 아낄까?</span></div><button type="button">건너뛰기</button>';
+    cv = box.firstChild; c = cv.getContext('2d'); cap = box.querySelector('p'); ttl = box.querySelector('.intro-t'); skip = box.querySelector('button'); document.body.appendChild(box);
     build(); cap.style.opacity = 0;
     box.addEventListener('click', finish); // 화면 아무 곳이나 눌러도 바로 들어간다
     ['wheel', 'touchmove'].forEach(function (n) { box.addEventListener(n, function (e) { e.preventDefault(); }, { passive: false }); });
