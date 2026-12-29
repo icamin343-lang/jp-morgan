@@ -1462,7 +1462,7 @@ function tripPage(){
   h += '</section>';
   }
   var rcH = recentHtml(1, true); if (rcH) h += '<div class="tp-sec">' + rcH + '</div>';
-  h += '</div><aside class="tp-r"><section id="tpChk">' + checklistHtml(false, true) + '</section>' + syLine() +
+  h += '</div><aside class="tp-r"><section class="ss" id="tpSt">' + tripStores() + '</section><section id="tpChk">' + checklistHtml(false, true) + '</section>' + syLine() +
     '<div class="pwa-tip" id="pwaTip" hidden><img src="/icon-192.png" width="40" height="40" alt=""><button type="button" data-pwa>홈 화면에 추가하기 ›<small>여행 중에 키라키라를 바로 열어 보세요.</small></button><button class="pwa-later" type="button">나중에</button></div></aside></div>';
   h += '<div class="savebar" id="saveBar">' + saveBarInner() + '</div></div>';
   app.innerHTML = h; pwaSync(cartSummary().its.length > 0); favSeen();
@@ -2028,12 +2028,43 @@ function stCity(k){
   var c = SM.cities[k], u = '#/stores/' + k + '/';
   return '<div class="jm">' + jmCity(k, -1) + '<div class="jm-side"><h2 tabindex="-1">' + esc(c.ko) + ' 매장 ' + stCount(k) + '곳</h2>' + c.zones.map(function(z, i){ return jmRow(u + i, z.n, '', stBrands(k, i), stCount(k, i)); }).join('') + '</div></div>';
 }
+/* 저장한 매장: 이 기기에만 둔다(jp_store, 매장 주소 목록). 서버로 보내지 않는다 */
+var STSV = []; try { STSV = JSON.parse(localStorage.getItem('jp_store') || '[]'); if (!Array.isArray(STSV)) STSV = []; } catch (e) { STSV = []; }
+function stKeyOf(x){ return x.address || x.city + '|' + x.name; }
+function stSaved(x){ return STSV.indexOf(stKeyOf(x)) >= 0; }
+function stSave(k){
+  var i = STSV.indexOf(k), on = i < 0; if (on) STSV.push(k); else STSV.splice(i, 1);
+  var ok = true; try { localStorage.setItem('jp_store', JSON.stringify(STSV)); } catch (e) { ok = false; }
+  toast(on ? (ok ? '내 여행에 저장했어요' : '이 브라우저에서는 저장할 수 없어요. 화면을 닫으면 지워져요.') : '내 여행에서 뺐어요', on && !ok);
+  return on;
+}
+/* 도시·동네 순서로 늘어놓는다 */
+function stSavedList(){
+  var C = Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); }), at = function(x){ var z = String(x.zone || ''), c = z.split(':')[0], i = C.indexOf(c); return i < 0 ? 1e4 : i * 100 + SM.cities[c].zones.map(function(q){ return q.n; }).indexOf(z.slice(c.length + 1)); };
+  return allStores().filter(stSaved).sort(function(a, b){ return at(a) - at(b); });
+}
+function tripStores(){
+  var L = stSavedList(); if (!L.length) return '';
+  return '<div class="tp-h"><h2>저장한 매장 <em>' + L.length + '</em></h2><a class="tp-lk" href="#/stores">지도 보기</a></div><ul>' + L.map(function(x){
+    var c = String(x.zone || '').split(':')[0], z = String(x.zone || '').slice(c.length + 1), k = esc(stKeyOf(x));
+    return '<li><button type="button" class="ss-b" data-stgo="' + k + '"><b>' + esc(x.name) + '</b><span>' + [x.city, z].filter(Boolean).map(function(t){ return '<span class="ib">' + esc(t) + '</span>'; }).join(' · ') + '</span><span>' + stHours(x) + '</span></button><div class="ss-a"><a href="' + gUrl(x) + '" target="_blank" rel="noopener" aria-label="' + esc(x.name) + ' 구글 지도에서 길찾기">구글 지도 ↗</a><button type="button" data-stdel="' + k + '" aria-label="' + esc(x.name) + ' 저장 빼기">빼기</button></div></li>';
+  }).join('') + '</ul>';
+}
+function stHours(x){ return x.hours === '매장 확인' ? '영업시간은 매장에 확인' : x.hours === '방문 전 확인' ? '영업시간은 방문 전에 확인' : telKeep(x.hours); }
+var ST_GO = false; /* 내 여행에서 매장을 눌러 왔을 때 그 줄을 화면에 보이게 한다 */
+function stOpen(k){
+  var x = allStores().filter(function(q){ return stKeyOf(q) === k; })[0]; if (!x) return;
+  var c = String(x.zone || '').split(':')[0], z = SM.cities[c] ? SM.cities[c].zones.map(function(q){ return q.n; }).indexOf(String(x.zone).slice(c.length + 1)) : -1, h = z < 0 ? '#/stores' : '#/stores/' + c + '/' + z;
+  S.stHash = h; S.stQ = z < 0 ? x.name : ''; ST_MORE = false; ST_GO = true;
+  S.stI = z < 0 ? 0 : Math.max(0, allStores().filter(function(q){ return stIn(q, {c: c, z: z}); }).indexOf(x));
+  goHash(h);
+}
 /* 3단계: 고른 동네의 매장 목록. 매장을 누르면 주소와 단추가 펼쳐지고, 아래에 관련 상품이 나온다 */
 var ST_MORE = false;
 function stRow(x, i, q){
   var on = i === S.stI, tel = on ? telHref(x) : '', go = on ? stGoLabel(x) : '';
-  return '<div class="sw' + (on ? ' on' : '') + '"><button type="button" class="sw-b" data-stidx="' + i + '" aria-pressed="' + on + '"><b>' + esc(x.name) + '</b><span>' + [q ? x.city : '', x.cardBrand || x.ko, x.area].filter(Boolean).map(function(t){ return '<span class="ib">' + esc(t) + '</span>'; }).join(' · ') + '</span><span>' + (x.hours === '매장 확인' ? '영업시간은 매장에 확인' : telKeep(x.hours)) + '</span>' + (on ? '<span class="sw-ad" lang="ja">' + esc(x.address) + '</span>' : '') + '</button>' +
-    '<div class="sw-a"><a href="' + gUrl(x) + '" target="_blank" rel="noopener" aria-label="' + esc(x.name) + ' 구글 지도에서 길찾기">구글 지도 ↗</a>' + (on ? '<button type="button" data-copyaddr="' + esc(x.address) + '">주소 복사</button>' + (tel ? '<a class="g" href="' + esc(tel) + '">전화 걸기</a>' : '') + (go ? '<button type="button" data-sigo="1">' + go + '</button>' : '') : '') + '</div></div>';
+  return '<div class="sw' + (on ? ' on' : '') + '"><button type="button" class="sw-b" data-stidx="' + i + '" aria-pressed="' + on + '"><b>' + esc(x.name) + '</b><span>' + [q ? x.city : '', x.cardBrand || x.ko, x.area].filter(Boolean).map(function(t){ return '<span class="ib">' + esc(t) + '</span>'; }).join(' · ') + '</span><span>' + stHours(x) + '</span>' + (on ? '<span class="sw-ad" lang="ja">' + esc(x.address) + '</span>' : '') + '</button>' +
+    '<div class="sw-a"><a href="' + gUrl(x) + '" target="_blank" rel="noopener" aria-label="' + esc(x.name) + ' 구글 지도에서 길찾기">구글 지도 ↗</a><button type="button" class="sw-s' + (stSaved(x) ? ' on' : '') + '" data-stsave="' + esc(stKeyOf(x)) + '" aria-pressed="' + stSaved(x) + '" aria-label="' + esc(x.name) + ' 내 여행에 저장">' + (stSaved(x) ? '✓ 저장됨' : '+ 내 여행에 저장') + '</button>' + (on ? '<button type="button" data-copyaddr="' + esc(x.address) + '">주소 복사</button>' + (tel ? '<a class="g" href="' + esc(tel) + '">전화 걸기</a>' : '') + (go ? '<button type="button" data-sigo="1">' + go + '</button>' : '') : '') + '</div></div>';
 }
 function stRows(list){
   var n = ST_MORE ? list.length : Math.max(6, S.stI + 1), q = !!(S.stQ || '').trim();
@@ -2069,6 +2100,7 @@ function storesPage(){
     var hd = bd.querySelector('h2'); if (hd) hd.focus({preventScroll: true});
     if (was === '#/stores') jmZoom(stAt().c);
   } else window.scrollTo(0, 0);
+  if (ST_GO) { ST_GO = false; var gR = app.querySelector('.sw.on'); if (gR) { gR.scrollIntoView({block: 'center', behavior: 'instant'}); gR.querySelector('.sw-b').focus({preventScroll: true}); } }
 }
 /* 일본 전체에서 도시로 다가가는 움직임. 움직임 줄이기를 켠 사람에게는 바로 보여 준다 */
 function jmZoom(k){
@@ -2729,6 +2761,9 @@ app.addEventListener('click', function(e){
   if (d.jpcopy) return copyJp();
   if (d.stclear) { S.stQ = ''; S.stI = 0; return goHash('#/stores'); }
   if (d.stidx != null) return pickAllStore(Number(d.stidx));
+  if (d.stsave) { var svOn = stSave(d.stsave); t.classList.toggle('on', svOn); t.setAttribute('aria-pressed', svOn); t.textContent = svOn ? '✓ 저장됨' : '+ 내 여행에 저장'; return; }
+  if (d.stgo) return stOpen(d.stgo);
+  if (d.stdel) { stSave(d.stdel); var ssB = document.getElementById('tpSt'), ssI = [].indexOf.call(ssB.querySelectorAll('[data-stdel]'), t); ssB.innerHTML = tripStores(); var ssN = ssB.querySelectorAll('[data-stdel]'); if (ssN.length) ssN[Math.min(ssI, ssN.length - 1)].focus({preventScroll: true}); return; }
   if (d.stmore) { ST_MORE = true; var stL = document.getElementById('stRows'), stN0 = stL.querySelectorAll('.sw').length; stL.innerHTML = stRows(filteredStores()); var stF = stL.querySelectorAll('.sw-b')[stN0]; if (stF) stF.focus({preventScroll: true}); return; }
   if (d.sigo) { var siG = document.getElementById('stItems'); if (siG) siG.scrollIntoView({behavior: RM ? 'auto' : 'smooth', block: 'start'}); return; }
   if (d.sif) { S.stF = d.sif; S.stN = 8; S.stAsk = null; var siX = (app.querySelector('.si-chips') || {}).scrollLeft || 0; drawStoreItems(); var siC = app.querySelector('.si-chips'); if (siC) siC.scrollLeft = siX; return; }
