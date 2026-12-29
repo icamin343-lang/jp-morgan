@@ -3675,13 +3675,13 @@ html body .trippg .tp-r .gc-h h3{font-size:21px!important;line-height:30px!impor
 /* 첫 방문 인사 */
 .hello{width:min(400px,calc(100vw - 40px))!important;padding:28px 24px 24px!important;border-radius:22px;text-align:center}
 .hello::backdrop{background:rgba(8,8,12,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
-.hello img{display:block;width:176px;height:auto;aspect-ratio:156/177;margin:0 auto}
+.hello img{display:block;width:auto;height:200px;aspect-ratio:448/635;margin:0 auto}
 html body .hello h2{margin:20px 0 0;font:700 24px/34px var(--font-system)!important;letter-spacing:-.03em;text-align:center;outline:0}
 .hello p{margin:8px 0 22px!important;font-size:16px;line-height:24px;color:var(--n-2);word-break:keep-all}
 .hello button{display:block;width:100%;min-height:54px;border:0;border-radius:12px;background:var(--k-red);color:#fff;font:700 18px/24px var(--font-system);cursor:pointer}
 .hello button:hover{background:#C40812}
-@media (max-height:580px){.hello{padding:18px 20px!important}.hello img{width:118px}html body .hello h2{margin-top:10px}.hello p{margin:4px 0 14px!important}}
-@media (max-height:420px){.hello img{width:70px}.hello button{min-height:46px}}
+@media (max-height:580px){.hello{padding:18px 20px!important}.hello img{height:132px}html body .hello h2{margin-top:10px}.hello p{margin:4px 0 14px!important}}
+@media (max-height:420px){.hello img{height:84px}.hello button{min-height:46px}}
 @media (max-width:359px){html body .hello h2{font-size:19px!important;line-height:28px!important}}
 @media (max-width:1024px){
   .tp-g{grid-template-columns:minmax(0,1fr) 320px;gap:28px}
@@ -3758,7 +3758,7 @@ header.top .logo{position:relative}header.top .logo::after{content:"";position:a
 <span class="f-op">가격은 확인일 기준이며 매장 사정에 따라 <span class="nb">달라질 수 있어요.</span></span><span class="f-op f-nt" id="ntc"><b>변경 예고</b> <a href="/#/privacy">개인정보처리방침</a>이 12월 31일, 1월 1일, 1월 2일에, <a href="/#/terms">이용약관</a>이 1월 2일과 1월 23일에 바뀝니다.</span>
 <span class="f-op">운영자·개인정보 보호책임자 이찬민 · 문의와 이미지 삭제 요청 <a href="mailto:icamin343@gmail.com">icamin343@gmail.com</a></span>
 <span class="flinks"><button type="button" class="flk" data-pwa hidden>홈 화면에 추가</button><button type="button" class="flk" data-guide="1">사용 방법</button><a href="/#/report">상품·가격 제보</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a><a id="rkCredit" href="https://developer.yahoo.co.jp/sitemap/" target="_blank" rel="noopener" hidden>Webサービス by Yahoo! JAPAN</a><a id="rakCredit" href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener" hidden>Supported by Rakuten Developers</a></span>
-<details class="f-cr"><summary>그림 출처</summary><p>「사용 방법」 창과 「내 여행」의 그림: Treetop의 Surface Pack을 <span class="ib">고쳐 씀 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</span></p></details>
+<details class="f-cr"><summary>그림 출처</summary><p>「사용 방법」 창과 「내 여행」의 그림: Treetop의 Surface Pack을 <span class="ib">고쳐 씀 (<a href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" rel="noopener">CC BY 4.0</a>)</span> · <span class="ib">첫 방문 인사 창의 그림: AI 도구로 만듦</span></p></details>
 </div></footer>
 <!--__BOOT__-->
 <script id="jpApp">
@@ -8043,12 +8043,12 @@ function welcome(){
 }
 /* 움직임을 줄인 기기에는 이미 숙인 멈춘 그림을 준다. 그림을 고치면 파일 이름도 바꾼다(img 는 1년 저장된다) */
 function hiPic(){ return absAsset('img/hi/greet' + (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? '-still' : '') + '.svg'); }
-/* 첫 방문 인사(12/29, 피그마 시안). 그림은 운영자가 직접 그린 안내원. 「쇼핑 시작하기」를 누르면 다시 보이지 않고, 바깥을 눌러 닫으면 다음 날 한 번 더 나온다 */
-var HI_ART = 'img/hi/porter.svg';
+/* 첫 방문 인사(12/29, 피그마 시안). 그림은 운영자가 AI 도구로 만든 것이라 「그림 출처」에 적어 둔다. 「쇼핑 시작하기」를 누르면 다시 보이지 않고, 바깥을 눌러 닫으면 다음 날 한 번 더 나온다 */
+var HI_ART = 'img/hi/welcome.webp';
 function helloDlg(){
   var d = document.createElement('dialog'); if (!d.showModal || document.querySelector('dialog[open]')) return;
   hiDone = true; d.className = 'pf hi hello'; d.id = 'hiDlg'; d.setAttribute('aria-labelledby', 'hiH');
-  d.innerHTML = '<img src="' + absAsset(HI_ART) + '" alt="빨간 제복을 입은 안내원이 두 손을 모으고 인사하는 그림" width="156" height="177"><h2 id="hiH" tabindex="-1" autofocus>키라키라에 오신 걸 환영해요!</h2><p>일본에서 사고 싶은 상품을 검색하고 <span class="ib">한국보다 얼마나 저렴한지 확인해 보세요.</span></p><button type="button">쇼핑 시작하기</button>';
+  d.innerHTML = '<img src="' + absAsset(HI_ART) + '" alt="데님 재킷을 입은 사람이 손을 흔들며 인사하는 그림" width="448" height="635"><h2 id="hiH" tabindex="-1" autofocus>키라키라에 오신 걸 환영해요!</h2><p>일본에서 사고 싶은 상품을 검색하고 <span class="ib">한국보다 얼마나 저렴한지 확인해 보세요.</span></p><button type="button">쇼핑 시작하기</button>';
   var keep = hiToday();
   d.addEventListener('click', function(e){
     if (e.target.closest('button')) { keep = 'off'; d.close(); } else if (e.target === d) { var r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); }

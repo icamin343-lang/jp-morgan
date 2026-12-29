@@ -4279,12 +4279,12 @@ function welcome(){
 }
 /* 움직임을 줄인 기기에는 이미 숙인 멈춘 그림을 준다. 그림을 고치면 파일 이름도 바꾼다(img 는 1년 저장된다) */
 function hiPic(){ return absAsset('img/hi/greet' + (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? '-still' : '') + '.svg'); }
-/* 첫 방문 인사(12/29, 피그마 시안). 그림은 운영자가 직접 그린 안내원. 「쇼핑 시작하기」를 누르면 다시 보이지 않고, 바깥을 눌러 닫으면 다음 날 한 번 더 나온다 */
-var HI_ART = 'img/hi/porter.svg';
+/* 첫 방문 인사(12/29, 피그마 시안). 그림은 운영자가 AI 도구로 만든 것이라 「그림 출처」에 적어 둔다. 「쇼핑 시작하기」를 누르면 다시 보이지 않고, 바깥을 눌러 닫으면 다음 날 한 번 더 나온다 */
+var HI_ART = 'img/hi/welcome.webp';
 function helloDlg(){
   var d = document.createElement('dialog'); if (!d.showModal || document.querySelector('dialog[open]')) return;
   hiDone = true; d.className = 'pf hi hello'; d.id = 'hiDlg'; d.setAttribute('aria-labelledby', 'hiH');
-  d.innerHTML = '<img src="' + absAsset(HI_ART) + '" alt="빨간 제복을 입은 안내원이 두 손을 모으고 인사하는 그림" width="156" height="177"><h2 id="hiH" tabindex="-1" autofocus>키라키라에 오신 걸 환영해요!</h2><p>일본에서 사고 싶은 상품을 검색하고 <span class="ib">한국보다 얼마나 저렴한지 확인해 보세요.</span></p><button type="button">쇼핑 시작하기</button>';
+  d.innerHTML = '<img src="' + absAsset(HI_ART) + '" alt="데님 재킷을 입은 사람이 손을 흔들며 인사하는 그림" width="448" height="635"><h2 id="hiH" tabindex="-1" autofocus>키라키라에 오신 걸 환영해요!</h2><p>일본에서 사고 싶은 상품을 검색하고 <span class="ib">한국보다 얼마나 저렴한지 확인해 보세요.</span></p><button type="button">쇼핑 시작하기</button>';
   var keep = hiToday();
   d.addEventListener('click', function(e){
     if (e.target.closest('button')) { keep = 'off'; d.close(); } else if (e.target === d) { var r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); }
