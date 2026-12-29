@@ -3160,9 +3160,7 @@ footer .flinks [data-pwa]{min-height:36px}
 @media(min-width:761px){.srf-brands{max-height:176px;overflow-y:auto;padding-right:4px}}
 /* ==== 12/29 피그마 시안: 머리줄 · 하단 메뉴 · 첫 화면 · 상품 가격 칸 ==== */
 :root{--k-red:#E50914;--k-red-t:#C0101E;--k-black:#0B0B0B;--k-gray:#F3F3F5}
-html body header.top .logo .lgw{display:inline-flex!important;align-items:center;gap:2px;color:#1C1C1E}
-header.top .logo .lgw svg{display:block;width:auto;height:14px}
-header.top .logo .lgw i{color:var(--k-red);line-height:0}
+header.top .logo .lge{display:block;flex:none;width:40px;height:40px;margin:-2px 0}
 html body nav.menu a{font-weight:700!important}
 html body nav.menu a.on{color:var(--k-red-t)!important}
 html body nav.menu a.on::after{display:none!important}
@@ -3193,7 +3191,7 @@ html body nav.menu a.on::after{display:none!important}
 .hz-it b,.hz-pc b{word-break:keep-all;overflow-wrap:anywhere}
 .hz-more{margin-top:32px}
 @media (min-width:761px){
-  header.top .logo .lgw svg{height:21px}
+  header.top .logo .lge{width:52px;height:52px;margin:-4px 0}
   html body header.top .wrap{min-height:72px}
   html body nav.menu{margin-left:clamp(4px,2.4vw,30px);gap:0 clamp(14px,2vw,28px)!important}
   .hz-hero{background:var(--k-black);padding:48px 0}
@@ -3256,7 +3254,7 @@ html body nav.menu a.on::after{display:none!important}
 }
 @media (min-width:761px) and (max-width:1000px){
   .hz-in{gap:24px 28px}.hz-pick{height:360px}.hz-list,.hz-cs{gap:16px}.hz-brs a:nth-child(5),.hz-brs a:nth-child(6){display:none}
-  header.top .logo .lgw svg{height:18px}html body header.top .fx{display:none!important}
+  html body header.top .fx{display:none!important}
   .hz-foot{align-items:flex-start}.hz-cs a{padding:18px 16px}.hz-pc{padding-inline:18px}.hz-s b{font-size:20px}
 }
 @media (max-width:760px){
@@ -3358,7 +3356,6 @@ html body .dcta.dcta>button.on{background:#1C1C1E!important}
   .dv-w{display:none}
 }
 @media (max-width:359px){
-  header.top .logo .lgw svg{height:12px}
   html body .dec .dec-h em{font-size:25px;line-height:33px}
   html body .dcta.dcta{padding-inline:12px}html body .dcta.dcta>*{padding:0 9px!important;font-size:15px!important}
 }
