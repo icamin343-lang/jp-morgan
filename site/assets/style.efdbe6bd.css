@@ -3264,7 +3264,6 @@ html body nav.menu a.on::after{display:none!important}
   .hz-in{display:grid;grid-template-columns:minmax(0,1fr) 88px;grid-template-areas:"k k" "t p" "s s";gap:0 12px;padding:16px;border-radius:18px;background:var(--k-black)}
   .hz-tx{display:contents}
   .hz-k{grid-area:k;display:flex;align-items:center;color:var(--n-lt);font:600 14px/20px var(--font-system);letter-spacing:.02em}
-  .hz-k::before{content:"";width:13px;height:13px;margin-right:7px;background:#FF2A34;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
   .hz-hero h1{grid-area:t;align-self:start;margin-top:10px;font-size:30px!important;line-height:37px!important;white-space:nowrap}
   .hz-hero p{grid-area:t;align-self:end;margin-top:94px;font-size:14px;line-height:21px}
   .hz-pick{grid-area:p;position:relative;margin-top:12px;color:var(--n-lt)}
@@ -3775,7 +3774,7 @@ header.top .logo{position:relative}header.top .logo::after{content:"";position:a
 @media (max-width:359px){.jm-p{--d:26px}.jm-p.md{--d:32px}.jm-p span{padding-inline:7px;line-height:1.15;letter-spacing:-.06em}.jm-p.l span{padding-inline:7px}.jm-p.on span{margin:0 7px;padding:2px 4px}}
 /* ---- 12/29 금액이 두 줄로 끊기지 않게 ----
    아이폰은 text-wrap:pretty·balance 를 쓸 때 쉼표 뒤에서도 줄을 바꿔 「185,」와 「009원」으로 나눈다. 금액만 든 칸은 줄을 바꾸지 않는다 */
-:is(.dec-h em,.price-result b,.jc-p>*,.phist li b,.phist li small,.tc-p>*,.zb-y,.fv-p strong,.hz-p,.ts b:not(.q),.bundle-info span,.gd-num,.price-result span>b,.drawer .row>span:last-child:not(:has(*)),.vl){white-space:nowrap}
+:is(.dec-h em,.price-result b,.jc-p>*,.phist li b,.phist li small,.tc-p>*,.zb-y,.fv-p strong,.hz-p strong,.hz-p span,.ts b:not(.q),.bundle-info span,.gd-num,.price-result span>b,.drawer .row>span:last-child:not(:has(*)),.vl){white-space:nowrap}
 .dec,.dec *{text-wrap-style:auto}
 @supports (-webkit-touch-callout:none){
   #app,.drawer,footer,:is(.cus .ct b,.cus .ch,.sz-stock-note,.nbx b,.nbx p,.lead,.note,.gfoot,.gd-sum,.dec-l small,.reallink small,.kh,.k1 small,.bp-ban b,.count,.trust-line,.hcart-desc,.lb .inf small){text-wrap-style:auto}
@@ -3797,3 +3796,4 @@ details.fold.dfold>summary::after{margin-right:3px}
   body:has(.dcta) footer{margin-top:56px!important;padding-bottom:calc(146px + env(safe-area-inset-bottom))!important}
 }
 @media (max-width:760px) and (max-height:700px){.dv:first-child .dsg{overflow:hidden;text-overflow:ellipsis}}
+html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:nowrap;word-break:normal}
