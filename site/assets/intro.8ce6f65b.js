@@ -164,8 +164,8 @@
   /* 머리의 로고 자리. KIRA 두 덩어리의 위치와 크기 */
   function goal() {
     var lg = document.querySelector('header.top .logo span'), i = lg && lg.querySelector('i'); if (!i) return;
-    S.red = getComputedStyle(i).color; var r = document.createRange(); r.selectNode(lg.firstChild); var fs = parseFloat(getComputedStyle(lg).fontSize);
-    S.g = [r.getBoundingClientRect(), i.getBoundingClientRect()].map(function (b) { var h = fs * .73, u = b.width / 316; return [b.left, b.top + (b.height - h) / 2, u]; });
+    S.red = getComputedStyle(i).color; var r = document.createRange(); r.selectNode(lg.firstChild);
+    S.g = [r.getBoundingClientRect(), i.getBoundingClientRect()].map(function (b) { var u = b.width / 316, h = u * 100; return [b.left, b.top + (b.height - h) / 2, u]; });
   }
   function finish() {
     if (done) return; done = true; API.done = true;

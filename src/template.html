@@ -9,6 +9,7 @@
 <script>(function(){var h=location.hostname;if(h!=='kirakira-3f0c2.web.app'&&h!=='kirakira-3f0c2.firebaseapp.com')return;var n='https://kirakira-jp.shop';fetch(n+'/robots.txt',{mode:'no-cors',cache:'no-store'}).then(function(){location.replace(n+location.pathname+location.search+location.hash)}).catch(function(){})})();</script>
 <link rel="manifest" href="/manifest.json">
 <link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="icon" type="image/png" href="/icon-192.png">
 <!--__PRELOADS__-->
 <meta name="google-site-verification" content="cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc" />
 <meta name="google-site-verification" content="JiFhzbQMdCujhfseFQ8vkzWFs_TJvvecTGkWZOvlYmo" />
@@ -3191,11 +3192,228 @@ footer .flinks [data-pwa]{min-height:36px}
 .rk-bar .rk-fbtn svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .srf-chks{display:flex;flex-direction:column;gap:8px}
 @media(min-width:761px){.srf-brands{max-height:176px;overflow-y:auto;padding-right:4px}}
+/* ==== 12/29 피그마 시안: 머리줄 · 하단 메뉴 · 첫 화면 · 상품 가격 칸 ==== */
+:root{--k-red:#E50914;--k-red-t:#C0101E;--k-black:#0B0B0B;--k-gray:#F3F3F5}
+html body header.top .logo .lgw{display:inline-flex!important;align-items:center;gap:2px;color:#1C1C1E}
+header.top .logo .lgw svg{display:block;width:auto;height:14px}
+header.top .logo .lgw i{color:var(--k-red);line-height:0}
+html body nav.menu a{font-weight:700!important}
+html body nav.menu a.on{color:var(--k-red-t)!important}
+html body nav.menu a.on::after{display:none!important}
+.hz-ar,.hz-pin,.hz-fi{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hz-ar{width:18px;height:18px}
+.hz a{text-decoration:none;color:inherit}
+.hz-h{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hz-h h2{margin:0;letter-spacing:-.02em}
+.hz-h a{display:inline-flex;align-items:center;gap:4px;min-height:44px;flex:none;font:700 var(--t-subhead)/1.4 var(--font-system);color:var(--n-ink);text-decoration:none;white-space:nowrap}
+.hz-h a .hz-ar{stroke:var(--k-red)}
+.hz-lead{margin:4px 0 0;font-size:var(--t-subhead);line-height:1.5;color:var(--n-3)}
+.hz-ph{position:relative;display:block;overflow:hidden;background:var(--k-gray)}
+.hz-ph .egw{position:absolute;inset:0;mix-blend-mode:multiply}
+.hz-ph .pimg{width:100%;height:100%;object-fit:contain}
+.hz-ph>.pimg{position:absolute;inset:0}
+.hz-search{display:flex;align-items:center;background:#fff;color:var(--n-ink);cursor:text}
+.hz-search input{flex:1;min-width:0;height:100%;border:0;background:none;outline:0;font:400 16px/1.4 var(--font-system);color:var(--n-ink);-webkit-appearance:none;appearance:none}
+.hz-search input::placeholder{color:var(--n-3);opacity:1;text-overflow:ellipsis}
+.hz-search:focus-within{box-shadow:0 0 0 3px rgba(229,9,20,.55)}
+.hz-search button{flex:none;border:0;background:var(--k-red);color:#fff;font:700 16px/1 var(--font-system);cursor:pointer}
+.hz-search button:hover{background:#C40812}
+.hz-hero h1{margin:0;color:#fff;font-family:var(--font-system);letter-spacing:-.035em;word-break:keep-all}
+.hz-hero h1 em{font-style:normal;color:#FF2A34}
+.hz-hero p{margin:0;color:var(--n-lt)}
+.hz-res{padding-top:0}
+.hz-res .results{margin-top:16px}
+.hz-tag{position:absolute;z-index:3;top:20px;left:20px;padding:7px 12px;border-radius:6px;background:var(--k-red);color:#fff;font:700 14px/19px var(--font-system)}
+.hz-it b,.hz-pc b{word-break:keep-all;overflow-wrap:anywhere}
+.hz-more{margin-top:32px}
+@media (min-width:761px){
+  header.top .logo .lgw svg{height:21px}
+  html body header.top .wrap{min-height:72px}
+  html body nav.menu{margin-left:clamp(4px,2.4vw,30px);gap:0 clamp(14px,2vw,28px)!important}
+  .hz-hero{background:var(--k-black);padding:48px 0}
+  .hz-in{max-width:1200px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-areas:"t p" "s p";grid-template-rows:1fr auto;gap:28px 56px;align-items:center}
+  .hz-tx{grid-area:t;align-self:end}.hz-pick{grid-area:p}.hz-sr{grid-area:s;align-self:start}
+  .hz-k{color:var(--n-lt);font:700 16px/24px var(--font-system)}
+  .hz-hero h1{margin-top:12px;font-size:clamp(40px,4.7vw,64px)!important;line-height:1.2!important}
+  .hz-hero p{margin-top:12px;font-size:17px;line-height:1.65}
+  .hz-search{height:62px;padding:0 8px 0 20px;gap:14px;border-radius:13px}
+  .hz-search .hz-fi{width:22px;height:22px}
+  .hz-search input{font-size:17px}
+  .hz-search button{height:46px;padding:0 24px;border-radius:9px}
+  .hz-hints{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin-top:10px;font-size:14px;color:#AAAAAD}
+  .hz-hints span{font-weight:700}
+  .hz-hints button{min-height:36px;padding:0;border:0;background:none;color:#fff;font:400 14px/1.4 var(--font-system);cursor:pointer}
+  .hz-hints button:hover{text-decoration:underline;text-underline-offset:4px}
+  .hz-pick{position:relative;display:flex;flex-direction:column;height:424px;border-radius:18px;overflow:hidden;background:var(--k-gray)}
+  .hz-pick .hz-ph{flex:1;min-height:0;margin:16px 16px 0}
+  .hz-pc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:10px 24px 18px;color:var(--n-ink)}
+  .hz-pc small{font:600 14px/19px var(--font-system);color:var(--n-3)}
+  .hz-pc b{font:700 18px/26px var(--font-system);display:block}
+  .hz-pc>small{grid-column:1}.hz-pc>b{grid-column:1}
+  .hz-pc>span{grid-column:2;grid-row:1/3;text-align:right;align-self:end}
+  .hz-pc>span small{display:block}
+  .hz-brs{border-bottom:1px solid var(--n-line)}
+  .hz-brs .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:26px;padding-bottom:26px}
+  .hz-brs a{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0;text-decoration:none;color:var(--n-3);font:600 14px/19px var(--font-system)}
+  .hz-brs a:hover span{color:var(--n-ink)}
+  .hz-brs img{display:block;height:44px;width:auto;max-width:118px;object-fit:contain}
+  .hz-brs a i{font:700 17px/44px var(--font-system);color:var(--n-ink);white-space:nowrap}
+  .hz-brs a.all{flex-direction:row;gap:4px;flex:none;height:48px;padding:0 14px 0 20px;border-radius:999px;background:var(--k-gray);color:var(--n-ink);font-weight:700}
+  .hz-deal{padding:56px 0 0}
+  .hz-h h2{font-size:32px!important;line-height:1.45!important}
+  .hz-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
+  .hz-it{position:relative;display:flex;flex-direction:column}
+  .hz-it .hz-no,.hz-it>.hz-ar,.hz-it small i{display:none}
+  .hz-it .hz-ph{height:clamp(220px,20.200vw,291px);border-radius:14px}
+  .hz-it .hz-ph .egw{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+  .hz-it:hover .hz-ph .egw{transform:scale(1.03)}
+  .hz-b{display:block;margin-top:16px}
+  .hz-b small{display:block;font:700 15px/22px var(--font-system);color:var(--n-ink)}
+  .hz-b>b{display:block;margin-top:5px;font:700 18px/27px var(--font-system);color:var(--n-ink)}
+  .hz-p{display:block;margin-top:6px;font-size:14px;line-height:22px;color:var(--n-3)}
+  .hz-p strong{font-size:15px;font-weight:700;color:var(--n-ink)}
+  .hz-s em{position:absolute;top:16px;left:16px;z-index:3;padding:6px 10px;border-radius:6px;background:var(--k-red-t);color:#fff;font:700 14px/21px var(--font-system)}
+  .hz-s em i,.hz-p i{font-style:normal}
+  .hz-s b{display:block;margin-top:4px;font:700 23px/34px var(--font-system);color:var(--k-red-t);letter-spacing:-.02em}
+  .hz-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:24px;padding-top:14px;border-top:1px solid var(--n-line);font-size:14px;line-height:21px;color:var(--n-3)}
+  .hz-foot a{display:inline-flex;align-items:center;gap:4px;min-height:36px;flex:none;font-weight:700;color:var(--n-ink)}
+  .hz-foot .hz-ar{stroke:var(--k-red)}
+  .hz-map{margin-top:56px;padding:44px 0 46px;background:var(--k-gray)}
+  .hz-cs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px}
+  .hz-cs a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px 10px;padding:22px 24px;border-radius:12px;background:#fff;color:var(--n-ink);text-decoration:none}
+  .hz-cs a:hover{box-shadow:0 0 0 1px var(--n-lt)}
+  .hz-cs .hz-pin,.hz-cs .hz-ar{width:24px;height:24px;stroke:var(--k-red-t)}
+  .hz-cs span b{font:700 23px/34px var(--font-system)}
+  .hz-cs span small{margin-left:9px;font-size:14px;color:var(--n-3)}
+  .hz-cs em{grid-column:1/-1;font:700 16px/24px var(--font-system);font-style:normal}
+  .hz-m1{display:none}
+}
+@media (min-width:761px) and (max-width:1000px){
+  .hz-in{gap:24px 28px}.hz-pick{height:360px}.hz-list,.hz-cs{gap:16px}.hz-brs a:nth-child(5),.hz-brs a:nth-child(6){display:none}
+  header.top .logo .lgw svg{height:18px}html body header.top .fx{display:none!important}
+  .hz-foot{align-items:flex-start}.hz-cs a{padding:18px 16px}.hz-pc{padding-inline:18px}.hz-s b{font-size:20px}
+}
+@media (max-width:760px){
+  .hz-hero{padding:14px 20px 0}
+  .hz-in{display:grid;grid-template-columns:minmax(0,1fr) 88px;grid-template-areas:"k k" "t p" "s s";gap:0 12px;padding:16px;border-radius:18px;background:var(--k-black)}
+  .hz-tx{display:contents}
+  .hz-k{grid-area:k;display:flex;align-items:center;color:var(--n-lt);font:600 14px/20px var(--font-system);letter-spacing:.02em}
+  .hz-k::before{content:"";width:13px;height:13px;margin-right:7px;background:#FF2A34;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
+  .hz-hero h1{grid-area:t;align-self:start;margin-top:10px;font-size:30px!important;line-height:37px!important;white-space:nowrap}
+  .hz-hero p{grid-area:t;align-self:end;margin-top:94px;font-size:14px;line-height:21px}
+  .hz-pick{grid-area:p;position:relative;margin-top:12px;color:var(--n-lt)}
+  .hz-pick .hz-ph{height:98px;border-radius:8px;background:#fff}
+  .hz-pick .hz-tag,.hz-pc b,.hz-pc>span{display:none}
+  .hz-pc small{display:block;margin-top:5px;color:var(--n-lt);text-align:center;font:400 14px/18px var(--font-system);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .hz-sr{grid-area:s;margin-top:14px}
+  .hz-search{height:48px;padding:0 7px 0 13px;gap:9px;border-radius:10px}
+  .hz-search .hz-fi{width:19px;height:19px;stroke:var(--k-red-t)}
+  .hz-search button{position:relative;height:34px;padding:0 13px;border-radius:7px;font-size:15px}
+  .hz-search button::after{content:"";position:absolute;inset:-7px}
+  .hz-hints{display:none}
+  .hz-brs .wrap{display:flex;gap:7px;padding-top:13px;overflow-x:auto;scrollbar-width:none}
+  .hz-brs .wrap::-webkit-scrollbar{display:none}
+  .hz-brs a{flex:none;display:flex;align-items:center;height:36px;padding:0 13px;border:1px solid var(--n-line);border-radius:999px;color:var(--n-ink);font:700 14px/1 var(--font-system);text-decoration:none;white-space:nowrap}
+  .hz-brs a img,.hz-brs a>i,.hz-brs a .hz-ar{display:none}
+  .hz-brs a:nth-child(n+4):not(.all){display:none}
+  .hz-brs a.all{border-color:transparent;background:var(--k-gray);color:var(--k-red-t)}
+  .hz-deal{padding-top:26px}
+  .hz-h h2{font-size:21px!important;line-height:30px!important}
+  .hz-h a{color:var(--k-red-t);font-size:14px;gap:2px}
+  .hz-h .hz-w{display:none}
+  .hz-lead{margin-top:-2px;font-size:14px}
+  .hz-list{margin-top:10px;border:1px solid var(--n-line);border-radius:14px;overflow:hidden}
+  .hz-it{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:10px;padding:13px 12px}
+  .hz-it+.hz-it{border-top:1px solid var(--n-line)}
+  .hz-it:active{background:var(--k-gray)}
+  .hz-it .hz-ph{display:none}
+  .hz-no{display:flex;align-items:center;justify-content:center;height:30px;border-radius:6px;background:var(--k-gray);color:var(--k-red-t);font:600 14px/1 ui-monospace,SFMono-Regular,Menlo,monospace}
+  .hz-b{min-width:0}
+  .hz-b small{display:block;font:500 14px/18px var(--font-system);color:var(--n-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .hz-b small i{font-style:normal}
+  .hz-b>b{display:block;margin-top:2px;font:700 16px/21px var(--font-system);color:var(--n-ink)}
+  .hz-p{display:block;margin-top:3px;font-size:14px;line-height:19px;color:var(--n-3)}
+  .hz-p span,.hz-p strong{white-space:nowrap;font-weight:400}.hz-p i{display:none}
+  .hz-s{text-align:right}
+  .hz-s em{display:inline-block;padding:3px 7px;border-radius:5px;background:var(--k-red);color:#fff;font:700 15px/20px var(--font-system)}
+  .hz-s em i{display:none}
+  .hz-s b{display:block;margin-top:5px;font:700 14px/19px var(--font-system);color:var(--k-red-t);white-space:nowrap}
+  .hz-it>.hz-ar{display:none}
+  .hz-foot{margin-top:8px;font-size:14px;line-height:20px;color:var(--n-3)}
+  .hz-foot a{display:flex;align-items:center;gap:2px;min-height:40px;font-weight:700;color:var(--n-ink)}
+  .hz-map{padding:18px 0 8px;border:0}
+  .hz-map .hz-h,.hz-cs{display:none}
+  .hz-m1{display:flex;align-items:center;gap:12px;padding:14px 12px;border-radius:12px;background:var(--k-gray);color:var(--n-ink);text-decoration:none}
+  .hz-m1 i{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:9px;background:#fff}
+  .hz-m1 .hz-pin,.hz-m1>.hz-ar{width:20px;height:20px;stroke:var(--k-red-t)}
+  .hz-m1 span{flex:1;min-width:0}
+  .hz-m1 b{display:block;font:700 16px/22px var(--font-system)}
+  .hz-m1 small{display:block;font-size:14px;line-height:19px;color:var(--n-3)}
+  /* 하단 메뉴 */
+  html body .tabbar a{margin:5px 3px;border-radius:8px;font-weight:600!important;color:var(--n-3)!important}
+  html body .tabbar a.on{background:var(--k-gray);color:var(--k-red-t)!important;font-weight:700!important}
+  html body .tabbar a.on svg{stroke:var(--k-red-t)!important}
+}
+@media (max-width:359px){
+  .hz-hero{padding-inline:12px}.hz-in{padding:14px 12px;grid-template-columns:minmax(0,1fr) 76px;gap:0 8px}
+  .hz-hero h1{font-size:26px!important;line-height:33px!important}.hz-hero p{margin-top:84px}
+  .hz-it{grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:12px}.hz-it .hz-no,.hz-it>.hz-ar{display:none}
+}
+/* 상품 가격 칸 */
+html body .dec{padding:0!important;border:1px solid var(--n-line);border-radius:15px;background:#fff!important;overflow:hidden}
+html body .dec .dec-top{align-items:flex-end;padding:14px 16px 13px;background:var(--k-black);color:#fff}
+html body .dec .dec-h{font-size:14px!important;line-height:20px!important;font-weight:400!important;color:var(--n-lt);letter-spacing:0}
+html body .dec .dec-h em{color:#fff!important;font-size:30px;line-height:38px;font-weight:800!important;letter-spacing:-.03em}
+html body .dec .dec-h small{margin-top:2px;color:var(--n-lt)!important;font-weight:400}
+html body .dec .dec-p{align-self:center;padding:5px 9px;border-radius:6px;background:var(--k-red);color:#fff!important;font-size:16px!important;line-height:20px!important;font-weight:700!important;letter-spacing:0;white-space:nowrap}
+html body .dec .dec-p small{display:inline;margin:0 0 0 4px;font-size:inherit!important;line-height:inherit!important;font-weight:700!important;color:inherit!important}
+html body .dec .dec-bars{display:block;margin:0!important}
+.dv{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;padding:9px 16px;border-bottom:1px solid var(--n-line)}
+.dv>div{display:contents}
+.dv small{grid-column:1/-1;grid-row:2}
+.dv b{display:block;font:700 15px/21px var(--font-system);color:var(--n-ink)}
+.dv small{display:block;font-size:14px;line-height:19px;color:var(--n-3);word-break:keep-all}
+.dv strong{flex:none;font:800 18px/25px var(--font-system);letter-spacing:-.02em;color:var(--n-ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.dv-j{background:var(--k-gray)}
+.dv-j strong{font-size:20px;color:var(--k-red-t)}
+html body .dec.lose .dv-j strong{color:var(--n-ink)}
+.dv-b{padding:10px 16px;border-bottom:1px solid var(--n-line);font-size:14px;line-height:20px;color:var(--n-3)}
+html body .dec .dec-chk{margin:0!important;padding:11px 16px!important;border-radius:0!important}
+html body .dec .price-hint{margin:0;padding:0 16px 12px}
+html body .dec .price-hint:empty{display:none}
+html body .dbrand-link{color:var(--k-red-t);text-decoration:none;font-weight:700}
+html body .dcta.dcta>a{border:1px solid var(--n-lt)!important;background:#fff!important;color:var(--n-ink)!important;border-radius:11px!important}
+html body .cus .addc.addc:not(.on),html body .dcta.dcta>button{background:var(--k-red)!important;color:#fff!important;border-radius:11px!important}
+html body .dcta.dcta>button.on{background:#1C1C1E!important}
+@media (max-width:760px){
+  .dtop2 .dimg{height:clamp(100px,calc(80vh + 40vw - 616px),230px);height:clamp(100px,calc(80svh + 40vw - 616px),230px)}
+  .dtop2 .dname{font-size:22px!important;line-height:28px!important}
+  html body .dec .dec-top{padding:11px 16px 10px}
+  .dv{padding:7px 16px}
+  .dv-w{display:none}
+}
+@media (max-width:359px){
+  header.top .logo .lgw svg{height:12px}
+  html body .dec .dec-h em{font-size:25px;line-height:33px}
+  html body .dcta.dcta{padding-inline:12px}html body .dcta.dcta>*{padding:0 9px!important;font-size:15px!important}
+}
+@media (max-width:760px) and (max-height:700px){
+  .dv{padding:5px 16px}.dv:nth-child(2) small,.dv-j small{display:none}
+  .dv:first-child small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .dtop2 .dname+.meta:not(.dcode){display:none}
+}
+html body .kr-preview{border-top:0!important}
+@media (max-width:760px){
+  html body .kr-preview{padding-top:28px!important;margin-top:0!important}
+  html body .kr-preview .sh h2{font-size:21px!important;line-height:30px!important}
+  html body .kr-preview .sh{margin-bottom:0!important}
+  html body .kr-preview .lead{margin-top:2px;font-size:14px!important;line-height:21px!important}
+}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><span>KIRA<i>KIRA</i></span><em class="lko" style="font-style:normal">키라키라</em></a>
+<a class="logo" href="/" aria-label="키라키라 KIRAKIRA 홈"><span class="lgw"><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg><i><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg></i></span></a>
 <nav class="menu" aria-label="주요 메뉴"><a href="/#/ranking">순위</a><a href="/#/jponly">일본에서만</a><a href="/#/stores">매장 지도</a><a href="/#/brands">브랜드</a><a href="/#/trip" id="tripNav">내 여행</a></nav>
 <div class="fx"><i></i><span id="fxText"></span></div><a class="mybtn" id="myBtn" href="/#/me" hidden></a><button type="button" class="loginbtn" id="loginBtn" data-login="1" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg><span class="lfull">카카오 </span>로그인</button>
 </div></header>
@@ -4429,6 +4647,7 @@ function lbPlace(){
 }
 window.addEventListener('resize', lbPlace);
 function lbSync(){
+  [].forEach.call(app.querySelectorAll('.hz'), function(x){ if (!x.dataset.on) { x.dataset.on = '1'; lbEdge(x); } });
   var g = app.querySelector('.lbk-grid'); clearInterval(lbTimer); lbTimer = null;
   if (g) lbEdge(g);
   if (!g || RM) return;
@@ -4465,6 +4684,45 @@ function homeRanks(mode){
   pool.sort(function(a,b){ return sortF0(a,b,mode); });
   return pool.length ? rankList(pool.slice(0,5), mode === 'pct') : '<p class="note">최근 가격을 확인한 상품이 없어요.</p>';
 }
+/* ---- 첫 화면(12/29, 피그마 시안): 검은 첫 칸 → 브랜드 → 일본이 저렴한 상품 → 매장 찾기 ---- */
+var HZ_ARR = '<svg class="hz-ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>', HZ_UP = '<svg class="hz-ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>',
+    HZ_PIN = '<svg class="hz-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.500 14.800 12 21 12 21z"/><circle cx="12" cy="10" r="2.4"/></svg>',
+    HZ_FIND = '<svg class="hz-fi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>';
+var HZ_BR = ['orSlow', 'PORTER', 'AURALEE', 'FULLCOUNT', 'NEEDLES', 'Hender Scheme'];
+/* 첫 칸의 사진: 일본 전용 상품 가운데 지금 살 수 있고 사진이 있는 것. 들어올 때마다 바뀐다 */
+function hzPick(){
+  if (S.hzId == null) {
+    var L = ALL.filter(function(d){ return d.official === 'jp' && d.yen && d.ph && !soldOut(d) && !gone(d); });
+    if (!L.length) L = lbPool();
+    S.hzId = L.length ? L[Math.floor(Math.random() * L.length)].id : -1;
+  }
+  return ALL[S.hzId];
+}
+function hzPh(d, w, eager){ return '<span class="hz-ph lbk-ph"><img class="pimg" src="' + esc(photoUrl(d.ph, w)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async"></span>'; }
+/* 많이 아끼는 상품: 브랜드가 겹치지 않게 절약률 순서로 */
+function hzList(){ var seen = {}; return lbPool().filter(function(d){ if (seen[d.brand]) return false; return seen[d.brand] = 1; }).slice(0, 3); }
+function homeTop(ct){
+  var d = hzPick(), jpItem = d && d.official === 'jp';
+  var h = '<section class="hz-hero hz"><div class="hz-in"><div class="hz-tx"><span class="hz-k">일본 편집샵 가격 비교</span><h1>일본에서 사면<br><em>얼마나 아낄까?</em></h1><p><span class="ib">' + PJ.brands.length + '개 브랜드 · ' + ct.total + '개 상품</span><br><span class="ib">한국가와 일본 면세 환급가 비교</span></p></div>';
+  if (d) h += '<a class="hz-pick" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + (jpItem ? '<span class="hz-tag">일본에서만</span>' : '') + hzPh(d, 900, true) + '<span class="hz-pc"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b><span><small>' + jpSubShort(d) + '</small><b>' + fmt(d.jpc || d.jp) + '원</b></span></span></a>';
+  h += '<div class="hz-sr"><label class="hz-search">' + HZ_FIND + '<span class="sr-only">브랜드, 상품명, 품번 검색</span><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="' + (innerWidth < 360 ? '브랜드, 품번 검색' : '브랜드, 상품명, 품번 검색') + '" value="' + esc(S.q) + '"><button type="button" data-act="go">검색</button></label>' +
+    '<div class="hz-hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105', '포터 탱커', '오라리 셔츠'].map(function(x){ return '<button type="button" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div></div></div></section>';
+  h += '<div class="wrap hz-res"><div id="res">' + resultsHtml() + '</div>' + favAlert() + '</div>';
+  h += '<nav class="hz-brs" aria-label="브랜드 바로가기"><div class="wrap">' + HZ_BR.filter(function(k){ return B[k]; }).map(function(k){ var lg = logoOf(k); return '<a href="' + brandHref(k) + '">' + (lg ? '<img src="' + lg + '" alt="" loading="lazy">' : '<i>' + esc(k) + '</i>') + '<span>' + esc(B[k].ko) + '</span></a>'; }).join('') + '<a class="all" href="/#/brands">브랜드 전체' + HZ_ARR + '</a></div></nav>';
+  var L = hzList();
+  h += '<section class="hz-deal hz"><div class="wrap"><div class="hz-h"><h2>일본에서 더 저렴해요</h2><a href="/#/ranking"><span class="hz-w">절약률 </span>순위 보기' + HZ_ARR + '</a></div><p class="hz-lead">일본가는 면세 환급 후 예상 금액이에요.</p><div class="hz-list">' +
+    L.map(function(x, i){
+      return '<a class="hz-it" href="' + itemHref(x.id) + '" data-item="' + x.id + '"><span class="hz-no">0' + (i + 1) + '</span>' + hzPh(x, 700, false) +
+        '<span class="hz-b"><small>' + esc(x.ko) + (codeOf(x) ? '<i> / ' + esc(codeOf(x).toUpperCase()) + '</i>' : '') + '</small><b>' + esc(itemTitle(x)) + '</b><span class="hz-p"><span><i>한국 </i>' + fmt(x.krb) + '원</span> → <strong><i>일본 </i>' + fmt(x.jpc) + '원</strong></span></span>' +
+        '<span class="hz-s"><em>' + Math.round(x.pct) + '%<i> 절약</i></em><b>' + fmt(x.save) + '원 절약</b></span>' + HZ_ARR + '</a>';
+    }).join('') + '</div><div class="hz-foot"><span>' + dt(FX.date) + ' 하나은행 고시 환율 기준 · <span class="ib">매장 사정에 따라 가격이 달라질 수 있어요.</span></span><a href="/#/guide">면세·계산 기준 보기' + HZ_ARR + '</a></div></div></section>';
+  var C = ['tokyo', 'osaka', 'kyoto'].filter(function(k){ return SM.cities[k]; });
+  h += '<section class="hz-map"><div class="wrap"><div class="hz-h"><h2>여행지에서 매장 찾기</h2><a href="/#/stores">전체 지도 보기' + HZ_ARR + '</a></div><div class="hz-cs">' + C.map(function(k){
+      var c = SM.cities[k]; return '<a href="/#/stores/' + k + '">' + HZ_PIN + '<span><b>' + esc(c.ko) + '</b><small>매장 ' + stCount(k) + '곳</small></span>' + HZ_UP + '<em>' + esc(c.zones.filter(function(z){ return !z.out; }).slice(0, 2).map(function(z){ return z.n; }).join(', ')) + '</em></a>';
+    }).join('') + '</div><a class="hz-m1" href="/#/stores"><i>' + HZ_PIN + '</i><span><b>여행지에서 매장 찾기</b><small>도쿄 · 오사카 · 교토 등 ' + allStores().length + '곳</small></span>' + HZ_UP + '</a></div></section>';
+  var more = dropHtml() + recentHtml(2, false);
+  return h + (more ? '<div class="wrap hz-more">' + more + '</div>' : '');
+}
 function home(scrollTo){
   var prevSrfY = (app.querySelector('.srf-body') || {}).scrollTop || 0;
   if (scrollTo == null) { var hs0 = (location.hash.match(/^#\/(ranking|jponly|brands|guide)$/) || [])[1]; if (hs0) scrollTo = hs0; }
@@ -4496,22 +4754,7 @@ function home(scrollTo){
   var cur = (S.slide || 0) % SL.length;
   var rkFoot = hasBannerRakuten() ? '<div class="hero-rk-credit"><a href="https://developers.rakuten.com/" target="_blank" rel="noopener noreferrer">Supported by Rakuten Developers</a></div>' : '';
   // 사진 중심 첫 화면 (룩북): 많이 아끼는 상품 5개. 들어온 시각마다 다른 묶음으로 시작하고, 보는 동안 하나씩 바뀐다
-  var lbPicks = lbNow();
-  var isMobW = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
-  var lbGrid = '<div class="lbk-grid" aria-label="많이 아끼는 상품">' + lbPicks.map(lbTile).join('') + '</div>';
-  h += '<section class="lbk"><div class="wrap lbk-in"><div class="lbk-copy"><span class="lbk-kick">일본 편집샵 가격 비교</span><h1>일본에서 사면<br><em>얼마나 아낄까?</em></h1><p>한국과 일본 가격을 비교해 보세요.<br>면세 환급과 예상 관세도 반영해요.</p><div class="lbk-trust">' + chkSvg() + '<span><span class="nw">환율 ' + dt(FX.date) + ' 하나은행 고시 ·</span> <span class="nw">상품마다 가격 출처와 확인일 표시</span></span></div><a class="hbtn" href="#/ranking">절약률 순위 보기</a></div>' + (isMobW ? '' : lbGrid) + '</div></section>';
-
-
-  h += '<div class="wrap"><div class="searchbox">' + favAlert() + '<label class="search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">브랜드나 품번 검색</span><input id="q" type="search" autocomplete="off" placeholder="' + (isMobW ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)') + '" value="' + esc(S.q) + '"><button type="button" class="go" data-act="go">가격 비교하기 →</button></label><div class="lbk-slot">' + (isMobW ? lbGrid : '') + '</div>';
-  h += kindNav();
-  h += '<div class="hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105','포터 탱커','풀카운트 1108','오라리 셔츠'].map(function(x){ return '<button type="button" class="chip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
-  h += '<details class="home-calc"><summary>브랜드 ' + PJ.brands.length + '곳 · 상품 ' + ct.total + '개<span>계산 기준</span></summary><div class="howc" aria-label="계산 방법"><span><b>한국가</b>국내 판매가·공식몰 직배송가·KREAM 가격 중 상품에 표시한 값</span><span><b>일본가</b>소비세 10%를 돌려받은 값</span><span><b>절약 금액</b>예상 관세까지 반영한 한국가와 일본가의 차이</span></div>';
-  h += '</details>';
-  h += '<div id="res">' + resultsHtml() + '</div></div>';
-  h += '<a class="trip-link" href="#/trip"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="8" width="22" height="20" rx="4"/><path d="M12 8V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M10 8v20M22 8v20M10 28v2M22 28v2"/></svg><span id="tripHint">' + tripHint(cartSummary()) + '</span><strong>내 여행 보기 →</strong></a>';
-  h += dropHtml();
-  h += recentHtml(2, false);
-  h += '</div>';
+  h += homeTop(ct);
   var topH = h; h = '';
   // ranking
   var rankNotes = '<p class="rank-note">※ 한국가는 국내 판매가(편집샵·공식몰, 할인 중이면 할인가)와 일본 공식몰의 한국 배송가(배송비 포함), KREAM 최저 구매가 중 더 싼 쪽, 일본가는 소비세 전액 환급(÷1.1)·트래블카드(수수료 0%) 기준이에요. 한 상품만으로 입국 면세 <span class="nb">한도($800)를</span> 넘으면 자진신고 시 예상 세금을 더해 계산했어요.</p>' +
@@ -4628,13 +4871,7 @@ function home(scrollTo){
   var secH = {ranking: rankH, jponly: jpH, brands: brH, guide: gdH}[scrollTo];
   if (secH) h = '<div class="wrap">' + miniSearch() + secTabs(scrollTo) + '</div>' + secH;
   else {
-    var mode = S.homeSort || 'pct';
-    var controls = '<div class="seg" role="group" aria-label="홈 상품 정렬">' + homeOrders.map(function(x){
-      return '<button type="button" data-horder="' + x[0] + '" aria-pressed="' + (mode === x[0]) + '" class="' + (mode === x[0] ? 'on' : '') + '">' + x[1] + '</button>';
-    }).join('') + '</div>';
-    var prevH = '<section class="blk hprev"><div class="wrap"><div class="sh"><h2>일본에서 더 저렴한 상품</h2></div><p class="lead">최근 가격을 비교했어요. 일본 온라인에서 품절된 상품은 뺐어요.</p>' + controls + '<div id="homeRanks" aria-live="polite">' + homeRanks(mode) + '</div><a class="morebtn" href="/#/ranking">순위 전체 보기</a></div></section>';
-    var guidePeek = '<section class="blk home-guide" id="guide"><div class="wrap"><div class="sh"><h2>일본 쇼핑 가이드</h2></div><p class="lead">면세 쇼핑을 하려면 여권을 챙기세요. 공항에서는 짐을 부치기 전에 세관 확인을 받아야 해요.</p><a class="morebtn" href="/#/guide">면세 조건과 환급 방법 보기</a><a class="txt-link" href="/#/trip">내 여행에서 출국·귀국 체크리스트 보기 →</a></div></section>';
-    h = topH + prevH + koreaSection(false) + readHome() + jpH + brH + guidePeek;
+    h = topH + koreaSection(false) + readHome();
   }
   // 필터 줄을 옆으로 밀어 고른 뒤에도 그 위치를 지킨다
   var fsx = [].map.call(app.querySelectorAll('#ranking .frow'), function(x){ return x.scrollLeft; });
@@ -4834,14 +5071,12 @@ function bannerInner(s){
 }
 function yen(v){ return '¥' + Math.round(v).toLocaleString('ja-JP'); }
 function decBarsInner(s){
-  var v = discVals(s), jv = v.jv, mx = Math.max(v.k, jv) || 1;
-  var kw = Math.max(4, Math.round(v.k / mx * 100)), jw = Math.max(4, Math.round(jv / mx * 100));
-  return '<div class="dec-r"><span class="dec-l"><span id="dKl">' + krLabel(s) + '</span></span><span class="dec-v" id="dKr">' + fmt(v.k) + '원</span></div><div class="dec-bar" aria-hidden="true"><i style="width:' + kw + '%"></i></div>' +
-    '<div class="dec-r"><span class="dec-l">일본가 · ' + (needsBundle(s) ? '세금 포함' : jpSubShort(s)) + '</span><b class="dec-v">' + fmt(jv) + '원</b></div><div class="dec-bar jp" aria-hidden="true"><i style="width:' + jw + '%"></i></div>' +
-    '<div class="price-basis"><div class="dec-yen">' + (needsBundle(s) ? '매장 결제 ' + yen(s.yen) + ' · 단독 면세 불가' : dotSegs('매장 결제 ' + yen(s.yen) + ' (' + fmt(s.yen * RATE / 100) + '원) · 환급 후 ' + yen(s.yen / 1.1))) + '</div>' +
-    (needsBundle(s) ? bundleInfo(s) : '') +
-    '<div><b>한국가</b><span id="dKrS">' + krSub(s) + '</span></div>' +
-    (s.js ? '<div><b>일본가</b><span>' + esc(s.js) + '</span></div>' : '') + '</div>';
+  var v = discVals(s), jv = v.jv, nb = needsBundle(s);
+  var row = function(cls, l, sub, val){ return '<div class="dv ' + cls + '"><div><b>' + l + '</b><small>' + sub + '</small></div>' + val + '</div>'; };
+  return row('', '<span id="dKl">' + krLabel(s) + '</span>', '<span id="dKrS">' + krSub(s) + '</span>', '<strong id="dKr">' + fmt(v.k) + '원</strong>') +
+    row('', '일본 매장 결제액', (s.js ? dotSegs(esc(s.js)) : '') + '<span class="dv-w">' + (s.js ? ' · ' : '') + fmt(s.yen * RATE / 100) + '원</span>', '<strong>' + yen(s.yen) + '</strong>') +
+    row('dv-j', '일본가 · ' + (nb ? '세금 포함' : jpSubShort(s)), nb ? '이 상품만 사면 면세가 안 돼요' : s.duty ? '환급을 받고 예상 관세를 더한 금액이에요' : '환급을 받았을 때의 예상 금액이에요', '<strong>' + fmt(jv) + '원</strong>') +
+    (nb ? '<div class="dv-b">' + bundleInfo(s) + '</div>' : '');
 }
 /* 안내 상자: warn = 헛걸음·손해를 막는 주의(호박색), info = 참고(무채색). 버튼은 하나만 */
 function alertSvg(){ return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.2M12 17v.1"/></svg>'; }
@@ -4967,7 +5202,7 @@ function detail(id){
   h += '<details class="fold"><summary><span><b>일본 면세 조건과 환급 순서</b><small>같은 매장에서 하루 5,000엔 이상 (세금 제외)</small></span></summary>' +
     '<ol class="tax-steps"><li><b>매장 결제</b> · 세금이 포함된 금액을 내요.</li><li><b>출국할 때</b> · 구입 후 90일 안에 상품을 직접 가지고 나가면서 세관 확인을 받아요.</li><li><b>소비세 환급</b> · 매장에 따라 환급 수수료를 뗄 수 있어요.</li></ol>' +
     '<p class="note">2026년 11월 1일부터 적용되는 방식이에요. <a href="/#/guide">면세 안내 보기</a></p></details><a class="rp-link" href="/#/report" data-reportitem="' + s.id + '">가격·정보가 달라졌나요? 수정 제보하기 →</a></div>' + dlB + '</div>';
-  if (s.yen) { var inC2 = CART.indexOf(ckey(s)) >= 0; h += '<div class="dcta">' + (nSt ? '<a href="#buy" data-jump="buy">매장 ' + nSt + '곳</a>' : '') + '<button type="button" class="dcta-cart' + (inC2 ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC2 ? '✓ 쇼핑 리스트에 담김' : '+ 쇼핑 리스트에 담기') + '</button></div>'; }
+  if (s.yen) { var inC2 = CART.indexOf(ckey(s)) >= 0; h += '<div class="dcta">' + (nSt ? '<a href="#buy" data-jump="buy">취급 매장 ' + nSt + '곳</a>' : '') + '<button type="button" class="dcta-cart' + (inC2 ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC2 ? '✓ 쇼핑 리스트에 담김' : '+ 쇼핑 리스트에 담기') + '</button></div>'; }
   h += '<section class="blk lnw" id="local" data-nw="' + esc(ckey(s)) + '" hidden><div class="sh"><span class="no">LOCAL NOTES · 현지 소식</span><h2>현지 소식</h2></div><p class="lead"><span class="ib">매장에서 본 가격과 재고를 나눠요.</span> <span class="ib">궁금한 점도 물어보세요.</span></p><div id="nwBody"></div></section>';
   h += '<section class="blk rvw" id="reviews" data-rv="' + esc(ckey(s)) + '"><div class="sh"><span class="no">REVIEWS · 실구매 후기</span><h2>구매 후기</h2></div><div id="rvBody">' + reviewsHtml(s) + '</div></section>';
   // stores
@@ -7395,8 +7630,6 @@ function slideTo(n){
 }
 function syncPlaceholders(){
   var mob = (window.innerWidth || document.documentElement.clientWidth || 1024) <= 760;
-  var q = document.getElementById('q');
-  if (q) q.placeholder = mob ? '브랜드나 품번 검색' : '브랜드나 품번을 입력하세요 (예: 오어슬로우, 포터 탱커, 1108)';
   var stQ = document.getElementById('stQ');
   if (stQ) stQ.placeholder = mob ? '도시·브랜드·매장명 검색' : '도시·지역·브랜드·매장명 검색 (예: 시부야, 오사카, 오라리)';
 }
