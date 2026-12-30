@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "items": [
   {
    "i": 204,
@@ -218,10 +218,22 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
+   "i": 66,
+   "item": "AURALEE 블루페이스드 울 재킷",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
+  },
+  {
    "i": 155,
    "item": "VISVIM BEUYS TREKKER-FOLK",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 255,
+   "item": "AURALEE SMOOTH SOFT SWEAT P/O",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
   },
   {
    "i": 385,
@@ -314,10 +326,22 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
+   "i": 435,
+   "item": "AURALEE HOMESPUN TWEED PAINTER PANTS",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
+  },
+  {
    "i": 436,
    "item": "AURALEE CASHMERE MOLESKIN ZIP BLOUSON",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 437,
+   "item": "AURALEE WOOL CASHMERE CORDUROY 5P PANTS",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
   },
   {
    "i": 439,
@@ -330,6 +354,12 @@
    "item": "AURALEE SHETLAND WOOL CASHMERE RIB KNIT P/O",
    "side": "jp",
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 443,
+   "item": "GRAPHPAPER LIGHT MELTON OVERSIZED COAT",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
   }
  ]
 }
