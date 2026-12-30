@@ -55,6 +55,9 @@ JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www
 JP_META_HOSTS = {"store.toyo-enterprise.co.jp"}
 # 일본: 나나미카 공식몰. robots.txt 가 상품 페이지를 막지 않는다(12/27 확인). 품번이 같을 때만 믿는다
 JP_NANAMICA = "www.nanamica.com"
+# 일본: 더 리얼 맥코이 공식몰, 세븐(캐피탈 취급점). robots.txt 가 상품 페이지를 막지 않는다(12/30 확인). 상품 페이지에 적힌 가격과 사이즈별 재고를 읽는다
+JP_MCCOYS = "therealmccoys.jp"
+JP_SE7EN = "se7en.jp"
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부"}
@@ -176,6 +179,8 @@ JA_LABELS = {
     "リアルツリー": "리얼트리", "クレイジー": "크레이지", "ノルディック": "노르딕", "コヨーテ": "코요테", "チャコール": "차콜", "オリーブ": "올리브",
     "カーキ": "카키", "コバルト": "코발트", "アズキ": "팥색", "アンバー": "앰버", "レモン": "레몬", "バイオレット": "바이올렛", "イエロー": "옐로",
     "ピンク": "핑크", "クリーム": "크림", "ライトモカ": "라이트 모카", "モカ": "모카", "ブルーデニム": "블루 데님", "インディゴ デニム": "인디고 데님",
+    # 세븐(12/30)
+    "ターコイズ": "터키색", "オレンジ": "오렌지", "レッド": "레드",
     # 웨어하우스 공식몰(12/30)
     "ナスコン": "진네이비", "キナリ": "에크루", "ボルドー": "보르도", "インディゴ": "인디고",
 }
@@ -273,6 +278,57 @@ def parse_nanamica(body: str, code: str) -> dict:
     return out
 
 
+def parse_mccoys(body: str, code: str) -> dict:
+    """더 리얼 맥코이 공식몰 상품 페이지에서 품번·가격과 사이즈별 재고 수를 읽는다."""
+    m = re.search(r"STOCK NO\.\s*</span>\s*</dt>\s*<dd[^>]*>\s*([A-Z0-9-]+)\s*</dd>", body)
+    if not m or norm(m.group(1)) != norm((code or "").split("-")[0]):  # 우리 품번에는 색 표시가 붙기도 한다 (MA23001-NV)
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    m = re.search(r"PRICE\s*</span>\s*</dt>\s*<dd[^>]*>\s*[¥￥]\s*([\d,]+)\s*</dd>", body)
+    if not m or not _num(m.group(1)):
+        return {"error": "일본 가격을 찾지 못함"}
+    price = _num(m.group(1))
+    stock = []
+    for num, label in re.findall(r'<option[^>]*\bdata-stock_num="(-?\d+)"[^>]*>([^<]*)', body):
+        label = " ".join(htmlmod.unescape(label).split())
+        if label:
+            stock.append({"s": "One Size" if label == "F" else label, "ok": int(num) > 0})
+    if not stock:
+        return {"error": "일본 재고 형식 이상"}
+    return {"price": price, "soldOut": not any(x["ok"] for x in stock), "stock": stock}
+
+
+def parse_se7en(body: str, item: dict) -> dict:
+    """세븐 상품 페이지에서 세금 포함 가격과 사이즈(색상)별 재고를 읽는다. 모두 팔리면 선택 칸이 사라지고 「完売です」만 남는다."""
+    m = re.search(r"<title>([^<]*)", body)
+    if not m or norm(item["brand"]) not in norm(htmlmod.unescape(m.group(1))):
+        return {"error": "일본 페이지의 브랜드가 우리 상품과 다름"}
+    m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body)
+    if not m or not _num(m.group(1)):
+        return {"error": "일본 가격을 찾지 못함"}
+    out: dict = {"price": _num(m.group(1))}
+    old = [x["s"] for x in item.get("jpStock") or []]
+    sel = re.search(r'<select[^>]*id="classcategory_id1"[^>]*>(.*?)</select>', body, re.S)
+    can_buy = re.search(r'<button[^>]*class="[^"]*\badd-cart\b', body)
+    if sel:
+        stock = []
+        for value, label in re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)', sel.group(1)):
+            label = " ".join(htmlmod.unescape(label).split())
+            if value in ("", "__unselected") or not label:
+                continue
+            gone = "完売" in label or "品切" in label
+            name = re.sub(r"[(（](?:完売|品切[^)）]*)[)）]", "", label).strip()
+            stock.append({"s": _ko_label(re.sub(r"(?<=[0-9A-Z])(?:サイズ|インチ)$", "", name)), "ok": not gone})
+        if not stock:
+            return {"error": "일본 재고 형식 이상"}
+    elif can_buy or "完売です" in body:
+        stock = [{"s": s, "ok": bool(can_buy)} for s in (old if not can_buy or len(old) == 1 else ["One Size"])] or [{"s": "One Size", "ok": bool(can_buy)}]
+    else:
+        return {"error": "일본 재고 형식 이상"}
+    out["soldOut"] = not any(x["ok"] for x in stock)
+    out["stock"] = stock
+    return out
+
+
 def check_jp(item: dict) -> dict:
     url = item.get("url") or ""
     host = urllib.parse.urlparse(url).netloc
@@ -281,6 +337,13 @@ def check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
+    if host in (JP_MCCOYS, JP_SE7EN):
+        st, final, body = fetch(url)
+        if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
+            st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
+        if st != 200:
+            return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
+        return parse_mccoys(body, item.get("code") or "") if host == JP_MCCOYS else parse_se7en(body, item)
     if host in JP_META_HOSTS and "/shopdetail/" in url:
         return check_jp_meta(item)
     if host not in JP_HOSTS:
