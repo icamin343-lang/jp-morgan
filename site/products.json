@@ -31365,7 +31365,13 @@
       "jpCheckedAt": "2026-12-23",
       "note": "제조사 희망가는 17,600엔이고, 일본 매장마다 할인 가격이 달라요. 위 가격은 일본 매장 판매가 기준이에요.",
       "mat": "케이스·베젤 카본·레진 / 밴드 레진 / 미네랄 유리",
-      "spSrc": "지샥 공식"
+      "spSrc": "지샥 공식",
+      "rkt": {
+        "href": "https://hb.afl.rakuten.co.jp/ichiba/5bad9b83.4e19aac9.5bad9b84.ccaf6f6a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fida-online%2Fga-2100-1a1jf%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjQwMHg0MDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+        "img": "https://hbb.afl.rakuten.co.jp/hgb/5bad9b83.4e19aac9.5bad9b84.ccaf6f6a/?me_id=1191568&item_id=10011397&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fida-online%2Fcabinet%2Fgps27%2Fga-2100-1a1jf.jpg%3F_ex%3D400x400&s=400x400&t=pict",
+        "shop": "IDA-Online",
+        "note": "일본 정식 발매품 GA-2100-1A1JF"
+      }
     },
     {
       "brand": "G-SHOCK",
@@ -38651,7 +38657,13 @@
           "2026-12-29",
           119000
         ]
-      ]
+      ],
+      "rkt": {
+        "href": "https://hb.afl.rakuten.co.jp/ichiba/5bad9d1d.33de70d2.5bad9d1e.8a5e62e7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaion%2Ftaion-109chj%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjQwMHg0MDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+        "img": "https://hbb.afl.rakuten.co.jp/hgb/5bad9d1d.33de70d2.5bad9d1e.8a5e62e7/?me_id=1323085&item_id=10000954&pc=https%3A%2F%2Fimage.rakuten.co.jp%2Ftaion%2Fcabinet%2Fbasic%2F109chj_main.jpg%3F_ex%3D400x400&s=400x400&t=pict",
+        "shop": "TAION 공식 판매점",
+        "note": "검정"
+      }
     },
     {
       "brand": "TAION",
