@@ -74,7 +74,7 @@ EXTRA_CERTS = {JP_MCCOYS: Path(__file__).resolve().parent / "certs" / "letsencry
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부",
-            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지", "wonderlooper.com": "약관상 수집 금지"}
+            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지", "wonderlooper.com": "약관상 수집 금지", "store.spiraljeans.jp": "약관상 수집 금지"}
 
 _last_hit: dict[str, float] = {}
 
