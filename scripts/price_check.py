@@ -47,6 +47,7 @@ KST = dt.timezone(dt.timedelta(hours=9))
 
 # 일본: 쇼피파이 매장 (공개 상품 정보 .js)
 JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp",
+            "southstore-online.com",
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp"}
 # 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
 JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp"}
