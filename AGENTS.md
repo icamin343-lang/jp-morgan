@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 60개, 상품 726개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 62개, 상품 733개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(726개)·/b/slug/(60개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(733개)·/b/slug/(62개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -427,3 +427,5 @@ save = krb − jpc,   pct = save / krb
   - 뺀 것: 일본 품절, 색 확인 필요, 라쿠텐 매장(재고 미확인), 한 장만 남은 것, 연식이 다른 캐피탈 럼버 팬츠 2개, 맞는 그림이 없는 소품·스커트.
   - `onlinestore.nepenthes.co.jp` 는 쇼피파이라 `JP_HOSTS` 로 매일 확인한다. `therealmccoys.jp`·`se7en.jp` 는 자동 확인 대상이 아니므로 `jpFrom` 을 넣지 않는다(화면의 「매일 확인」은 `jpFrom`·`krFrom` 이 모두 있을 때만 나온다). 스컬프스토어 상품에는 `krFrom` 을 넣지 않는다.
 - 5차(feat/warehouse-sculp-1230): 같은 표의 웨어하우스 92개를 공식몰(warehouse-shop.jp)과 맞춰, 로트·디자인 이름과 가격이 같고 재고가 있는 9개만 추가. 이미 있던 13개는 한국·일본 가격이 표와 같아 `checkedAt` 만 갱신. 세탁 상태나 패턴이 다른 것(800XX, 2227, 3104)은 뺐다.
+- 6차(feat/iamshop-1230): 아이엠샵(4,550개)·슬로우스테디클럽(2,584개) 전체 목록을 일본 5개 매장의 재고 상품과 이름으로 맞춰 7개 추가. 새 브랜드 GOLDWIN, MIZUNO. 소재·성별이 달라 뺀 것: 템베아 바게트 토트(PVC↔니들펀치), 블러즘 루트스탁 52 치노·매키노 코트(일본은 여성 사이즈), 요코 사카모토 밀리터리 캡(코듀로이↔치노), 프레시 서비스 유니폼 셔츠(포플린↔트윌), 그라프페이퍼 파라슈트 팬츠(시즌 다름).
+  - 문스타 공식몰(`store.moonstar.co.jp`)은 자동 접속을 막는다(403). 자동으로 읽지 않는다.
