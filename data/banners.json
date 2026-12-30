@@ -28,14 +28,14 @@
     },
     {
       "id": "jponly",
-      "brand": "SUN SURF",
-      "brandKo": "선서프",
+      "brand": "MOMOTARO JEANS",
+      "brandKo": "모모타로 진",
       "fallback": {
-        "kind": "shirt",
+        "kind": "denim",
         "c1": "#EDE9E1",
         "c2": "#CFC8BB",
         "line": "#B5AC9C",
-        "tag": "SUN SURF"
+        "tag": "MOMOTARO JEANS"
       }
     },
     {

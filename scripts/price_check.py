@@ -50,12 +50,14 @@ KST = dt.timezone(dt.timedelta(hours=9))
 JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp",
             "southstore-online.com", "onlinestore.nepenthes.co.jp",
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp",
-            "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com"}
+            "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com", "pherrows.tokyo"}
 # 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
-JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com"}
+JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com", "pherrows.tokyo"}
+# 팔지 않는 색 하나에만 예전 가격이 남아 최저가가 틀리게 나오는 매장. 가장 많은 옵션에 붙은 가격을 쓴다(12/30 확인)
+JP_COMMON_PRICE_HOSTS = {"pherrows.tokyo"}
 # 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
 JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp"}
-# 일본: 상품 페이지의 가격 메타 태그만 읽는 매장. 같은 상품이 색상별 페이지로 나뉘어 재고는 읽지 않는다
+# 일본: 상품 페이지의 가격 메타 태그를 읽는 매장(도요 공식몰). 재고는 상품 페이지의 색×사이즈 표에서 읽는다(parse_toyo_stock)
 JP_META_HOSTS = {"store.toyo-enterprise.co.jp"}
 # 일본: 나나미카 공식몰. robots.txt 가 상품 페이지를 막지 않는다(12/27 확인). 품번이 같을 때만 믿는다
 JP_NANAMICA = "www.nanamica.com"
@@ -128,7 +130,12 @@ def fetch(url: str) -> tuple[int, str, str]:
     try:
         with urllib.request.urlopen(req, timeout=25, context=_tls(host)) as r:
             _last_hit[host] = time.time()
-            return r.status, r.geturl(), r.read().decode("utf-8", "replace")
+            enc = r.headers.get_content_charset() or "utf-8"  # 도요 공식몰은 EUC-JP
+            try:
+                "".encode(enc)
+            except LookupError:
+                enc = "utf-8"
+            return r.status, r.geturl(), r.read().decode(enc, "replace")
     except urllib.error.HTTPError as e:
         _last_hit[host] = time.time()
         return e.code, url, ""
@@ -252,6 +259,31 @@ def _extract_stock(p: dict) -> list[dict]:
     return out
 
 
+def parse_toyo_stock(body: str) -> list[dict]:
+    """도요 공식몰의 재고 표(색 × 사이즈)를 읽는다. 색이 하나면 사이즈만, 여럿이면 「NAVY / L」처럼 적는다."""
+    m = re.search(r'<table[^>]*class="stockList"[^>]*>(.*?)</table>', body, re.S)
+    if not m:
+        return []
+    clean = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", m.group(1), re.S)
+    heads = [re.sub(r"^[小中大特々]+\((\w+)\)$", r"\1", clean(h)) for h in re.findall(r"<th[^>]*>(.*?)</th>", rows[0], re.S)][1:] if rows else []
+    table = []
+    for row in rows[1:]:
+        th = re.search(r"<th[^>]*>(.*?)</th>", row, re.S)
+        cells = ["soldout" not in td and "instock-disabled" not in td for td in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+        if not th or len(cells) != len(heads):
+            return []
+        table.append((clean(th.group(1)), cells))
+    name = lambda t: re.sub(r"^[0-9A-Z]+\)\s*", "", t)  # 앞의 색 번호 「128) 」는 뺀다
+    if heads and all(re.match(r"W\d", c) for c, _ in table) and len(heads) == 1:  # 청바지는 세로가 사이즈
+        return [{"s": c, "ok": oks[0]} for c, oks in table]
+    out = []
+    for color, oks in table:
+        for size, ok in zip(heads, oks):
+            out.append({"s": size if len(table) == 1 else f"{name(color)} / {size}", "ok": ok})
+    return out
+
+
 def check_jp_meta(item: dict) -> dict:
     """가격 메타 태그로 일본가를 읽는다. 페이지 제목에 우리 품번이 있을 때만 믿는다."""
     st, final, body = fetch(item["url"])
@@ -264,7 +296,12 @@ def check_jp_meta(item: dict) -> dict:
     m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body)
     if not m or not _num(m.group(1)):
         return {"error": "일본 가격을 찾지 못함"}
-    return {"price": _num(m.group(1)), "soldOut": None}
+    out: dict = {"price": _num(m.group(1)), "soldOut": None}
+    stock = parse_toyo_stock(body)
+    # 색별로 나뉜 곁가지 페이지는 재고가 있어도 표가 전부 품절로 나온다. 재고를 읽은 적이 있는 페이지일 때만 품절로 본다.
+    if stock and (any(x["ok"] for x in stock) or item.get("jpStock")):
+        out["stock"], out["soldOut"] = stock, not any(x["ok"] for x in stock)
+    return out
 
 
 def parse_nanamica(body: str, code: str) -> dict:
@@ -374,6 +411,9 @@ def check_jp(item: dict) -> dict:
     try:
         p = json.loads(body)
         price = round(int(p["price"]) / 100)
+        if host in JP_COMMON_PRICE_HOSTS:
+            ps = [int(v["price"]) for v in p["variants"]]
+            price = round(max(sorted(set(ps)), key=ps.count) / 100)
         compare = round(int(p.get("compare_at_price") or 0) / 100)
         avail = any(v.get("available") for v in p.get("variants", []))
         stock = _extract_stock(p)
@@ -470,7 +510,12 @@ def check_kr(item: dict) -> dict:
         out["title"] = re.sub(r"\s+", " ", htmlmod.unescape(m.group(1))).strip()
     m = re.search(r'"brand"\s*:\s*\{\s*"@type"\s*:\s*"Brand"\s*,\s*"name"\s*:\s*"([^"]*)"', body)
     if m:
-        out["brand"] = htmlmod.unescape(m.group(1)).strip()
+        brand = m.group(1)
+        try:
+            brand = json.loads(f'"{brand}"')  # 「BUZZ RICKSON\\u0027S」처럼 적힌 특수문자를 되돌린다
+        except ValueError:
+            pass
+        out["brand"] = htmlmod.unescape(brand).strip()
     if sale and sale < price:
         out["sale"] = sale
     return out
