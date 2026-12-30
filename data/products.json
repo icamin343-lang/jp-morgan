@@ -32004,7 +32004,9 @@
       "ksrc": "MM",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16404",
       "checkedAt": "2026-12-30",
-      "jpSoldOut": true
+      "jpSoldOut": true,
+      "krTitle": "PURE BLUE JAPAN CCBE-003 Regular Straight 14oz Denim Pants Indigo Dyed Camel Core Warp x Beige Weft | 모드맨",
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -32078,7 +32080,9 @@
       "checkedAt": "2026-12-30",
       "jpSoldOut": true,
       "krSale": 200000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "krTitle": "PURE BLUE JAPAN 14oz Indigo Tapered Slim Onewash XX-013 | 모드맨",
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -32260,7 +32264,9 @@
       "ksrc": "MM",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=9554",
       "checkedAt": "2026-12-30",
-      "jpSoldOut": true
+      "jpSoldOut": true,
+      "krTitle": "PURE BLUE JAPAN XX-002 Relax Piped Stright 14oz Indigo Selvedge | 모드맨",
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -59618,7 +59624,74 @@
       "krSaleAt": "2026-12-30",
       "krTitle": "WHITESVILLE WV79146 Olive Whitesville 30/2 Border S/S T-Shirts | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        },
+        {
+          "s": "GREEN / S",
+          "ok": false
+        },
+        {
+          "s": "GREEN / M",
+          "ok": false
+        },
+        {
+          "s": "GREEN / L",
+          "ok": false
+        },
+        {
+          "s": "GREEN / XL",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / S",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / M",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / L",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY × H.GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY × H.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY × H.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY × H.GRAY / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30"
     },
     {
       "brand": "DUKE KAHANAMOKU",
@@ -65194,7 +65267,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUN SURF SS39424 S/S Rayon Hawaiian Shirt Waikiki Map Yellow | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "TAILOR TOYO",
@@ -65248,7 +65324,10 @@
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "krTitle": "TAILOR TOYO TT15713 Souvenir Jacket Kosho&Co Special Pit Viper x Eagle&Snake Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     }
   ],
   "checkedFrom": "2026-11-18"
