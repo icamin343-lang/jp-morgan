@@ -3254,6 +3254,7 @@ function tripHint(s){
     : '<b>일본에서 어디로 쇼핑을 갈까요?</b><small>상품을 쇼핑 리스트에 담으면 취급 매장을 동네별로 모아 볼 수 있어요.</small>';
 }
 function drawCartBtn(){
+  var cdL = document.getElementById('cartDrawer'); if (cdL) cdL.setAttribute('aria-label', myR());
   var fb = document.getElementById('cartFab');
   var s = cartSummary();
   var hint = document.getElementById('tripHint'); if (hint) hint.innerHTML = tripHint(s);
