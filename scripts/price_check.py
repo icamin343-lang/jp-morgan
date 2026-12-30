@@ -51,10 +51,10 @@ JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-
             "southstore-online.com", "onlinestore.nepenthes.co.jp",
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp",
             "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com", "pherrows.tokyo",
-            "shop.glad-hand.com"}
+            "shop.glad-hand.com", "www.mcfly-store.com"}
 # 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
 JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com", "pherrows.tokyo",
-                    "shop.glad-hand.com"}
+                    "shop.glad-hand.com", "www.mcfly-store.com"}
 # 팔지 않는 색 하나에만 예전 가격이 남아 최저가가 틀리게 나오는 매장. 가장 많은 옵션에 붙은 가격을 쓴다(12/30 확인)
 JP_COMMON_PRICE_HOSTS = {"pherrows.tokyo"}
 # 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
@@ -67,10 +67,10 @@ JP_NANAMICA = "www.nanamica.com"
 JP_MCCOYS = "therealmccoys.jp"
 JP_SE7EN = "se7en.jp"
 JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같은 EC-CUBE (12/30)
-JP_COLORME = {"store-phigvelers.com"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
+JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
 JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
 JP_MAKESHOP = {"www.montara-wh.com"}   # 메이크숍 매장: 색·사이즈별 줄에 장바구니나 재입고 버튼이 있다
-JP_DELUXE = "www.deluxeware.net"       # 디럭스웨어: 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
+JP_LD = {"www.deluxeware.net", "www.topjimmy.jp"}  # 디럭스웨어·톱지미(같은 매장 프로그램): 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
 JP_JACKMAN = "www.jackman.jp"          # 잭맨: 상품 페이지에 색 목록과 색마다의 사이즈 표(○△×)가 있다
 # 맥코이 서버는 보안 인증서의 중간 단계 파일을 빠뜨리고 보낸다(12/30). 확인을 끄지 않고, 발급 기관(Let's Encrypt)이 공개한 중간 인증서를 더해 끝까지 검증한다.
 # 2028-09-02 에 끝나므로 그전에 https://letsencrypt.org/certificates/ 에서 새로 받는다.
@@ -78,7 +78,7 @@ EXTRA_CERTS = {JP_MCCOYS: Path(__file__).resolve().parent / "certs" / "letsencry
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부",
-            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지", "wonderlooper.com": "약관상 수집 금지", "store.spiraljeans.jp": "약관상 수집 금지",
+            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지", "wonderlooper.com": "약관상 수집 금지", "store.spiraljeans.jp": "약관상 수집 금지", "www.waiper.co.jp": "약관상 자동 프로그램 금지",
             "trophy-general-store.myshopify.com": "약관상 수집 금지", "remiinc.net": "약관상 상업적 이용 금지", "barns.jp": "약관상 상업적 이용 금지",
             "haku-clothing.com": "약관상 상업적 이용 금지"}
 
@@ -426,7 +426,10 @@ def parse_colorme(body: str) -> dict:
     for v in p.get("variants") or []:
         label = " / ".join(str(v.get(k) or "").strip() for k in ("option1_value", "option2_value") if v.get(k))
         n = v.get("stock_num")
-        stock.append({"s": _ko_label(label) or "One Size", "ok": n is None or n > 0})
+        # 프레즈노는 품절 사이즈 이름 끝에 ×를 붙이고 「Mサイズ」처럼 적는다
+        gone = bool(re.search(r"\s*[×✕]$", label))
+        label = re.sub(r"\s*[×✕]$", "", label).replace("サイズ", "").strip()
+        stock.append({"s": _ko_label(label) or "One Size", "ok": not gone and (n is None or n > 0)})
     if not stock:
         n = p.get("stock_num")
         stock = [{"s": "One Size", "ok": n is None or n > 0}]
@@ -482,8 +485,8 @@ def _json_ld(body: str) -> list[dict]:
     return [j for j in out if isinstance(j, dict)]
 
 
-def parse_deluxe(body: str, code: str) -> dict:
-    """디럭스웨어: 옵션마다 색·사이즈·재고가 적힌 JSON-LD. 사이즈 칸이 비면 옵션 이름에서 상품명과 색을 뺀 나머지가 사이즈다."""
+def parse_ld_group(body: str, code: str) -> dict:
+    """디럭스웨어·톱지미: 옵션마다 색·사이즈·재고가 적힌 JSON-LD. 사이즈 칸이 비면 옵션 이름에서 상품명과 색을 뺀 나머지가 사이즈다."""
     g = next((j for j in _json_ld(body) if j.get("@type") == "ProductGroup"), None)
     if not g or norm(code) not in norm(g.get("name") or ""):
         return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
@@ -529,7 +532,7 @@ def _check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
-    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_DELUXE, JP_JACKMAN) or host in JP_COLORME | JP_BASE | JP_MAKESHOP:
+    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN) or host in JP_LD | JP_COLORME | JP_BASE | JP_MAKESHOP:
         st, final, body = fetch(url)
         if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
             st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
@@ -542,8 +545,8 @@ def _check_jp(item: dict) -> dict:
             return parse_colorme(body)
         if host in JP_BASE:
             return parse_base(body)
-        if host == JP_DELUXE:
-            return parse_deluxe(body, code)
+        if host in JP_LD:
+            return parse_ld_group(body, code)
         if host == JP_JACKMAN:
             return parse_jackman(body, code)
         return parse_makeshop(body, code) if host in JP_MAKESHOP else parse_se7en(body, item)
