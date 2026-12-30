@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 57개, 상품 645개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 60개, 상품 717개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(645개)·/b/slug/(57개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(717개)·/b/slug/(60개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -423,3 +423,6 @@ save = krb − jpc,   pct = save / krb
 - 2차(feat/instock-2nd-1230): 한국과 일본 **양쪽에 재고가 있는** 상품 10개 추가(테아토라 2, 엔더스키마 2, 캡틴 선샤인 2, 그라프페이퍼 2, 오라리 1, 새 브랜드 야에카 1). 이름이 같아도 뺀 것: 엔할리우드 9262-CS81·야에카 베이커 팬츠(소재 표기 다름), 오라리 하이 트위스트 코튼 실크 체크 셔츠(성별 다름).
 - COVERCHORD 상품 번호(`vblu-…`)는 브랜드 품번이 아니다. 브랜드 품번을 모르면 `CC-상품-이름` 꼴로 적어 화면에 나오지 않게 한다.
 - 3차(feat/needles-sculp-1230): 운영자가 스컬프스토어에서 직접 확인한 니들스 2개(UZ070, TY351)를 추가. 스컬프스토어는 자동으로 읽지 않으므로 가격·할인가는 운영자가 확인한 날에만 바꾼다. 함께 확인한 TY358은 한국 품절이라 넣지 않았다.
+- 4차(같은 브랜치, 12/30): 운영자가 정리한 스컬프스토어 가격표(264개)에서 일본 재고 있음·같은 색인 상품만 일본 판매처 화면으로 다시 확인해 72개를 추가(더 리얼 맥코이 43, 캐피탈 17, 네펜데스 11, 올드조 1). 새 브랜드: KAPITAL, ENGINEERED GARMENTS, RHODOLIRION. 표에 한국 재고 칸이 없어 한국 품절 여부는 확인하지 못했다.
+  - 뺀 것: 일본 품절, 색 확인 필요, 라쿠텐 매장(재고 미확인), 한 장만 남은 것, 연식이 다른 캐피탈 럼버 팬츠 2개, 맞는 그림이 없는 소품·스커트.
+  - `onlinestore.nepenthes.co.jp` 는 쇼피파이라 `JP_HOSTS` 로 매일 확인한다. `therealmccoys.jp`·`se7en.jp` 는 자동 확인 대상이 아니므로 `jpFrom` 을 넣지 않는다(화면의 「매일 확인」은 `jpFrom`·`krFrom` 이 모두 있을 때만 나온다). 스컬프스토어 상품에는 `krFrom` 을 넣지 않는다.
