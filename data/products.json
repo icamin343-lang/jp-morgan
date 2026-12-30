@@ -2524,7 +2524,9 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "ksrc": "MM",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=4940",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 1108W Slim Straight Denim | 모드맨",
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -3137,7 +3139,35 @@
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/br15414",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL(2XL)",
+          "ok": true
+        },
+        {
+          "s": "XXXL(3XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -3180,7 +3210,31 @@
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/br15125",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        },
+        {
+          "s": "44(XXL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -3242,7 +3296,35 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/br14146",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": true
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": true
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        },
+        {
+          "s": "44(2XL)",
+          "ok": false
+        },
+        {
+          "s": "46(3XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -28339,7 +28421,35 @@
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/br15340",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        },
+        {
+          "s": "44(XXL)",
+          "ok": true
+        },
+        {
+          "s": "46(3XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -28386,7 +28496,51 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/br15693",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "NAVY / 36(S)",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 38(M)",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 40(L)",
+          "ok": true
+        },
+        {
+          "s": "NAVY / 42(XL)",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 44(XXL)",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 36(S)",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 38(M)",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 40(L)",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / 42(XL)",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / 44(XXL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -28495,7 +28649,31 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/br68913",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -28613,7 +28791,31 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/br12247",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -28714,7 +28916,91 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/br68130",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "NATURAL / S",
+          "ok": false
+        },
+        {
+          "s": "NATURAL / M",
+          "ok": false
+        },
+        {
+          "s": "NATURAL / L",
+          "ok": false
+        },
+        {
+          "s": "NATURAL / XL",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / XL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / S",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / M",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / L",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -28771,7 +29057,91 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/br79192",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XXL",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / XXL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XXL",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / S",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / M",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / L",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / XL",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUGAR CANE",
@@ -28848,7 +29218,51 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/sc41947-a",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "W28",
+          "ok": false
+        },
+        {
+          "s": "W29",
+          "ok": true
+        },
+        {
+          "s": "W30",
+          "ok": false
+        },
+        {
+          "s": "W31",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": false
+        },
+        {
+          "s": "W33",
+          "ok": true
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": true
+        },
+        {
+          "s": "W40",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUGAR CANE",
@@ -28962,7 +29376,51 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/sc42009-a",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "W28",
+          "ok": true
+        },
+        {
+          "s": "W29",
+          "ok": false
+        },
+        {
+          "s": "W30",
+          "ok": true
+        },
+        {
+          "s": "W31",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": true
+        },
+        {
+          "s": "W33",
+          "ok": true
+        },
+        {
+          "s": "W34",
+          "ok": true
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": true
+        },
+        {
+          "s": "W40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUGAR CANE",
@@ -29029,7 +29487,75 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/sc41947sw32",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "W30 / LENGTH 30",
+          "ok": true
+        },
+        {
+          "s": "W30 / LENGTH 32",
+          "ok": false
+        },
+        {
+          "s": "W31 / LENGTH 30",
+          "ok": false
+        },
+        {
+          "s": "W31 / LENGTH 32",
+          "ok": true
+        },
+        {
+          "s": "W32 / LENGTH 30",
+          "ok": false
+        },
+        {
+          "s": "W32 / LENGTH 32",
+          "ok": true
+        },
+        {
+          "s": "W33 / LENGTH 30",
+          "ok": false
+        },
+        {
+          "s": "W33 / LENGTH 32",
+          "ok": true
+        },
+        {
+          "s": "W34 / LENGTH 30",
+          "ok": false
+        },
+        {
+          "s": "W34 / LENGTH 32",
+          "ok": true
+        },
+        {
+          "s": "W36 / LENGTH 30",
+          "ok": false
+        },
+        {
+          "s": "W36 / LENGTH 32",
+          "ok": false
+        },
+        {
+          "s": "W38 / LENGTH 30",
+          "ok": true
+        },
+        {
+          "s": "W38 / LENGTH 32",
+          "ok": true
+        },
+        {
+          "s": "W40 / LENGTH 30",
+          "ok": false
+        },
+        {
+          "s": "W40 / LENGTH 32",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUGAR CANE",
@@ -29148,7 +29674,51 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/sc29775",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": false
+        },
+        {
+          "s": "BROWN / S",
+          "ok": true
+        },
+        {
+          "s": "BROWN / M",
+          "ok": false
+        },
+        {
+          "s": "BROWN / L",
+          "ok": false
+        },
+        {
+          "s": "BROWN / XL",
+          "ok": false
+        },
+        {
+          "s": "BROWN / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUGAR CANE",
@@ -29221,7 +29791,75 @@
       "phu": "https://hinoya.shop/products/sc49050",
       "jpCheckedAt": "2026-12-30",
       "jpFrom": "2026-12-24",
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "NON WASH / W30",
+          "ok": false
+        },
+        {
+          "s": "NON WASH / W31",
+          "ok": false
+        },
+        {
+          "s": "NON WASH / W32",
+          "ok": false
+        },
+        {
+          "s": "NON WASH / W33",
+          "ok": false
+        },
+        {
+          "s": "NON WASH / W34",
+          "ok": false
+        },
+        {
+          "s": "NON WASH / W36",
+          "ok": false
+        },
+        {
+          "s": "NON WASH / W38",
+          "ok": false
+        },
+        {
+          "s": "NON WASH / W40",
+          "ok": false
+        },
+        {
+          "s": "ONE WASH / W30",
+          "ok": false
+        },
+        {
+          "s": "ONE WASH / W31",
+          "ok": false
+        },
+        {
+          "s": "ONE WASH / W32",
+          "ok": false
+        },
+        {
+          "s": "ONE WASH / W33",
+          "ok": false
+        },
+        {
+          "s": "ONE WASH / W34",
+          "ok": false
+        },
+        {
+          "s": "ONE WASH / W36",
+          "ok": false
+        },
+        {
+          "s": "ONE WASH / W38",
+          "ok": true
+        },
+        {
+          "s": "ONE WASH / W40",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUGAR CANE",
@@ -29278,7 +29916,31 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/sc29585",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUGAR CANE",
@@ -29335,7 +29997,71 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/sc27853",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XXL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XXL",
+          "ok": true
+        },
+        {
+          "s": "RED / S",
+          "ok": true
+        },
+        {
+          "s": "RED / M",
+          "ok": false
+        },
+        {
+          "s": "RED / L",
+          "ok": true
+        },
+        {
+          "s": "RED / XL",
+          "ok": false
+        },
+        {
+          "s": "RED / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUGAR CANE",
@@ -29516,7 +30242,51 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/sc42966",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "W28",
+          "ok": true
+        },
+        {
+          "s": "W29",
+          "ok": false
+        },
+        {
+          "s": "W30",
+          "ok": false
+        },
+        {
+          "s": "W31",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": false
+        },
+        {
+          "s": "W33",
+          "ok": true
+        },
+        {
+          "s": "W34",
+          "ok": true
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": true
+        },
+        {
+          "s": "W40",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUGAR CANE",
@@ -29661,7 +30431,51 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/ss39676",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": false
+        },
+        {
+          "s": "GREEN / S",
+          "ok": false
+        },
+        {
+          "s": "GREEN / M",
+          "ok": false
+        },
+        {
+          "s": "GREEN / L",
+          "ok": false
+        },
+        {
+          "s": "GREEN / XL",
+          "ok": true
+        },
+        {
+          "s": "GREEN / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUN SURF",
@@ -29709,7 +30523,71 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/ss39673",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XXL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": true
+        },
+        {
+          "s": "BROWN / S",
+          "ok": false
+        },
+        {
+          "s": "BROWN / M",
+          "ok": true
+        },
+        {
+          "s": "BROWN / L",
+          "ok": true
+        },
+        {
+          "s": "BROWN / XL",
+          "ok": true
+        },
+        {
+          "s": "BROWN / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUN SURF",
@@ -29800,7 +30678,71 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/ss39613",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XXL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": true
+        },
+        {
+          "s": "BROWN / S",
+          "ok": false
+        },
+        {
+          "s": "BROWN / M",
+          "ok": false
+        },
+        {
+          "s": "BROWN / L",
+          "ok": false
+        },
+        {
+          "s": "BROWN / XL",
+          "ok": false
+        },
+        {
+          "s": "BROWN / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUN SURF",
@@ -29848,7 +30790,71 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/ss39743",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XXL",
+          "ok": true
+        },
+        {
+          "s": "GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "GRAY / XL",
+          "ok": false
+        },
+        {
+          "s": "GRAY / XXL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "SUN SURF",
@@ -29944,7 +30950,71 @@
       "phs": "HINOYA",
       "jpCheckedAt": "2026-12-30",
       "phu": "https://hinoya.shop/products/ss39620",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XXL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": true
+        },
+        {
+          "s": "RED / S",
+          "ok": false
+        },
+        {
+          "s": "RED / M",
+          "ok": false
+        },
+        {
+          "s": "RED / L",
+          "ok": false
+        },
+        {
+          "s": "RED / XL",
+          "ok": true
+        },
+        {
+          "s": "RED / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "TAILOR TOYO",
@@ -29977,7 +31047,31 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/tt15914",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "��(S)",
+          "ok": false
+        },
+        {
+          "s": "��(M)",
+          "ok": false
+        },
+        {
+          "s": "��(L)",
+          "ok": true
+        },
+        {
+          "s": "����(XL)",
+          "ok": true
+        },
+        {
+          "s": "�á���(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "TAILOR TOYO",
@@ -30030,7 +31124,35 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/tt15974-119",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL(2XL)",
+          "ok": false
+        },
+        {
+          "s": "XXXL(3XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "TAILOR TOYO",
@@ -30078,7 +31200,35 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/tt15976-119",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL(2XL)",
+          "ok": false
+        },
+        {
+          "s": "XXXL(3XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "TAILOR TOYO",
@@ -30126,7 +31276,35 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/tt15973-219",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL(2XL)",
+          "ok": false
+        },
+        {
+          "s": "XXXL(3XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "TAILOR TOYO",
@@ -30174,7 +31352,35 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/tt15982-145",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL(2XL)",
+          "ok": false
+        },
+        {
+          "s": "XXXL(3XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "TAILOR TOYO",
@@ -30265,7 +31471,27 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/tt69814",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "TAILOR TOYO",
@@ -30303,7 +31529,27 @@
       "phs": "HINOYA",
       "phu": "https://hinoya.shop/products/tt69815",
       "jpCheckedAt": "2026-12-30",
-      "jpFrom": "2026-12-24"
+      "jpFrom": "2026-12-24",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpSoldOut": false
     },
     {
       "brand": "MOMOTARO JEANS",
@@ -55946,7 +57192,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "W30",
+        "W32",
+        "W34",
+        "W36",
+        "W38"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003619/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -55954,7 +57206,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15640",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "W30",
+          "ok": false
+        },
+        {
+          "s": "W32",
+          "ok": false
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR42637 U.S.Marine Corps M-1944 Denim CIV. Pants Short Length A.Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -55969,7 +57247,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (헤링본 트윌)",
-      "sz": [],
+      "sz": [
+        "W30",
+        "W32",
+        "W34",
+        "W36",
+        "W38"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002421/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -55977,7 +57261,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15641",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "W30",
+          "ok": false
+        },
+        {
+          "s": "W32",
+          "ok": true
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR42501 U.S.Marine Corps M-1944 Herringbone Pants Short Length Olive | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -55992,7 +57302,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "W30",
+        "W32",
+        "W34",
+        "W36",
+        "W38"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003083/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56000,7 +57316,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14683",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "W30",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": true
+        },
+        {
+          "s": "W34",
+          "ok": true
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR42593 Trousers, Field, M-1943 William Gibson Collection Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56015,7 +57357,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 100%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001795/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56023,7 +57371,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14272",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        },
+        {
+          "s": "44(XXL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR90259 C-2 Sweater Buzz Rickson MFG Co Olive | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56038,7 +57412,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003087/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56046,7 +57425,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14361",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR42592 Trousers, Shell, Field, M-1951 William Gibson Collection Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56061,7 +57462,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "가죽 100%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002388/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56069,7 +57476,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13921",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR80644 A-2 Buzz Rickson Clo.Co Contract No.W535 ac-21996 S.Brown | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56084,7 +57517,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% / 안감 알파카·울 파일",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003030/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56092,7 +57531,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14748",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR15759 Type Deck Zip Alpaca And Wool Pile Lining NAVY Department Khaki | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56107,7 +57572,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 50%, 나일론 50%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000559/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56115,7 +57586,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7075",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR14719 Olive Type M-65(No hood) \"Buzz Rickson Co.INC.\" | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56130,7 +57627,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002424/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56138,7 +57641,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=12577",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR42500 Trousers, Mens. Combat Tropical Short Length Olive | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56153,7 +57682,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (헤링본 트윌)",
-      "sz": [],
+      "sz": [
+        "W30",
+        "W32",
+        "W34",
+        "W36",
+        "W38"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001067/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56161,7 +57696,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=11201",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "W30",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": false
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": false
+        },
+        {
+          "s": "W38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR52388 Olive U.S.Marine Corps Herringbone Shorts | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56176,7 +57737,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 50%, 나일론 50%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001323/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56184,7 +57751,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=8464",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR15192 Black Type M-65 (No hood) William Gibson Collection | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56199,7 +57792,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (헤비 새틴)",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000603/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56207,7 +57806,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=8488",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR14969 Black Type M-51 Parka William Gibson Collection | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56222,7 +57847,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "아세테이트 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003776/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56230,7 +57861,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16430",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR16009 Souvenir Jacket Buzz Rickson's x Kosho & Co Special 17th Comm SQ & 17th Bomb WG(L) Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56245,7 +57902,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "나일론 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL(2XL)",
+        "XXXL(3XL)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003721/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56253,7 +57917,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16649",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL(2XL)",
+          "ok": true
+        },
+        {
+          "s": "XXXL(3XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR16036 William Gibson Collection MA-1 D-Type Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56268,7 +57962,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "나일론 100% / 안감 레이온 65%, 울 35%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL(2XL)",
+        "XXXL(3XL)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000527/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56276,7 +57977,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=8080",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL(2XL)",
+          "ok": true
+        },
+        {
+          "s": "XXXL(3XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR14870 S.Green Type L-2B \"Skyline Clothing Corporation\" | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56291,7 +58022,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001153/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56299,7 +58035,93 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13760",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "NATURAL / S",
+          "ok": false
+        },
+        {
+          "s": "NATURAL / M",
+          "ok": false
+        },
+        {
+          "s": "NATURAL / L",
+          "ok": false
+        },
+        {
+          "s": "NATURAL / XL",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / XL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / S",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / M",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / L",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR63755 L/S Thermal T-Shirt Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56314,7 +58136,16 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "소가죽",
-      "sz": [],
+      "sz": [
+        "7 (25.0cm)",
+        "7 1/2 (25.5cm)",
+        "8 (26.0cm)",
+        "8 1/2 (26.5cm)",
+        "9 (27.0cm)",
+        "9 1/2 (27.5cm)",
+        "10 (28.0cm)",
+        "10 1/2 (28.5cm)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002393/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56322,7 +58153,45 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=11829",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "7 (25.0cm)",
+          "ok": false
+        },
+        {
+          "s": "7 1/2 (25.5cm)",
+          "ok": true
+        },
+        {
+          "s": "8 (26.0cm)",
+          "ok": false
+        },
+        {
+          "s": "8 1/2 (26.5cm)",
+          "ok": false
+        },
+        {
+          "s": "9 (27.0cm)",
+          "ok": false
+        },
+        {
+          "s": "9 1/2 (27.5cm)",
+          "ok": false
+        },
+        {
+          "s": "10 (28.0cm)",
+          "ok": true
+        },
+        {
+          "s": "10 1/2 (28.5cm)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR02800 Camel M-43 Service Shoes | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56337,7 +58206,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "겉감 면 100% / 안감 레이온 100% / 충전재 다운",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002453/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56345,7 +58220,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=11827",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR15539 Black B-9 William Gibson Collection | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56360,7 +58261,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (백새틴)",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001066/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56368,7 +58274,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7912",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR51735 O.Green Back sateen 107 Short Pants | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56383,7 +58311,16 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "가죽 100%",
-      "sz": [],
+      "sz": [
+        "7 (25.0cm)",
+        "7 1/2 (25.5cm)",
+        "8 (26.0cm)",
+        "8 1/2 (26.5cm)",
+        "9 (27.0cm)",
+        "9 1/2 (27.5cm)",
+        "10 (28.0cm)",
+        "10 1/2 (28.5cm)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003079/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56391,7 +58328,45 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13923",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "7 (25.0cm)",
+          "ok": true
+        },
+        {
+          "s": "7 1/2 (25.5cm)",
+          "ok": true
+        },
+        {
+          "s": "8 (26.0cm)",
+          "ok": true
+        },
+        {
+          "s": "8 1/2 (26.5cm)",
+          "ok": true
+        },
+        {
+          "s": "9 (27.0cm)",
+          "ok": true
+        },
+        {
+          "s": "9 1/2 (27.5cm)",
+          "ok": true
+        },
+        {
+          "s": "10 (28.0cm)",
+          "ok": false
+        },
+        {
+          "s": "10 1/2 (28.5cm)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR02859 M-43 Service Shoes Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56406,7 +58381,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003062/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56416,7 +58397,33 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 188000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR69645 Horizontal Knitting Sweat Shirt CVA-67 J.F.Kennedy H.Grey | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56431,7 +58438,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000617/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56441,7 +58453,29 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 349000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR42529 Trousers, Shell, Field, M-1951 Short Length Olive | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56456,7 +58490,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "레이온 80%, 마 20%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002964/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56466,7 +58506,53 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 328000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XXL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR39510 U.S.NAVY Rayon Linen S/S Shirts Chain Embroidered Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56481,7 +58567,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (백새틴)",
-      "sz": [],
+      "sz": [
+        "W30",
+        "W32",
+        "W34",
+        "W36",
+        "W38"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003026/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56491,7 +58583,33 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 328000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "W30",
+          "ok": false
+        },
+        {
+          "s": "W32",
+          "ok": true
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR42587 Trousers, Field, M-1943 Olive | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56506,7 +58624,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "레이온 50%, 면 50%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003031/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56516,7 +58640,33 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 804000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR42588 Deck Trousers Rayon Cotton Version NAVY Department Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56531,7 +58681,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 50%, 나일론 50%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002681/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56541,7 +58696,29 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 365000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BUZZ RICKSON'S BR42530 Trousers Shell, Arctic, M-1951 Olive | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56556,7 +58733,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003630/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56564,7 +58747,53 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15720",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLUE / S",
+          "ok": false
+        },
+        {
+          "s": "BLUE / M",
+          "ok": false
+        },
+        {
+          "s": "BLUE / L",
+          "ok": false
+        },
+        {
+          "s": "BLUE / XL",
+          "ok": true
+        },
+        {
+          "s": "BLUE / XXL",
+          "ok": false
+        },
+        {
+          "s": "RED / S",
+          "ok": false
+        },
+        {
+          "s": "RED / M",
+          "ok": false
+        },
+        {
+          "s": "RED / L",
+          "ok": false
+        },
+        {
+          "s": "RED / XL",
+          "ok": true
+        },
+        {
+          "s": "RED / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC39739 Madras Check Patchwork S/S Open Shirt Red | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56579,7 +58808,18 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "14.25oz 블랙 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "W28",
+        "W29",
+        "W30",
+        "W31",
+        "W32",
+        "W33",
+        "W34",
+        "W36",
+        "W38",
+        "W40"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002138/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56587,7 +58827,53 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10584",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "W28",
+          "ok": false
+        },
+        {
+          "s": "W29",
+          "ok": false
+        },
+        {
+          "s": "W30",
+          "ok": false
+        },
+        {
+          "s": "W31",
+          "ok": false
+        },
+        {
+          "s": "W32",
+          "ok": false
+        },
+        {
+          "s": "W33",
+          "ok": false
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": false
+        },
+        {
+          "s": "W38",
+          "ok": true
+        },
+        {
+          "s": "W40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC42460 A.Black 14.24oz Black Denim 1947 Model | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56602,7 +58888,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (셀비지 원단)",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000063/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56610,7 +58902,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=6928",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC25513 Vat Dye Chambray Work Shirts Blue | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56625,7 +58943,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 85%, 사탕수수 섬유 15%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003810/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56633,7 +58957,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16539",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": true
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC16101 14oz Sugar Cane Fiber Denim (SCFD) Denim Blouse A.Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56648,7 +58998,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 80%, 사탕수수 섬유 20%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003814/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56656,7 +59012,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16652",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC29745 7oz Sugar Cane Fiber Chambray Work Shirt A.Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56671,7 +59053,18 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "14.25oz 셀비지 블랙 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "W28",
+        "W29",
+        "W30",
+        "W31",
+        "W32",
+        "W33",
+        "W34",
+        "W36",
+        "W38",
+        "W40"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002147/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56679,7 +59072,53 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10713",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "W28",
+          "ok": false
+        },
+        {
+          "s": "W29",
+          "ok": false
+        },
+        {
+          "s": "W30",
+          "ok": false
+        },
+        {
+          "s": "W31",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": true
+        },
+        {
+          "s": "W33",
+          "ok": true
+        },
+        {
+          "s": "W34",
+          "ok": true
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": true
+        },
+        {
+          "s": "W40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC42460H 14.24oz Black Denim 1947 Model Hard Wash (Length 31) | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56694,7 +59133,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003861/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56702,7 +59147,73 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16540",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "GRAY / XL",
+          "ok": false
+        },
+        {
+          "s": "GRAY / XXL",
+          "ok": true
+        },
+        {
+          "s": "BLUE / S",
+          "ok": false
+        },
+        {
+          "s": "BLUE / M",
+          "ok": false
+        },
+        {
+          "s": "BLUE / L",
+          "ok": false
+        },
+        {
+          "s": "BLUE / XL",
+          "ok": false
+        },
+        {
+          "s": "BLUE / XXL",
+          "ok": false
+        },
+        {
+          "s": "RED / S",
+          "ok": false
+        },
+        {
+          "s": "RED / M",
+          "ok": false
+        },
+        {
+          "s": "RED / L",
+          "ok": false
+        },
+        {
+          "s": "RED / XL",
+          "ok": false
+        },
+        {
+          "s": "RED / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC29781 Twill Check L/S Work Shirt Grey | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56717,7 +59228,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "14.25oz 블랙 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002581/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56725,7 +59242,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15612",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": true
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": true
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC15650H 14.25oz Black Denim Jacket 1953 Model Hard Washed H.Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56740,7 +59283,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003016/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56750,7 +59299,93 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 202000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XXL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / S",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / XL",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / XXL",
+          "ok": true
+        },
+        {
+          "s": "GREEN / S",
+          "ok": false
+        },
+        {
+          "s": "GREEN / M",
+          "ok": false
+        },
+        {
+          "s": "GREEN / L",
+          "ok": false
+        },
+        {
+          "s": "GREEN / XL",
+          "ok": false
+        },
+        {
+          "s": "GREEN / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC39528 Coke Stripe S/S Work Shirt W/ Chain Embroidery Beige | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "SUGAR CANE",
@@ -56765,7 +59400,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003010/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56775,7 +59415,45 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 202000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SUGAR CANE &amp; CO. SC52537 Bandana Patchwork Print Work Shorts Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "WHITESVILLE",
@@ -56790,7 +59468,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000352/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56798,7 +59482,93 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=12334",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "OFF WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / L",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XL",
+          "ok": false
+        },
+        {
+          "s": "OFF WHITE / XXL",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "H.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / XL",
+          "ok": false
+        },
+        {
+          "s": "H.GRAY / XXL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XXL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "WHITESVILLE WV73544 2Pack S/S T Shirt Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "WHITESVILLE",
@@ -56813,7 +59583,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001683/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56823,7 +59598,77 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 90000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": false
+        },
+        {
+          "s": "GREEN / S",
+          "ok": false
+        },
+        {
+          "s": "GREEN / M",
+          "ok": false
+        },
+        {
+          "s": "GREEN / L",
+          "ok": false
+        },
+        {
+          "s": "GREEN / XL",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / S",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / M",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / L",
+          "ok": true
+        },
+        {
+          "s": "OLIVE / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY �� H.GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY �� H.GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY �� H.GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY �� H.GRAY / XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "WHITESVILLE WV79146 Olive Whitesville 30/2 Border S/S T-Shirts | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "DUKE KAHANAMOKU",
@@ -56838,7 +59683,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "토요 엔터프라이즈 공식몰",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000143/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -56848,7 +59699,73 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 170000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": false
+        },
+        {
+          "s": "BROWN / S",
+          "ok": false
+        },
+        {
+          "s": "BROWN / M",
+          "ok": false
+        },
+        {
+          "s": "BROWN / L",
+          "ok": false
+        },
+        {
+          "s": "BROWN / XL",
+          "ok": false
+        },
+        {
+          "s": "BROWN / XXL",
+          "ok": false
+        },
+        {
+          "s": "PINK / S",
+          "ok": true
+        },
+        {
+          "s": "PINK / M",
+          "ok": true
+        },
+        {
+          "s": "PINK / L",
+          "ok": false
+        },
+        {
+          "s": "PINK / XL",
+          "ok": false
+        },
+        {
+          "s": "PINK / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "DUKE KAHANAMOKU DK37811 S/S Cotton Hawaiian Shirt Dukes Pineapple Pink | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -56863,7 +59780,9 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "울 70%, 나일론 25%, 캐시미어 5%",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/6110-5",
       "urlShop": "FULLCOUNT",
@@ -56871,7 +59790,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16159",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Gray Beige×Green",
+          "ok": true
+        },
+        {
+          "s": "Medium Gray×Navy",
+          "ok": true
+        },
+        {
+          "s": "Oatmeal×Bordeaux",
+          "ok": true
+        },
+        {
+          "s": "Medium Gray",
+          "ok": true
+        },
+        {
+          "s": "Olv",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 6110-5 Wool Cashmere Military Socks Gray Beige x Green | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -56886,7 +59831,9 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "10oz 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/6843",
       "urlShop": "FULLCOUNT",
@@ -56894,7 +59841,21 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=2454",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Ind",
+          "ok": true
+        },
+        {
+          "s": "Blk",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 6843 6Panel Denim Baseball Cap Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -56909,7 +59870,9 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/6770",
       "urlShop": "FULLCOUNT",
@@ -56917,7 +59880,17 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=2455",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Free",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 6770 Full Wappen Denim Cap | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -56932,7 +59905,13 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/5222-22",
       "urlShop": "FULLCOUNT",
@@ -56940,7 +59919,73 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14638",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Wht / 36",
+          "ok": true
+        },
+        {
+          "s": "Wht / 38",
+          "ok": true
+        },
+        {
+          "s": "Wht / 40",
+          "ok": true
+        },
+        {
+          "s": "Wht / 42",
+          "ok": true
+        },
+        {
+          "s": "Wht / 44",
+          "ok": true
+        },
+        {
+          "s": "Ecru / 36",
+          "ok": true
+        },
+        {
+          "s": "Ecru / 38",
+          "ok": true
+        },
+        {
+          "s": "Ecru / 40",
+          "ok": true
+        },
+        {
+          "s": "Ecru / 42",
+          "ok": true
+        },
+        {
+          "s": "Ecru / 44",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 36",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 38",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 40",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 42",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 5222-22 Flat Seam Heavyweight T Shirt White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -56955,7 +60000,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "15.5oz 오리지널 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/2102xxw-20",
       "urlShop": "FULLCOUNT",
@@ -56963,7 +60015,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=4751",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 2102XXW 2nd Type Heavy oz Denim jacket | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -56978,7 +60060,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "15.5oz 오리지널 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/2107xxw-20",
       "urlShop": "FULLCOUNT",
@@ -56986,7 +60075,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=4752",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 2107XXW 1st Type Heavy oz Denim Jacket | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57001,7 +60120,9 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "10oz 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/6843hw",
       "urlShop": "FULLCOUNT",
@@ -57009,7 +60130,21 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10447",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Ind",
+          "ok": true
+        },
+        {
+          "s": "Blk",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 6843HW 6 Panel Denim Baseball Cap \"F\" Patch Vintage Wash | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57024,7 +60159,13 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/5222lh-21",
       "urlShop": "FULLCOUNT",
@@ -57032,7 +60173,53 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=12009",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Ecru / 36",
+          "ok": true
+        },
+        {
+          "s": "Ecru / 38",
+          "ok": true
+        },
+        {
+          "s": "Ecru / 40",
+          "ok": true
+        },
+        {
+          "s": "Ecru / 42",
+          "ok": true
+        },
+        {
+          "s": "Ecru / 44",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 36",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 38",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 40",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 42",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 5222LH Ecru Flat Seam Heavyweight L/S Henley T-Shirt | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57047,7 +60234,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "소가죽",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/6211",
       "urlShop": "FULLCOUNT",
@@ -57055,7 +60249,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=3261",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Nat / 30",
+          "ok": true
+        },
+        {
+          "s": "Nat / 32",
+          "ok": true
+        },
+        {
+          "s": "Nat / 34",
+          "ok": true
+        },
+        {
+          "s": "Nat / 36",
+          "ok": true
+        },
+        {
+          "s": "Nat / 38",
+          "ok": true
+        },
+        {
+          "s": "Nat / 40",
+          "ok": true
+        },
+        {
+          "s": "Blk / 30",
+          "ok": true
+        },
+        {
+          "s": "Blk / 32",
+          "ok": true
+        },
+        {
+          "s": "Blk / 34",
+          "ok": true
+        },
+        {
+          "s": "Blk / 36",
+          "ok": true
+        },
+        {
+          "s": "Blk / 38",
+          "ok": true
+        },
+        {
+          "s": "Blk / 40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 6211 Black Wild Leather Garrison Belt | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57070,7 +60318,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "가죽 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/6218",
       "urlShop": "FULLCOUNT",
@@ -57078,7 +60333,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13464",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Nat / 30",
+          "ok": true
+        },
+        {
+          "s": "Nat / 32",
+          "ok": true
+        },
+        {
+          "s": "Nat / 34",
+          "ok": true
+        },
+        {
+          "s": "Nat / 36",
+          "ok": true
+        },
+        {
+          "s": "Nat / 38",
+          "ok": true
+        },
+        {
+          "s": "Nat / 40",
+          "ok": true
+        },
+        {
+          "s": "Blk / 30",
+          "ok": true
+        },
+        {
+          "s": "Blk / 32",
+          "ok": true
+        },
+        {
+          "s": "Blk / 34",
+          "ok": true
+        },
+        {
+          "s": "Blk / 36",
+          "ok": true
+        },
+        {
+          "s": "Blk / 38",
+          "ok": true
+        },
+        {
+          "s": "Blk / 40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 6218 Wild Leather Narrow Belt Natural | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57093,7 +60402,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 오리지널 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/1373w",
       "urlShop": "FULLCOUNT",
@@ -57101,7 +60417,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=5815",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 1373W Selvedge Denim \"Son Of The Soil\" | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57116,7 +60462,13 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "면 100% (짐바브웨 코튼, 루프휠)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/3741-22",
       "urlShop": "FULLCOUNT",
@@ -57124,7 +60476,93 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=5156",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Bgd / 36",
+          "ok": false
+        },
+        {
+          "s": "Bgd / 38",
+          "ok": false
+        },
+        {
+          "s": "Bgd / 40",
+          "ok": false
+        },
+        {
+          "s": "Bgd / 42",
+          "ok": false
+        },
+        {
+          "s": "Bgd / 44",
+          "ok": false
+        },
+        {
+          "s": "H.GRY / 36",
+          "ok": false
+        },
+        {
+          "s": "H.GRY / 38",
+          "ok": false
+        },
+        {
+          "s": "H.GRY / 40",
+          "ok": false
+        },
+        {
+          "s": "H.GRY / 42",
+          "ok": false
+        },
+        {
+          "s": "H.GRY / 44",
+          "ok": false
+        },
+        {
+          "s": "Nvy / 36",
+          "ok": false
+        },
+        {
+          "s": "Nvy / 38",
+          "ok": false
+        },
+        {
+          "s": "Nvy / 40",
+          "ok": true
+        },
+        {
+          "s": "Nvy / 42",
+          "ok": true
+        },
+        {
+          "s": "Nvy / 44",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 36",
+          "ok": true
+        },
+        {
+          "s": "Ink.Blk / 38",
+          "ok": false
+        },
+        {
+          "s": "Ink.Blk / 40",
+          "ok": false
+        },
+        {
+          "s": "Ink.Blk / 42",
+          "ok": false
+        },
+        {
+          "s": "Ink.Blk / 44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 3741 Double V Set In Sleeve Sweat Heather Ink Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57139,7 +60577,9 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/6110-2",
       "urlShop": "FULLCOUNT",
@@ -57147,7 +60587,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=8153",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Beg",
+          "ok": true
+        },
+        {
+          "s": "M.Grn",
+          "ok": true
+        },
+        {
+          "s": "Gry",
+          "ok": true
+        },
+        {
+          "s": "Blu",
+          "ok": true
+        },
+        {
+          "s": "Blk",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 6110-2 M.Green Mix Military Socks | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57162,7 +60628,15 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "울 90%, 나일론 10%",
-      "sz": [],
+      "sz": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/1145",
       "urlShop": "FULLCOUNT",
@@ -57170,7 +60644,41 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16435",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 1145 Wool Melton Wide Tuck Trousers Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57185,7 +60693,13 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/5964-26",
       "urlShop": "FULLCOUNT",
@@ -57193,7 +60707,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16457",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 5964-26 Heavyweight Waffle Long Sleeve T Shirts Egg Plant | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57208,7 +60748,11 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/3771-2",
       "urlShop": "FULLCOUNT",
@@ -57216,7 +60760,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16442",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Bordeaux / 38",
+          "ok": true
+        },
+        {
+          "s": "Bordeaux / 40",
+          "ok": true
+        },
+        {
+          "s": "Bordeaux / 42",
+          "ok": false
+        },
+        {
+          "s": "Olv / 38",
+          "ok": true
+        },
+        {
+          "s": "Olv / 40",
+          "ok": true
+        },
+        {
+          "s": "Olv / 42",
+          "ok": true
+        },
+        {
+          "s": "Egg plant / 38",
+          "ok": true
+        },
+        {
+          "s": "Egg plant / 40",
+          "ok": true
+        },
+        {
+          "s": "Egg plant / 42",
+          "ok": true
+        },
+        {
+          "s": "Blk / 38",
+          "ok": true
+        },
+        {
+          "s": "Blk / 40",
+          "ok": true
+        },
+        {
+          "s": "Blk / 42",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 3771-2 Fading Sweatshirt Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57231,7 +60829,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "11.5oz 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/0105ssw",
       "urlShop": "FULLCOUNT",
@@ -57239,7 +60850,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10635",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "35",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 0105SSW Super Smooth Wide Denim | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57254,7 +60919,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 에크루 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/1101ec",
       "urlShop": "FULLCOUNT",
@@ -57262,7 +60940,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=5814",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "35",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 1101EC Straight Denim Ecru Selvedge | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57277,7 +61009,9 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/6265",
       "urlShop": "FULLCOUNT",
@@ -57285,7 +61019,21 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16162",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Camel",
+          "ok": true
+        },
+        {
+          "s": "Blk",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 6265 News Paper Bag Camel | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57300,7 +61048,9 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "10oz 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/6007",
       "urlShop": "FULLCOUNT",
@@ -57308,7 +61058,17 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7233",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Free",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 6007 Navy Chain Embroidery Denim Cap | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57323,7 +61083,16 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "11.5oz 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/0107ss",
       "urlShop": "FULLCOUNT",
@@ -57331,7 +61100,45 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=11668",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "25",
+          "ok": false
+        },
+        {
+          "s": "26",
+          "ok": false
+        },
+        {
+          "s": "27",
+          "ok": false
+        },
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 0107SSW Super Smooth Wide Straight \"MONROE\" For Women | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57346,7 +61153,15 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "5oz 샴브레이 셀비지 (면 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/4810-22",
       "urlShop": "FULLCOUNT",
@@ -57354,7 +61169,97 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=4872",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Wht / 36",
+          "ok": true
+        },
+        {
+          "s": "Wht / 38",
+          "ok": true
+        },
+        {
+          "s": "Wht / 40",
+          "ok": true
+        },
+        {
+          "s": "Wht / 42",
+          "ok": true
+        },
+        {
+          "s": "Wht / 44",
+          "ok": true
+        },
+        {
+          "s": "Wht / 46",
+          "ok": true
+        },
+        {
+          "s": "Wht / 48",
+          "ok": true
+        },
+        {
+          "s": "Blu / 36",
+          "ok": true
+        },
+        {
+          "s": "Blu / 38",
+          "ok": true
+        },
+        {
+          "s": "Blu / 40",
+          "ok": true
+        },
+        {
+          "s": "Blu / 42",
+          "ok": true
+        },
+        {
+          "s": "Blu / 44",
+          "ok": true
+        },
+        {
+          "s": "Blu / 46",
+          "ok": true
+        },
+        {
+          "s": "Blu / 48",
+          "ok": true
+        },
+        {
+          "s": "Blk / 36",
+          "ok": true
+        },
+        {
+          "s": "Blk / 38",
+          "ok": true
+        },
+        {
+          "s": "Blk / 40",
+          "ok": true
+        },
+        {
+          "s": "Blk / 42",
+          "ok": true
+        },
+        {
+          "s": "Blk / 44",
+          "ok": true
+        },
+        {
+          "s": "Blk / 46",
+          "ok": true
+        },
+        {
+          "s": "Blk / 48",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 4810 Blue Basic Chambray Shirts | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57369,7 +61274,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 블랙 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/2107bkhw",
       "urlShop": "FULLCOUNT",
@@ -57377,7 +61289,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=11224",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": false
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 2107BKHW Black 1st Type Denim Jacket Dartford | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57392,7 +61334,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 블랙 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/2102bkhw",
       "urlShop": "FULLCOUNT",
@@ -57400,7 +61349,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13114",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 2102BKHW 13.7oz 2nd Type Denim Jacket Dartford Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57415,7 +61394,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 블랙 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/1101bk",
       "urlShop": "FULLCOUNT",
@@ -57423,7 +61415,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7269",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "35",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 1101BK Straight Denim Black x White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57438,7 +61484,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 오리지널 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/1103w-23",
       "urlShop": "FULLCOUNT",
@@ -57446,7 +61505,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=8993",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "35",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 1103W Clean Straight | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57461,7 +61574,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 블랙 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/0105bk",
       "urlShop": "FULLCOUNT",
@@ -57469,7 +61595,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=9925",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "35",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 0105BK Wide Denim Black x White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57484,7 +61664,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "11.5oz 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/1101ssw",
       "urlShop": "FULLCOUNT",
@@ -57492,7 +61685,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10854",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "35",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 1101SSW Super Smooth Straight Denim | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57507,7 +61754,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "면 100% (블랙 셀비지 데님)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/0105bkss",
       "urlShop": "FULLCOUNT",
@@ -57515,7 +61775,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14637",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": false
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": false
+        },
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "31",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "33",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "35",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 0105BKSS Wide Selvedge Denim Super Smooth Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57530,7 +61844,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 오리지널 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/2978-2107",
       "urlShop": "FULLCOUNT",
@@ -57538,7 +61859,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7029",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 2978 2107 1st Type Denim Jacket \"Dartford\" | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57553,7 +61904,15 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "8oz 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/4890hw-19",
       "urlShop": "FULLCOUNT",
@@ -57561,7 +61920,41 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10325",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        },
+        {
+          "s": "48",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 4890HW I.Blue Denim Work Shirts | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57576,7 +61969,15 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "8oz 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/4894",
       "urlShop": "FULLCOUNT",
@@ -57584,7 +61985,41 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=8291",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        },
+        {
+          "s": "48",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 4894 Western Denim Shirts | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57599,7 +62034,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.5oz 에크루 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/2107ec",
       "urlShop": "FULLCOUNT",
@@ -57607,7 +62049,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7273",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 2107EC 1st Type Ecru Denim Jacket | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57622,7 +62094,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "15.5oz 오리지널 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/0105xxw",
       "urlShop": "FULLCOUNT",
@@ -57630,7 +62115,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=9995",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "35",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 0105XXW Wide Denim Heavy Oz | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57645,7 +62184,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "15.5oz 오리지널 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/1101xxw-14",
       "urlShop": "FULLCOUNT",
@@ -57653,7 +62205,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=9996",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": false
+        },
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "35",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 1101XXW Straight Denim Heavy oz | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57668,7 +62274,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 블랙 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/2107bk",
       "urlShop": "FULLCOUNT",
@@ -57676,7 +62289,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7392",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 2107BK 1st Type Black Denim Jacket | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57691,7 +62334,14 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 블랙 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/2102bk",
       "urlShop": "FULLCOUNT",
@@ -57699,7 +62349,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=8994",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 2102BK 2nd Type Black Denim Jacket | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57714,7 +62394,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 블랙 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/0105bkhw",
       "urlShop": "FULLCOUNT",
@@ -57722,7 +62415,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13110",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "35",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 0105BKHW 13.7oz Wide Denim Dartford Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57737,7 +62484,20 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "13.7oz 블랙 셀비지 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/1101bkhw",
       "urlShop": "FULLCOUNT",
@@ -57745,7 +62505,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13111",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "35",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 1101BKHW 13.7oz Straight Denim Dartford Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "FULLCOUNT",
@@ -57760,7 +62574,15 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "8oz 데님 (짐바브웨 코튼 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/4894hw",
       "urlShop": "FULLCOUNT",
@@ -57768,7 +62590,41 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=5032",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        },
+        {
+          "s": "48",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "FULLCOUNT 4894HW Western Denim Shirts | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "WAREHOUSE",
@@ -57783,7 +62639,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
       "spSrc": "웨어하우스 공식몰",
       "url": "https://warehouse-shop.jp/products/lot-4601-無地",
       "urlShop": "웨어하우스 공식몰",
@@ -57791,7 +62653,193 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16383",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "오프화이트 / S",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / M",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / L",
+          "ok": false
+        },
+        {
+          "s": "오프화이트 / XL",
+          "ok": true
+        },
+        {
+          "s": "오프화이트 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "먹색 / S",
+          "ok": false
+        },
+        {
+          "s": "먹색 / M",
+          "ok": false
+        },
+        {
+          "s": "먹색 / L",
+          "ok": true
+        },
+        {
+          "s": "먹색 / XL",
+          "ok": true
+        },
+        {
+          "s": "먹색 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "진네이비 / S",
+          "ok": false
+        },
+        {
+          "s": "진네이비 / M",
+          "ok": false
+        },
+        {
+          "s": "진네이비 / L",
+          "ok": false
+        },
+        {
+          "s": "진네이비 / XL",
+          "ok": false
+        },
+        {
+          "s": "진네이비 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "그린 / S",
+          "ok": false
+        },
+        {
+          "s": "그린 / M",
+          "ok": true
+        },
+        {
+          "s": "그린 / L",
+          "ok": false
+        },
+        {
+          "s": "그린 / XL",
+          "ok": true
+        },
+        {
+          "s": "그린 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "보르도 / S",
+          "ok": false
+        },
+        {
+          "s": "보르도 / M",
+          "ok": false
+        },
+        {
+          "s": "보르도 / L",
+          "ok": false
+        },
+        {
+          "s": "보르도 / XL",
+          "ok": false
+        },
+        {
+          "s": "보르도 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "오렌지 / S",
+          "ok": false
+        },
+        {
+          "s": "오렌지 / M",
+          "ok": true
+        },
+        {
+          "s": "오렌지 / L",
+          "ok": true
+        },
+        {
+          "s": "오렌지 / XL",
+          "ok": true
+        },
+        {
+          "s": "오렌지 / 2XL",
+          "ok": false
+        },
+        {
+          "s": "サーモン / S",
+          "ok": false
+        },
+        {
+          "s": "サーモン / M",
+          "ok": false
+        },
+        {
+          "s": "サーモン / L",
+          "ok": false
+        },
+        {
+          "s": "サーモン / XL",
+          "ok": true
+        },
+        {
+          "s": "サーモン / 2XL",
+          "ok": false
+        },
+        {
+          "s": "오트밀 / S",
+          "ok": false
+        },
+        {
+          "s": "오트밀 / M",
+          "ok": true
+        },
+        {
+          "s": "오트밀 / L",
+          "ok": false
+        },
+        {
+          "s": "오트밀 / XL",
+          "ok": true
+        },
+        {
+          "s": "오트밀 / 2XL",
+          "ok": true
+        },
+        {
+          "s": "멜란지 그레이 / S",
+          "ok": false
+        },
+        {
+          "s": "멜란지 그레이 / M",
+          "ok": true
+        },
+        {
+          "s": "멜란지 그레이 / L",
+          "ok": false
+        },
+        {
+          "s": "멜란지 그레이 / XL",
+          "ok": true
+        },
+        {
+          "s": "멜란지 그레이 / 2XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "WAREHOUSE Lot 4601 Plain T Off White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "WAREHOUSE",
@@ -57806,7 +62854,17 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "데님 (면 100%) / 사슴 가죽 보강",
-      "sz": [],
+      "sz": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "웨어하우스 공식몰",
       "url": "https://warehouse-shop.jp/products/lot-1228-1874-3pocket-heavy-leather-bound-overall",
       "urlShop": "웨어하우스 공식몰",
@@ -57814,7 +62872,49 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10561",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "29",
+          "ok": false
+        },
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "WAREHOUSE Lot 1228 1874 3Pocket Heavy Leather Bound Overall | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -57829,7 +62929,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-phnt",
       "urlShop": "페로우즈 공식몰",
@@ -57837,7 +62943,133 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15149",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "WHITE / L",
+          "ok": false
+        },
+        {
+          "s": "WHITE / XL",
+          "ok": false
+        },
+        {
+          "s": "WHITE / XXL",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / XL",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / XXL",
+          "ok": true
+        },
+        {
+          "s": "S.BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "S.BLACK / M",
+          "ok": false
+        },
+        {
+          "s": "S.BLACK / L",
+          "ok": false
+        },
+        {
+          "s": "S.BLACK / XL",
+          "ok": false
+        },
+        {
+          "s": "S.BLACK / XXL",
+          "ok": true
+        },
+        {
+          "s": "SAND GREEN / S",
+          "ok": false
+        },
+        {
+          "s": "SAND GREEN / M",
+          "ok": false
+        },
+        {
+          "s": "SAND GREEN / L",
+          "ok": false
+        },
+        {
+          "s": "SAND GREEN / XL",
+          "ok": false
+        },
+        {
+          "s": "SAND GREEN / XXL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": false
+        },
+        {
+          "s": "ASST / S",
+          "ok": false
+        },
+        {
+          "s": "ASST / M",
+          "ok": false
+        },
+        {
+          "s": "ASST / L",
+          "ok": false
+        },
+        {
+          "s": "ASST / XL",
+          "ok": false
+        },
+        {
+          "s": "ASST / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PHNT SS Henley Neck T Shirts White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -57852,7 +63084,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-pt14",
       "urlShop": "페로우즈 공식몰",
@@ -57860,7 +63098,73 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15391",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S.WHT / S",
+          "ok": false
+        },
+        {
+          "s": "S.WHT / M",
+          "ok": true
+        },
+        {
+          "s": "S.WHT / L",
+          "ok": true
+        },
+        {
+          "s": "S.WHT / XL",
+          "ok": false
+        },
+        {
+          "s": "S.WHT / XXL",
+          "ok": true
+        },
+        {
+          "s": "SHITAN / S",
+          "ok": false
+        },
+        {
+          "s": "SHITAN / M",
+          "ok": false
+        },
+        {
+          "s": "SHITAN / L",
+          "ok": true
+        },
+        {
+          "s": "SHITAN / XL",
+          "ok": true
+        },
+        {
+          "s": "SHITAN / XXL",
+          "ok": true
+        },
+        {
+          "s": "SAGE / S",
+          "ok": false
+        },
+        {
+          "s": "SAGE / M",
+          "ok": false
+        },
+        {
+          "s": "SAGE / L",
+          "ok": true
+        },
+        {
+          "s": "SAGE / XL",
+          "ok": false
+        },
+        {
+          "s": "SAGE / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PT14 SS T Shirts Shitan | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -57875,7 +63179,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-pt2",
       "urlShop": "페로우즈 공식몰",
@@ -57883,7 +63193,73 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15086",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLUE GRAY / S",
+          "ok": true
+        },
+        {
+          "s": "BLUE GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "BLUE GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "BLUE GRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "BLUE GRAY / XXL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XXL",
+          "ok": true
+        },
+        {
+          "s": "S.BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "S.BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "S.BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "S.BLACK / XL",
+          "ok": true
+        },
+        {
+          "s": "S.BLACK / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PT2 SS T Shirts White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -57898,7 +63274,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "S"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-plt4",
       "urlShop": "페로우즈 공식몰",
@@ -57906,7 +63288,73 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15037",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S.WHT / M",
+          "ok": true
+        },
+        {
+          "s": "S.WHT / L",
+          "ok": false
+        },
+        {
+          "s": "S.WHT / XL",
+          "ok": false
+        },
+        {
+          "s": "S.WHT / XXL",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / XL",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / XXL",
+          "ok": false
+        },
+        {
+          "s": "SAGE / M",
+          "ok": false
+        },
+        {
+          "s": "SAGE / L",
+          "ok": true
+        },
+        {
+          "s": "SAGE / XL",
+          "ok": true
+        },
+        {
+          "s": "SAGE / XXL",
+          "ok": false
+        },
+        {
+          "s": "S.WHT / S",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "SAGE / S",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PLT4 LS T Shirts H.Gray | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -57921,7 +63369,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-pidt1-uw",
       "urlShop": "페로우즈 공식몰",
@@ -57929,7 +63382,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15146",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PIDT1-UW SS T Shirts Indigo Used Wash | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -57944,7 +63419,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-pt4",
       "urlShop": "페로우즈 공식몰",
@@ -57952,7 +63433,73 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15389",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "SKY / S",
+          "ok": false
+        },
+        {
+          "s": "SKY / M",
+          "ok": false
+        },
+        {
+          "s": "SKY / L",
+          "ok": true
+        },
+        {
+          "s": "SKY / XL",
+          "ok": true
+        },
+        {
+          "s": "SKY / XXL",
+          "ok": false
+        },
+        {
+          "s": "WHITE / S",
+          "ok": true
+        },
+        {
+          "s": "WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XXL",
+          "ok": true
+        },
+        {
+          "s": "SHITAN / S",
+          "ok": false
+        },
+        {
+          "s": "SHITAN / M",
+          "ok": true
+        },
+        {
+          "s": "SHITAN / L",
+          "ok": true
+        },
+        {
+          "s": "SHITAN / XL",
+          "ok": true
+        },
+        {
+          "s": "SHITAN / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PT4 SS T Shirts White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -57967,7 +63514,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-pmt1",
       "urlShop": "페로우즈 공식몰",
@@ -57975,7 +63528,73 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15342",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XXL",
+          "ok": false
+        },
+        {
+          "s": "BLACK / S",
+          "ok": false
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XXL",
+          "ok": false
+        },
+        {
+          "s": "SAGE / S",
+          "ok": false
+        },
+        {
+          "s": "SAGE / M",
+          "ok": true
+        },
+        {
+          "s": "SAGE / L",
+          "ok": true
+        },
+        {
+          "s": "SAGE / XL",
+          "ok": true
+        },
+        {
+          "s": "SAGE / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PMT1 SS T Shirts Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -57990,7 +63609,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-ptp3",
       "urlShop": "페로우즈 공식몰",
@@ -57998,7 +63623,73 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15142",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "SAX / S",
+          "ok": false
+        },
+        {
+          "s": "SAX / M",
+          "ok": true
+        },
+        {
+          "s": "SAX / L",
+          "ok": true
+        },
+        {
+          "s": "SAX / XL",
+          "ok": true
+        },
+        {
+          "s": "SAX / XXL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "WHITE / M",
+          "ok": false
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XXL",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / M",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / XL",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PTP3 Printed SS T Shirts White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58013,7 +63704,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "겉감 면 100% / 안감 폴리에스터 100%",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26w-psvb2",
       "urlShop": "페로우즈 공식몰",
@@ -58021,7 +63714,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16186",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "GRAY",
+          "ok": true
+        },
+        {
+          "s": "GREEN",
+          "ok": true
+        },
+        {
+          "s": "BURGUNDY",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26W-PSVB2 Shoulder Bag Gray | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58036,7 +63747,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/pct2",
       "urlShop": "페로우즈 공식몰",
@@ -58044,7 +63761,93 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=3908",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "OATMEAL / S",
+          "ok": true
+        },
+        {
+          "s": "OATMEAL / M",
+          "ok": true
+        },
+        {
+          "s": "OATMEAL / L",
+          "ok": true
+        },
+        {
+          "s": "OATMEAL / XL",
+          "ok": true
+        },
+        {
+          "s": "OATMEAL / XXL",
+          "ok": true
+        },
+        {
+          "s": "ASHGRAY / S",
+          "ok": true
+        },
+        {
+          "s": "ASHGRAY / M",
+          "ok": true
+        },
+        {
+          "s": "ASHGRAY / L",
+          "ok": true
+        },
+        {
+          "s": "ASHGRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "ASHGRAY / XXL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XL",
+          "ok": true
+        },
+        {
+          "s": "BLACK / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S PCT2 Henley Neck Long Sleeve T-Shirts Grey | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58059,7 +63862,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/25w-usafa-fa",
       "urlShop": "페로우즈 공식몰",
@@ -58067,7 +63876,53 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14936",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "HEATHER GRAY / S",
+          "ok": false
+        },
+        {
+          "s": "HEATHER GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / L",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "HEATHER GRAY / XXL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / S",
+          "ok": true
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-USAFA-FP Zip Hoodie H.Gray | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58082,7 +63937,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면, 가죽",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26w-pig2",
       "urlShop": "페로우즈 공식몰",
@@ -58090,7 +63947,17 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16185",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "FREE",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26W-PIG2 India Series Bag Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58105,7 +63972,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/191wp",
       "urlShop": "페로우즈 공식몰",
@@ -58113,7 +63985,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14672",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "INDIGO / 30",
+          "ok": false
+        },
+        {
+          "s": "INDIGO / 32",
+          "ok": false
+        },
+        {
+          "s": "INDIGO / 34",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / 36",
+          "ok": true
+        },
+        {
+          "s": "HICKORY / 30",
+          "ok": true
+        },
+        {
+          "s": "HICKORY / 32",
+          "ok": true
+        },
+        {
+          "s": "HICKORY / 34",
+          "ok": true
+        },
+        {
+          "s": "HICKORY / 36",
+          "ok": true
+        },
+        {
+          "s": "PINCHECK / 30",
+          "ok": true
+        },
+        {
+          "s": "PINCHECK / 32",
+          "ok": true
+        },
+        {
+          "s": "PINCHECK / 34",
+          "ok": true
+        },
+        {
+          "s": "PINCHECK / 36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 191WP Classic Work Pants Indigo | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58128,7 +64054,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "텐셀 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-pics2",
       "urlShop": "페로우즈 공식몰",
@@ -58136,7 +64067,45 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15388",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLUE / M",
+          "ok": false
+        },
+        {
+          "s": "BLUE / L",
+          "ok": false
+        },
+        {
+          "s": "BLUE / XL",
+          "ok": false
+        },
+        {
+          "s": "BLUE / XXL",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / M",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / L",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / XL",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PICS2 Italian Open Collar SS Shirts Blue Check | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58151,7 +64120,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 60%, 리넨 40%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/770ws",
       "urlShop": "페로우즈 공식몰",
@@ -58159,7 +64134,73 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=3975",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "SAX / S",
+          "ok": false
+        },
+        {
+          "s": "SAX / M",
+          "ok": true
+        },
+        {
+          "s": "SAX / L",
+          "ok": true
+        },
+        {
+          "s": "SAX / XL",
+          "ok": true
+        },
+        {
+          "s": "SAX / XXL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / S",
+          "ok": true
+        },
+        {
+          "s": "WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XXL",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / S",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / M",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / L",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / XL",
+          "ok": true
+        },
+        {
+          "s": "INDIGO / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 770WS 40's Type Chambray Work Shirt Blue | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58174,7 +64215,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26w-750ws-c",
       "urlShop": "페로우즈 공식몰",
@@ -58182,7 +64228,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16401",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "NAVY / M",
+          "ok": false
+        },
+        {
+          "s": "NAVY / L",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": false
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": true
+        },
+        {
+          "s": "GREEN / M",
+          "ok": false
+        },
+        {
+          "s": "GREEN / L",
+          "ok": true
+        },
+        {
+          "s": "GREEN / XL",
+          "ok": true
+        },
+        {
+          "s": "GREEN / XXL",
+          "ok": true
+        },
+        {
+          "s": "RED / M",
+          "ok": false
+        },
+        {
+          "s": "RED / L",
+          "ok": true
+        },
+        {
+          "s": "RED / XL",
+          "ok": true
+        },
+        {
+          "s": "RED / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26W-750WS-C Light Flannel Shirt Navy Check | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58197,7 +64297,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26w-720ws-c",
       "urlShop": "페로우즈 공식몰",
@@ -58205,7 +64310,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16400",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "SAX / M",
+          "ok": true
+        },
+        {
+          "s": "SAX / L",
+          "ok": true
+        },
+        {
+          "s": "SAX / XL",
+          "ok": true
+        },
+        {
+          "s": "SAX / XXL",
+          "ok": true
+        },
+        {
+          "s": "GREEN / M",
+          "ok": true
+        },
+        {
+          "s": "GREEN / L",
+          "ok": true
+        },
+        {
+          "s": "GREEN / XL",
+          "ok": true
+        },
+        {
+          "s": "GREEN / XXL",
+          "ok": true
+        },
+        {
+          "s": "ORANGE / M",
+          "ok": false
+        },
+        {
+          "s": "ORANGE / L",
+          "ok": true
+        },
+        {
+          "s": "ORANGE / XL",
+          "ok": true
+        },
+        {
+          "s": "ORANGE / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26W-720WS-C Heavyweight Flannel Shirt Green Check | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58220,7 +64379,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26w-pfcj1",
       "urlShop": "페로우즈 공식몰",
@@ -58228,7 +64392,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16399",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "GRAY / M",
+          "ok": true
+        },
+        {
+          "s": "GRAY / L",
+          "ok": false
+        },
+        {
+          "s": "GRAY / XL",
+          "ok": true
+        },
+        {
+          "s": "GRAY / XXL",
+          "ok": true
+        },
+        {
+          "s": "GREEN / M",
+          "ok": true
+        },
+        {
+          "s": "GREEN / L",
+          "ok": false
+        },
+        {
+          "s": "GREEN / XL",
+          "ok": true
+        },
+        {
+          "s": "GREEN / XXL",
+          "ok": true
+        },
+        {
+          "s": "BURGUNDY / M",
+          "ok": true
+        },
+        {
+          "s": "BURGUNDY / L",
+          "ok": false
+        },
+        {
+          "s": "BURGUNDY / XL",
+          "ok": true
+        },
+        {
+          "s": "BURGUNDY / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26W-PFCJ1 Corduroy Jacket Gray x Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58243,7 +64461,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (헤링본)",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-pup-h",
       "urlShop": "페로우즈 공식몰",
@@ -58251,7 +64474,61 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15343",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "OLIVE / 30",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 32",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 34",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 36",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / 30",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / 32",
+          "ok": false
+        },
+        {
+          "s": "BEIGE / 34",
+          "ok": true
+        },
+        {
+          "s": "BEIGE / 36",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 30",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 32",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 34",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PUP-H Baker Pants Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58266,7 +64543,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "13.5oz 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/407j-sw",
       "urlShop": "페로우즈 공식몰",
@@ -58274,7 +64557,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=3967",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 407J-SW 50's 2nd Type Denim Jacket | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58289,7 +64598,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "말가죽",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26w-sj88",
       "urlShop": "페로우즈 공식몰",
@@ -58297,7 +64612,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16143",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26W-SJ88 Horsehide Leather Jacket Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58312,7 +64653,16 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "13.75oz 오리지널 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/421p",
       "urlShop": "페로우즈 공식몰",
@@ -58320,7 +64670,45 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=3846",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "33",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 421P 13.75oz Original Straight Denim Pants Indigo | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58335,7 +64723,16 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "13.75oz 오리지널 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/500p",
       "urlShop": "페로우즈 공식몰",
@@ -58343,7 +64740,45 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=3845",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": false
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 500P 13.75oz Wide Denim Pants Indigo One Washed | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58358,7 +64793,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "13.5oz 셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/510j",
       "urlShop": "페로우즈 공식몰",
@@ -58366,7 +64807,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=3968",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 510J 30's 1st Type Denim Jacket Indigo One Washed | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58381,7 +64848,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "새들 레더",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/plb1-b",
       "urlShop": "페로우즈 공식몰",
@@ -58389,7 +64863,85 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=8855",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK / 30",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 32",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 34",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 36",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 38",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 40",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 30",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 32",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 34",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 36",
+          "ok": false
+        },
+        {
+          "s": "BROWN / 38",
+          "ok": true
+        },
+        {
+          "s": "BROWN / 40",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / 30",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / 32",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / 34",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / 36",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / 38",
+          "ok": true
+        },
+        {
+          "s": "NATURAL / 40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S PLB1-B Natural Saddle Leather Garrison Belt | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58404,7 +64956,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/plt1-1",
       "urlShop": "페로우즈 공식몰",
@@ -58412,7 +64970,53 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=6790",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "WHITE / S",
+          "ok": false
+        },
+        {
+          "s": "WHITE / M",
+          "ok": true
+        },
+        {
+          "s": "WHITE / L",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XL",
+          "ok": true
+        },
+        {
+          "s": "WHITE / XXL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S PLT1 Pherrow's Logo Long Sleeve T-Shirts White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58427,7 +65031,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 40%, 폴리에스터 30%, 알파카 25%, 기타 5%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26w-pwcj1-c",
       "urlShop": "페로우즈 공식몰",
@@ -58435,7 +65044,45 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16666",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BROWN / M",
+          "ok": true
+        },
+        {
+          "s": "BROWN / L",
+          "ok": true
+        },
+        {
+          "s": "BROWN / XL",
+          "ok": true
+        },
+        {
+          "s": "BROWN / XXL",
+          "ok": false
+        },
+        {
+          "s": "RED / M",
+          "ok": true
+        },
+        {
+          "s": "RED / L",
+          "ok": true
+        },
+        {
+          "s": "RED / XL",
+          "ok": true
+        },
+        {
+          "s": "RED / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26W-PWCJ1 1960s Sports Jacket Red Check | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHERROW'S",
@@ -58450,7 +65097,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
       "spSrc": "페로우즈 공식 온라인몰",
       "url": "https://pherrows.tokyo/products/26s-pfsp1",
       "urlShop": "페로우즈 공식몰",
@@ -58460,7 +65112,45 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 174000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "OLIVE / 30",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 32",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 34",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / 36",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 30",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 32",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 34",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHERROW&#039;S 26S-PFSP1 Cargo Shorts Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     }
   ],
   "checkedFrom": "2026-11-18"

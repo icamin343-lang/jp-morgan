@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 69개, 상품 852개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 72개, 상품 961개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(852개)·/b/slug/(69개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(961개)·/b/slug/(72개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -437,3 +437,8 @@ save = krb − jpc,   pct = save / krb
   - **읽지도 링크하지도 않는다**: `thehwdogandco.com`(약관에 자동 수집 금지), `taigatakahashi.com`(약관에 허락 없는 링크 금지).
   - 한국 상품과 같은 색이 일본에 없거나 그 색만 품절이면 넣지 않았다. 라쿠텐 링크 635개는 아직 넣지 않았다.
   - 신존·아나토미카는 한국 공식 판매처가 있는지 확인하지 못해 `official` 을 비워 두었다(화면에 「공식처 확인 중」).
+- **모드맨 2차(12/30)**: 표에서 일본 링크가 라쿠텐이던 상품을 브랜드 공식몰에서 품번으로 찾아 109개를 넣었다(풀카운트 40, 버즈릭슨 26, 페로우즈 28, 슈가케인 10 등. 새 브랜드 PHERROW'S, WHITESVILLE, DUKE KAHANAMOKU).
+  - 도요 공식몰(`store.toyo-enterprise.co.jp`)은 이제 재고도 읽는다(`parse_toyo_stock`, 색×사이즈 표, EUC-JP). 같은 품번이 색별로 나뉜 곁가지 페이지는 표가 늘 전부 품절로 나온다. **재고가 표시되는 대표 페이지(보통 번호가 가장 작은 것)를 `url` 로 쓴다.**
+  - 페로우즈 공식몰은 `.js` 의 최저가가 팔지 않는 옵션 값일 때가 있어 가장 많은 옵션에 붙은 가격을 쓴다(`JP_COMMON_PRICE_HOSTS`).
+  - 카페24 매장의 브랜드 이름에는 `\\u0027` 같은 표기가 섞여 있어 되돌려 비교한다.
+  - 선 서프·테일러 토요는 `official: "jp"`(국내 판매처 없음)인데 모드맨이 팔고 있다. 바꾸면 「일본에서만」 목록이 달라지므로 운영자 결정을 기다린다.

@@ -130,7 +130,12 @@ def fetch(url: str) -> tuple[int, str, str]:
     try:
         with urllib.request.urlopen(req, timeout=25, context=_tls(host)) as r:
             _last_hit[host] = time.time()
-            return r.status, r.geturl(), r.read().decode("utf-8", "replace")
+            enc = r.headers.get_content_charset() or "utf-8"  # 도요 공식몰은 EUC-JP
+            try:
+                "".encode(enc)
+            except LookupError:
+                enc = "utf-8"
+            return r.status, r.geturl(), r.read().decode(enc, "replace")
     except urllib.error.HTTPError as e:
         _last_hit[host] = time.time()
         return e.code, url, ""
@@ -261,7 +266,7 @@ def parse_toyo_stock(body: str) -> list[dict]:
         return []
     clean = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
     rows = re.findall(r"<tr[^>]*>(.*?)</tr>", m.group(1), re.S)
-    heads = [clean(h) for h in re.findall(r"<th[^>]*>(.*?)</th>", rows[0], re.S)][1:] if rows else []
+    heads = [re.sub(r"^[小中大特々]+\((\w+)\)$", r"\1", clean(h)) for h in re.findall(r"<th[^>]*>(.*?)</th>", rows[0], re.S)][1:] if rows else []
     table = []
     for row in rows[1:]:
         th = re.search(r"<th[^>]*>(.*?)</th>", row, re.S)
@@ -505,7 +510,12 @@ def check_kr(item: dict) -> dict:
         out["title"] = re.sub(r"\s+", " ", htmlmod.unescape(m.group(1))).strip()
     m = re.search(r'"brand"\s*:\s*\{\s*"@type"\s*:\s*"Brand"\s*,\s*"name"\s*:\s*"([^"]*)"', body)
     if m:
-        out["brand"] = htmlmod.unescape(m.group(1)).strip()
+        brand = m.group(1)
+        try:
+            brand = json.loads(f'"{brand}"')  # 「BUZZ RICKSON\\u0027S」처럼 적힌 특수문자를 되돌린다
+        except ValueError:
+            pass
+        out["brand"] = htmlmod.unescape(brand).strip()
     if sale and sale < price:
         out["sale"] = sale
     return out
