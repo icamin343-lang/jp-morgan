@@ -43882,6 +43882,141 @@
       "krTitle": "GARMENT-DYED FINX CHINO PANTS (LIGHT BEIGE)",
       "jpFrom": "2026-12-30",
       "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "NEEDLES",
+      "name": "H.D. Jean - 12oz Denim",
+      "name_ko": "H.D. 진 - 12oz 데님",
+      "code": "UZ070",
+      "cat": "데님",
+      "yen": 37400,
+      "kr": 430000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
+      "jsrc": "DV",
+      "ksrc": "SP",
+      "mat": "면 100% (12oz 데님)",
+      "sz": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "ms": [
+        [
+          "XS",
+          "허리76 · 인심63 · 허벅지39 · 밑단24"
+        ],
+        [
+          "S",
+          "허리82 · 인심64 · 허벅지40 · 밑단26"
+        ],
+        [
+          "M",
+          "허리84 · 인심65 · 허벅지42 · 밑단27"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/h-d-jean-12oz-denim-2",
+      "urlShop": "DIVERSE CITY",
+      "it": "jeans",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": true
+        },
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "NEEDLES",
+      "name": "Track Pant - Poly Smooth",
+      "name_ko": "트랙 팬츠 - 폴리 스무스",
+      "code": "TY351",
+      "cat": "팬츠",
+      "yen": 23100,
+      "kr": 350000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (스컬프스토어 정가)",
+      "jsrc": "DV",
+      "ksrc": "SP",
+      "mat": "폴리에스터 100%",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "ms": [
+        [
+          "XS",
+          "허리70~ · 인심70 · 허벅지30 · 밑단23"
+        ],
+        [
+          "S",
+          "허리74~ · 인심73 · 허벅지32 · 밑단24"
+        ],
+        [
+          "M",
+          "허리80~ · 인심74 · 허벅지33 · 밑단24.5"
+        ],
+        [
+          "L",
+          "허리86~ · 인심76 · 허벅지35 · 밑단25"
+        ],
+        [
+          "XL",
+          "허리92~ · 인심77 · 허벅지36 · 밑단26.5"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/track-pant-poly-smooth",
+      "urlShop": "DIVERSE CITY",
+      "it": "trackpant",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "jpSale": 18500,
+      "krSale": 245000,
+      "krSaleAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK / XS",
+          "ok": true
+        },
+        {
+          "s": "BLACK / S",
+          "ok": true
+        },
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "PURPLE / XS",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
     }
   ],
   "checkedFrom": "2026-11-18"
