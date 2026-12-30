@@ -4458,12 +4458,13 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
   .st-pg .gob h1 .ib{white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
 }
 /* 라쿠텐 제휴 사진과 안내(상품 화면) */
-.dimg.rktp.rktp.rktp{background:#fff!important}.dimg.rktp.rktp.rktp>.pimg{mix-blend-mode:normal!important}
+.dimg.rktp.rktp.rktp{background:#fff!important}
 .dimg.rktp~.dbrand .dsrc{display:none!important}
-.rkt-a{position:absolute;inset:0;z-index:3;border-radius:inherit}.rkt-a:focus-visible{outline:3px solid var(--n-ink);outline-offset:-3px}
+.rkt-c{position:absolute;inset:8px;z-index:3;display:block}
+.rkt-c a{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:8px}.rkt-c a:focus-visible{outline:3px solid var(--n-ink);outline-offset:-3px}
+.rkt-c img{display:block;width:auto;height:auto;max-width:calc(100% - 4px);max-height:calc(100% - 4px)}
 .dimg.rktp.rktp.rktp+.ph-x.ph-x.ph-x{display:none!important} /* 사진 위에 단추를 얹지 않는다. 누르면 라쿠텐 상품 화면 */
 .rkt{margin:12px 0 4px;grid-column:1/-1}
-.rkt a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:var(--k-gray,#F2F2F4);color:var(--n-ink);font:600 16px/1.3 var(--font-system);text-decoration:none;word-break:keep-all}
-.rkt p{margin:8px 0 0;font:400 14px/22px var(--font-system);color:var(--n-2);word-break:keep-all}.rkt p b{font-weight:600}
-.dimg:not(.rktp)~.rkt p:first-of-type{display:none} /* 사진이 안 떴으면 사진 출처도 적지 않는다 */
-@media (max-width:760px){.rkt a{display:flex;justify-content:center;min-height:48px}.rkt p{font-size:16px;line-height:25px}}
+.rkt p{margin:4px 0 0;font:400 14px/22px var(--font-system);color:var(--n-2);word-break:keep-all}.rkt p b{font-weight:600}
+.dimg:not(.rktp)~.rkt{display:none} /* 사진이 안 떴으면 라쿠텐 안내도 보이지 않는다 */
+@media (max-width:760px){.rkt p{font-size:16px;line-height:25px}}

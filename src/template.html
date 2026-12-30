@@ -4491,15 +4491,16 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
   .st-pg .gob h1 .ib{white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
 }
 /* 라쿠텐 제휴 사진과 안내(상품 화면) */
-.dimg.rktp.rktp.rktp{background:#fff!important}.dimg.rktp.rktp.rktp>.pimg{mix-blend-mode:normal!important}
+.dimg.rktp.rktp.rktp{background:#fff!important}
 .dimg.rktp~.dbrand .dsrc{display:none!important}
-.rkt-a{position:absolute;inset:0;z-index:3;border-radius:inherit}.rkt-a:focus-visible{outline:3px solid var(--n-ink);outline-offset:-3px}
+.rkt-c{position:absolute;inset:8px;z-index:3;display:block}
+.rkt-c a{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:8px}.rkt-c a:focus-visible{outline:3px solid var(--n-ink);outline-offset:-3px}
+.rkt-c img{display:block;width:auto;height:auto;max-width:calc(100% - 4px);max-height:calc(100% - 4px)}
 .dimg.rktp.rktp.rktp+.ph-x.ph-x.ph-x{display:none!important} /* 사진 위에 단추를 얹지 않는다. 누르면 라쿠텐 상품 화면 */
 .rkt{margin:12px 0 4px;grid-column:1/-1}
-.rkt a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:var(--k-gray,#F2F2F4);color:var(--n-ink);font:600 16px/1.3 var(--font-system);text-decoration:none;word-break:keep-all}
-.rkt p{margin:8px 0 0;font:400 14px/22px var(--font-system);color:var(--n-2);word-break:keep-all}.rkt p b{font-weight:600}
-.dimg:not(.rktp)~.rkt p:first-of-type{display:none} /* 사진이 안 떴으면 사진 출처도 적지 않는다 */
-@media (max-width:760px){.rkt a{display:flex;justify-content:center;min-height:48px}.rkt p{font-size:16px;line-height:25px}}
+.rkt p{margin:4px 0 0;font:400 14px/22px var(--font-system);color:var(--n-2);word-break:keep-all}.rkt p b{font-weight:600}
+.dimg:not(.rktp)~.rkt{display:none} /* 사진이 안 떴으면 라쿠텐 안내도 보이지 않는다 */
+@media (max-width:760px){.rkt p{font-size:16px;line-height:25px}}
 </style>
 </head>
 <body>
@@ -8661,11 +8662,25 @@ function setSrc(el, text, href){
   a.hidden = !text; a.innerHTML = esc(text || '').replace(/^사진 출처:/, '사진<i> 출처</i>:'); if (text) a.setAttribute('aria-label', text); else a.removeAttribute('aria-label');
   if (text && href && href !== '#') a.href = href; else a.removeAttribute('href');
 }
-function clearPhoto(el){ Array.prototype.slice.call(el.children).forEach(function(c){ if (/(^| )(rkt-a|egw|pimg|dgal|dgal-cnt|dgal-dots|photo-wait)( |$)/.test(c.className)) c.remove(); }); }
-/* 라쿠텐 제휴 사진(12/30). 라쿠텐 링크 작성 화면에서 만든 주소(products.json 의 rkt)를 글자 그대로 쓴다.
-   규칙: 제휴 링크와 함께, 상품 화면에만. 사진을 자르거나 위에 글자를 얹지 않는다. 목록·순위·공유 이미지에는 쓰지 않는다 */
-function rktLink(d){ return '<a class="rkt-a" href="' + esc(d.rkt.href) + '" target="_blank" rel="nofollow sponsored noopener" aria-label="' + esc(d.ko + ' ' + itemTitle(d)) + ', 라쿠텐 이치바 상품 페이지 열기(제휴 링크)"></a>'; }
-function rktNote(d){ return '<div class="rkt" id="rktNote"><a href="' + esc(d.rkt.href) + '" target="_blank" rel="nofollow sponsored noopener">라쿠텐에서 이 상품 보기 ↗</a><p>사진: 라쿠텐 이치바 · ' + esc(d.rkt.shop) + (d.rkt.note ? ' <span class="ib">(' + esc(d.rkt.note) + ')</span>' : '') + '</p><p><b>제휴 링크 안내</b> <span class="ib">이 링크로 구매하시면</span> <span class="ib">키라키라가 수수료를</span> <span class="ib">받을 수 있어요.</span></p></div>'; }
+function clearPhoto(el){ Array.prototype.slice.call(el.children).forEach(function(c){ if (/(^| )(rkt-c|egw|pimg|dgal|dgal-cnt|dgal-dots|photo-wait)( |$)/.test(c.className)) c.remove(); }); }
+/* 라쿠텐 제휴 사진(12/30). 라쿠텐 링크 작성 화면이 준 HTML 코드(products.json 의 rkt.code)를 한 글자도 바꾸지 않고 그대로 넣는다.
+   규칙: 코드에서 주소만 꺼내 쓰거나 태그·속성을 고치지 않는다. 사진을 자르거나 위에 글자를 얹지 않는다. 목록·순위·공유 이미지에는 쓰지 않는다 */
+function mountRkt(el, d){
+  if (el.dataset.imgSrc === d.rkt.code && el.querySelector('.rkt-c')) return;
+  el.dataset.imgSrc = d.rkt.code;
+  el.classList.remove('exph', 'hasph', 'shopph', 'rkph', 'rktp', 'bg-gray', 'bg-soft');
+  el.style.backgroundImage = '';
+  el.classList.add('hasph', 'rkph', 'rktp');
+  clearPhoto(el); setSrc(el, '');
+  var box = document.createElement('span');
+  box.className = 'rkt-c'; box.setAttribute('role', 'group');
+  box.setAttribute('aria-label', d.ko + ' ' + itemTitle(d) + ' 사진. 누르면 라쿠텐 이치바 상품 페이지가 열려요(제휴 링크)');
+  box.innerHTML = d.rkt.code;
+  el.appendChild(box);
+  var img = box.querySelector('img');
+  if (img) watchPhoto(el, img, function(){ el.dataset.imgErr = 'rkt'; applyFallbackPhoto(el); });
+}
+function rktNote(d){ return '<div class="rkt" id="rktNote"><p><b><span class="ib">사진을 누르면</span> <span class="ib">라쿠텐 이치바의</span> <span class="ib">이 상품 페이지로 가요.</span></b></p><p>사진: 라쿠텐 이치바 · ' + esc(d.rkt.shop) + (d.rkt.note ? ' <span class="ib">(' + esc(d.rkt.note) + ')</span>' : '') + '</p><p><b>제휴 링크 안내</b> <span class="ib">이 링크로 구매하시면</span> <span class="ib">키라키라가 수수료를</span> <span class="ib">받을 수 있어요.</span></p></div>'; }
 /* 캐시에 이미 들어 있는 사진과 나중에 도착하는 사진에 똑같이 적용한다. */
 function watchPhoto(box, img, fail){
   var wait = document.createElement('span'), ended = false;
@@ -8736,7 +8751,6 @@ function mountImg(el, url, alt, cls, capText, capHref){
   img.referrerPolicy = 'no-referrer';
   if (el.dataset.edge) edgeWrap(el, img, url); else el.insertBefore(img, el.firstChild);
   setSrc(el, capText, capHref);
-  if (/\brktp\b/.test(cls || '')) { img.removeAttribute('referrerpolicy'); el.insertAdjacentHTML('beforeend', rktLink(itemByKey(el.dataset.rk))); }
   watchPhoto(el, img, function(){ el.dataset.imgErr = url; applyFallbackPhoto(el); });
 }
 /* items: {url, cls(배경 처리), fill(빈칸 채우기), cap, href}. 장마다 한 장짜리 사진과 똑같이 처리한다 */
@@ -8819,7 +8833,7 @@ function paintPhotos(){
       function addP(u, o){ u = photoUrl(u, 900); if (u && !seen[u] && el.dataset.imgErr !== u) { seen[u] = 1; o.url = u; list.push(o); } }
       rvPhotos.forEach(function(u){ addP(u, {cls: ''}); });
       if (d && d.ph && (ALLOW_SHOP_PHOTO || (d.phs && ALLOWED_PHOTO_SHOPS[d.phs]))) addP(d.ph, {cls: shopBgClass(d), fill: d.pf, cap: '사진 출처: ' + (d.phs || '판매처'), href: d.phu || d.url});
-      if (d && d.rkt && !list.length && el.dataset.imgErr !== d.rkt.img) { mountImg(el, d.rkt.img, alt, 'rkph rktp', '사진 출처: 라쿠텐 이치바'); return; }
+      if (d && d.rkt && !list.length && el.dataset.imgErr !== 'rkt') { mountRkt(el, d); return; }
       if (rk && rk.img) addP(rk.img, {cls: 'rkph', cap: '사진: ' + (rk.source === 'rakuten' ? '楽天市場' : 'Yahoo!ショッピング') + (rk.shop ? ' · ' + rk.shop : ''), href: rk.url});
       if (!rk) rkWant(el.dataset.rk, true);
       if (list.length > 1) {
