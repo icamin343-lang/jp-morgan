@@ -65609,7 +65609,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "셀룰로스 50%, 면 30%, 리넨 20%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/bygh61g02",
       "urlShop": "글래드핸드 공식몰",
@@ -65618,7 +65621,21 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "CHARCOAL"
+      "jpColor": "CHARCOAL",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BY GLADHAND BYGH61G02 Gladden - Sailor Hat Charcoal | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GLADHAND",
@@ -65632,7 +65649,13 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/bygh6311",
       "urlShop": "글래드핸드 공식몰",
@@ -65641,7 +65664,33 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "BLACK"
+      "jpColor": "BLACK",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "2XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BY GLADHAND BYGH6311 Spirit Bird - L/S T Shirts Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GLADHAND",
@@ -65656,7 +65705,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/bygh9905",
       "urlShop": "글래드핸드 공식몰",
@@ -65664,7 +65719,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14623",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BY GLADHAND BYGH9905 Gladden - Denim Type-1 B Indigo | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GLADHAND",
@@ -65679,7 +65760,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/bygh9904",
       "urlShop": "글래드핸드 공식몰",
@@ -65687,7 +65774,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14622",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BY GLADHAND BYGH9904 Gladden - Denim Type-1 A Indigo | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GLADHAND",
@@ -65702,7 +65815,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 85%, 폴리에스터 10%, 레이온 5%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/bygh6303",
       "urlShop": "글래드핸드 공식몰",
@@ -65710,7 +65828,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16579",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BY GLADHAND BYGH6303 Spirit Bird - Sports Jacket | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GLADHAND",
@@ -65724,7 +65864,13 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/gladhand-19-thick-henry-l-s-t-shirts",
       "urlShop": "글래드핸드 공식몰",
@@ -65733,7 +65879,33 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "BLACK"
+      "jpColor": "BLACK",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "2XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GLADHAND PACK T GH-19 Thick Henry L/S T Shirts Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GLADHAND",
@@ -65748,7 +65920,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/bygh9902",
       "urlShop": "글래드핸드 공식몰",
@@ -65756,7 +65934,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13414",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BY GLADHAND BYGH9902 Gladden - Denim Type-4 A Indigo Vintage Finish | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GLADHAND",
@@ -65771,7 +65975,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/bygh5304",
       "urlShop": "글래드핸드 공식몰",
@@ -65782,7 +65991,29 @@
       "checkedAt": "2026-12-30",
       "krSale": 1015000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "BURGUNDY x SAX"
+      "jpColor": "BURGUNDY x SAX",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BY GLADHAND BYGH5304 Texas - Souvenir Jacket Burgundy x Sax | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "WEIRDO",
@@ -65796,7 +66027,13 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/wrd5125",
       "urlShop": "글래드핸드 공식몰",
@@ -65807,7 +66044,33 @@
       "checkedAt": "2026-12-30",
       "krSale": 111000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "BLACK"
+      "jpColor": "BLACK",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "2XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "WEIRDO WRD5125 WEIRDOS KUSTOM - S/S Henry T Shirts Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "WEIRDO",
@@ -65822,7 +66085,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/wrd5304",
       "urlShop": "글래드핸드 공식몰",
@@ -65833,7 +66100,25 @@
       "checkedAt": "2026-12-30",
       "krSale": 626000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "NAVY"
+      "jpColor": "NAVY",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "WEIRDO WRD5304 Big Wrdoo - Cowichan Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "OLD CROW",
@@ -65848,7 +66133,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/oc9902vf",
       "urlShop": "글래드핸드 공식몰",
@@ -65856,7 +66146,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15566",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "OLD CROW OC9902VF Old Painter - Denim VF Indigo Vintage Finish | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "OLD CROW",
@@ -65870,7 +66182,13 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/oc6315",
       "urlShop": "글래드핸드 공식몰",
@@ -65879,7 +66197,33 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "BLACK"
+      "jpColor": "BLACK",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "2XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "OLD CROW OC6315 Hi-Power - L/S T Shirts Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "OLD CROW",
@@ -65894,7 +66238,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/oc6306",
       "urlShop": "글래드핸드 공식몰",
@@ -65903,7 +66252,29 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "BLUE"
+      "jpColor": "BLUE",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "OLD CROW OC6306 The Racing Crow - Sports Jacket Blue | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GANGSTERVILLE",
@@ -65918,7 +66289,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "글래드핸드 공식 온라인몰",
       "url": "https://shop.glad-hand.com/products/gsv6302",
       "urlShop": "글래드핸드 공식몰",
@@ -65927,7 +66303,29 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "BLACK"
+      "jpColor": "BLACK",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GANGSTERVILLE GSV6302 Poison Rollers - Jacket Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "DELUXEWARE",
@@ -65942,7 +66340,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "USM",
+        "USL"
+      ],
       "spSrc": "디럭스웨어 공식 온라인몰",
       "url": "https://www.deluxeware.net/c/deluxeware/HV-61",
       "urlShop": "디럭스웨어 공식몰",
@@ -65950,7 +66356,41 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16619",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "USM",
+          "ok": false
+        },
+        {
+          "s": "USL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "DELUXEWARE HV-61 Check L/S Shirts Double Gray | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "DELUXEWARE",
@@ -65965,7 +66405,17 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "디럭스웨어 공식 온라인몰",
       "url": "https://www.deluxeware.net/c/deluxeware/946A",
       "urlShop": "디럭스웨어 공식몰",
@@ -65974,7 +66424,49 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "KHAKI"
+      "jpColor": "KHAKI",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": false
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "DELUXEWARE 946A 46 Chino Trousers Khaki | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "DELUXEWARE",
@@ -65989,7 +66481,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "가죽 (도치기 레더)",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L"
+      ],
       "spSrc": "디럭스웨어 공식 온라인몰",
       "url": "https://www.deluxeware.net/c/deluxeware/DLE-001",
       "urlShop": "디럭스웨어 공식몰",
@@ -65998,7 +66494,25 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "NATURAL"
+      "jpColor": "NATURAL",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "DELUXEWARE DLE-001 Natural Leather Bracelet | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "DELUXEWARE",
@@ -66013,7 +66527,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (13.6oz)",
-      "sz": [],
+      "sz": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "디럭스웨어 공식 온라인몰",
       "url": "https://www.deluxeware.net/c/deluxeware/1949XJ-SF",
       "urlShop": "디럭스웨어 공식몰",
@@ -66023,7 +66545,41 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 419000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "DELUXEWARE 1949XJ-SF Vintage First Jacket Indigo | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "DELUXEWARE",
@@ -66049,7 +66605,17 @@
       "checkedAt": "2026-12-30",
       "krSale": 412000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "BLACK/ROYAL.NVY"
+      "jpColor": "BLACK/ROYAL.NVY",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "DELUXEWARE DFW-001 Wellington Model Black x Royal Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "DELUXEWARE",
@@ -66064,7 +66630,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "USM",
+        "USL"
+      ],
       "spSrc": "디럭스웨어 공식 온라인몰",
       "url": "https://www.deluxeware.net/c/deluxeware/DXTS-2503",
       "urlShop": "디럭스웨어 공식몰",
@@ -66075,7 +66649,41 @@
       "checkedAt": "2026-12-30",
       "krSale": 97000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "BLACK"
+      "jpColor": "BLACK",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "USM",
+          "ok": false
+        },
+        {
+          "s": "USL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "DELUXEWARE DXTS-2503 ANCHOR SS T Shirt Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "DELUXEWARE",
@@ -66090,7 +66698,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "USM",
+        "USL"
+      ],
       "spSrc": "디럭스웨어 공식 온라인몰",
       "url": "https://www.deluxeware.net/c/deluxeware/S101-46",
       "urlShop": "디럭스웨어 공식몰",
@@ -66101,7 +66717,41 @@
       "checkedAt": "2026-12-30",
       "krSale": 188000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "CORE.BLACK"
+      "jpColor": "CORE.BLACK",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "USM",
+          "ok": false
+        },
+        {
+          "s": "USL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "DELUXEWARE S101-46 Sweatshirt Freedoms Core Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "DELUXEWARE",
@@ -66115,7 +66765,15 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "USM",
+        "USL"
+      ],
       "spSrc": "디럭스웨어 공식 온라인몰",
       "url": "https://www.deluxeware.net/c/deluxeware/7640",
       "urlShop": "디럭스웨어 공식몰",
@@ -66126,7 +66784,41 @@
       "checkedAt": "2026-12-30",
       "krSale": 195000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "INDIGO"
+      "jpColor": "INDIGO",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": true
+        },
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "USM",
+          "ok": false
+        },
+        {
+          "s": "USL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "DELUXEWARE 7640 Indigo 40s Denim L/S Shirts | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "JACKMAN",
@@ -66141,7 +66833,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "잭맨 공식 온라인몰",
       "url": "https://www.jackman.jp/shop/g/gJM7657-4550392711092/",
       "urlShop": "잭맨 공식몰",
@@ -66150,7 +66847,29 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "Ecru"
+      "jpColor": "Ecru",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "JACKMAN JM7657 Waffle Highneck Ecru | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "JACKMAN",
@@ -66165,7 +66884,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "잭맨 공식 온라인몰",
       "url": "https://www.jackman.jp/shop/g/gJM7607-4550392628468/",
       "urlShop": "잭맨 공식몰",
@@ -66174,7 +66899,33 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "Ecru"
+      "jpColor": "Ecru",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "JACKMAN JM7607 Waffle Midneck Ecru | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "JACKMAN",
@@ -66198,7 +66949,17 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "jpColor": "Dark Navy"
+      "jpColor": "Dark Navy",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "JACKMAN JM6553 BN BB Cap Dark Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "JACKMAN",
@@ -66213,7 +66974,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 48%, 나일론 48%, 폴리우레탄 4%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "잭맨 공식 온라인몰",
       "url": "https://www.jackman.jp/shop/g/gJM4547-4550392517687/",
       "urlShop": "잭맨 공식몰",
@@ -66224,7 +66990,29 @@
       "checkedAt": "2026-12-30",
       "krSale": 146000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "Black"
+      "jpColor": "Black",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "JACKMAN JM4547 Crepe Shorts Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "JACKMAN",
@@ -66239,7 +67027,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "잭맨 공식 온라인몰",
       "url": "https://www.jackman.jp/shop/g/gJM5533-4550392515805/",
       "urlShop": "잭맨 공식몰",
@@ -66250,7 +67044,33 @@
       "checkedAt": "2026-12-30",
       "krSale": 76000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "White"
+      "jpColor": "White",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "JACKMAN JM5533 Lead Off T Shirt White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "JACKMAN",
@@ -66265,7 +67085,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "잭맨 공식 온라인몰",
       "url": "https://www.jackman.jp/shop/g/gJM7292-4550392598617/",
       "urlShop": "잭맨 공식몰",
@@ -66276,7 +67103,37 @@
       "checkedAt": "2026-12-30",
       "krSale": 167000,
       "krSaleAt": "2026-12-30",
-      "jpColor": "HG x Green"
+      "jpColor": "HG x Green",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": true
+        },
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "JACKMAN JM7292 GG Sweat Crewneck H.Grey x Green | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     }
   ],
   "checkedFrom": "2026-11-18"

@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 76개, 상품 1006개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 82개, 상품 1034개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1006개)·/b/slug/(76개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1034개)·/b/slug/(82개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -445,3 +445,6 @@ save = krb − jpc,   pct = save / krb
 - **모드맨 3차(12/30)**: 블랙 사인 16, 피그벨 12, 집시 앤 선즈 9, 얼티리어 5, 컴피 아웃도어 가먼트 1(새 브랜드 4). 새로 읽는 매장: `blacksign-lodge.jp`(세븐과 같은 EC-CUBE, `parse_se7en`), `store-phigvelers.com`(컬러미, `parse_colorme`), `store.gypsy-sons.jp`(BASE, `parse_base`), `www.montara-wh.com`(메이크숍, `parse_makeshop`).
   - `wonderlooper.com`, `store.spiraljeans.jp`(디럭스웨어 취급점)는 약관에 자동 수집 금지가 있어 읽지 않는다(EXCLUDED). 원더 루퍼 상품은 넣지 않았다.
   - 한 페이지에 색이 여러 개면 상품에 `jpColor`(매장이 적은 색 이름)를 적는다. 그 색의 재고만 읽어, 다른 색이 남았다고 재고 있음으로 보이지 않는다(모든 매장에 적용. 상품 이름에 색이 적힌 상품에만 넣는다). 이름에 색이 없는 상품은 휴대폰 요약에 「3색 중 2색 있음」으로 적는다(`apSize`).
+- **모드맨 4차(12/30)**: 글래드핸드 8, 위어도 2, 올드 크로우 3, 갱스터빌 1(모두 `shop.glad-hand.com`, Shopify), 디럭스웨어 8(`www.deluxeware.net`, `parse_deluxe`), 잭맨 6(`www.jackman.jp`, `parse_jackman`). 새 브랜드 6.
+  - 약관 때문에 읽지 않는 공식몰(EXCLUDED): `trophy-general-store.myshopify.com`(크롤링 금지), `remiinc.net`·`barns.jp`·`haku-clothing.com`(상업적 이용 금지). 매장이 허락하면 넣을 수 있다.
+  - `www.flat-head.com` 은 페이지에 첫 옵션의 재고만 나와 색·사이즈별 확인을 할 수 없어 넣지 않았다.
