@@ -510,7 +510,7 @@ def parse_jackman(body: str, code: str) -> dict:
         return {"error": "일본 재고 형식 이상"}
     stock = []
     for n, color in enumerate(colors, 1):
-        for size, mark in re.findall(r"<span>\s*([^<：:]+?)\s*[：:]\s*([○△×])\s*</span>", boxes.get(n, "")):
+        for size, mark in re.findall(r"<span>\s*([^<：:]+?)\s*[：:]\s*([○△×])\s*</span>", htmlmod.unescape(boxes.get(n, ""))):
             stock.append({"s": f"{color} / {'One Size' if size == 'F' else size}", "ok": mark != "×"})
     return _with_stock(_num(str((g.get("offers") or {}).get("price") or "")), stock)
 
