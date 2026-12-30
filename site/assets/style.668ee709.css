@@ -4457,28 +4457,10 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
   .st-pg .gob .fsd button{font-size:16px;padding-inline:13px}
   .st-pg .gob h1 .ib{white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
 }
-/* 라쿠텐 제휴 사진과 안내(상품 화면) */
-.dimg.rktp.rktp.rktp{background:#fff!important}
-.dimg.rktp~.dbrand .dsrc{display:none!important}
-.rkt-c{position:absolute;inset:8px;z-index:3;display:block}
-.rkt-c a{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:8px}.rkt-c a:focus-visible{outline:3px solid var(--n-ink);outline-offset:-3px}
+/* 라쿠텐 제휴 사진과 안내(상품 화면 아래쪽 #rkt). 목록·순위와 상품 화면 맨 위에는 쓰지 않는다 */
+.rkt-c{display:block;width:100%;max-width:320px;aspect-ratio:1;background:#fff;border-radius:16px;box-shadow:inset 0 0 0 1px var(--n-line);padding:12px;box-sizing:border-box}
+.rkt-c a{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:8px}.rkt-c a:focus-visible{outline:3px solid var(--n-ink);outline-offset:3px}
 .rkt-c img{display:block;width:auto;height:auto;max-width:calc(100% - 4px);max-height:calc(100% - 4px)}
-.dimg.rktp.rktp.rktp+.ph-x.ph-x.ph-x{display:none!important} /* 사진 위에 단추를 얹지 않는다. 누르면 라쿠텐 상품 화면 */
-.rkt{margin:12px 0 4px;grid-column:1/-1}
-/* 목록·순위의 라쿠텐 사진. 코드 바깥 자리만 맞춘다. 위쪽은 하트·순위 숫자, 아래쪽은 「라쿠텐 ↗」 자리 */
-.rkt-l{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;visibility:hidden;border-radius:inherit;pointer-events:none}
-.rkt-l .rkt-c{position:relative;inset:auto;flex:1;min-height:0;pointer-events:auto}
-.rkt-l .rkt-k{flex:none;text-align:center;font:600 14px/22px var(--font-system);color:var(--n-2)}
-.rkt-on .rkt-l{visibility:visible}
-.thumb.rkt-on.rkt-on.rkt-on{background:#fff!important}
-.thumb.rkt-on.rkt-on>:not(.rkt-l):not(.fav),.thumb.rkt-on.rkt-on::before,.thumb.rkt-on.rkt-on::after{display:none!important}
-.card .thumb .rkt-l{padding:48px 10px 6px}.card .thumb.rkt-on .fav{z-index:5}
-.rt .thumb.rt-th .rkt-l .rkt-k{font-size:12px;line-height:15px}
-.rkt-n{margin:8px 0 12px;font:400 14px/22px var(--font-system);color:var(--n-2);word-break:keep-all}
-.rkt p{margin:4px 0 0;font:400 14px/22px var(--font-system);color:var(--n-2);word-break:keep-all}.rkt p b{font-weight:600}
-.dimg:not(.rktp)~.rkt{display:none} /* 사진이 안 떴으면 라쿠텐 안내도 보이지 않는다 */
-@media (max-width:760px){.rkt p{font-size:16px;line-height:25px}.rkt-n{font-size:15px;line-height:23px}
-.frs .rel-th[data-rkl]{position:relative}.frs .rel-th.rkt-on.rkt-on{background:#fff!important;box-shadow:inset 0 0 0 1px var(--n-line)}
-.frs .rel-th.rkt-on.rkt-on>img,.frs .rel-th.rkt-on.rkt-on::after{display:none!important}
-.frs .product-line .rel-th .rkt-l .rkt-c a{align-items:center;gap:0;min-height:0;padding:0;border-radius:4px}.frs .product-line .rel-th.rel-th .rkt-l .rkt-c img{height:auto;width:auto;max-height:calc(100% - 4px);padding:0;mix-blend-mode:normal}
-.frs a>i+.rel-th .rkt-l{padding-top:26px}.frs .rel-th .rkt-l .rkt-k{font-size:14px;line-height:20px;color:var(--n-ink)}}
+.rkt-r{display:flex;align-items:center;gap:28px;margin-top:16px}.rkt-r .rkt-c{flex:0 0 320px}
+.rkt p{margin:4px 0 0;font:400 14px/22px var(--font-system);color:var(--n-2);word-break:keep-all}.rkt p b{font-weight:600;color:var(--n-ink)}
+@media (max-width:760px){.rkt-r{display:block}.rkt-r .rkt-c{margin:0 auto}.rkt{margin-top:14px}.rkt p{font-size:16px;line-height:25px}}
