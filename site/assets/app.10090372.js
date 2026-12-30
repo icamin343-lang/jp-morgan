@@ -830,7 +830,7 @@ function frow(d, no, mode){
   var action = cart ? '<button type="button" class="tprm" data-tprm="' + d.id + '" aria-label="' + esc(itemTitle(d)) + ' ' + myL() + '에서 빼기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button>' : (d.yen ? '<button type="button" class="rt-add' + (on ? ' on' : '') + '" data-cart="' + d.id + '" data-nm="' + esc(itemTitle(d)) + '" aria-label="' + esc(itemTitle(d)) + ' ' + myL() + (on ? '에서 빼기' : '에 담기') + '">' + (on ? '✓' : '+') + '</button>' : '');
   var answer = cart && (needsBundle(d) || d.duty) ? '' : '<em class="' + a[0] + '">' + a[1] + '</em>';
   return '<li><div class="product-line"><a href="' + itemHref(d.id) + '" data-item="' + d.id + '">' +
-    (no ? '<i>' + no + '</i>' : '') + miniThumb(d) + '<span><small class="brand-label">' + esc(d.ko) + '</small><b>' + fName(d) + '</b>' +
+    (no ? '<i>' + no + '</i>' : '') + (rktOnly(d) ? miniThumb(d).replace('class="rel-th', 'data-rkl="' + esc(ckey(d)) + '" class="rel-th') : miniThumb(d)) + '<span><small class="brand-label">' + esc(d.ko) + '</small><b>' + fName(d) + '</b>' +
     answer + fJp(d, cart) + '</span></a>' + action + (cart ? buyCheck(d) : '') + (fav ? favTag(d) : '') + '</div>' +
     (w.length ? '<small class="w"><i>' + w.join('</i><i>') + '</i></small>' : '') + (fav ? favNote(d) : '') + '</li>';
 }
@@ -3032,6 +3032,7 @@ document.addEventListener('click', function(e){
   }
 });
 app.addEventListener('click', function(e){
+  if (e.target.closest('.rkt-l')) return; /* 목록의 라쿠텐 사진. 라쿠텐이 준 링크가 그대로 열리게 둔다 */
   var rpi = e.target.closest('[data-reportitem]');
   if (rpi) { e.preventDefault(); var it0 = ALL[Number(rpi.dataset.reportitem)]; if (it0) openReport({kind:'price_fix', brand:it0.brand, item_name:it0.name, code:codeOf(it0), item_key:ckey(it0)}); return; }
   var plain = !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0;
@@ -4154,6 +4155,37 @@ function mountRkt(el, d){
   var img = box.querySelector('img');
   if (img) watchPhoto(el, img, function(){ el.dataset.imgErr = 'rkt'; applyFallbackPhoto(el); });
 }
+/* 목록·순위의 라쿠텐 사진(12/30). 상품 화면과 같은 코드를 그대로 넣는다. 사진을 누르면 라쿠텐, 카드의 나머지를 누르면 우리 상품 화면.
+   사진 위에는 하트·순위 숫자·글자를 얹지 않고 빈 자리(rkt-l 의 위아래)로 비켜 둔다. 화면에 가까워질 때만 넣는다 */
+function rktOnly(d){ return !!(d && d.rkt && !d.ph && !rvList(ckey(d)).some(function(r){ return r.photos && r.photos.length; })); }
+var rktSeen = 'IntersectionObserver' in window ? new IntersectionObserver(function(L){
+  L.forEach(function(x){ if (x.isIntersecting) { rktSeen.unobserve(x.target); fillRkt(x.target); } });
+}, {rootMargin: '300px 0px'}) : null;
+function fillRkt(el){
+  var d = itemByKey(el.dataset.rkl); if (!d || !d.rkt || el.querySelector('.rkt-l') || !el.isConnected) return;
+  var box = document.createElement('span'), code = document.createElement('span'), cap = document.createElement('small');
+  box.className = 'rkt-l'; code.className = 'rkt-c'; cap.className = 'rkt-k';
+  code.setAttribute('role', 'group'); code.setAttribute('aria-label', d.ko + ' ' + itemTitle(d) + ' 사진. 누르면 라쿠텐 이치바가 새 창으로 열려요(제휴 링크)');
+  code.innerHTML = d.rkt.code; cap.textContent = '라쿠텐 ↗';
+  var img = code.querySelector('img'); if (!img) return;
+  box.appendChild(code); box.appendChild(cap); el.appendChild(box);
+  function ok(){ el.classList.add('rkt-on'); }
+  img.addEventListener('load', ok, {once:true});
+  img.addEventListener('error', function(){ el.dataset.rklErr = '1'; box.remove(); }, {once:true});
+  if (img.complete) { if (img.naturalWidth) ok(); }
+}
+function markRkt(){
+  app.querySelectorAll('a.card .thumb[data-rk],.rt .thumb[data-rk]').forEach(function(el){ if (!el.dataset.rkl && rktOnly(itemByKey(el.dataset.rk))) el.dataset.rkl = el.dataset.rk; });
+  app.querySelectorAll('[data-rkl]').forEach(function(el){
+    if (el.dataset.rklOn) return; el.dataset.rklOn = '1';
+    if (rktSeen) rktSeen.observe(el); else fillRkt(el);
+    var list = el.closest('.frs,.rts,.grid') || (el.closest('a.card') && (el.closest('.bp-cell') || el.closest('a.card')).parentNode); if (!list || list.dataset.rktn) return;
+    list.dataset.rktn = '1';
+    list.insertAdjacentHTML('beforebegin', '<p class="rkt-n' + (list.classList.contains('x-m') ? ' x-m' : '') + '"><span class="ib">「라쿠텐 ↗」 사진을 누르면</span> <span class="ib">라쿠텐이 새 창으로 열려요.</span> <span class="ib">제휴 링크라 구매하시면</span> <span class="ib">키라키라가 수수료를 받을 수 있어요.</span></p>');
+  });
+}
+var rktTimer = 0;
+new MutationObserver(function(){ if (!rktTimer) rktTimer = setTimeout(function(){ rktTimer = 0; markRkt(); }, 30); }).observe(app, {childList:true, subtree:true});
 function rktNote(d){ return '<div class="rkt" id="rktNote"><p><b><span class="ib">사진을 누르면</span> <span class="ib">라쿠텐 이치바의</span> <span class="ib">이 상품 페이지로 가요.</span></b></p><p>사진: 라쿠텐 이치바 · ' + esc(d.rkt.shop) + (d.rkt.note ? ' <span class="ib">(' + esc(d.rkt.note) + ')</span>' : '') + '</p><p><b>제휴 링크 안내</b> <span class="ib">이 링크로 구매하시면</span> <span class="ib">키라키라가 수수료를</span> <span class="ib">받을 수 있어요.</span></p></div>'; }
 /* 캐시에 이미 들어 있는 사진과 나중에 도착하는 사진에 똑같이 적용한다. */
 function watchPhoto(box, img, fail){
