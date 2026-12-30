@@ -6482,11 +6482,22 @@ function apTop(s){
 }
 /* 사이즈 줄 오른쪽의 짧은 답: 온라인에 남은 사이즈 */
 function apSize(s){
-  var st = !gone(s) && Array.isArray(s.jpStock) ? s.jpStock : [], z = [];
-  if (st.length) { st.forEach(function(x){ var t = String(x.s).split(' / ').pop().trim(); if (x.ok && z.indexOf(t) < 0) z.push(t); }); if (!z.length) return '온라인 품절'; }
+  var st = !gone(s) && Array.isArray(s.jpStock) ? s.jpStock : [], z = [], front = false;
+  if (st.length) {
+    // 색이 여러 개면 색을 섞어 사이즈만 적지 않는다. 'W30 / L32'처럼 앞이 사이즈면 앞을 적는다
+    var by = {}, g = [], two = st.every(function(x){ var p = String(x.s).split(' / '); if (p.length !== 2) return false; if (!('$' + p[0] in by)) { by['$' + p[0]] = false; g.push(p[0]); } if (x.ok) by['$' + p[0]] = true; return true; });
+    front = two && g.every(function(c){ return /^(W?\d+|X{0,3}S|M|X{0,4}L)$/i.test(c.trim()); });
+    if (two && !front && g.length > 1) {
+      var on = g.filter(function(c){ return by['$' + c]; }).length, w = g.every(function(c){ return /wash/i.test(c); }) ? '종' : '색';
+      return !on ? '온라인 품절' : g.length + w + (on < g.length ? ' 중 ' + on + w : ' 모두') + ' 있음';
+    }
+    st.forEach(function(x){ var q = String(x.s).split(' / '), t = (front ? q[0] : q.pop()).trim(); if (x.ok && z.indexOf(t) < 0) z.push(t); });
+    if (!z.length) return '온라인 품절';
+  }
   else z = (s.sz || []).map(String);
-  var t = z.slice(0, 4).join(', ');
-  return !z.length || t.length > 14 ? '' : esc(t) + (z.length > 4 ? ' …' : st.length ? ' 있음' : '');
+  var n = 4, t = z.slice(0, n).join(', ');
+  if (front) while (n > 1 && t.length > 14) t = z.slice(0, --n).join(', ');
+  return !z.length || t.length > 14 ? '' : esc(t) + (z.length > n ? ' …' : st.length ? ' 있음' : '');
 }
 document.addEventListener('click', function(e){
   var q = e.target.closest('[data-aq]'), x = e.target.closest('[data-phx]');
