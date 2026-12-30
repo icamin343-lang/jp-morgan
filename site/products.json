@@ -713,6 +713,13 @@
       "alias": "ssstein stein 슈타인 쓰타인 스타인 シュタイン",
       "official": "no",
       "genre": "미니멀"
+    },
+    {
+      "key": "YAECA",
+      "ko": "야에카",
+      "alias": "yaeca 야에카 ヤエカ",
+      "official": "no",
+      "genre": "미니멀"
     }
   ],
   "items": [
@@ -43226,7 +43233,7 @@
       "brand": "BLURHMS",
       "name": "Tweed Norfolk Jacket",
       "name_ko": "트위드 노퍽 재킷",
-      "code": "vblu-j4501",
+      "code": "CC-TWEED-NORFOLK-JACKET",
       "cat": "재킷",
       "yen": 115500,
       "kr": 1468000,
@@ -43261,6 +43268,618 @@
       "jpStockAt": "2026-12-30",
       "krSaleAt": "2026-12-30",
       "krTitle": "TWEED NORFOLK JACKET (MIX)",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "TEATORA",
+      "name": "SOUVENIR HUNTER L/L EVA",
+      "name_ko": "수베니어 헌터 L/L 에바포드",
+      "code": "TT-104LL-EVA",
+      "cat": "코트",
+      "yen": 187000,
+      "kr": 3128000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "DV",
+      "ksrc": "IA",
+      "mat": "나일론 100% / 충전재 다운 90%, 페더 10%",
+      "sz": [
+        "1",
+        "2",
+        "3"
+      ],
+      "ms": [
+        [
+          "1",
+          "총장103 · 가슴65 · 화장85"
+        ],
+        [
+          "2",
+          "총장105 · 가슴68 · 화장88"
+        ],
+        [
+          "3",
+          "총장108 · 가슴71 · 화장90"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/souvenir-hunter-l-l-eva-1",
+      "urlShop": "DIVERSE CITY",
+      "it": "down",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=67714",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": false
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "TEATORA 테아토라 EVAPOD SOUVENIR HUNTER L/L (BLACK) - TEATORA | IAMSHOP-ONLINE",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "TEATORA",
+      "name": "SOUVENIR HUNTER S/L EVA",
+      "name_ko": "수베니어 헌터 S/L 에바포드",
+      "code": "TT-104SL-EVA",
+      "cat": "재킷",
+      "yen": 165000,
+      "kr": 2788000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "DV",
+      "ksrc": "IA",
+      "mat": "나일론 100% / 충전재 다운 90%, 페더 10%",
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "ms": [
+        [
+          "1",
+          "총장72 · 가슴67 · 화장85"
+        ],
+        [
+          "2",
+          "총장74 · 가슴68 · 화장87"
+        ],
+        [
+          "3",
+          "총장76 · 가슴70 · 화장89"
+        ],
+        [
+          "4",
+          "총장78 · 가슴72 · 화장91"
+        ],
+        [
+          "5",
+          "총장79 · 가슴74 · 화장93"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/souvenir-hunter-s-l-eva-2",
+      "urlShop": "DIVERSE CITY",
+      "it": "down",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=67713",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": false
+        },
+        {
+          "s": "2",
+          "ok": false
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        },
+        {
+          "s": "5",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "TEATORA 테아토라 EVAPOD SOUVENIR HUNTER S/L (BLACK) - TEATORA | IAMSHOP-ONLINE",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "HENDER SCHEME",
+      "name": "paper bag big",
+      "name_ko": "페이퍼 백 빅",
+      "code": "OL-RB-PPB",
+      "cat": "가방",
+      "yen": 37400,
+      "kr": 738000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "DV",
+      "ksrc": "IA",
+      "mat": "소가죽",
+      "sz": [
+        "ONE SIZE"
+      ],
+      "ms": [
+        [
+          "ONE SIZE",
+          "가로28 · 세로33 · 폭12"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/paper-bag-big-1",
+      "urlShop": "DIVERSE CITY",
+      "it": "bag",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63260",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "DARK BROWN",
+          "ok": true
+        },
+        {
+          "s": "BLACK",
+          "ok": true
+        },
+        {
+          "s": "NAVY",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "HENDER SCHEME 핸더스킴 OL-RB-PPB PAPER BAG BIG (BLACK) - HENDER SCHEME | IAMSHOP-ONLINE",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "HENDER SCHEME",
+      "name": "one side belt bag petit",
+      "name_ko": "원 사이드 벨트 백 쁘띠",
+      "code": "UR-RB-OSP",
+      "cat": "가방",
+      "yen": 31900,
+      "kr": 638000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "CC",
+      "ksrc": "IA",
+      "mat": "소가죽 (슈링크 레더)",
+      "sz": [
+        "ONE SIZE"
+      ],
+      "spSrc": "COVERCHORD",
+      "url": "https://coverchord.com/products/vhe-bg4413",
+      "urlShop": "COVERCHORD",
+      "it": "bag",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=63268",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "GREEN",
+          "ok": true
+        },
+        {
+          "s": "BLACK",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "HENDER SCHEME 핸더스킴 UR-RB-OSP ONE SIDE BELT BAG PETIT (BEIGE) - HENDER SCHEME | IAMSHOP-ONLINE",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "KAPTAIN SUNSHINE",
+      "name": "5P Zipper Front Denim Pants (Vintage Wash)",
+      "name_ko": "5P 지퍼 프론트 데님 팬츠 (빈티지 워시)",
+      "code": "KSBS109DZ",
+      "cat": "데님",
+      "yen": 46200,
+      "kr": 670000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "DV",
+      "ksrc": "IA",
+      "mat": "면 100% (13.5oz 셀비지 데님)",
+      "sz": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "ms": [
+        [
+          "28",
+          "허리78 · 인심73 · 허벅지33 · 밑단19.5"
+        ],
+        [
+          "30",
+          "허리80 · 인심74 · 허벅지34 · 밑단20"
+        ],
+        [
+          "32",
+          "허리84 · 인심75 · 허벅지35 · 밑단20"
+        ],
+        [
+          "34",
+          "허리86 · 인심76 · 허벅지36 · 밑단21"
+        ],
+        [
+          "36",
+          "허리88 · 인심78 · 허벅지37 · 밑단21"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/5p-zipper-front-denim-pantsvintage-wash-2",
+      "urlShop": "DIVERSE CITY",
+      "it": "jeans",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=49942",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "INDIGO VINTAGE WASH / 28",
+          "ok": false
+        },
+        {
+          "s": "INDIGO VINTAGE WASH / 30",
+          "ok": false
+        },
+        {
+          "s": "INDIGO VINTAGE WASH / 32",
+          "ok": true
+        },
+        {
+          "s": "INDIGO VINTAGE WASH / 34",
+          "ok": true
+        },
+        {
+          "s": "INDIGO VINTAGE WASH / 36",
+          "ok": false
+        },
+        {
+          "s": "BLACK VINTAGE WASH / 28",
+          "ok": false
+        },
+        {
+          "s": "BLACK VINTAGE WASH / 30",
+          "ok": false
+        },
+        {
+          "s": "BLACK VINTAGE WASH / 32",
+          "ok": false
+        },
+        {
+          "s": "BLACK VINTAGE WASH / 34",
+          "ok": true
+        },
+        {
+          "s": "BLACK VINTAGE WASH / 36",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "KAPTAIN SUNSHINE 5P ZIPPER FRONT DENIM PANTS (BLACK VINTAGE WASH) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "KAPTAIN SUNSHINE",
+      "name": "Cotton Silk Regular Collar Shirt",
+      "name_ko": "코튼 실크 레귤러 칼라 셔츠",
+      "code": "CC-COTTON-SILK-REGULAR-COLLAR-S",
+      "cat": "셔츠",
+      "yen": 46200,
+      "kr": 675000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "CC",
+      "ksrc": "IA",
+      "mat": "면 79%, 실크 21%",
+      "sz": [
+        "3",
+        "4"
+      ],
+      "spSrc": "COVERCHORD",
+      "url": "https://coverchord.com/products/vkp-s4501",
+      "urlShop": "COVERCHORD",
+      "it": "shirt",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64021",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "krSale": 472000,
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "MOCHA BROWN / 3",
+          "ok": true
+        },
+        {
+          "s": "MOCHA BROWN / 4",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 3",
+          "ok": false
+        },
+        {
+          "s": "NAVY / 4",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krSaleAt": "2026-12-30",
+      "krTitle": "KAPTAIN SUNSHINE 캡틴 선샤인 COTTON SILK REGULAR COLLAR SHIRT (MOCHA BROWN) - KAPTAIN SUNSHINE | IAMSHOP-ONLINE",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "YAECA",
+      "name": "Chino Trousers Wide Tapered",
+      "name_ko": "치노 트라우저 와이드 테이퍼드",
+      "code": "11062603",
+      "cat": "팬츠",
+      "yen": 29700,
+      "kr": 478000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "DV",
+      "ksrc": "IA",
+      "mat": "면 100%",
+      "sz": [
+        "30",
+        "32",
+        "34"
+      ],
+      "ms": [
+        [
+          "30",
+          "허리82 · 인심74 · 허벅지37.5 · 밑단21.5"
+        ],
+        [
+          "32",
+          "허리84 · 인심76 · 허벅지38.5 · 밑단23"
+        ],
+        [
+          "34",
+          "허리88 · 인심78 · 허벅지39.5"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/チノパンツ-ワイドテーパード-1",
+      "urlShop": "DIVERSE CITY",
+      "it": "trousers",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=67707",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "CHARCOAL / 30",
+          "ok": false
+        },
+        {
+          "s": "CHARCOAL / 32",
+          "ok": true
+        },
+        {
+          "s": "CHARCOAL / 34",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 30",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 32",
+          "ok": true
+        },
+        {
+          "s": "KHAKI / 34",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "YAECA 야에카 CHINO TROUSERS WIDE TAPERED (KHAKI) - YAECA | IAMSHOP-ONLINE",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Selvage Denim Five Pocket Wide Straight Pants (Lt. Fade)",
+      "name_ko": "셀비지 데님 5포켓 와이드 스트레이트 팬츠 (라이트 페이드)",
+      "code": "GU261-40059LB",
+      "cat": "데님",
+      "yen": 37400,
+      "kr": 488000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "jsrc": "DV",
+      "ksrc": "SS",
+      "mat": "면 100% (13.75oz 셀비지 데님)",
+      "sz": [
+        "1",
+        "2",
+        "3"
+      ],
+      "ms": [
+        [
+          "1",
+          "허리78 · 인심69.5 · 허벅지33 · 밑단24"
+        ],
+        [
+          "2",
+          "허리80 · 인심71.5 · 허벅지34 · 밑단25"
+        ],
+        [
+          "3",
+          "허리86 · 인심75 · 허벅지35 · 밑단25"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/selvage-denim-five-pocket-wide-straight-pantslt-fade-3",
+      "urlShop": "DIVERSE CITY",
+      "it": "jeans",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26440",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK LIGHT FADE / 1",
+          "ok": false
+        },
+        {
+          "s": "BLACK LIGHT FADE / 2",
+          "ok": true
+        },
+        {
+          "s": "BLACK LIGHT FADE / 3",
+          "ok": false
+        },
+        {
+          "s": "INDIGO LIGHT FADE / 1",
+          "ok": false
+        },
+        {
+          "s": "INDIGO LIGHT FADE / 2",
+          "ok": false
+        },
+        {
+          "s": "INDIGO LIGHT FADE / 3",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "SELVAGE DENIM FIVE POCKET WIDE STRAIGHT PANTS (INDIGO LIGHT FADE)",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "GRAPHPAPER",
+      "name": "Blankof for GP Extra Small Crescent Bag",
+      "name_ko": "블랭코브 엑스트라 스몰 크레센트 백",
+      "code": "GU263-90514",
+      "cat": "가방",
+      "yen": 26400,
+      "kr": 258000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "jsrc": "DV",
+      "ksrc": "SS",
+      "mat": "나일론 100%",
+      "sz": [
+        "ONE SIZE"
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/blankof-for-gp-extra-small-crescent-bag-1",
+      "urlShop": "DIVERSE CITY",
+      "it": "bag",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27374",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK",
+          "ok": true
+        },
+        {
+          "s": "BROWN",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLANKOF FOR GP EXTRA SMALL CRESCENT BAG (BLACK)",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "AURALEE",
+      "name": "GARMENT-DYED FINX CHINO PANTS (WOMEN’S)",
+      "name_ko": "가먼트 다이드 핑크스 치노 팬츠 (여성용)",
+      "code": "CC-GARMENT-DYED-FINX-CHINO-PANT",
+      "cat": "팬츠",
+      "yen": 46200,
+      "kr": 648000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "jsrc": "CC",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "sz": [
+        "0",
+        "1"
+      ],
+      "ms": [
+        [
+          "0",
+          "허리71 · 인심73.5 · 밑단22.5"
+        ],
+        [
+          "1",
+          "허리75 · 인심75 · 밑단23"
+        ]
+      ],
+      "spSrc": "COVERCHORD",
+      "url": "https://coverchord.com/products/vrlw-p4506",
+      "urlShop": "COVERCHORD",
+      "it": "trousers",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27751",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "krSale": 453600,
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "LIGHT BEIGE / 0",
+          "ok": false
+        },
+        {
+          "s": "LIGHT BEIGE / 1",
+          "ok": true
+        },
+        {
+          "s": "BLACK / 0",
+          "ok": false
+        },
+        {
+          "s": "BLACK / 1",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krSaleAt": "2026-12-30",
+      "krTitle": "GARMENT-DYED FINX CHINO PANTS (LIGHT BEIGE)",
       "jpFrom": "2026-12-30",
       "krFrom": "2026-12-30"
     }
