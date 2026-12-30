@@ -43563,69 +43563,6 @@
       ],
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "GOLD / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "GOLD / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "GOLD / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "BROWN / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "BROWN / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "BROWN / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "D.RED / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "D.RED / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "D.RED / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GREEN / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GREEN / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GREEN / L(27-29cm)",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "ksrc": "SS",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25740",
@@ -43633,7 +43570,6 @@
       "checkedAt": "2026-12-30",
       "mat": "면 85%, 나일론 13%, 폴리에스터 1%, 폴리우레탄 1%",
       "it": "socks",
-      "jpFrom": "2026-12-28",
       "krFrom": "2026-12-28",
       "rkt": {
         "code": "<a href=\"https://hb.afl.rakuten.co.jp/ichiba/5bae1fd7.23c20c25.5bae1fd8.e6d5e271/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaigochi%2F20065%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjQwMHg0MDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\"><img src=\"https://hbb.afl.rakuten.co.jp/hgb/5bae1fd7.23c20c25.5bae1fd8.e6d5e271/?me_id=1311075&item_id=10006844&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fdaigochi%2Fcabinet%2Fgoods5%2F20065_r1.jpg%3F_ex%3D400x400&s=400x400&t=pict\" border=\"0\" style=\"margin:2px\" alt=\"\" title=\"\"></a>",
@@ -43660,213 +43596,6 @@
       ],
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "D.YELLOW / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "D.YELLOW / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "D.YELLOW / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "FOREST GREEN / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "FOREST GREEN / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "FOREST GREEN / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "D.RED / S(23-25cm)",
-          "ok": false
-        },
-        {
-          "s": "D.RED / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "D.RED / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "D.BROWN / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "D.BROWN / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "D.BROWN / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "FADED BLUE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "FADED BLUE / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "FADED BLUE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "SAGE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "SAGE / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "SAGE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "RAW BEIGE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "RAW BEIGE / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "RAW BEIGE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "D.NAVY / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "D.NAVY / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "D.NAVY / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GRAY / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GRAY / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GRAY / L(27-29cm)",
-          "ok": false
-        },
-        {
-          "s": "L.ORANGE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "L.ORANGE / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "L.ORANGE / L(27-29cm)",
-          "ok": false
-        },
-        {
-          "s": "RAW WHITE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "RAW WHITE / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "RAW WHITE / L(27-29cm)",
-          "ok": false
-        },
-        {
-          "s": "L.OLIVE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "L.OLIVE / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "L.OLIVE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "DULL BLUE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "DULL BLUE / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "DULL BLUE / L(27-29cm)",
-          "ok": false
-        },
-        {
-          "s": "SEA GREEN / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "SEA GREEN / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "SEA GREEN / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "MUSTARD / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "MUSTARD / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "MUSTARD / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "STEEL BLUE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "STEEL BLUE / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "STEEL BLUE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "BLACK / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "BLACK / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "BLACK / L(27-29cm)",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "ksrc": "SS",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23804",
@@ -43874,7 +43603,6 @@
       "checkedAt": "2026-12-30",
       "mat": "면 94%, 폴리에스터 4%, 폴리우레탄 2%",
       "it": "socks",
-      "jpFrom": "2026-12-28",
       "krFrom": "2026-12-28",
       "rkt": {
         "code": "<a href=\"https://hb.afl.rakuten.co.jp/ichiba/5bae2154.889375cf.5bae2155.dfdb16b6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmoonloid%2Fr1110-l%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjQwMHg0MDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\"><img src=\"https://hbb.afl.rakuten.co.jp/hgb/5bae2154.889375cf.5bae2155.dfdb16b6/?me_id=1299133&item_id=10006528&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmoonloid%2Fcabinet%2F2608%2Fr1110-ar.jpg%3F_ex%3D400x400&s=400x400&t=pict\" border=\"0\" style=\"margin:2px\" alt=\"\" title=\"\"></a>",
@@ -43901,117 +43629,6 @@
       ],
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "L.BLUE / S(23-25cm)",
-          "ok": false
-        },
-        {
-          "s": "L.BLUE / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "L.BLUE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "SALMON / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "SALMON / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "SALMON / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "BEIGE / S(23-25cm)",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "BLACK / S(23-25cm)",
-          "ok": false
-        },
-        {
-          "s": "BLACK / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "BLACK / L(27-29cm)",
-          "ok": false
-        },
-        {
-          "s": "L.GRAY / S(23-25cm)",
-          "ok": false
-        },
-        {
-          "s": "L.GRAY / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "L.GRAY / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY / S(23-25cm)",
-          "ok": false
-        },
-        {
-          "s": "NAVY / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "NAVY / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "IVORY / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "IVORY / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "IVORY / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / L(27-29cm)",
-          "ok": false
-        },
-        {
-          "s": "YELLOW / S(23-25cm)",
-          "ok": false
-        },
-        {
-          "s": "YELLOW / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "YELLOW / L(27-29cm)",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "ksrc": "SS",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25742",
@@ -44019,7 +43636,6 @@
       "checkedAt": "2026-12-30",
       "mat": "면 86%, 폴리에스터 7%, 나일론 6%, 폴리우레탄 1%",
       "it": "socks",
-      "jpFrom": "2026-12-28",
       "krFrom": "2026-12-28",
       "rkt": {
         "code": "<a href=\"https://hb.afl.rakuten.co.jp/ichiba/5bae1fd7.23c20c25.5bae1fd8.e6d5e271/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaigochi%2F19410%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjQwMHg0MDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\"><img src=\"https://hbb.afl.rakuten.co.jp/hgb/5bae1fd7.23c20c25.5bae1fd8.e6d5e271/?me_id=1311075&item_id=10006105&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fdaigochi%2Fcabinet%2Facce4%2F19410_r1.jpg%3F_ex%3D400x400&s=400x400&t=pict\" border=\"0\" style=\"margin:2px\" alt=\"\" title=\"\"></a>",
@@ -44046,189 +43662,6 @@
       ],
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "GREEN/CHARCOAL / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "GREEN/CHARCOAL / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "GREEN/CHARCOAL / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY BLUE/NW GREEN / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY BLUE/NW GREEN / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY BLUE/NW GREEN / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "BORDEAUX / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "BORDEAUX / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "BORDEAUX / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "BORDEAUX/YELLOW / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "BORDEAUX/YELLOW / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "BORDEAUX/YELLOW / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "BROWN / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "BROWN / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "BROWN / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "YELLOW/PURPLE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "YELLOW/PURPLE / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "YELLOW/PURPLE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "BLACK / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "BLACK / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "BLACK / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "ECRU / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "ECRU / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "ECRU / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY/D.RED / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY/D.RED / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "NAVY/D.RED / L(27-29cm)",
-          "ok": false
-        },
-        {
-          "s": "D.GREEN / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GREEN / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GREEN / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "BLUE/ORANGE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "BLUE/ORANGE / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "BLUE/ORANGE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GREEN/YELLOW / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GREEN/YELLOW / M(25-27cm)",
-          "ok": true
-        },
-        {
-          "s": "D.GREEN/YELLOW / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "CHILI RED/BLUE / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "CHILI RED/BLUE / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "CHILI RED/BLUE / L(27-29cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY/YELLOW / S(23-25cm)",
-          "ok": true
-        },
-        {
-          "s": "NAVY/YELLOW / M(25-27cm)",
-          "ok": false
-        },
-        {
-          "s": "NAVY/YELLOW / L(27-29cm)",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "ksrc": "SS",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=23801",
@@ -44236,7 +43669,6 @@
       "checkedAt": "2026-12-30",
       "mat": "면 73%, 아크릴 12%, 폴리에스터 12%, 폴리우레탄 3%",
       "it": "socks",
-      "jpFrom": "2026-12-28",
       "krFrom": "2026-12-28",
       "rkt": {
         "code": "<a href=\"https://hb.afl.rakuten.co.jp/ichiba/5bae2416.bc593794.5bae2417.78a51aae/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frococostore%2F12677%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjQwMHg0MDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\"><img src=\"https://hbb.afl.rakuten.co.jp/hgb/5bae2416.bc593794.5bae2417.78a51aae/?me_id=1232189&item_id=10024191&pc=https%3A%2F%2Fimage.rakuten.co.jp%2Frococostore%2Fcabinet%2Facce14%2F12677_5b1.jpg%3F_ex%3D400x400&s=400x400&t=pict\" border=\"0\" style=\"margin:2px\" alt=\"\" title=\"\"></a>",
@@ -44261,33 +43693,6 @@
       ],
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "GRAYGE",
-          "ok": true
-        },
-        {
-          "s": "D.PINK",
-          "ok": true
-        },
-        {
-          "s": "L.YELLOW",
-          "ok": true
-        },
-        {
-          "s": "VINTAGE GOLD",
-          "ok": true
-        },
-        {
-          "s": "SMOKE BLUE",
-          "ok": true
-        },
-        {
-          "s": "D.GRAY",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30",
       "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "ksrc": "SS",
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25735",
@@ -44302,7 +43707,6 @@
         ]
       ],
       "spSrc": "로토토 공식몰",
-      "jpFrom": "2026-12-28",
       "krFrom": "2026-12-28"
     },
     {
@@ -55256,32 +54660,7 @@
       "krSale": 352000,
       "krSaleAt": "2026-12-30",
       "krTitle": "ANATOMICA Olive 1918 A Breeches | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpSale": 24200,
-      "jpStock": [
-        {
-          "s": "28",
-          "ok": true
-        },
-        {
-          "s": "30",
-          "ok": true
-        },
-        {
-          "s": "32",
-          "ok": false
-        },
-        {
-          "s": "34",
-          "ok": false
-        },
-        {
-          "s": "36",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55313,35 +54692,7 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krTitle": "ANATOMICA 530-592-35 Sweat Pants Grey | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "ONE",
-          "ok": true
-        },
-        {
-          "s": "XS",
-          "ok": true
-        },
-        {
-          "s": "S",
-          "ok": true
-        },
-        {
-          "s": "M",
-          "ok": true
-        },
-        {
-          "s": "L",
-          "ok": false
-        },
-        {
-          "s": "XL",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55376,47 +54727,7 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krTitle": "ANATOMICA 618 Marilyn Indigo One Wash | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "22",
-          "ok": true
-        },
-        {
-          "s": "23",
-          "ok": false
-        },
-        {
-          "s": "24",
-          "ok": true
-        },
-        {
-          "s": "25",
-          "ok": true
-        },
-        {
-          "s": "26",
-          "ok": true
-        },
-        {
-          "s": "27",
-          "ok": true
-        },
-        {
-          "s": "28",
-          "ok": true
-        },
-        {
-          "s": "29",
-          "ok": true
-        },
-        {
-          "s": "30",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55450,36 +54761,7 @@
       "krSale": 339000,
       "krSaleAt": "2026-12-30",
       "krTitle": "ANATOMICA 530-601-24 EZO Shirt Black | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpSale": 30800,
-      "jpStock": [
-        {
-          "s": "XS",
-          "ok": true
-        },
-        {
-          "s": "S",
-          "ok": true
-        },
-        {
-          "s": "M",
-          "ok": true
-        },
-        {
-          "s": "L",
-          "ok": true
-        },
-        {
-          "s": "XL",
-          "ok": false
-        },
-        {
-          "s": "XXL",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55506,19 +54788,7 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krTitle": "ANATOMICA 530-522-34 Six Petal Flower Satin Scarf Red | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "RED",
-          "ok": true
-        },
-        {
-          "s": "IK BLUE",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55545,15 +54815,7 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krTitle": "ANATOMICA 530-592-46 Sand Beige Merch Bag VTG GTX | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "SAND",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55586,32 +54848,7 @@
       "krSale": 1386000,
       "krSaleAt": "2026-12-30",
       "krTitle": "ANATOMICA 530-592-04 Navy Pea Coat 2024 | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpSale": 130900,
-      "jpStock": [
-        {
-          "s": "36",
-          "ok": true
-        },
-        {
-          "s": "38",
-          "ok": false
-        },
-        {
-          "s": "40",
-          "ok": true
-        },
-        {
-          "s": "42",
-          "ok": true
-        },
-        {
-          "s": "44",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55642,24 +54879,7 @@
       "krSale": 352000,
       "krSaleAt": "2026-12-30",
       "krTitle": "ANATOMICA Navy Trim Fit Pants Ⅲ Wool Serge | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpSale": 33880,
-      "jpStock": [
-        {
-          "s": "28",
-          "ok": true
-        },
-        {
-          "s": "29",
-          "ok": true
-        },
-        {
-          "s": "37",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55696,48 +54916,7 @@
       "krSale": 352000,
       "krSaleAt": "2026-12-30",
       "krTitle": "ANATOMICA Brown Trim Fit Pants Ⅲ Wool Flannel | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpSale": 33880,
-      "jpStock": [
-        {
-          "s": "28",
-          "ok": true
-        },
-        {
-          "s": "29",
-          "ok": true
-        },
-        {
-          "s": "30",
-          "ok": true
-        },
-        {
-          "s": "31",
-          "ok": false
-        },
-        {
-          "s": "32",
-          "ok": true
-        },
-        {
-          "s": "33",
-          "ok": true
-        },
-        {
-          "s": "34",
-          "ok": false
-        },
-        {
-          "s": "35",
-          "ok": true
-        },
-        {
-          "s": "36",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55764,15 +54943,7 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krTitle": "ANATOMICA 530-582-43 Sand Beige Helmet Bag VTG GTX BSC45 | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "SAND",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55806,43 +54977,7 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krTitle": "ANATOMICA 618 Marilyn II Indigo One Wash | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "23",
-          "ok": false
-        },
-        {
-          "s": "24",
-          "ok": true
-        },
-        {
-          "s": "25",
-          "ok": true
-        },
-        {
-          "s": "26",
-          "ok": true
-        },
-        {
-          "s": "27",
-          "ok": true
-        },
-        {
-          "s": "28",
-          "ok": false
-        },
-        {
-          "s": "29",
-          "ok": true
-        },
-        {
-          "s": "30",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55878,43 +55013,7 @@
       "krSale": 302000,
       "krSaleAt": "2026-12-30",
       "krTitle": "ANATOMICA 531-601-02 618 Marilyn II Used Wash Indigo | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "23",
-          "ok": true
-        },
-        {
-          "s": "24",
-          "ok": true
-        },
-        {
-          "s": "25",
-          "ok": false
-        },
-        {
-          "s": "26",
-          "ok": false
-        },
-        {
-          "s": "27",
-          "ok": false
-        },
-        {
-          "s": "28",
-          "ok": true
-        },
-        {
-          "s": "29",
-          "ok": false
-        },
-        {
-          "s": "30",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "ANATOMICA",
@@ -55947,31 +55046,7 @@
       "krSale": 286000,
       "krSaleAt": "2026-12-30",
       "krTitle": "ANATOMICA 530-611-09 Harrison Shirt Chambray Indigo Non Wash | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "XS",
-          "ok": true
-        },
-        {
-          "s": "S",
-          "ok": false
-        },
-        {
-          "s": "M",
-          "ok": false
-        },
-        {
-          "s": "L",
-          "ok": false
-        },
-        {
-          "s": "XL",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "BIG YANK",
@@ -56003,35 +55078,7 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krTitle": "BIG YANK 600-000-02 1935 Original Chambray Natural | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "14H",
-          "ok": false
-        },
-        {
-          "s": "15",
-          "ok": false
-        },
-        {
-          "s": "15H",
-          "ok": true
-        },
-        {
-          "s": "16",
-          "ok": false
-        },
-        {
-          "s": "16H",
-          "ok": true
-        },
-        {
-          "s": "17",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "BIG YANK",
@@ -56063,35 +55110,7 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krTitle": "BIG YANK Indigo 1935 Original Chambray Shirt | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "14H",
-          "ok": false
-        },
-        {
-          "s": "15",
-          "ok": true
-        },
-        {
-          "s": "15H",
-          "ok": false
-        },
-        {
-          "s": "16",
-          "ok": true
-        },
-        {
-          "s": "16H",
-          "ok": true
-        },
-        {
-          "s": "17",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56118,7 +55137,6 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krTitle": "POST OVERALLS 4211 PLB Plywood Cow Leather Wallet Black | 모드맨",
-      "jpFrom": "2026-12-30",
       "krFrom": "2026-12-30"
     },
     {
@@ -56151,27 +55169,7 @@
       "krSale": 307000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3327S-MH5 Sweetbear Short Mini HBT Sage | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": true
-        },
-        {
-          "s": "M",
-          "ok": true
-        },
-        {
-          "s": "L",
-          "ok": true
-        },
-        {
-          "s": "XL",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56203,27 +55201,7 @@
       "krSale": 307000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3327S-MH4 Sweetbear Short Mini HBT Natural | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": true
-        },
-        {
-          "s": "M",
-          "ok": false
-        },
-        {
-          "s": "L",
-          "ok": false
-        },
-        {
-          "s": "XL",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56255,27 +55233,7 @@
       "krSale": 286000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3231-HBW Fever 2 S/S High Count Broadcloth White | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": false
-        },
-        {
-          "s": "M",
-          "ok": false
-        },
-        {
-          "s": "L",
-          "ok": true
-        },
-        {
-          "s": "XL",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56307,27 +55265,7 @@
       "krSale": 734000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3128 OK 1930 Basket Tweed Ecru | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": true
-        },
-        {
-          "s": "M",
-          "ok": false
-        },
-        {
-          "s": "L",
-          "ok": false
-        },
-        {
-          "s": "XL",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56359,27 +55297,7 @@
       "krSale": 295000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3322S Stone Medium Weight Poplin Town & Country Shorts | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": false
-        },
-        {
-          "s": "M",
-          "ok": true
-        },
-        {
-          "s": "L",
-          "ok": false
-        },
-        {
-          "s": "XL",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56411,27 +55329,7 @@
       "krSale": 356000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3325 546 Flare-R2 12oz Denim Indigo Deep | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": false
-        },
-        {
-          "s": "M",
-          "ok": false
-        },
-        {
-          "s": "L",
-          "ok": true
-        },
-        {
-          "s": "XL",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56463,27 +55361,7 @@
       "krSale": 274000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 2323E Indigo Medium Weight Chambray E-Z DEE's Shorts | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": false
-        },
-        {
-          "s": "M",
-          "ok": true
-        },
-        {
-          "s": "L",
-          "ok": true
-        },
-        {
-          "s": "XL",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56515,27 +55393,7 @@
       "krSale": 274000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3313S Charcoal Vintage Twill E-Z ARMY-NAVY Shorts 2 | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": false
-        },
-        {
-          "s": "M",
-          "ok": true
-        },
-        {
-          "s": "L",
-          "ok": false
-        },
-        {
-          "s": "XL",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56567,27 +55425,7 @@
       "krSale": 507000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 1123R2 Indigo Medium Weight Chambray BDU R2 | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": false
-        },
-        {
-          "s": "M",
-          "ok": true
-        },
-        {
-          "s": "L",
-          "ok": false
-        },
-        {
-          "s": "XL",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56619,27 +55457,7 @@
       "krSale": 304000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3222 Blue Feather Chambray Town & Country 2 | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": false
-        },
-        {
-          "s": "M",
-          "ok": false
-        },
-        {
-          "s": "L",
-          "ok": false
-        },
-        {
-          "s": "XL",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56671,27 +55489,7 @@
       "krSale": 251000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3308S Indigo E-Z WALKABOUT Shorts | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": true
-        },
-        {
-          "s": "M",
-          "ok": true
-        },
-        {
-          "s": "L",
-          "ok": true
-        },
-        {
-          "s": "XL",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "POST OVERALLS",
@@ -56723,27 +55521,7 @@
       "krSale": 271000,
       "krSaleAt": "2026-12-30",
       "krTitle": "POST OVERALLS 3220L Indigo Neutra 5 LLC L/S Shirts | 모드맨",
-      "jpFrom": "2026-12-30",
-      "krFrom": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "S",
-          "ok": true
-        },
-        {
-          "s": "M",
-          "ok": true
-        },
-        {
-          "s": "L",
-          "ok": true
-        },
-        {
-          "s": "XL",
-          "ok": true
-        }
-      ],
-      "jpStockAt": "2026-12-30"
+      "krFrom": "2026-12-30"
     },
     {
       "brand": "WORKADAY",
