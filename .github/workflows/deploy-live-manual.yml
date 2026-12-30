@@ -31,6 +31,17 @@ jobs:
           git fetch origin dev
           git merge-base --is-ancestor "$GITHUB_SHA" origin/dev || { echo "이 커밋은 dev에 없어서 배포하지 않습니다."; exit 1; }
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Draw share images
+        continue-on-error: true   # 그림을 못 그려도 배포는 계속한다. 없는 그림은 공통 그림(og.png)으로 보인다
+        run: |
+          python3 -m pip install --quiet pillow==12.0.0
+          python3 scripts/share_cards.py
+
       - name: Deploy to Firebase live
         id: deploy
         uses: FirebaseExtended/action-hosting-deploy@v0

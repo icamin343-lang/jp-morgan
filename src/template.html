@@ -4711,6 +4711,7 @@ var POSTS = [];
 var BANNERS = [];
 /* Google Analytics 4 측정 ID (G-XXXXXXXXXX 입력 시 메인 + 579개 정적 SEO 페이지에 자동 적용) */
 var GA_ID = 'G-29FQRFHKSS';
+if (location.hostname !== 'kirakira-jp.shop') GA_ID = ''; /* 미리보기와 점검용 주소의 방문은 통계에 넣지 않는다 */
 (function(){
   if (!GA_ID) return;
   var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID); document.head.appendChild(s);
@@ -4726,6 +4727,30 @@ function bootJP(){
 var RATE = FX.rate, app = document.getElementById('app');
 var fmt = function(n){ return Math.round(n).toLocaleString('ko-KR'); };
 var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+/* 밖으로 나가는 클릭 측정: 일본 판매처(click_jp_shop) · 한국 판매처(click_kr_shop) · 구글 지도(click_map) */
+var OUT_JP = null;
+function hostOf(u){ try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } }
+function outKind(url){
+  var h = hostOf(url);
+  if (h === 'google.com' && /\/maps\//.test(url)) return 'click_map';
+  if (/^(kream\.co\.kr|search\.shopping\.naver\.com|musinsa\.com)$/.test(h)) return 'click_kr_shop';
+  if (!OUT_JP) {
+    OUT_JP = {};
+    PJ.items.forEach(function(d){
+      if (d.krUrl) OUT_JP[hostOf(d.krUrl)] = 'click_kr_shop';
+      [d.url, d.phu, d.od && d.od.u].forEach(function(u){ if (u && !OUT_JP[hostOf(u)]) OUT_JP[hostOf(u)] = 'click_jp_shop'; });
+    });
+  }
+  return h && OUT_JP[h] || '';
+}
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a[href^="http"]'); if (!a) return;
+  var kind = outKind(a.href); if (!kind) return;
+  var d = pathItemId() != null ? ALL[pathItemId()] : null, p = {shop: hostOf(a.href)};
+  if (d) { p.item_id = String(d.id); p.brand = d.brand; }
+  if (kind === 'click_map') p.map_type = /\/maps\/dir\//.test(a.href) ? 'route' : 'place';
+  track(kind, p);
+}, true);
 function josa(word, pair){
   var s = String(word || '').trim();
   var parts = String(pair || '을/를').split('/');
@@ -7736,6 +7761,7 @@ function toggleCart(id){
   if (i >= 0) CART.splice(i, 1); else CART.push(k);
   UNDO = null; saveCart();
   var on = CART.indexOf(k) >= 0;
+  if (on) track('list_add', {items: 1, item_id: String(d.id), brand: d.brand});
   app.querySelectorAll('[data-cart="' + id + '"]').forEach(function(b){
     b.classList.toggle('on', on);
     cartTxt(b, on);

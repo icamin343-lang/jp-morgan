@@ -18,7 +18,7 @@ import shutil
 import struct
 import sys
 import urllib.parse
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -31,6 +31,7 @@ SITE_URL = "https://kirakira-jp.shop"
 MOVE_SCRIPT = (
     "<script>(function(){var h=location.hostname;if(h!=='kirakira-3f0c2.web.app'&&h!=='kirakira-3f0c2.firebaseapp.com')return;var n='https://kirakira-jp.shop';fetch(n+'/robots.txt',{mode:'no-cors',cache:'no-store'}).then(function(){location.replace(n+location.pathname+location.search+location.hash)}).catch(function(){})})();</script>"
 )
+CARD_DESIGN = "1"  # 공유 그림의 모양(scripts/share_cards.py)을 바꾸면 이 숫자를 올린다
 GOOGLE_VERIFY = "cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc"
 IMG_EXTS = {"svg", "png", "webp", "jpg", "jpeg"}
 
@@ -503,6 +504,39 @@ def kr_color(it: dict) -> str:
     return m.group(1) if m else ""
 
 
+def about_won(n: float) -> str:
+    """공유 그림에 쓰는 어림값. 환율이 조금 움직여도 그림과 화면이 크게 어긋나지 않게 10만 원부터는 만 원 단위로 적는다."""
+    n = js_round(n)
+    if n >= 100000:
+        return f"약 {js_round(n / 10000):,}만 원"
+    return f"약 {js_round(n / 1000) * 1000:,}원"
+
+
+def share_card(it: dict, cv: dict, bko: str, today: str, updated: str) -> dict:
+    """공유 그림(scripts/share_cards.py)에 들어갈 글. 싸다는 판정은 화면(template.html priceSide)과 같은 기준."""
+    card = {"brand": bko, "name": title_of(it), "lead": "한국가와 일본가", "big": "바로 비교하기", "rows": [], "note": ""}
+    if not cv["jp"] or it.get("jpGone") is True:
+        return card
+    small = it["yen"] < 5500  # 이 상품만으로는 면세 조건이 안 된다
+    sub_txt = "합산 면세 시" if small else "면세 환급 후 + 관세" if cv["duty"] else "면세 환급 후"
+    card["note"] = sub_txt + (" · 온라인 품절" if it.get("jpSoldOut") is True else "")
+    if not cv["both"]:
+        card.update(lead="일본에서 사면", big=about_won(cv["jpc"]), rows=[["일본 매장가", f"¥{it['yen']:,}"]])
+        return card
+    if not is_fair(it, cv, today, updated):
+        card["note"] = ""
+        return card  # 오래된 한국가로 절약액을 알리지 않는다
+    card["rows"] = [["한국", f"{fmt_won(cv['krb'])}원"], ["일본", about_won(cv["jpc"])]]
+    gap = abs(cv["save"])
+    if gap < 5000 or gap * 100 < cv["krb"] * 3:
+        card.update(lead="한국과 일본", big="가격이 비슷해요")
+    elif cv["save"] > 0:
+        card.update(lead="함께 사서 면세받으면" if small else "일본에서 사면", big=f"{about_won(gap)} 절약")
+    else:
+        card.update(lead="한국에서 사면", big=f"{about_won(gap)} 절약")
+    return card
+
+
 def item_spa_shell(
     title: str,
     desc: str,
@@ -825,6 +859,9 @@ def generate_seo_pages(
         (out_dir / "index.html").write_text(b_html, encoding="utf-8")
         sitemap_urls.append((burl, fx_date, "0.8"))
 
+    cards: list[dict] = []
+    today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
+
     # 2) 536개 상품 페이지 (/p/{id}/)
     for idx, it in enumerate(items):
         bkey = it["brand"]
@@ -1064,7 +1101,10 @@ def generate_seo_pages(
                 + (f'<section style="margin-top:24px"><h2 style="font-size:18px">같은 브랜드 다른 상품</h2><ul>{sib_links}</ul></section>' if sib_links else "")
                 + "</article></div>"
             )
-            page_html = item_spa_shell(title, desc, purl, ld, ssr_body, spa_ctx)
+            card = share_card(it, cv, bko, today, updated)
+            cards.append(card)
+            ver = hashlib.sha256((CARD_DESIGN + json.dumps(card, ensure_ascii=False)).encode()).hexdigest()[:8]
+            page_html = item_spa_shell(title, desc, purl, ld, ssr_body, spa_ctx, og_image=f"og/p/{idx}.png?v={ver}")
         else:
             page_html = seo_shell(title, desc, purl, ld, body, ga_id, fx=fx, pj=pj)
 
@@ -1072,6 +1112,8 @@ def generate_seo_pages(
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "index.html").write_text(page_html, encoding="utf-8")
         sitemap_urls.append((purl, fx_date, "0.7"))
+    if cards:
+        (SITE_DIR / "og-cards.json").write_text("[\n" + ",\n".join(json.dumps(c, ensure_ascii=False) for c in cards) + "\n]\n", encoding="utf-8")
 
     return sitemap_urls
 

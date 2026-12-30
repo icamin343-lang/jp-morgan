@@ -230,6 +230,13 @@ save = krb − jpc,   pct = save / krb
 - 링크를 보낼 때 나오는 그림은 `site/og.png`(1200×630, 검정 바탕 + 문구 + 물결·쇼핑백 문양). 문양 원본은 `src/og/emblem.svg`, 인스타그램용 가운데 배치 그림은 `src/og/share-b.png`.
 - 그림에 상품 수·주소를 넣지 않는다(옛 숫자와 옛 주소가 남아 있던 원인). 그림을 바꾸면 `template.html`·`build.py` 의 `og.png?v=` 숫자를 함께 올린다.
 
+### 12/30 상품별 공유 그림과 클릭 측정 (feat/share-card-1230)
+- 상품 링크(`/p/N/`)를 보내면 상품마다 다른 그림이 나온다. 글은 `build.py` 의 `share_card` 가 정해 `site/og-cards.json` 에 쓰고, 그림은 `scripts/share_cards.py`(Pillow 필요)가 `site/og/p/N.png` 로 그린다. **상품 사진은 쓰지 않는다**(판매처 허락 전).
+- 그림은 저장소에 넣지 않는다(`.gitignore`). 배포하는 세 워크플로가 배포 직전에 그린다. 그리기에 실패해도 배포는 계속되고 `firebase.json` 의 `rewrites` 가 `og.png` 를 대신 보여 준다. 새 배포 워크플로를 만들면 「Draw share images」 단계를 함께 넣는다.
+- 금액은 어림값(10만 원부터 만 원 단위)이다. 한국가가 오래됐거나 일본 판매 페이지가 없어진 상품은 금액을 넣지 않는다. 주소의 `?v=` 는 글이 바뀌면 저절로 바뀐다. 그림 모양을 바꾸면 `CARD_DESIGN` 숫자를 올린다.
+- 통계(GA4)는 `kirakira-jp.shop` 에서만 모은다. 미리보기 방문은 들어가지 않는다. 이벤트: `click_jp_shop`(일본 판매처), `click_kr_shop`(KREAM·네이버쇼핑·무신사·한국 판매처), `click_map`(구글 지도), `list_add`(담기).
+- 글꼴: `src/og/font` 의 Pretendard(SIL OFL 1.1, `LICENSE.txt` 함께 둔다).
+
 ### 12/30 머리줄 로고를 문양으로 (feat/emblem-logo-1230, 운영자 결정)
 - 머리줄 로고는 물결·쇼핑백 문양 `site/img/brand/emblem.svg`(클래스 `lge`, 휴대폰 40px·컴퓨터 52px). `template.html` 과 `build.py` 의 `seo_shell`(404) 두 곳이 같아야 한다. KIRAKIRA 글자는 바닥글·인트로·공유 이미지에 남긴다(이름을 알리는 자리라 빼지 않는다).
 - 크기마다 그림이 다르다: 큰 자리 = 파도·구름이 있는 문양, 앱 아이콘 `icon-192/512.png` = 테두리+쇼핑백+물결, 탭 `icon-96.png` = 쇼핑백만. 작은 자리에 큰 문양을 쓰면 뭉개진다. 그림을 바꾸면 주소의 `?v=` 도 올린다.

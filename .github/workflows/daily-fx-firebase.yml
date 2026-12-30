@@ -65,6 +65,13 @@ jobs:
           git commit -m "chore: 환율 자동 갱신 — 100엔 = ${{ steps.fx.outputs.rate }}원 (${{ steps.fx.outputs.date }})"
           git push origin dev
 
+      - name: Draw share images
+        if: steps.fx.outputs.changed == 'true' || inputs.force_deploy == true
+        continue-on-error: true   # 그림을 못 그려도 배포는 계속한다. 없는 그림은 공통 그림(og.png)으로 보인다
+        run: |
+          python3 -m pip install --quiet pillow==12.0.0
+          python3 scripts/share_cards.py
+
       - name: Deploy to Firebase Hosting (kirakira-3f0c2)
         id: deploy
         if: steps.fx.outputs.changed == 'true' || inputs.force_deploy == true

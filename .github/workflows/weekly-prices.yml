@@ -84,6 +84,13 @@ jobs:
           fi
           echo "done=true" >> "$GITHUB_OUTPUT"
 
+      - name: Draw share images
+        if: steps.commit.outputs.done == 'true'
+        continue-on-error: true   # 그림을 못 그려도 배포는 계속한다. 없는 그림은 공통 그림(og.png)으로 보인다
+        run: |
+          python3 -m pip install --quiet pillow==12.0.0
+          python3 scripts/share_cards.py
+
       - name: Deploy to Firebase Hosting (live)
         if: steps.commit.outputs.done == 'true'
         uses: FirebaseExtended/action-hosting-deploy@v0
