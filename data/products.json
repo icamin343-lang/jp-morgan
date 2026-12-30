@@ -51566,55 +51566,20 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "Bordeaux / 38",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "Bordeaux / 40",
+          "s": "40",
           "ok": true
         },
         {
-          "s": "Bordeaux / 42",
-          "ok": true
-        },
-        {
-          "s": "Olv / 38",
-          "ok": true
-        },
-        {
-          "s": "Olv / 40",
+          "s": "42",
           "ok": false
-        },
-        {
-          "s": "Olv / 42",
-          "ok": true
-        },
-        {
-          "s": "Egg plant / 38",
-          "ok": true
-        },
-        {
-          "s": "Egg plant / 40",
-          "ok": true
-        },
-        {
-          "s": "Egg plant / 42",
-          "ok": false
-        },
-        {
-          "s": "Blk / 38",
-          "ok": true
-        },
-        {
-          "s": "Blk / 40",
-          "ok": true
-        },
-        {
-          "s": "Blk / 42",
-          "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "Egg plant"
     },
     {
       "brand": "FULLCOUNT",
@@ -52071,83 +52036,36 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "O.D / 28",
+          "s": "28",
           "ok": false
         },
         {
-          "s": "O.D / 30",
+          "s": "30",
           "ok": true
         },
         {
-          "s": "O.D / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "O.D / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "O.D / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "O.D / 38",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "O.D / 40",
+          "s": "40",
           "ok": true
-        },
-        {
-          "s": "Blk / 28",
-          "ok": true
-        },
-        {
-          "s": "Blk / 30",
-          "ok": true
-        },
-        {
-          "s": "Blk / 32",
-          "ok": true
-        },
-        {
-          "s": "Blk / 34",
-          "ok": true
-        },
-        {
-          "s": "Blk / 36",
-          "ok": true
-        },
-        {
-          "s": "Blk / 38",
-          "ok": true
-        },
-        {
-          "s": "Blk / 40",
-          "ok": true
-        },
-        {
-          "s": "Ecru / 30",
-          "ok": false
-        },
-        {
-          "s": "Ecru / 32",
-          "ok": false
-        },
-        {
-          "s": "Ecru / 34",
-          "ok": false
-        },
-        {
-          "s": "Ecru / 36",
-          "ok": false
-        },
-        {
-          "s": "Ecru / 38",
-          "ok": false
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "O.D"
     },
     {
       "brand": "FULLCOUNT",
@@ -53001,47 +52919,28 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLUE / PETIT",
+          "s": "PETIT",
           "ok": true
         },
         {
-          "s": "BLUE / 32",
+          "s": "32",
           "ok": false
         },
         {
-          "s": "BLUE / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "BLUE / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "BLUE / 38",
-          "ok": true
-        },
-        {
-          "s": "DARK BLUE / PETIT",
-          "ok": true
-        },
-        {
-          "s": "DARK BLUE / 32",
-          "ok": false
-        },
-        {
-          "s": "DARK BLUE / 34",
-          "ok": true
-        },
-        {
-          "s": "DARK BLUE / 36",
-          "ok": true
-        },
-        {
-          "s": "DARK BLUE / 38",
+          "s": "38",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BLUE"
     },
     {
       "brand": "SHINZONE",
@@ -53188,39 +53087,24 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "DARK BLUE / P0",
+          "s": "P0",
           "ok": true
         },
         {
-          "s": "DARK BLUE / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "DARK BLUE / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "DARK BLUE / 36",
-          "ok": false
-        },
-        {
-          "s": "BLUE / P0",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 32",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 34",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 36",
+          "s": "36",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BLUE"
     },
     {
       "brand": "SHINZONE",
@@ -53343,43 +53227,20 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "ECRU / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "ECRU / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "ECRU / 36",
-          "ok": false
-        },
-        {
-          "s": "BLUE / 32",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 34",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 36",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 32",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 34",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 36",
+          "s": "36",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "SHINZONE",
@@ -53466,23 +53327,16 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "GRAY / 34",
-          "ok": true
-        },
-        {
-          "s": "GRAY / 36",
-          "ok": true
-        },
-        {
-          "s": "BROWN / 34",
+          "s": "34",
           "ok": false
         },
         {
-          "s": "BROWN / 36",
+          "s": "36",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BROWN"
     },
     {
       "brand": "SHINZONE",
@@ -53564,107 +53418,28 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "WHITE / PETITE",
+          "s": "PETITE",
           "ok": true
         },
         {
-          "s": "WHITE / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "WHITE / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "WHITE / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "WHITE / 38",
-          "ok": true
-        },
-        {
-          "s": "BLUE / PETITE",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 32",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 34",
-          "ok": false
-        },
-        {
-          "s": "BLUE / 36",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 38",
-          "ok": true
-        },
-        {
-          "s": "BLACK / PETITE",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 32",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 34",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 36",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 38",
-          "ok": true
-        },
-        {
-          "s": "BROWN / PETITE",
-          "ok": true
-        },
-        {
-          "s": "BROWN / 32",
-          "ok": true
-        },
-        {
-          "s": "BROWN / 34",
-          "ok": true
-        },
-        {
-          "s": "BROWN / 36",
-          "ok": true
-        },
-        {
-          "s": "BROWN / 38",
-          "ok": true
-        },
-        {
-          "s": "NAVY / PETITE",
-          "ok": true
-        },
-        {
-          "s": "NAVY / 32",
-          "ok": true
-        },
-        {
-          "s": "NAVY / 34",
-          "ok": true
-        },
-        {
-          "s": "NAVY / 36",
-          "ok": true
-        },
-        {
-          "s": "NAVY / 38",
+          "s": "38",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "SHINZONE",
@@ -53701,63 +53476,36 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "KHAKI / PETITE",
+          "s": "PETITE",
           "ok": true
         },
         {
-          "s": "KHAKI / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "KHAKI / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "KHAKI / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "KHAKI / 38",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "KHAKI / 40",
+          "s": "40",
           "ok": true
         },
         {
-          "s": "KHAKI / TALL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / PETITE",
-          "ok": true
-        },
-        {
-          "s": "NAVY / 32",
-          "ok": true
-        },
-        {
-          "s": "NAVY / 34",
-          "ok": true
-        },
-        {
-          "s": "NAVY / 36",
-          "ok": true
-        },
-        {
-          "s": "NAVY / 38",
-          "ok": false
-        },
-        {
-          "s": "NAVY / 40",
-          "ok": true
-        },
-        {
-          "s": "NAVY / TALL",
+          "s": "TALL",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "KHAKI"
     },
     {
       "brand": "SHINZONE",
@@ -53879,39 +53627,24 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLACK / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "BLACK / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "BLACK / 36",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 38",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 32",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 34",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 36",
+          "s": "36",
           "ok": false
         },
         {
-          "s": "BLUE / 38",
+          "s": "38",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BLUE"
     },
     {
       "brand": "SHINZONE",
@@ -53946,43 +53679,20 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "BEIGE / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "BEIGE / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "BEIGE / 36",
-          "ok": true
-        },
-        {
-          "s": "KHAKI / 32",
-          "ok": true
-        },
-        {
-          "s": "KHAKI / 34",
-          "ok": true
-        },
-        {
-          "s": "KHAKI / 36",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 32",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 34",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 36",
+          "s": "36",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BEIGE"
     },
     {
       "brand": "SHINZONE",
@@ -54016,23 +53726,16 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "WHITE / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "WHITE / 36",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 34",
-          "ok": true
-        },
-        {
-          "s": "BLUE / 36",
+          "s": "36",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BLUE"
     },
     {
       "brand": "SHINZONE",
@@ -55303,47 +55006,28 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLACK / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "BLACK / 38",
+          "s": "38",
           "ok": false
         },
         {
-          "s": "BLACK / 40",
+          "s": "40",
           "ok": true
         },
         {
-          "s": "BLACK / 42",
+          "s": "42",
           "ok": true
         },
         {
-          "s": "BLACK / 44",
-          "ok": true
-        },
-        {
-          "s": "DRY LEAVES / 36",
-          "ok": false
-        },
-        {
-          "s": "DRY LEAVES / 38",
-          "ok": false
-        },
-        {
-          "s": "DRY LEAVES / 40",
-          "ok": false
-        },
-        {
-          "s": "DRY LEAVES / 42",
-          "ok": false
-        },
-        {
-          "s": "DRY LEAVES / 44",
+          "s": "44",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "ADDICT CLOTHES",
@@ -55380,67 +55064,28 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLACK / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "BLACK / 38",
+          "s": "38",
           "ok": false
         },
         {
-          "s": "BLACK / 40",
+          "s": "40",
           "ok": false
         },
         {
-          "s": "BLACK / 42",
+          "s": "42",
           "ok": true
         },
         {
-          "s": "BLACK / 44",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / 36",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 38",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 40",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / 42",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / 44",
-          "ok": false
-        },
-        {
-          "s": "DRY LEAVES / 36",
-          "ok": false
-        },
-        {
-          "s": "DRY LEAVES / 38",
-          "ok": true
-        },
-        {
-          "s": "DRY LEAVES / 40",
-          "ok": false
-        },
-        {
-          "s": "DRY LEAVES / 42",
-          "ok": true
-        },
-        {
-          "s": "DRY LEAVES / 44",
+          "s": "44",
           "ok": true
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "ADDICT CLOTHES",
@@ -55479,91 +55124,36 @@
       "krFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "YELLOW / 36",
+          "s": "36",
           "ok": false
         },
         {
-          "s": "YELLOW / 38",
+          "s": "38",
           "ok": false
         },
         {
-          "s": "YELLOW / 40",
+          "s": "40",
           "ok": false
         },
         {
-          "s": "YELLOW / 42",
+          "s": "42",
           "ok": false
         },
         {
-          "s": "YELLOW / 44",
+          "s": "44",
           "ok": true
         },
         {
-          "s": "YELLOW / 46",
+          "s": "46",
           "ok": true
         },
         {
-          "s": "YELLOW / 48",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 36",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 38",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 40",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 42",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 44",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / 46",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / 48",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 36",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 38",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 40",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 42",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 44",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 46",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 48",
+          "s": "48",
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "OLIVE"
     },
     {
       "brand": "ANATOMICA",
@@ -58089,90 +57679,27 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "NATURAL / S",
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
           "ok": false
-        },
-        {
-          "s": "NATURAL / M",
-          "ok": false
-        },
-        {
-          "s": "NATURAL / L",
-          "ok": false
-        },
-        {
-          "s": "NATURAL / XL",
-          "ok": true
-        },
-        {
-          "s": "H.GRAY / S",
-          "ok": true
-        },
-        {
-          "s": "H.GRAY / M",
-          "ok": true
-        },
-        {
-          "s": "H.GRAY / L",
-          "ok": true
-        },
-        {
-          "s": "H.GRAY / XL",
-          "ok": false
-        },
-        {
-          "s": "BLACK / S",
-          "ok": true
-        },
-        {
-          "s": "BLACK / M",
-          "ok": true
-        },
-        {
-          "s": "BLACK / L",
-          "ok": true
-        },
-        {
-          "s": "BLACK / XL",
-          "ok": false
-        },
-        {
-          "s": "NAVY / S",
-          "ok": true
-        },
-        {
-          "s": "NAVY / M",
-          "ok": true
-        },
-        {
-          "s": "NAVY / L",
-          "ok": true
-        },
-        {
-          "s": "NAVY / XL",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / S",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / M",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / L",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / XL",
-          "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "BUZZ RICKSON'S BR63755 L/S Thermal T-Shirt Black | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -58560,50 +58087,31 @@
       "krSaleAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "OFF WHITE / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "OFF WHITE / M",
+          "s": "M",
           "ok": false
         },
         {
-          "s": "OFF WHITE / L",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "OFF WHITE / XL",
+          "s": "XL",
           "ok": false
         },
         {
-          "s": "OFF WHITE / XXL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / S",
-          "ok": false
-        },
-        {
-          "s": "NAVY / M",
-          "ok": false
-        },
-        {
-          "s": "NAVY / L",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XL",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XXL",
+          "s": "XXL",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "BUZZ RICKSON'S BR39510 U.S.NAVY Rayon Linen S/S Shirts Chain Embroidered Navy | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "NAVY"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -58801,50 +58309,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLUE / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "BLUE / M",
+          "s": "M",
           "ok": false
         },
         {
-          "s": "BLUE / L",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "BLUE / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "BLUE / XXL",
-          "ok": false
-        },
-        {
-          "s": "RED / S",
-          "ok": false
-        },
-        {
-          "s": "RED / M",
-          "ok": false
-        },
-        {
-          "s": "RED / L",
-          "ok": false
-        },
-        {
-          "s": "RED / XL",
-          "ok": true
-        },
-        {
-          "s": "RED / XXL",
+          "s": "XXL",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "SUGAR CANE &amp; CO. SC39739 Madras Check Patchwork S/S Open Shirt Red | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "RED"
     },
     {
       "brand": "SUGAR CANE",
@@ -59201,70 +58690,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "GRAY / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "GRAY / M",
+          "s": "M",
           "ok": false
         },
         {
-          "s": "GRAY / L",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "GRAY / XL",
+          "s": "XL",
           "ok": false
         },
         {
-          "s": "GRAY / XXL",
+          "s": "XXL",
           "ok": true
-        },
-        {
-          "s": "BLUE / S",
-          "ok": false
-        },
-        {
-          "s": "BLUE / M",
-          "ok": false
-        },
-        {
-          "s": "BLUE / L",
-          "ok": false
-        },
-        {
-          "s": "BLUE / XL",
-          "ok": false
-        },
-        {
-          "s": "BLUE / XXL",
-          "ok": false
-        },
-        {
-          "s": "RED / S",
-          "ok": false
-        },
-        {
-          "s": "RED / M",
-          "ok": false
-        },
-        {
-          "s": "RED / L",
-          "ok": false
-        },
-        {
-          "s": "RED / XL",
-          "ok": false
-        },
-        {
-          "s": "RED / XXL",
-          "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "SUGAR CANE &amp; CO. SC29781 Twill Check L/S Work Shirt Grey | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "GRAY"
     },
     {
       "brand": "SUGAR CANE",
@@ -59353,90 +58803,31 @@
       "krSaleAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "OFF WHITE / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "OFF WHITE / M",
+          "s": "M",
           "ok": false
         },
         {
-          "s": "OFF WHITE / L",
-          "ok": false
-        },
-        {
-          "s": "OFF WHITE / XL",
-          "ok": false
-        },
-        {
-          "s": "OFF WHITE / XXL",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "NAVY / S",
+          "s": "XL",
           "ok": false
         },
         {
-          "s": "NAVY / M",
-          "ok": false
-        },
-        {
-          "s": "NAVY / L",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XL",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XXL",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / S",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / M",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / L",
+          "s": "XXL",
           "ok": true
-        },
-        {
-          "s": "BEIGE / XL",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / XXL",
-          "ok": true
-        },
-        {
-          "s": "GREEN / S",
-          "ok": false
-        },
-        {
-          "s": "GREEN / M",
-          "ok": false
-        },
-        {
-          "s": "GREEN / L",
-          "ok": false
-        },
-        {
-          "s": "GREEN / XL",
-          "ok": false
-        },
-        {
-          "s": "GREEN / XXL",
-          "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "SUGAR CANE &amp; CO. SC39528 Coke Stripe S/S Work Shirt W/ Chain Embroidery Beige | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "BEIGE"
     },
     {
       "brand": "SUGAR CANE",
@@ -59469,42 +58860,27 @@
       "krSaleAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLACK / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "BLACK / M",
-          "ok": true
-        },
-        {
-          "s": "BLACK / L",
+          "s": "M",
           "ok": false
         },
         {
-          "s": "BLACK / XL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / S",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "NAVY / M",
-          "ok": false
-        },
-        {
-          "s": "NAVY / L",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XL",
+          "s": "XL",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "SUGAR CANE &amp; CO. SC52537 Bandana Patchwork Print Work Shorts Navy | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "NAVY"
     },
     {
       "brand": "WHITESVILLE",
@@ -59536,90 +58912,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "OFF WHITE / S",
-          "ok": false
-        },
-        {
-          "s": "OFF WHITE / M",
-          "ok": false
-        },
-        {
-          "s": "OFF WHITE / L",
-          "ok": false
-        },
-        {
-          "s": "OFF WHITE / XL",
-          "ok": false
-        },
-        {
-          "s": "OFF WHITE / XXL",
-          "ok": false
-        },
-        {
-          "s": "H.GRAY / S",
+          "s": "S",
           "ok": true
         },
         {
-          "s": "H.GRAY / M",
-          "ok": false
-        },
-        {
-          "s": "H.GRAY / L",
-          "ok": false
-        },
-        {
-          "s": "H.GRAY / XL",
-          "ok": false
-        },
-        {
-          "s": "H.GRAY / XXL",
-          "ok": false
-        },
-        {
-          "s": "BLACK / S",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "BLACK / M",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "BLACK / L",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "BLACK / XL",
-          "ok": false
-        },
-        {
-          "s": "BLACK / XXL",
-          "ok": false
-        },
-        {
-          "s": "NAVY / S",
-          "ok": true
-        },
-        {
-          "s": "NAVY / M",
-          "ok": true
-        },
-        {
-          "s": "NAVY / L",
-          "ok": true
-        },
-        {
-          "s": "NAVY / XL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / XXL",
+          "s": "XXL",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "WHITESVILLE WV73544 2Pack S/S T Shirt Navy | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "NAVY"
     },
     {
       "brand": "WHITESVILLE",
@@ -59655,71 +58972,24 @@
       "jpFrom": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLACK / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "BLACK / M",
+          "s": "M",
           "ok": false
         },
         {
-          "s": "BLACK / L",
-          "ok": false
-        },
-        {
-          "s": "BLACK / XL",
-          "ok": false
-        },
-        {
-          "s": "GREEN / S",
-          "ok": false
-        },
-        {
-          "s": "GREEN / M",
-          "ok": false
-        },
-        {
-          "s": "GREEN / L",
-          "ok": false
-        },
-        {
-          "s": "GREEN / XL",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / S",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / M",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "OLIVE / XL",
-          "ok": false
-        },
-        {
-          "s": "NAVY × H.GRAY / S",
-          "ok": false
-        },
-        {
-          "s": "NAVY × H.GRAY / M",
-          "ok": false
-        },
-        {
-          "s": "NAVY × H.GRAY / L",
-          "ok": false
-        },
-        {
-          "s": "NAVY × H.GRAY / XL",
+          "s": "XL",
           "ok": false
         }
       ],
-      "jpStockAt": "2026-12-30"
+      "jpStockAt": "2026-12-30",
+      "jpColor": "OLIVE"
     },
     {
       "brand": "DUKE KAHANAMOKU",
@@ -59753,70 +59023,31 @@
       "krSaleAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "NAVY / S",
-          "ok": false
-        },
-        {
-          "s": "NAVY / M",
-          "ok": false
-        },
-        {
-          "s": "NAVY / L",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XL",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XXL",
-          "ok": false
-        },
-        {
-          "s": "BROWN / S",
-          "ok": false
-        },
-        {
-          "s": "BROWN / M",
-          "ok": false
-        },
-        {
-          "s": "BROWN / L",
-          "ok": false
-        },
-        {
-          "s": "BROWN / XL",
-          "ok": false
-        },
-        {
-          "s": "BROWN / XXL",
-          "ok": false
-        },
-        {
-          "s": "PINK / S",
+          "s": "S",
           "ok": true
         },
         {
-          "s": "PINK / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "PINK / L",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "PINK / XL",
+          "s": "XL",
           "ok": false
         },
         {
-          "s": "PINK / XXL",
+          "s": "XXL",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "DUKE KAHANAMOKU DK37811 S/S Cotton Hawaiian Shirt Dukes Pineapple Pink | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "PINK"
     },
     {
       "brand": "FULLCOUNT",
@@ -59973,70 +59204,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "Wht / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "Wht / 38",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "Wht / 40",
+          "s": "40",
           "ok": true
         },
         {
-          "s": "Wht / 42",
+          "s": "42",
           "ok": true
         },
         {
-          "s": "Wht / 44",
-          "ok": true
-        },
-        {
-          "s": "Ecru / 36",
-          "ok": true
-        },
-        {
-          "s": "Ecru / 38",
-          "ok": true
-        },
-        {
-          "s": "Ecru / 40",
-          "ok": true
-        },
-        {
-          "s": "Ecru / 42",
-          "ok": true
-        },
-        {
-          "s": "Ecru / 44",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 36",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 38",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 40",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 42",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 44",
+          "s": "44",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "FULLCOUNT 5222-22 Flat Seam Heavyweight T Shirt White | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "Wht"
     },
     {
       "brand": "FULLCOUNT",
@@ -60227,50 +59419,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "Ecru / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "Ecru / 38",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "Ecru / 40",
+          "s": "40",
           "ok": true
         },
         {
-          "s": "Ecru / 42",
+          "s": "42",
           "ok": true
         },
         {
-          "s": "Ecru / 44",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 36",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 38",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 40",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 42",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 44",
+          "s": "44",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "FULLCOUNT 5222LH Ecru Flat Seam Heavyweight L/S Henley T-Shirt | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "Ecru"
     },
     {
       "brand": "FULLCOUNT",
@@ -60303,58 +59476,35 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "Nat / 30",
+          "s": "30",
           "ok": true
         },
         {
-          "s": "Nat / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "Nat / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "Nat / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "Nat / 38",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "Nat / 40",
-          "ok": true
-        },
-        {
-          "s": "Blk / 30",
-          "ok": true
-        },
-        {
-          "s": "Blk / 32",
-          "ok": true
-        },
-        {
-          "s": "Blk / 34",
-          "ok": true
-        },
-        {
-          "s": "Blk / 36",
-          "ok": true
-        },
-        {
-          "s": "Blk / 38",
-          "ok": true
-        },
-        {
-          "s": "Blk / 40",
+          "s": "40",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "FULLCOUNT 6211 Black Wild Leather Garrison Belt | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "Blk"
     },
     {
       "brand": "FULLCOUNT",
@@ -60387,58 +59537,35 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "Nat / 30",
+          "s": "30",
           "ok": true
         },
         {
-          "s": "Nat / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "Nat / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "Nat / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "Nat / 38",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "Nat / 40",
-          "ok": true
-        },
-        {
-          "s": "Blk / 30",
-          "ok": true
-        },
-        {
-          "s": "Blk / 32",
-          "ok": true
-        },
-        {
-          "s": "Blk / 34",
-          "ok": true
-        },
-        {
-          "s": "Blk / 36",
-          "ok": true
-        },
-        {
-          "s": "Blk / 38",
-          "ok": true
-        },
-        {
-          "s": "Blk / 40",
+          "s": "40",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "FULLCOUNT 6218 Wild Leather Narrow Belt Natural | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "Nat"
     },
     {
       "brand": "FULLCOUNT",
@@ -60530,90 +59657,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "Bgd / 36",
-          "ok": false
-        },
-        {
-          "s": "Bgd / 38",
-          "ok": false
-        },
-        {
-          "s": "Bgd / 40",
-          "ok": false
-        },
-        {
-          "s": "Bgd / 42",
-          "ok": false
-        },
-        {
-          "s": "Bgd / 44",
-          "ok": false
-        },
-        {
-          "s": "H.GRY / 36",
-          "ok": false
-        },
-        {
-          "s": "H.GRY / 38",
-          "ok": false
-        },
-        {
-          "s": "H.GRY / 40",
-          "ok": false
-        },
-        {
-          "s": "H.GRY / 42",
-          "ok": false
-        },
-        {
-          "s": "H.GRY / 44",
-          "ok": false
-        },
-        {
-          "s": "Nvy / 36",
-          "ok": false
-        },
-        {
-          "s": "Nvy / 38",
-          "ok": false
-        },
-        {
-          "s": "Nvy / 40",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "Nvy / 42",
-          "ok": true
-        },
-        {
-          "s": "Nvy / 44",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 36",
-          "ok": true
-        },
-        {
-          "s": "Ink.Blk / 38",
+          "s": "38",
           "ok": false
         },
         {
-          "s": "Ink.Blk / 40",
+          "s": "40",
           "ok": false
         },
         {
-          "s": "Ink.Blk / 42",
+          "s": "42",
           "ok": false
         },
         {
-          "s": "Ink.Blk / 44",
+          "s": "44",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "FULLCOUNT 3741 Double V Set In Sleeve Sweat Heather Ink Black | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "Ink.Blk"
     },
     {
       "brand": "FULLCOUNT",
@@ -60814,58 +59882,23 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "Bordeaux / 38",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "Bordeaux / 40",
+          "s": "40",
           "ok": true
         },
         {
-          "s": "Bordeaux / 42",
-          "ok": false
-        },
-        {
-          "s": "Olv / 38",
-          "ok": true
-        },
-        {
-          "s": "Olv / 40",
-          "ok": true
-        },
-        {
-          "s": "Olv / 42",
-          "ok": true
-        },
-        {
-          "s": "Egg plant / 38",
-          "ok": true
-        },
-        {
-          "s": "Egg plant / 40",
-          "ok": true
-        },
-        {
-          "s": "Egg plant / 42",
-          "ok": true
-        },
-        {
-          "s": "Blk / 38",
-          "ok": true
-        },
-        {
-          "s": "Blk / 40",
-          "ok": true
-        },
-        {
-          "s": "Blk / 42",
+          "s": "42",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "FULLCOUNT 3771-2 Fading Sweatshirt Black | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "Blk"
     },
     {
       "brand": "FULLCOUNT",
@@ -61223,94 +60256,39 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "Wht / 36",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "Wht / 38",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "Wht / 40",
+          "s": "40",
           "ok": true
         },
         {
-          "s": "Wht / 42",
+          "s": "42",
           "ok": true
         },
         {
-          "s": "Wht / 44",
+          "s": "44",
           "ok": true
         },
         {
-          "s": "Wht / 46",
+          "s": "46",
           "ok": true
         },
         {
-          "s": "Wht / 48",
-          "ok": true
-        },
-        {
-          "s": "Blu / 36",
-          "ok": true
-        },
-        {
-          "s": "Blu / 38",
-          "ok": true
-        },
-        {
-          "s": "Blu / 40",
-          "ok": true
-        },
-        {
-          "s": "Blu / 42",
-          "ok": true
-        },
-        {
-          "s": "Blu / 44",
-          "ok": true
-        },
-        {
-          "s": "Blu / 46",
-          "ok": true
-        },
-        {
-          "s": "Blu / 48",
-          "ok": true
-        },
-        {
-          "s": "Blk / 36",
-          "ok": true
-        },
-        {
-          "s": "Blk / 38",
-          "ok": true
-        },
-        {
-          "s": "Blk / 40",
-          "ok": true
-        },
-        {
-          "s": "Blk / 42",
-          "ok": true
-        },
-        {
-          "s": "Blk / 44",
-          "ok": true
-        },
-        {
-          "s": "Blk / 46",
-          "ok": true
-        },
-        {
-          "s": "Blk / 48",
+          "s": "48",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "FULLCOUNT 4810 Blue Basic Chambray Shirts | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "Blu"
     },
     {
       "brand": "FULLCOUNT",
@@ -62707,190 +61685,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "오프화이트 / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "오프화이트 / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "오프화이트 / L",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "오프화이트 / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "오프화이트 / 2XL",
+          "s": "2XL",
           "ok": true
-        },
-        {
-          "s": "먹색 / S",
-          "ok": false
-        },
-        {
-          "s": "먹색 / M",
-          "ok": false
-        },
-        {
-          "s": "먹색 / L",
-          "ok": true
-        },
-        {
-          "s": "먹색 / XL",
-          "ok": true
-        },
-        {
-          "s": "먹색 / 2XL",
-          "ok": true
-        },
-        {
-          "s": "진네이비 / S",
-          "ok": false
-        },
-        {
-          "s": "진네이비 / M",
-          "ok": false
-        },
-        {
-          "s": "진네이비 / L",
-          "ok": false
-        },
-        {
-          "s": "진네이비 / XL",
-          "ok": false
-        },
-        {
-          "s": "진네이비 / 2XL",
-          "ok": false
-        },
-        {
-          "s": "그린 / S",
-          "ok": false
-        },
-        {
-          "s": "그린 / M",
-          "ok": true
-        },
-        {
-          "s": "그린 / L",
-          "ok": false
-        },
-        {
-          "s": "그린 / XL",
-          "ok": true
-        },
-        {
-          "s": "그린 / 2XL",
-          "ok": false
-        },
-        {
-          "s": "보르도 / S",
-          "ok": false
-        },
-        {
-          "s": "보르도 / M",
-          "ok": false
-        },
-        {
-          "s": "보르도 / L",
-          "ok": false
-        },
-        {
-          "s": "보르도 / XL",
-          "ok": false
-        },
-        {
-          "s": "보르도 / 2XL",
-          "ok": false
-        },
-        {
-          "s": "오렌지 / S",
-          "ok": false
-        },
-        {
-          "s": "오렌지 / M",
-          "ok": true
-        },
-        {
-          "s": "오렌지 / L",
-          "ok": true
-        },
-        {
-          "s": "오렌지 / XL",
-          "ok": true
-        },
-        {
-          "s": "오렌지 / 2XL",
-          "ok": false
-        },
-        {
-          "s": "サーモン / S",
-          "ok": false
-        },
-        {
-          "s": "サーモン / M",
-          "ok": false
-        },
-        {
-          "s": "サーモン / L",
-          "ok": false
-        },
-        {
-          "s": "サーモン / XL",
-          "ok": true
-        },
-        {
-          "s": "サーモン / 2XL",
-          "ok": false
-        },
-        {
-          "s": "오트밀 / S",
-          "ok": false
-        },
-        {
-          "s": "오트밀 / M",
-          "ok": true
-        },
-        {
-          "s": "오트밀 / L",
-          "ok": false
-        },
-        {
-          "s": "오트밀 / XL",
-          "ok": true
-        },
-        {
-          "s": "오트밀 / 2XL",
-          "ok": true
-        },
-        {
-          "s": "멜란지 그레이 / S",
-          "ok": false
-        },
-        {
-          "s": "멜란지 그레이 / M",
-          "ok": true
-        },
-        {
-          "s": "멜란지 그레이 / L",
-          "ok": false
-        },
-        {
-          "s": "멜란지 그레이 / XL",
-          "ok": true
-        },
-        {
-          "s": "멜란지 그레이 / 2XL",
-          "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "WAREHOUSE Lot 4601 Plain T Off White | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "오프화이트"
     },
     {
       "brand": "WAREHOUSE",
@@ -62997,130 +61816,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "WHITE / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "WHITE / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "WHITE / L",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "WHITE / XL",
+          "s": "XL",
           "ok": false
         },
         {
-          "s": "WHITE / XXL",
+          "s": "XXL",
           "ok": true
-        },
-        {
-          "s": "HEATHER GRAY / S",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / M",
-          "ok": true
-        },
-        {
-          "s": "HEATHER GRAY / L",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / XL",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / XXL",
-          "ok": true
-        },
-        {
-          "s": "S.BLACK / S",
-          "ok": false
-        },
-        {
-          "s": "S.BLACK / M",
-          "ok": false
-        },
-        {
-          "s": "S.BLACK / L",
-          "ok": false
-        },
-        {
-          "s": "S.BLACK / XL",
-          "ok": false
-        },
-        {
-          "s": "S.BLACK / XXL",
-          "ok": true
-        },
-        {
-          "s": "SAND GREEN / S",
-          "ok": false
-        },
-        {
-          "s": "SAND GREEN / M",
-          "ok": false
-        },
-        {
-          "s": "SAND GREEN / L",
-          "ok": false
-        },
-        {
-          "s": "SAND GREEN / XL",
-          "ok": false
-        },
-        {
-          "s": "SAND GREEN / XXL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / S",
-          "ok": false
-        },
-        {
-          "s": "NAVY / M",
-          "ok": false
-        },
-        {
-          "s": "NAVY / L",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XL",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XXL",
-          "ok": false
-        },
-        {
-          "s": "ASST / S",
-          "ok": false
-        },
-        {
-          "s": "ASST / M",
-          "ok": false
-        },
-        {
-          "s": "ASST / L",
-          "ok": false
-        },
-        {
-          "s": "ASST / XL",
-          "ok": false
-        },
-        {
-          "s": "ASST / XXL",
-          "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PHNT SS Henley Neck T Shirts White | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "WHITE"
     },
     {
       "brand": "PHERROW'S",
@@ -63152,70 +61872,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "S.WHT / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "S.WHT / M",
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
           "ok": true
         },
         {
-          "s": "S.WHT / L",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "S.WHT / XL",
-          "ok": false
-        },
-        {
-          "s": "S.WHT / XXL",
+          "s": "XXL",
           "ok": true
-        },
-        {
-          "s": "SHITAN / S",
-          "ok": false
-        },
-        {
-          "s": "SHITAN / M",
-          "ok": false
-        },
-        {
-          "s": "SHITAN / L",
-          "ok": true
-        },
-        {
-          "s": "SHITAN / XL",
-          "ok": true
-        },
-        {
-          "s": "SHITAN / XXL",
-          "ok": true
-        },
-        {
-          "s": "SAGE / S",
-          "ok": false
-        },
-        {
-          "s": "SAGE / M",
-          "ok": false
-        },
-        {
-          "s": "SAGE / L",
-          "ok": true
-        },
-        {
-          "s": "SAGE / XL",
-          "ok": false
-        },
-        {
-          "s": "SAGE / XXL",
-          "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PT14 SS T Shirts Shitan | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "SHITAN"
     },
     {
       "brand": "PHERROW'S",
@@ -63247,70 +61928,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLUE GRAY / S",
-          "ok": true
-        },
-        {
-          "s": "BLUE GRAY / M",
-          "ok": true
-        },
-        {
-          "s": "BLUE GRAY / L",
-          "ok": true
-        },
-        {
-          "s": "BLUE GRAY / XL",
-          "ok": true
-        },
-        {
-          "s": "BLUE GRAY / XXL",
-          "ok": true
-        },
-        {
-          "s": "WHITE / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "WHITE / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "WHITE / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "WHITE / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "WHITE / XXL",
+          "s": "XXL",
           "ok": true
-        },
-        {
-          "s": "S.BLACK / S",
-          "ok": false
-        },
-        {
-          "s": "S.BLACK / M",
-          "ok": true
-        },
-        {
-          "s": "S.BLACK / L",
-          "ok": true
-        },
-        {
-          "s": "S.BLACK / XL",
-          "ok": true
-        },
-        {
-          "s": "S.BLACK / XXL",
-          "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PT2 SS T Shirts White | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "WHITE"
     },
     {
       "brand": "PHERROW'S",
@@ -63342,70 +61984,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "S.WHT / M",
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
           "ok": true
         },
         {
-          "s": "S.WHT / L",
+          "s": "XL",
           "ok": false
         },
         {
-          "s": "S.WHT / XL",
+          "s": "XXL",
           "ok": false
         },
         {
-          "s": "S.WHT / XXL",
-          "ok": true
-        },
-        {
-          "s": "HEATHER GRAY / M",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / L",
-          "ok": true
-        },
-        {
-          "s": "HEATHER GRAY / XL",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / XXL",
-          "ok": false
-        },
-        {
-          "s": "SAGE / M",
-          "ok": false
-        },
-        {
-          "s": "SAGE / L",
-          "ok": true
-        },
-        {
-          "s": "SAGE / XL",
-          "ok": true
-        },
-        {
-          "s": "SAGE / XXL",
-          "ok": false
-        },
-        {
-          "s": "S.WHT / S",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / S",
-          "ok": false
-        },
-        {
-          "s": "SAGE / S",
+          "s": "S",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PLT4 LS T Shirts H.Gray | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "HEATHER GRAY"
     },
     {
       "brand": "PHERROW'S",
@@ -63487,70 +62090,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "SKY / S",
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
           "ok": false
         },
         {
-          "s": "SKY / M",
-          "ok": false
-        },
-        {
-          "s": "SKY / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "SKY / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "SKY / XXL",
-          "ok": false
-        },
-        {
-          "s": "WHITE / S",
+          "s": "XXL",
           "ok": true
-        },
-        {
-          "s": "WHITE / M",
-          "ok": false
-        },
-        {
-          "s": "WHITE / L",
-          "ok": true
-        },
-        {
-          "s": "WHITE / XL",
-          "ok": true
-        },
-        {
-          "s": "WHITE / XXL",
-          "ok": true
-        },
-        {
-          "s": "SHITAN / S",
-          "ok": false
-        },
-        {
-          "s": "SHITAN / M",
-          "ok": true
-        },
-        {
-          "s": "SHITAN / L",
-          "ok": true
-        },
-        {
-          "s": "SHITAN / XL",
-          "ok": true
-        },
-        {
-          "s": "SHITAN / XXL",
-          "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PT4 SS T Shirts White | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "WHITE"
     },
     {
       "brand": "PHERROW'S",
@@ -63582,70 +62146,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "WHITE / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "WHITE / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "WHITE / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "WHITE / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "WHITE / XXL",
+          "s": "XXL",
           "ok": false
-        },
-        {
-          "s": "BLACK / S",
-          "ok": false
-        },
-        {
-          "s": "BLACK / M",
-          "ok": true
-        },
-        {
-          "s": "BLACK / L",
-          "ok": true
-        },
-        {
-          "s": "BLACK / XL",
-          "ok": true
-        },
-        {
-          "s": "BLACK / XXL",
-          "ok": false
-        },
-        {
-          "s": "SAGE / S",
-          "ok": false
-        },
-        {
-          "s": "SAGE / M",
-          "ok": true
-        },
-        {
-          "s": "SAGE / L",
-          "ok": true
-        },
-        {
-          "s": "SAGE / XL",
-          "ok": true
-        },
-        {
-          "s": "SAGE / XXL",
-          "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PMT1 SS T Shirts Black | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "PHERROW'S",
@@ -63677,70 +62202,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "SAX / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "SAX / M",
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
           "ok": true
         },
         {
-          "s": "SAX / L",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "SAX / XL",
-          "ok": true
-        },
-        {
-          "s": "SAX / XXL",
-          "ok": true
-        },
-        {
-          "s": "WHITE / S",
-          "ok": false
-        },
-        {
-          "s": "WHITE / M",
-          "ok": false
-        },
-        {
-          "s": "WHITE / L",
-          "ok": true
-        },
-        {
-          "s": "WHITE / XL",
-          "ok": true
-        },
-        {
-          "s": "WHITE / XXL",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / S",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / M",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / L",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / XL",
-          "ok": false
-        },
-        {
-          "s": "HEATHER GRAY / XXL",
+          "s": "XXL",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PTP3 Printed SS T Shirts White | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "WHITE"
     },
     {
       "brand": "PHERROW'S",
@@ -63815,90 +62301,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "OATMEAL / S",
+          "s": "S",
           "ok": true
         },
         {
-          "s": "OATMEAL / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "OATMEAL / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "OATMEAL / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "OATMEAL / XXL",
-          "ok": true
-        },
-        {
-          "s": "ASHGRAY / S",
-          "ok": true
-        },
-        {
-          "s": "ASHGRAY / M",
-          "ok": true
-        },
-        {
-          "s": "ASHGRAY / L",
-          "ok": true
-        },
-        {
-          "s": "ASHGRAY / XL",
-          "ok": true
-        },
-        {
-          "s": "ASHGRAY / XXL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / S",
-          "ok": true
-        },
-        {
-          "s": "NAVY / M",
-          "ok": true
-        },
-        {
-          "s": "NAVY / L",
-          "ok": true
-        },
-        {
-          "s": "NAVY / XL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / XXL",
-          "ok": true
-        },
-        {
-          "s": "BLACK / S",
-          "ok": true
-        },
-        {
-          "s": "BLACK / M",
-          "ok": true
-        },
-        {
-          "s": "BLACK / L",
-          "ok": true
-        },
-        {
-          "s": "BLACK / XL",
-          "ok": true
-        },
-        {
-          "s": "BLACK / XXL",
+          "s": "XXL",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S PCT2 Henley Neck Long Sleeve T-Shirts Grey | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "OATMEAL"
     },
     {
       "brand": "PHERROW'S",
@@ -63930,50 +62357,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "HEATHER GRAY / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "HEATHER GRAY / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "HEATHER GRAY / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "HEATHER GRAY / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "HEATHER GRAY / XXL",
+          "s": "XXL",
           "ok": false
-        },
-        {
-          "s": "NAVY / S",
-          "ok": true
-        },
-        {
-          "s": "NAVY / M",
-          "ok": true
-        },
-        {
-          "s": "NAVY / L",
-          "ok": false
-        },
-        {
-          "s": "NAVY / XL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / XXL",
-          "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-USAFA-FP Zip Hoodie H.Gray | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "HEATHER GRAY"
     },
     {
       "brand": "PHERROW'S",
@@ -64039,58 +62447,27 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "INDIGO / 30",
+          "s": "30",
           "ok": false
         },
         {
-          "s": "INDIGO / 32",
+          "s": "32",
           "ok": false
         },
         {
-          "s": "INDIGO / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "INDIGO / 36",
-          "ok": true
-        },
-        {
-          "s": "HICKORY / 30",
-          "ok": true
-        },
-        {
-          "s": "HICKORY / 32",
-          "ok": true
-        },
-        {
-          "s": "HICKORY / 34",
-          "ok": true
-        },
-        {
-          "s": "HICKORY / 36",
-          "ok": true
-        },
-        {
-          "s": "PINCHECK / 30",
-          "ok": true
-        },
-        {
-          "s": "PINCHECK / 32",
-          "ok": true
-        },
-        {
-          "s": "PINCHECK / 34",
-          "ok": true
-        },
-        {
-          "s": "PINCHECK / 36",
+          "s": "36",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 191WP Classic Work Pants Indigo | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "INDIGO"
     },
     {
       "brand": "PHERROW'S",
@@ -64121,42 +62498,27 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLUE / M",
+          "s": "M",
           "ok": false
         },
         {
-          "s": "BLUE / L",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "BLUE / XL",
+          "s": "XL",
           "ok": false
         },
         {
-          "s": "BLUE / XXL",
+          "s": "XXL",
           "ok": true
-        },
-        {
-          "s": "BEIGE / M",
-          "ok": true
-        },
-        {
-          "s": "BEIGE / L",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / XL",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / XXL",
-          "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PICS2 Italian Open Collar SS Shirts Blue Check | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLUE"
     },
     {
       "brand": "PHERROW'S",
@@ -64282,58 +62644,27 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "NAVY / M",
+          "s": "M",
           "ok": false
         },
         {
-          "s": "NAVY / L",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "NAVY / XL",
+          "s": "XL",
           "ok": false
         },
         {
-          "s": "NAVY / XXL",
-          "ok": true
-        },
-        {
-          "s": "GREEN / M",
-          "ok": false
-        },
-        {
-          "s": "GREEN / L",
-          "ok": true
-        },
-        {
-          "s": "GREEN / XL",
-          "ok": true
-        },
-        {
-          "s": "GREEN / XXL",
-          "ok": true
-        },
-        {
-          "s": "RED / M",
-          "ok": false
-        },
-        {
-          "s": "RED / L",
-          "ok": true
-        },
-        {
-          "s": "RED / XL",
-          "ok": true
-        },
-        {
-          "s": "RED / XXL",
+          "s": "XXL",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26W-750WS-C Light Flannel Shirt Navy Check | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "NAVY"
     },
     {
       "brand": "PHERROW'S",
@@ -64364,58 +62695,27 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "SAX / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "SAX / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "SAX / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "SAX / XXL",
-          "ok": true
-        },
-        {
-          "s": "GREEN / M",
-          "ok": true
-        },
-        {
-          "s": "GREEN / L",
-          "ok": true
-        },
-        {
-          "s": "GREEN / XL",
-          "ok": true
-        },
-        {
-          "s": "GREEN / XXL",
-          "ok": true
-        },
-        {
-          "s": "ORANGE / M",
-          "ok": false
-        },
-        {
-          "s": "ORANGE / L",
-          "ok": true
-        },
-        {
-          "s": "ORANGE / XL",
-          "ok": true
-        },
-        {
-          "s": "ORANGE / XXL",
+          "s": "XXL",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26W-720WS-C Heavyweight Flannel Shirt Green Check | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "GREEN"
     },
     {
       "brand": "PHERROW'S",
@@ -64446,58 +62746,27 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "GRAY / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "GRAY / L",
+          "s": "L",
           "ok": false
         },
         {
-          "s": "GRAY / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "GRAY / XXL",
-          "ok": true
-        },
-        {
-          "s": "GREEN / M",
-          "ok": true
-        },
-        {
-          "s": "GREEN / L",
-          "ok": false
-        },
-        {
-          "s": "GREEN / XL",
-          "ok": true
-        },
-        {
-          "s": "GREEN / XXL",
-          "ok": true
-        },
-        {
-          "s": "BURGUNDY / M",
-          "ok": true
-        },
-        {
-          "s": "BURGUNDY / L",
-          "ok": false
-        },
-        {
-          "s": "BURGUNDY / XL",
-          "ok": true
-        },
-        {
-          "s": "BURGUNDY / XXL",
+          "s": "XXL",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26W-PFCJ1 Corduroy Jacket Gray x Black | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "GRAY"
     },
     {
       "brand": "PHERROW'S",
@@ -64528,58 +62797,27 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "OLIVE / 30",
+          "s": "30",
           "ok": false
         },
         {
-          "s": "OLIVE / 32",
+          "s": "32",
           "ok": false
         },
         {
-          "s": "OLIVE / 34",
+          "s": "34",
           "ok": false
         },
         {
-          "s": "OLIVE / 36",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / 30",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / 32",
-          "ok": false
-        },
-        {
-          "s": "BEIGE / 34",
-          "ok": true
-        },
-        {
-          "s": "BEIGE / 36",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 30",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 32",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 34",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 36",
+          "s": "36",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PUP-H Baker Pants Black | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "PHERROW'S",
@@ -64917,82 +63155,35 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "BLACK / 30",
+          "s": "30",
           "ok": true
         },
         {
-          "s": "BLACK / 32",
+          "s": "32",
           "ok": true
         },
         {
-          "s": "BLACK / 34",
+          "s": "34",
           "ok": true
         },
         {
-          "s": "BLACK / 36",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 38",
-          "ok": false
-        },
-        {
-          "s": "BLACK / 40",
+          "s": "36",
           "ok": true
         },
         {
-          "s": "BROWN / 30",
+          "s": "38",
           "ok": true
         },
         {
-          "s": "BROWN / 32",
-          "ok": true
-        },
-        {
-          "s": "BROWN / 34",
-          "ok": false
-        },
-        {
-          "s": "BROWN / 36",
-          "ok": false
-        },
-        {
-          "s": "BROWN / 38",
-          "ok": true
-        },
-        {
-          "s": "BROWN / 40",
-          "ok": true
-        },
-        {
-          "s": "NATURAL / 30",
-          "ok": true
-        },
-        {
-          "s": "NATURAL / 32",
-          "ok": true
-        },
-        {
-          "s": "NATURAL / 34",
-          "ok": true
-        },
-        {
-          "s": "NATURAL / 36",
-          "ok": true
-        },
-        {
-          "s": "NATURAL / 38",
-          "ok": true
-        },
-        {
-          "s": "NATURAL / 40",
+          "s": "40",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S PLB1-B Natural Saddle Leather Garrison Belt | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "NATURAL"
     },
     {
       "brand": "PHERROW'S",
@@ -65024,50 +63215,31 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "WHITE / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "WHITE / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "WHITE / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "WHITE / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "WHITE / XXL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / S",
-          "ok": false
-        },
-        {
-          "s": "NAVY / M",
-          "ok": true
-        },
-        {
-          "s": "NAVY / L",
-          "ok": true
-        },
-        {
-          "s": "NAVY / XL",
-          "ok": true
-        },
-        {
-          "s": "NAVY / XXL",
+          "s": "XXL",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S PLT1 Pherrow's Logo Long Sleeve T-Shirts White | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "WHITE"
     },
     {
       "brand": "PHERROW'S",
@@ -65098,42 +63270,27 @@
       "checkedAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "BROWN / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "BROWN / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "BROWN / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "BROWN / XXL",
-          "ok": false
-        },
-        {
-          "s": "RED / M",
-          "ok": true
-        },
-        {
-          "s": "RED / L",
-          "ok": true
-        },
-        {
-          "s": "RED / XL",
-          "ok": true
-        },
-        {
-          "s": "RED / XXL",
+          "s": "XXL",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26W-PWCJ1 1960s Sports Jacket Red Check | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "RED"
     },
     {
       "brand": "PHERROW'S",
@@ -65166,42 +63323,27 @@
       "krSaleAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "OLIVE / 30",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 32",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 34",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / 36",
+          "s": "30",
           "ok": true
         },
         {
-          "s": "BLACK / 30",
-          "ok": true
-        },
-        {
-          "s": "BLACK / 32",
+          "s": "32",
           "ok": false
         },
         {
-          "s": "BLACK / 34",
+          "s": "34",
           "ok": false
         },
         {
-          "s": "BLACK / 36",
+          "s": "36",
           "ok": true
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "PHERROW&#039;S 26S-PFSP1 Cargo Shorts Black | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "SUN SURF",
@@ -65235,70 +63377,31 @@
       "krSaleAt": "2026-12-30",
       "jpStock": [
         {
-          "s": "NAVY / S",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "NAVY / M",
+          "s": "M",
           "ok": true
         },
         {
-          "s": "NAVY / L",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "NAVY / XL",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "NAVY / XXL",
-          "ok": false
-        },
-        {
-          "s": "YELLOW / S",
-          "ok": false
-        },
-        {
-          "s": "YELLOW / M",
-          "ok": true
-        },
-        {
-          "s": "YELLOW / L",
-          "ok": true
-        },
-        {
-          "s": "YELLOW / XL",
-          "ok": true
-        },
-        {
-          "s": "YELLOW / XXL",
-          "ok": false
-        },
-        {
-          "s": "RED / S",
-          "ok": true
-        },
-        {
-          "s": "RED / M",
-          "ok": true
-        },
-        {
-          "s": "RED / L",
-          "ok": true
-        },
-        {
-          "s": "RED / XL",
-          "ok": true
-        },
-        {
-          "s": "RED / XXL",
+          "s": "XXL",
           "ok": false
         }
       ],
       "jpStockAt": "2026-12-30",
       "krTitle": "SUN SURF SS39424 S/S Rayon Hawaiian Shirt Waikiki Map Yellow | 모드맨",
       "krFrom": "2026-12-30",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "jpColor": "YELLOW"
     },
     {
       "brand": "TAILOR TOYO",

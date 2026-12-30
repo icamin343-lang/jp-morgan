@@ -74,7 +74,7 @@ EXTRA_CERTS = {JP_MCCOYS: Path(__file__).resolve().parent / "certs" / "letsencry
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부",
-            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지", "wonderlooper.com": "약관상 수집 금지"}
+            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지", "wonderlooper.com": "약관상 수집 금지", "store.spiraljeans.jp": "약관상 수집 금지"}
 
 _last_hit: dict[str, float] = {}
 
@@ -400,7 +400,7 @@ def _with_stock(price: int, stock: list[dict]) -> dict:
 def only_color(item: dict, r: dict) -> dict:
     """상품에 jpColor 가 적혀 있으면 그 색의 재고만 남긴다. 다른 색이 남았다고 재고 있음으로 보이지 않게 한다."""
     want = item.get("jpColor")
-    if not want or "price" not in r:
+    if not want or "price" not in r or (r.get("soldOut") and not r.get("stock")):
         return r
     mine = [q for q in r.get("stock") or [] if q["s"] == want or q["s"].startswith(want + " / ")]
     if not mine:
@@ -466,6 +466,10 @@ def parse_makeshop(body: str, code: str) -> dict:
 
 
 def check_jp(item: dict) -> dict:
+    return only_color(item, _check_jp(item))
+
+
+def _check_jp(item: dict) -> dict:
     url = item.get("url") or ""
     host = urllib.parse.urlparse(url).netloc
     if host == JP_NANAMICA:
@@ -483,10 +487,10 @@ def check_jp(item: dict) -> dict:
         if host == JP_MCCOYS:
             return parse_mccoys(body, code)
         if host in JP_COLORME:
-            return only_color(item, parse_colorme(body))
+            return parse_colorme(body)
         if host in JP_BASE:
-            return only_color(item, parse_base(body))
-        return only_color(item, parse_makeshop(body, code) if host in JP_MAKESHOP else parse_se7en(body, item))
+            return parse_base(body)
+        return parse_makeshop(body, code) if host in JP_MAKESHOP else parse_se7en(body, item)
     if host in JP_META_HOSTS and "/shopdetail/" in url:
         return check_jp_meta(item)
     if host not in JP_HOSTS:
