@@ -68123,7 +68123,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/BR02789/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -68133,7 +68135,11 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 104000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR02789 Navy Ballcap Greatlakes | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "cap--navy"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68148,7 +68154,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "레이온 50%, 면 50%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000016414",
       "urlShop": "반스토머 (BarnStormer)",
@@ -68158,7 +68167,22 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 153000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR02863 Deck Cap Civilian Model Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "cap--navy"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68173,7 +68197,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/BR12266/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -68181,7 +68211,11 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=6726",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR12266 M-51 Parka \"Buzz Rickson Clothes\" Olive Drab | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "coat--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68196,7 +68230,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/BR15345/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -68204,7 +68244,11 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14682",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR15345 Type N-1 NAVY Department Demotex-ED Khaki | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "jacket--khaki"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68219,7 +68263,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 50%, 레이온 50%",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000015685/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -68227,7 +68275,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13922",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR15762 Deck Hook Rayon Cotton Version NAVY Department Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "jacket--navy"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68242,7 +68309,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/BR29390/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -68250,7 +68323,11 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15992",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR29390 Herringbone Work Shirts Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "shirt--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68265,7 +68342,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/BR40973/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -68273,7 +68355,11 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15991",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR40973 Sweat Pants U.S. Air Force H.Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "trackpant--heather"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68288,7 +68374,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% / 안감 레이온 100% / 충전재 다운",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://pants-shop-avenue.com/item/BR15538/",
       "urlShop": "아베뉴 (팬츠숍 아베뉴)",
@@ -68296,7 +68386,11 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=11825",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR15538 Olive Drab Type B-9 | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "down--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68311,7 +68405,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% / 안감 울 50%, 알파카 50%",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realdeal-rd.jp/?pid=183156035",
       "urlShop": "리얼딜 센다이 (REALDEAL)",
@@ -68321,7 +68420,30 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 1256000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR15565 Type B-10 Rough Wear Clothing Co. 529th Bomb.SQ | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "flight--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68336,7 +68458,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면, 울",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000018667",
       "urlShop": "반스토머 (BarnStormer)",
@@ -68344,7 +68471,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14271",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR15751 Tankers Patch Pocket Buzz Rickson Co. 2nd Armor Division Khaki | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "jacket--khaki"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68359,7 +68509,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면, 울",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.e-cream.jp/item/BR15760BROWN/",
       "urlShop": "크림 (Cream)",
@@ -68367,7 +68523,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14068",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR15760 Tankers Brown Version Buzz Rickson Co. Brown | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "jacket--brown"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68382,7 +68565,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 100%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.wolfpack-webshop.com/shopdetail/000000010288/",
       "urlShop": "울프팩 (WOLF PACK)",
@@ -68390,7 +68579,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14754",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR15776 Jacket, Wool, Black CCC William Gibson Collection Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "jacket--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68405,7 +68621,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.wolfpack-webshop.com/shopdetail/000000011813/",
       "urlShop": "울프팩 (WOLF PACK)",
@@ -68413,7 +68635,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16429",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR16033 Type N-1 William Gibson Collection Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "jacket--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68428,7 +68677,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.wolfpack-webshop.com/shopdetail/000000007897/",
       "urlShop": "울프팩 (WOLF PACK)",
@@ -68436,7 +68691,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10007",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR29143 Black Chambray Work Shirt William Gibson Collection | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "shirt--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68451,7 +68733,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000017593/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -68459,7 +68744,22 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16176",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR15917 Souvenir Jacket Buzz Rickson's x Kosho & Co Special U.S.S. Lexington CVA-16 Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "souvenir--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68474,7 +68774,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000014290/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -68484,7 +68788,26 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 309000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR42464 Olive Trousers, Jungle, War AID Buzz Rickson MFG. Co. | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "trousers--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68499,7 +68822,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.swat.bz/view/item/000000004592",
       "urlShop": "스와트 (SWAT)",
@@ -68507,7 +68836,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=6140",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR25995 Chambray Work Shirts Blue | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "shirt--chambray"
     }
   ],
   "checkedFrom": "2026-11-18"

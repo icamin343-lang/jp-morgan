@@ -80,7 +80,7 @@ EXTRA_CERTS = {JP_MCCOYS: Path(__file__).resolve().parent / "certs" / "letsencry
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부",
-            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지", "wonderlooper.com": "약관상 수집 금지", "store.spiraljeans.jp": "약관상 수집 금지", "www.waiper.co.jp": "약관상 자동 프로그램 금지",
+            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지", "wonderlooper.com": "약관상 수집 금지", "store.spiraljeans.jp": "약관상 수집 금지", "www.waiper.co.jp": "약관상 자동 프로그램 금지", "www.rogues.co.jp": "약관상 수집 금지", "pine-avenue.com": "약관상 수집 금지",
             "trophy-general-store.myshopify.com": "약관상 수집 금지", "remiinc.net": "약관상 상업적 이용 금지", "barns.jp": "약관상 상업적 이용 금지",
             "haku-clothing.com": "약관상 상업적 이용 금지",
             # 12/31 운영자 요청으로 멈춤. 매장이 허락하기 전에는 다시 넣지 않는다
