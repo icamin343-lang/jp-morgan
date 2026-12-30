@@ -11,20 +11,18 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: 빠진 중간 인증서 확인 (한 번만)
+      - name: 중간 인증서 받아 검증 (한 번만)
         run: |
-          h=therealmccoys.jp
-          openssl s_client -connect $h:443 -servername $h -showcerts </dev/null 2>/dev/null > c.txt || true
-          echo "DIAG 보내온 인증서 수 $(grep -c 'BEGIN CERT' c.txt)"
-          openssl x509 -in c.txt -out leaf.pem
-          openssl x509 -in leaf.pem -noout -subject -issuer -dates | sed 's/^/DIAG /'
-          u=$(openssl x509 -in leaf.pem -noout -text | grep -o 'CA Issuers - URI:.*' | head -1 | sed 's/.*URI://'); echo "DIAG 발급기관 주소 $u"
-          curl -sSL --max-time 20 "$u" -o i.der
-          openssl x509 -inform DER -in i.der -out i.pem 2>/dev/null || openssl x509 -in i.der -out i.pem 2>/dev/null || openssl pkcs7 -inform DER -in i.der -print_certs | openssl x509 -out i.pem
-          openssl x509 -in i.pem -noout -subject -issuer -dates -fingerprint -sha256 | sed 's/^/DIAG 중간 /'
-          echo "DIAG 중간->루트 $(openssl verify -CAfile /etc/ssl/certs/ca-certificates.crt i.pem 2>&1 | tr '\n' ' ')"
-          echo "DIAG 매장까지 $(openssl verify -CAfile /etc/ssl/certs/ca-certificates.crt -untrusted i.pem -verify_hostname $h leaf.pem 2>&1 | tr '\n' ' ')"
-          sed 's/^/PEM /' i.pem
+          CA=/etc/ssl/certs/ca-certificates.crt
+          for n in root-yr-by-x1 int-yr1 int-yr2 int-yr3; do curl -fsSL --max-time 20 https://letsencrypt.org/certs/gen-y/$n.pem -o $n.pem || echo "DIAG 받기 실패 $n"; done
+          for n in root-yr-by-x1 int-yr1 int-yr2 int-yr3; do
+            echo "DIAG $n $(openssl x509 -in $n.pem -noout -subject -issuer -enddate -fingerprint -sha256 | tr '\n' ' ')"
+            echo "DIAG $n $(openssl verify -CAfile $CA -untrusted root-yr-by-x1.pem $n.pem 2>&1 | tr '\n' ' ')"
+          done
+          openssl s_client -connect therealmccoys.jp:443 -servername therealmccoys.jp </dev/null 2>/dev/null | openssl x509 -out leaf.pem
+          cat root-yr-by-x1.pem int-yr1.pem int-yr2.pem int-yr3.pem > all.pem
+          echo "DIAG 매장까지 $(openssl verify -CAfile $CA -untrusted all.pem -verify_hostname therealmccoys.jp leaf.pem 2>&1 | tr '\n' ' ')"
+          for n in root-yr-by-x1 int-yr1 int-yr2 int-yr3; do openssl x509 -in $n.pem | sed 's/^/PEM /'; done
       - run: |
           python3 - <<'PY'
           import json, sys
