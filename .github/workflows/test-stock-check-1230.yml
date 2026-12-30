@@ -11,23 +11,20 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: 접속 원인 보기 (한 번만)
+      - name: 빠진 중간 인증서 확인 (한 번만)
         run: |
-          python3 - <<'PY'
-          import socket, ssl, urllib.request
-          h = "therealmccoys.jp"
-          try:
-              print("DIAG 주소", socket.gethostbyname(h))
-              c = socket.create_connection((h, 443), 20); print("DIAG 연결 됨")
-              t = ssl.create_default_context().wrap_socket(c, server_hostname=h); print("DIAG 보안 연결", t.version())
-          except Exception as e:
-              print("DIAG 실패", type(e).__name__, e)
-          try:
-              r = urllib.request.urlopen(urllib.request.Request(f"https://{h}/robots.txt", headers={"User-Agent": "KIRAKIRA-PriceCheck/1.0"}), timeout=20)
-              print("DIAG robots", r.status)
-          except Exception as e:
-              print("DIAG robots 실패", type(e).__name__, e)
-          PY
+          h=therealmccoys.jp
+          openssl s_client -connect $h:443 -servername $h -showcerts </dev/null 2>/dev/null > c.txt || true
+          echo "DIAG 보내온 인증서 수 $(grep -c 'BEGIN CERT' c.txt)"
+          openssl x509 -in c.txt -out leaf.pem
+          openssl x509 -in leaf.pem -noout -subject -issuer -dates | sed 's/^/DIAG /'
+          u=$(openssl x509 -in leaf.pem -noout -text | grep -o 'CA Issuers - URI:.*' | head -1 | sed 's/.*URI://'); echo "DIAG 발급기관 주소 $u"
+          curl -sSL --max-time 20 "$u" -o i.der
+          openssl x509 -inform DER -in i.der -out i.pem 2>/dev/null || openssl x509 -in i.der -out i.pem 2>/dev/null || openssl pkcs7 -inform DER -in i.der -print_certs | openssl x509 -out i.pem
+          openssl x509 -in i.pem -noout -subject -issuer -dates -fingerprint -sha256 | sed 's/^/DIAG 중간 /'
+          echo "DIAG 중간->루트 $(openssl verify -CAfile /etc/ssl/certs/ca-certificates.crt i.pem 2>&1 | tr '\n' ' ')"
+          echo "DIAG 매장까지 $(openssl verify -CAfile /etc/ssl/certs/ca-certificates.crt -untrusted i.pem -verify_hostname $h leaf.pem 2>&1 | tr '\n' ' ')"
+          sed 's/^/PEM /' i.pem
       - run: |
           python3 - <<'PY'
           import json, sys
