@@ -64,13 +64,17 @@ JP_NANAMICA = "www.nanamica.com"
 # 일본: 더 리얼 맥코이 공식몰, 세븐(캐피탈 취급점). robots.txt 가 상품 페이지를 막지 않는다(12/30 확인). 상품 페이지에 적힌 가격과 사이즈별 재고를 읽는다
 JP_MCCOYS = "therealmccoys.jp"
 JP_SE7EN = "se7en.jp"
+JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같은 EC-CUBE (12/30)
+JP_COLORME = {"store-phigvelers.com"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
+JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
+JP_MAKESHOP = {"www.montara-wh.com"}   # 메이크숍 매장: 색·사이즈별 줄에 장바구니나 재입고 버튼이 있다
 # 맥코이 서버는 보안 인증서의 중간 단계 파일을 빠뜨리고 보낸다(12/30). 확인을 끄지 않고, 발급 기관(Let's Encrypt)이 공개한 중간 인증서를 더해 끝까지 검증한다.
 # 2028-09-02 에 끝나므로 그전에 https://letsencrypt.org/certificates/ 에서 새로 받는다.
 EXTRA_CERTS = {JP_MCCOYS: Path(__file__).resolve().parent / "certs" / "letsencrypt-yr.pem"}
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부",
-            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지"}
+            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지", "wonderlooper.com": "약관상 수집 금지"}
 
 _last_hit: dict[str, float] = {}
 
@@ -356,7 +360,7 @@ def parse_se7en(body: str, item: dict) -> dict:
     m = re.search(r"<title>([^<]*)", body)
     if not m or norm(item["brand"]) not in norm(htmlmod.unescape(m.group(1))):
         return {"error": "일본 페이지의 브랜드가 우리 상품과 다름"}
-    m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body)
+    m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body) or re.search(r'class="ec-price__price[^"]*">\s*￥([\d,]+)', body)
     if not m or not _num(m.group(1)):
         return {"error": "일본 가격을 찾지 못함"}
     out: dict = {"price": _num(m.group(1))}
@@ -374,12 +378,90 @@ def parse_se7en(body: str, item: dict) -> dict:
             stock.append({"s": _ko_label(re.sub(r"(?<=[0-9A-Z])(?:サイズ|インチ)$", "", name)), "ok": not gone})
         if not stock:
             return {"error": "일본 재고 형식 이상"}
-    elif can_buy or "完売です" in body:
+    elif can_buy or "完売です" in body or "品切れ" in body:
         stock = [{"s": s, "ok": bool(can_buy)} for s in (old if not can_buy or len(old) == 1 else ["One Size"])] or [{"s": "One Size", "ok": bool(can_buy)}]
     else:
         return {"error": "일본 재고 형식 이상"}
     out["soldOut"] = not any(x["ok"] for x in stock)
     out["stock"] = stock
+    return out
+
+
+def _with_stock(price: int, stock: list[dict]) -> dict:
+    if not price:
+        return {"error": "일본 가격을 찾지 못함"}
+    if not stock:
+        return {"error": "일본 재고 형식 이상"}
+    if len({q["s"].rsplit(" / ", 1)[0] for q in stock if " / " in q["s"]}) == 1 and all(" / " in q["s"] for q in stock):
+        stock = [{"s": q["s"].rsplit(" / ", 1)[1], "ok": q["ok"]} for q in stock]  # 색이 하나면 사이즈만 적는다
+    return {"price": price, "soldOut": not any(q["ok"] for q in stock), "stock": stock}
+
+
+def only_color(item: dict, r: dict) -> dict:
+    """상품에 jpColor 가 적혀 있으면 그 색의 재고만 남긴다. 다른 색이 남았다고 재고 있음으로 보이지 않게 한다."""
+    want = item.get("jpColor")
+    if not want or "price" not in r:
+        return r
+    mine = [q for q in r.get("stock") or [] if q["s"] == want or q["s"].startswith(want + " / ")]
+    if not mine:
+        return {"error": f"일본 매장 옵션에 우리 색({want})이 없음"}
+    stock = [{"s": q["s"][len(want) + 3:] or "One Size", "ok": q["ok"]} for q in mine]
+    return {**r, "soldOut": not any(q["ok"] for q in stock), "stock": stock}
+
+
+def parse_colorme(body: str) -> dict:
+    """컬러미 매장: 페이지 안의 「var Colorme = {...}」에서 가격과 옵션별 재고 수를 읽는다."""
+    m = re.search(r"var Colorme\s*=\s*(\{.*?\});", body, re.S)
+    try:
+        p = json.loads(m.group(1))["product"]
+    except (AttributeError, ValueError, KeyError, TypeError):
+        return {"error": "일본 가격 형식 이상"}
+    stock = []
+    for v in p.get("variants") or []:
+        label = " / ".join(str(v.get(k) or "").strip() for k in ("option1_value", "option2_value") if v.get(k))
+        n = v.get("stock_num")
+        stock.append({"s": _ko_label(label) or "One Size", "ok": n is None or n > 0})
+    if not stock:
+        n = p.get("stock_num")
+        stock = [{"s": "One Size", "ok": n is None or n > 0}]
+    return _with_stock(int(p.get("sales_price_including_tax") or 0), stock)
+
+
+def parse_base(body: str) -> dict:
+    """BASE 매장: 가격 메타 태그와 옵션 목록. 옵션은 「19:BLACK SIZE:01(M)」처럼 적히고, 품절이면 앞에 표시가 붙는다."""
+    m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body)
+    seen: dict[str, bool] = {}
+    opts = re.findall(r"<option([^>]*)>([^<]*)", body)
+    full = [t for a, t in opts if "data-stock" in a]  # 전체 목록(원래 순서). 없으면 있는 것을 모두 본다
+    for t in full or [t for _, t in opts]:
+        t = " ".join(htmlmod.unescape(t).split())
+        q = re.search(r"(?:\d+:)?([^:]+?) SIZE:(.+)$", t)
+        if not q:
+            continue
+        gone = bool(re.match(r"(?:Out of stock|SOLD ?OUT|在庫なし|売り切れ|품절|재고 없음)", t, re.I))
+        size = re.sub(r"^\d+\((\w+)\)$", r"\1", q.group(2).strip())
+        color = re.sub(r"^.*\d+:", "", q.group(1)).strip()
+        label = f"{color} / {'One Size' if size == 'FREE' else size}"
+        seen[label] = seen.get(label, False) or not gone
+    return _with_stock(_num(m.group(1)) if m else 0, [{"s": k, "ok": v} for k, v in seen.items()])
+
+
+def parse_makeshop(body: str, code: str) -> dict:
+    """메이크숍 매장: 색·사이즈마다 한 줄씩 있고 재고가 없으면 재입고 알림 버튼이 있다."""
+    t = re.search(r'property="og:title"\s+content="([^"]*)"', body)
+    if not t or norm(code) not in norm(htmlmod.unescape(t.group(1))):
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    stock = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
+        names = [" ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", x)).split()) for x in re.findall(r'<td[^>]*class="sku-option-name"[^>]*>(.*?)</td>', row, re.S)]
+        if names:
+            stock.append({"s": _ko_label(" / ".join(n for n in names if n)), "ok": "add-cart-btn" in row and "restock-btn" not in row})
+    old = re.search(r'class="sale-text">\s*<span class="original">\s*￥([\d,]+)', body)
+    now = re.search(r'class="sale-price">\s*￥\s*(?:<[^>]+>\s*)*([\d,]+)', body) if old else re.search(r"￥\s*(?:<[^>]+>\s*)*([\d,]+)\s*(?:<[^>]+>\s*)*（税込）", body)
+    price = _num(now.group(1)) if now else 0
+    out = _with_stock(price, stock)
+    if old and price and _num(old.group(1)) > price:
+        out.update(price=_num(old.group(1)), sale=price)
     return out
 
 
@@ -391,13 +473,20 @@ def check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
-    if host in (JP_MCCOYS, JP_SE7EN):
+    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN) or host in JP_COLORME | JP_BASE | JP_MAKESHOP:
         st, final, body = fetch(url)
         if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
             st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
-        return parse_mccoys(body, item.get("code") or "") if host == JP_MCCOYS else parse_se7en(body, item)
+        code = item.get("code") or ""
+        if host == JP_MCCOYS:
+            return parse_mccoys(body, code)
+        if host in JP_COLORME:
+            return only_color(item, parse_colorme(body))
+        if host in JP_BASE:
+            return only_color(item, parse_base(body))
+        return only_color(item, parse_makeshop(body, code) if host in JP_MAKESHOP else parse_se7en(body, item))
     if host in JP_META_HOSTS and "/shopdetail/" in url:
         return check_jp_meta(item)
     if host not in JP_HOSTS:
