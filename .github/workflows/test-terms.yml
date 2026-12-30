@@ -48,8 +48,19 @@ jobs:
                       out.append(f"  {u[:110]} len={len(t)} :: " + (" // ".join(hits[:9]) or "없음"))
                   except Exception as e: out.append("ERR " + u[:80] + " " + repr(e)[:80])
               return h, len(H[h]), out
-          with cf.ThreadPoolExecutor(6) as ex:
-              for h, n, o in ex.map(one, sorted(H, key=lambda k: -len(H[k]))):
-                  print(f"TERM ## {h} ({n})", flush=True)
-                  for l in o: print("TERM " + l, flush=True)
+          T = {"store.toyo-enterprise.co.jp": ["", "/view/page/rule", "/ssl/contract.html"], "therealmccoys.jp": ["", "/help/agreement", "/help/tradelaw"], "se7en.jp": ["", "/help/agreement"], "blacksign-lodge.jp": ["", "/help/agreement", "/help/tradelaw"], "onlinestore.nepenthes.co.jp": ["", "/policies/terms-of-service", "/pages/terms"], "store-phigvelers.com": ["", "/?mode=sk", "/?mode=privacy"], "stcompany-onlinestore.com": ["", "/policies/terms-of-service"], "www.montara-wh.com": ["", "/view/contract"], "pridestudy.com": ["", "/policies/terms-of-service"], "www.beams.co.jp": ["", "/company/terms/", "/guide/terms/"], "gothic-tokyo.com": ["", "/policies/terms-of-service"], "www.onitsukatiger.com": ["/jp/ja-jp/"]}
+          for h, ps in T.items():
+              print("TERM ##", h, flush=True); more = []
+              for p in ps:
+                  try:
+                      st, fin, b = P.fetch("https://" + h + p)
+                  except Exception as e:
+                      print("TERM   ", p, repr(e)[:80]); continue
+                  t = txt(b); hits = [t[max(0, m.start() - 60): m.end() + 60] for m in RX.finditer(t)] if p else []
+                  print("TERM   ", p or "/", st, len(t), " // ".join(hits[:6]) or "없음", flush=True)
+                  if not p or "onitsuka" in h:
+                      for m in re.finditer(r"""<a\b[^>]*href=["']?([^"' >#]+)[^>]*>(.*?)</a>""", b, re.S):
+                          x = txt(m.group(2))
+                          if re.search(r"規約|ポリシー|について|著作|terms|policy|guide|ガイド|law|agree|rule|特定商", x + m.group(1), re.I): more.append(x[:24] + " " + m.group(1)[:90])
+              print("TERM    링크:", " ; ".join(dict.fromkeys(more))[:900], flush=True)
           PY
