@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 82개, 상품 1034개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 86개, 상품 1057개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1034개)·/b/slug/(82개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1057개)·/b/slug/(86개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -447,3 +447,6 @@ save = krb − jpc,   pct = save / krb
 - **모드맨 4차(12/30)**: 글래드핸드 8, 위어도 2, 올드 크로우 3, 갱스터빌 1(모두 `shop.glad-hand.com`, Shopify), 디럭스웨어 8(`www.deluxeware.net`, `parse_deluxe`), 잭맨 6(`www.jackman.jp`, `parse_jackman`). 새 브랜드 6.
   - 약관 때문에 읽지 않는 공식몰(EXCLUDED): `trophy-general-store.myshopify.com`(크롤링 금지), `remiinc.net`·`barns.jp`·`haku-clothing.com`(상업적 이용 금지). 매장이 허락하면 넣을 수 있다.
   - `www.flat-head.com` 은 페이지에 첫 옵션의 재고만 나와 색·사이즈별 확인을 할 수 없어 넣지 않았다.
+- **모드맨 5차(12/31)**: 콜림보 13, 브라운스 비치 3, 챔피온 재팬 2, 웨어하우스 2, 더 플랫 헤드 1, 오어슬로우 1, 올드조 1(새 브랜드 4). 새로 읽는 매장: `fresno-store.jp`·`www.burnside-shop.com`(컬러미), `www.mcfly-store.com`(Shopify), `www.topjimmy.jp`(디럭스웨어와 같은 프로그램, `parse_ld_group`).
+  - 프레즈노는 품절 사이즈 이름 끝에 `×`를 붙인다. 떼어 내고 품절로 읽는다. 「Ｌ」 같은 넓은 글자는 보통 글자로 바꾼다(`_ko_label`).
+  - `www.waiper.co.jp` 는 약관에 자동 프로그램 금지가 있어 읽지 않는다(EXCLUDED).

@@ -220,10 +220,13 @@ JA_LABELS = {
 }
 
 
+FULLWIDTH = {c: c - 0xFEE0 for r in ((0xFF10, 0xFF1A), (0xFF21, 0xFF3B), (0xFF41, 0xFF5B)) for c in range(*r)}
+
+
 def _ko_label(s: str) -> str:
     for ja, ko in sorted(JA_LABELS.items(), key=lambda x: -len(x[0])):  # 긴 이름부터 바꿔야 「ダークネイビー」가 반만 바뀌지 않는다
         s = s.replace(ja, ko)
-    return s
+    return s.translate(FULLWIDTH)  # 「Ｌ」처럼 넓은 글자로 적은 사이즈
 
 
 def _extract_stock(p: dict) -> list[dict]:

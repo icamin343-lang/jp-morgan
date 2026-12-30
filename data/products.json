@@ -67176,7 +67176,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "프레즈노 (FRESNO)",
       "url": "https://fresno-store.jp/?pid=192753989",
       "urlShop": "프레즈노 (FRESNO)",
@@ -67184,7 +67188,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15870",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0412 Norwalk Cotton Tee Air Force Wing Emblem Ivory White | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67199,7 +67221,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "프레즈노 (FRESNO)",
       "url": "https://fresno-store.jp/?pid=192863247",
       "urlShop": "프레즈노 (FRESNO)",
@@ -67207,7 +67234,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15874",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0214 Civilian Southernmost Bush Trousers Amend 3 Tiger Stripe | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67222,7 +67271,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (11oz)",
-      "sz": [],
+      "sz": [
+        "W30",
+        "W32",
+        "W34",
+        "W36"
+      ],
       "spSrc": "프레즈노 (FRESNO)",
       "url": "https://fresno-store.jp/?pid=192679731",
       "urlShop": "프레즈노 (FRESNO)",
@@ -67230,7 +67284,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15875",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "W30",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": false
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0215 Coalwood Painter Shorts 11oz Denim | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67245,7 +67321,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "프레즈노 (FRESNO)",
       "url": "https://fresno-store.jp/?pid=192649466",
       "urlShop": "프레즈노 (FRESNO)",
@@ -67253,7 +67334,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15876",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0218 San Diego Harbor Pants Cotton Rip Stop Black Tiger | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67268,7 +67371,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "프레즈노 (FRESNO)",
       "url": "https://fresno-store.jp/?pid=193510889",
       "urlShop": "프레즈노 (FRESNO)",
@@ -67276,7 +67384,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16489",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0308 Butte Work Shirt Heather Chambray White | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67291,7 +67421,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "14(S)",
+        "15(M)",
+        "16(L)",
+        "17(XL)",
+        "18(XXL)"
+      ],
       "spSrc": "프레즈노 (FRESNO)",
       "url": "https://fresno-store.jp/?pid=194617954",
       "urlShop": "프레즈노 (FRESNO)",
@@ -67299,7 +67435,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16707",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "14(S)",
+          "ok": true
+        },
+        {
+          "s": "15(M)",
+          "ok": false
+        },
+        {
+          "s": "16(L)",
+          "ok": true
+        },
+        {
+          "s": "17(XL)",
+          "ok": true
+        },
+        {
+          "s": "18(XXL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0315 Trackside Work Shirt Wabash Stripe | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67314,7 +67476,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "프레즈노 (FRESNO)",
       "url": "https://fresno-store.jp/?pid=195139945",
       "urlShop": "프레즈노 (FRESNO)",
@@ -67322,7 +67490,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16714",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": true
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0135 Blacksmith Jacket Plain Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67337,7 +67531,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)"
+      ],
       "spSrc": "프레즈노 (FRESNO)",
       "url": "https://fresno-store.jp/?pid=195322299",
       "urlShop": "프레즈노 (FRESNO)",
@@ -67345,7 +67544,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16715",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": true
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0132 Observer Parka Custom Hampton Gunner Dry Olive | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67360,7 +67581,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "번사이드 (BURNSIDE)",
       "url": "https://www.burnside-shop.com/?pid=195140068",
       "urlShop": "번사이드 (BURNSIDE)",
@@ -67368,7 +67593,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16708",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0127 Observer Jacket Type N-1 Custom Green | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67383,7 +67626,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "번사이드 (BURNSIDE)",
       "url": "https://www.burnside-shop.com/?pid=195507065",
       "urlShop": "번사이드 (BURNSIDE)",
@@ -67391,7 +67638,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16711",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "GRY",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0429 Keystone Sweat Shirt West Point Heather Gray | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -67406,7 +67672,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "번사이드 (BURNSIDE)",
       "url": "https://www.burnside-shop.com/?pid=186415625",
       "urlShop": "번사이드 (BURNSIDE)",
@@ -67414,7 +67684,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=12630",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "WHT",
+      "jpStock": [
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "THE FLAT HEAD FN-THC-202 Flying Wheel S/S T-Shirts White | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "WAREHOUSE",
@@ -67429,7 +67718,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "번사이드 (BURNSIDE)",
       "url": "https://www.burnside-shop.com/?pid=192616331",
       "urlShop": "번사이드 (BURNSIDE)",
@@ -67437,7 +67730,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15858",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "크림×네이비",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "WAREHOUSE Lot 4059 Ringer T Shirt AFA Cream x Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "WAREHOUSE",
@@ -67452,7 +67764,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "W29",
+        "W30",
+        "W31",
+        "W32",
+        "W33",
+        "W34",
+        "W36"
+      ],
       "spSrc": "톱지미 (TOP JIMMY)",
       "url": "https://www.topjimmy.jp/c/brand-list/b-warehouse/wah-1234",
       "urlShop": "톱지미 (TOP JIMMY)",
@@ -67460,7 +67780,41 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13328",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "W29",
+          "ok": true
+        },
+        {
+          "s": "W30",
+          "ok": true
+        },
+        {
+          "s": "W31",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": false
+        },
+        {
+          "s": "W33",
+          "ok": false
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "WAREHOUSE Lot 1234 1920s Free Land Waist Overall Indigo | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67475,7 +67829,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "맥플라이 (McFLY)",
       "url": "https://www.mcfly-store.com/products/colimbo-letterman-full-zip-sweat-parka-zb-0425-heather-gray",
       "urlShop": "맥플라이 (McFLY)",
@@ -67483,7 +67842,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16709",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0425 Letterman Full-Zip Sweat Parka Heather Gray | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67498,7 +67879,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "맥플라이 (McFLY)",
       "url": "https://www.mcfly-store.com/products/colimbo-letterman-full-zip-sweat-parka-zb-0425-soot-black",
       "urlShop": "맥플라이 (McFLY)",
@@ -67506,7 +67892,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16710",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0425 Letterman Full-Zip Sweat Parka Soot Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "COLIMBO",
@@ -67521,7 +67929,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "나일론 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "맥플라이 (McFLY)",
       "url": "https://www.mcfly-store.com/products/colimbo-moosehead-coach-jacket-zb-0151-black",
       "urlShop": "맥플라이 (McFLY)",
@@ -67529,7 +67942,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16713",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "COLIMBO ZB-0151 Moosehead Coach Jacket Plain Forest Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "BROWN'S BEACH",
@@ -67544,7 +67979,15 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "울 74%, 면 26%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/bbj-003-26",
       "urlShop": "FULLCOUNT",
@@ -67552,7 +67995,42 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16637",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "Blk",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        },
+        {
+          "s": "48",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BROWN&#039;S BEACH BBJ-003-26 New Brown's Beach Jacket Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "BROWN'S BEACH",
@@ -67567,7 +68045,15 @@
       "jsrc": "FJ",
       "ksrc": "MM",
       "mat": "울 74%, 면 26%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
       "spSrc": "FULLCOUNT 공식 온라인 스토어",
       "url": "https://fullcount-online.com/products/bbj-001-26",
       "urlShop": "FULLCOUNT",
@@ -67575,7 +68061,42 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=4858",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "Blk",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        },
+        {
+          "s": "48",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BROWN&#039;S BEACH BBJ-001 Browns Beach Early Vest Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "BROWN'S BEACH",
@@ -67598,7 +68119,18 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=4756",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "Beg",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "BROWN&#039;S BEACH BBJ-014 BBJ Classic Logo Cap Beige | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "orSlow",
@@ -67613,7 +68145,11 @@
       "jsrc": "CR",
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3"
+      ],
       "spSrc": "CROUKA",
       "url": "https://crouka.store/products/orslo-03-5250",
       "urlShop": "CROUKA",
@@ -67621,7 +68157,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=9307",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": false
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "ORSLOW 03-5250 A.Green U.S Army 2 Pocket Cargo | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -67636,7 +68190,10 @@
       "jsrc": "CR",
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "L",
+        "XL"
+      ],
       "spSrc": "CROUKA",
       "url": "https://crouka.store/products/champ-c3-d106",
       "urlShop": "CROUKA",
@@ -67644,7 +68201,21 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16559",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "CHAMPION JAPAN C3-D106 True To Archives Pullover After Hooded Silver Gray | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -67659,7 +68230,10 @@
       "jsrc": "CR",
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "L",
+        "XL"
+      ],
       "spSrc": "CROUKA",
       "url": "https://crouka.store/products/champ-c3-a117",
       "urlShop": "CROUKA",
@@ -67669,7 +68243,21 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 276000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "CHAMPION JAPAN C3-A117 True To Archives Hood Sweatshirt Silver Gray | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     },
     {
       "brand": "OLD JOE",
@@ -67684,7 +68272,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "레이온 85%, 리넨 15%",
-      "sz": [],
+      "sz": [
+        "14 1/2",
+        "15 1/2",
+        "16 1/2",
+        "17 1/2"
+      ],
       "spSrc": "디퓨전 (DIFFUSION)",
       "url": "https://shop.diffusion.jp/products/rc_itc7gg0rabbe_pk04",
       "urlShop": "디퓨전 (DIFFUSION)",
@@ -67692,7 +68285,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15811",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "14 1/2",
+          "ok": false
+        },
+        {
+          "s": "15 1/2",
+          "ok": true
+        },
+        {
+          "s": "16 1/2",
+          "ok": true
+        },
+        {
+          "s": "17 1/2",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "krTitle": "OLD JOE 261OJ-SH22 Original Printed Open Collar Shirts Animal Drawing Short Sleeve Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31"
     }
   ],
   "checkedFrom": "2026-11-18"
