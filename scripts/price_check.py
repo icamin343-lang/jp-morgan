@@ -70,7 +70,7 @@ JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같�
 JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com", "www.realdeal-rd.jp"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
 JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
 JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
-JP_XAAS = {"www.realmoon.co.jp", "pants-shop-avenue.com", "www.e-cream.jp"}  # 같은 매장 프로그램. 선택 목록에 재고 있는 사이즈만 나온다(12/31)
+JP_XAAS = {"www.realmoon.co.jp", "pants-shop-avenue.com", "www.e-cream.jp"}  # 같은 매장 프로그램. 크림만 재고 표가 있고, 나머지는 가격만 읽는다(12/31)
 JP_MAKESHOP = {"www.montara-wh.com"}   # 메이크숍 매장: 색·사이즈별 줄에 장바구니나 재입고 버튼이 있다
 JP_LD = {"www.deluxeware.net", "www.topjimmy.jp"}  # 디럭스웨어·톱지미(같은 매장 프로그램): 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
 JP_JACKMAN = "www.jackman.jp"          # 잭맨: 상품 페이지에 색 목록과 색마다의 사이즈 표(○△×)가 있다
@@ -507,8 +507,8 @@ def parse_makeshop2(body: str, code: str) -> dict:
 
 
 def parse_xaas(body: str, code: str) -> dict:
-    """리얼문·아베뉴·크림: 사이즈 표가 있으면 △◯×로, 없으면 선택 목록(재고 있는 사이즈만 나옴)으로 읽는다.
-    색과 사이즈를 따로 고르는 상품은 어느 조합이 남았는지 페이지에 없어 가격만 읽는다."""
+    """리얼문·아베뉴·크림: 사이즈 표(크림)가 있으면 △◯×로 재고를 읽는다. 선택 목록만 있는 매장(리얼문·아베뉴)은
+    품절 사이즈도 목록에 섞여 나와(12/31 확인) 재고를 믿을 수 없으므로 가격만 읽는다."""
     clean = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
     g = next((j for j in _json_ld(body) if j.get("@type") == "Product"), None)
     if not g or norm(code) not in norm(htmlmod.unescape(str(g.get("name") or ""))):
@@ -521,13 +521,7 @@ def parse_xaas(body: str, code: str) -> dict:
         return _with_stock(price, [{"s": h, "ok": m != "×"} for h, m in zip(heads, marks)])
     if not price:
         return {"error": "일본 가격을 찾지 못함"}
-    if 'id="selVariation2"' in body:
-        return {"price": price, "soldOut": None}
-    sel = re.search(r'<select id="selVariation1"[^>]*>(.*?)</select>', body, re.S)
-    names = [clean(x) for x in re.findall(r'<option value="\d+"[^>]*>(.*?)</option>', sel.group(1), re.S)] if sel else []
-    if names:
-        return _with_stock(price, [{"s": _ko_label(re.sub(r"\s+\(", "(", n)), "ok": True} for n in names])
-    return {"price": price, "soldOut": "OutOfStock" in str(offer.get("availability") or "") or None}
+    return {"price": price, "soldOut": None}
 
 
 def _json_ld(body: str) -> list[dict]:
