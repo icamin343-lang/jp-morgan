@@ -5166,7 +5166,7 @@ function miniThumb(d){
   var k = ckey(d), rk = typeof rkGet === 'function' ? rkGet(k) : null;
   var L = typeof rvList === 'function' ? rvList(k) : [];
   var rvImg = null; L.some(function(r){ if (r.photos && r.photos.length) { rvImg = r.photos[0].url; return true; } });
-  var src = rvImg || (rk && rk.img) || (ALLOW_SHOP_PHOTO && d.ph ? String(d.ph) + '?width=180' : '') || absAsset(CATIMG[d.it] || '');
+  var src = rvImg || (rk && rk.img) || (ALLOW_SHOP_PHOTO && d.ph ? String(d.ph) + '?width=180' : '') || absAsset(CATIMG[d.tone] || CATIMG[d.it] || '');
   if (src) {
     var example = !(rvImg || (rk && rk.img) || (ALLOW_SHOP_PHOTO && d.ph));
     return '<span class="rel-th' + (example ? ' is-example' : '') + '"><img src="' + esc(src) + '" alt="' + esc(example ? d.cat + ' 예시 그림' : nameOf(d)) + '" loading="lazy" onerror="this.parentNode.innerHTML=iconSvg(\'' + esc(d.cat) + '\',28)"></span>';
@@ -8709,7 +8709,8 @@ function bagExample(d){
 }
 function showExample(el, d, failed){
   var kind = d && d.cat, art = CATIMG[el.dataset.cat || (d && d.it)] || (kind === '니트' && CATIMG.knit);
-  art = bagExample(d) || art;
+  /* 색을 아는 상품은 같은 그림에 그 색을 입힌 것을 쓴다(scripts/color_art.py) */
+  art = bagExample(d) || (d && d.tone && CATIMG[d.tone]) || art;
   var label = art ? (kind ? kind + ' 예시 그림' : '예시 그림') : '사진을 불러오지 못했어요';
   if (el.classList.contains('dimg') && art) label = failed ? '사진을 불러오지 못했어요 · 예시 그림' : label + ' · 실물과 다를 수 있어요';
   el.dataset.example = label;
