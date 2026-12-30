@@ -706,6 +706,13 @@
           ]
         ]
       }
+    },
+    {
+      "key": "SSSTEIN",
+      "ko": "슈타인",
+      "alias": "ssstein stein 슈타인 쓰타인 스타인 シュタイン",
+      "official": "no",
+      "genre": "미니멀"
     }
   ],
   "items": [
@@ -18721,11 +18728,9 @@
       "code": "1008SST01-B",
       "cat": "티셔츠",
       "yen": 20900,
-      "kr": 288000,
+      "kr": null,
       "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
-      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
       "jsrc": "DV",
-      "ksrc": "SS",
       "mat": "면 100%",
       "sz": [
         "M",
@@ -43072,6 +43077,192 @@
       "ph": "https://cdn.shopify.com/s/files/1/0683/7390/5710/files/kanemasa-SK26A-020A-1.jpg",
       "phs": "DIVERSE CITY",
       "jpFrom": "2026-12-28"
+    },
+    {
+      "brand": "SSSTEIN",
+      "name": "GOAT SUEDE BLAZER",
+      "name_ko": "고트 스웨이드 블레이저",
+      "code": "ST.1552",
+      "cat": "재킷",
+      "yen": 145200,
+      "kr": 2178000,
+      "js": "SOUTH STORE (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "jsrc": null,
+      "ksrc": "SS",
+      "mat": "염소가죽 스웨이드 / 안감 큐프라 100%",
+      "sz": [
+        "S",
+        "M"
+      ],
+      "ms": [
+        [
+          "S",
+          "총장78 · 가슴60 · 어깨54 · 소매61"
+        ],
+        [
+          "M",
+          "총장81 · 가슴62 · 어깨56 · 소매63"
+        ]
+      ],
+      "spSrc": "SOUTH STORE",
+      "url": "https://southstore-online.com/products/ssstein-26aw-goat-suede-blazer",
+      "urlShop": "SOUTH STORE",
+      "it": "jacket",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27390",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "krSale": 1524600,
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "OLIVE / S",
+          "ok": false
+        },
+        {
+          "s": "OLIVE / M",
+          "ok": false
+        },
+        {
+          "s": "BROWN / S",
+          "ok": false
+        },
+        {
+          "s": "BROWN / M",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krSaleAt": "2026-12-30",
+      "krTitle": "GOAT SUEDE BLAZER (BROWN)",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "REFOMED",
+      "name": "GuruGuru CAP",
+      "name_ko": "구루구루 캡",
+      "code": "REAC-SOL01",
+      "cat": "모자",
+      "yen": 11000,
+      "kr": 148000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "jsrc": "DV",
+      "ksrc": "SS",
+      "mat": "면 100%",
+      "sz": [
+        "FREE"
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/guruguru-cap-1",
+      "urlShop": "DIVERSE CITY",
+      "it": "cap",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27615",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "krSale": 103600,
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krSaleAt": "2026-12-30",
+      "krTitle": "GURUGURU CAP (BLACK)",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "IS-NESS",
+      "name": "Wool Track Pants",
+      "name_ko": "울 트랙 팬츠",
+      "code": "1008PT07",
+      "cat": "팬츠",
+      "yen": 46200,
+      "kr": 598000,
+      "js": "DIVERSE CITY (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "jsrc": "DV",
+      "ksrc": "SS",
+      "mat": "울 100%",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "ms": [
+        [
+          "M",
+          "허리75~ · 인심68 · 허벅지39 · 밑단22.5"
+        ],
+        [
+          "L",
+          "허리80~ · 인심69.5 · 허벅지40 · 밑단23.5"
+        ]
+      ],
+      "spSrc": "DIVERSE CITY",
+      "url": "https://www.diverse-web.com/products/wool-track-pants",
+      "urlShop": "DIVERSE CITY",
+      "it": "trackpant",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27690",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "jpSale": 33000,
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK / L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "WOOL TRACK PANTS (BLACK)",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "BLURHMS",
+      "name": "Tweed Norfolk Jacket",
+      "name_ko": "트위드 노퍽 재킷",
+      "code": "vblu-j4501",
+      "cat": "재킷",
+      "yen": 115500,
+      "kr": 1468000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "jsrc": "CC",
+      "ksrc": "SS",
+      "mat": "울 90%, 폴리에스터 5%, 나일론 5% / 안감 레이온 57%, 면 43%",
+      "sz": [
+        "2",
+        "3"
+      ],
+      "spSrc": "COVERCHORD",
+      "url": "https://coverchord.com/products/vblu-j4501",
+      "urlShop": "COVERCHORD",
+      "it": "jacket",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=28060",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "krSale": 1027600,
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "MIX / 2",
+          "ok": true
+        },
+        {
+          "s": "MIX / 3",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krSaleAt": "2026-12-30",
+      "krTitle": "TWEED NORFOLK JACKET (MIX)",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
     }
   ],
   "checkedFrom": "2026-11-18"

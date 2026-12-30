@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 55개, 상품 629개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 56개, 상품 633개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(629개)·/b/slug/(55개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(633개)·/b/slug/(56개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -414,3 +414,9 @@ save = krb − jpc,   pct = save / krb
 - 크기·배치는 코드 바깥의 CSS(`.rkt-c`)로만 맞춘다. 원본보다 크게 늘리거나, 자르거나, 색을 섞거나, 위에 글자·단추를 얹지 않는다. 사진 아래에 「사진을 누르면 라쿠텐…」과 제휴 링크 안내를 꼭 함께 둔다.
 - 사람(모델 착용 포함)이 나온 사진은 쓰지 않는다(https://affiliate.rakuten.co.jp/guideline/rule/ ).
 - 라쿠텐 가격으로 우리 비교 가격을 바꾸지 않는다. 사진이 안 뜨면 예시 그림으로 돌아간다.
+
+### 12/30 슬로우스테디클럽 상품 추가 (feat/ss-instock-1230)
+- 이름·시즌·소재가 양쪽 모두 맞고 **일본 온라인에 재고가 있는 상품만** 넣는다(운영자 요청). 새 상품은 `items` 맨 끝에 붙인다(주소 `/p/N/`이 밀리지 않게).
+- 추가: 슈타인 고트 스웨이드 블레이저(새 브랜드 SSSTEIN), 리포메드 구루구루 캡, 이즈네스 울 트랙 팬츠, 블러즘 트위드 노퍽 재킷. 사진 허락 전이라 예시 그림이다.
+- `/p/293/` 보더 벌룬 티셔츠(1008SST01-B)의 한국가 288,000원은 이름이 비슷한 2025년 상품(31SSSH05-2)의 값이라 비웠다.
+- SOUTH STORE(southstore-online.com)는 이용 규칙에 수집 금지가 없고 엔화로 표시돼 매일 가격 확인 대상에 넣었다.
