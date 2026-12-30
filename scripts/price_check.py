@@ -48,7 +48,10 @@ KST = dt.timezone(dt.timedelta(hours=9))
 # 일본: 쇼피파이 매장 (공개 상품 정보 .js)
 JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp",
             "southstore-online.com", "onlinestore.nepenthes.co.jp",
-            "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp"}
+            "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp",
+            "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com"}
+# 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
+JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com"}
 # 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
 JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp"}
 # 일본: 상품 페이지의 가격 메타 태그만 읽는 매장. 같은 상품이 색상별 페이지로 나뉘어 재고는 읽지 않는다
@@ -57,7 +60,8 @@ JP_META_HOSTS = {"store.toyo-enterprise.co.jp"}
 JP_NANAMICA = "www.nanamica.com"
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
-EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부"}
+EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부",
+            "www.thehwdogandco.com": "약관상 수집 금지", "taigatakahashi.com": "약관상 허락 없는 링크 금지"}
 
 _last_hit: dict[str, float] = {}
 
@@ -220,7 +224,7 @@ def _extract_stock(p: dict) -> list[dict]:
             label = o1 or raw_title
         if not label or label.lower() == "default title":
             continue
-        label = _ko_label(label)
+        label = _ko_label(label).replace("_", " ")
         ok = bool(v.get("available"))
         if label in idx_by_s:
             out[idx_by_s[label]]["ok"] = out[idx_by_s[label]]["ok"] or ok
@@ -286,7 +290,7 @@ def check_jp(item: dict) -> dict:
     if host not in JP_HOSTS:
         return {"skip": EXCLUDED.get(host, "자동 대상 아님")}
     base = url.split("?")[0].rstrip("/")
-    st, final, body = fetch(base + ".js")
+    st, final, body = fetch(base + ".js" + ("?country=JP" if host in JP_COUNTRY_HOSTS else ""))
     if st != 200 or not body.lstrip().startswith("{"):
         return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
     if host in JP_GEO_HOSTS and urllib.parse.urlparse(final or url).netloc != host:
