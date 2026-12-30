@@ -60,15 +60,17 @@ JP_COMMON_PRICE_HOSTS = {"pherrows.tokyo"}
 # 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
 JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp"}
 # 일본: 상품 페이지의 가격 메타 태그를 읽는 매장(도요 공식몰). 재고는 상품 페이지의 색×사이즈 표에서 읽는다(parse_toyo_stock)
-JP_META_HOSTS = {"store.toyo-enterprise.co.jp"}
+JP_META_HOSTS = {"store.toyo-enterprise.co.jp", "www.wolfpack-webshop.com", "store.w-river.com"}  # 뒤의 두 곳(12/31)도 같은 메이크숍 화면
 # 일본: 나나미카 공식몰. robots.txt 가 상품 페이지를 막지 않는다(12/27 확인). 품번이 같을 때만 믿는다
 JP_NANAMICA = "www.nanamica.com"
 # 일본: 더 리얼 맥코이 공식몰, 세븐(캐피탈 취급점). robots.txt 가 상품 페이지를 막지 않는다(12/30 확인). 상품 페이지에 적힌 가격과 사이즈별 재고를 읽는다
 JP_MCCOYS = "therealmccoys.jp"
 JP_SE7EN = "se7en.jp"
 JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같은 EC-CUBE (12/30)
-JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
+JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com", "www.realdeal-rd.jp"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
 JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
+JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
+JP_XAAS = {"www.realmoon.co.jp", "pants-shop-avenue.com", "www.e-cream.jp"}  # 같은 매장 프로그램. 선택 목록에 재고 있는 사이즈만 나온다(12/31)
 JP_MAKESHOP = {"www.montara-wh.com"}   # 메이크숍 매장: 색·사이즈별 줄에 장바구니나 재입고 버튼이 있다
 JP_LD = {"www.deluxeware.net", "www.topjimmy.jp"}  # 디럭스웨어·톱지미(같은 매장 프로그램): 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
 JP_JACKMAN = "www.jackman.jp"          # 잭맨: 상품 페이지에 색 목록과 색마다의 사이즈 표(○△×)가 있다
@@ -282,6 +284,7 @@ def parse_toyo_stock(body: str) -> list[dict]:
     clean = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
     rows = re.findall(r"<tr[^>]*>(.*?)</tr>", m.group(1), re.S)
     heads = [re.sub(r"^[小中大特々]+\((\w+)\)$", r"\1", clean(h)) for h in re.findall(r"<th[^>]*>(.*?)</th>", rows[0], re.S)][1:] if rows else []
+    pick = heads == ["選択"]  # 웨스턴 리버: 가로 칸 이름이 「選択」 하나뿐이고 세로가 사이즈
     table = []
     for row in rows[1:]:
         th = re.search(r"<th[^>]*>(.*?)</th>", row, re.S)
@@ -290,6 +293,8 @@ def parse_toyo_stock(body: str) -> list[dict]:
             return []
         table.append((clean(th.group(1)), cells))
     name = lambda t: re.sub(r"^[0-9A-Z]+\)\s*", "", t)  # 앞의 색 번호 「128) 」는 뺀다
+    if pick:
+        return [{"s": c, "ok": oks[0]} for c, oks in table]
     if heads and all(re.match(r"W\d", c) for c, _ in table) and len(heads) == 1:  # 청바지는 세로가 사이즈
         return [{"s": c, "ok": oks[0]} for c, oks in table]
     out = []
@@ -479,6 +484,52 @@ def parse_makeshop(body: str, code: str) -> dict:
     return out
 
 
+def parse_makeshop2(body: str, code: str) -> dict:
+    """메이크숍 새 화면(반스토머·스와트): 옵션마다 한 줄이고, 살 수 있는 줄에만 장바구니 주소가 있다."""
+    clean = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
+    body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
+    t = re.search(r'<h[12][^>]*class="item-name[^"]*"[^>]*>(.*?)</h[12]>', body, re.S)
+    if not t or norm(code) not in norm(clean(t.group(1))):
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    price = re.search(r"[￥¥]\s*(?:<[^>]+>\s*)*([\d,]+)\s*(?:<[^>]+>\s*)*（税込）", body)
+    size_first, stock = False, []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
+        heads = [clean(h) for h in re.findall(r"<th[^>]*>(.*?)</th>", row, re.S)]
+        if "サイズ" in heads and "カラー" in heads:
+            size_first = heads.index("サイズ") < heads.index("カラー")
+        if 'class="sku-cart"' not in row:
+            continue
+        names = [n for n in (clean(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", row.split('class="sku-cart"')[0] + "></td>", re.S)) if n and n != ">"]
+        if size_first:
+            names.reverse()
+        stock.append({"s": _ko_label(" / ".join(names)), "ok": "item-sku-cart-entry-url" in row})
+    return _with_stock(_num(price.group(1)) if price else 0, stock)
+
+
+def parse_xaas(body: str, code: str) -> dict:
+    """리얼문·아베뉴·크림: 사이즈 표가 있으면 △◯×로, 없으면 선택 목록(재고 있는 사이즈만 나옴)으로 읽는다.
+    색과 사이즈를 따로 고르는 상품은 어느 조합이 남았는지 페이지에 없어 가격만 읽는다."""
+    clean = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
+    g = next((j for j in _json_ld(body) if j.get("@type") == "Product"), None)
+    if not g or norm(code) not in norm(htmlmod.unescape(str(g.get("name") or ""))):
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    offer = g.get("offers") or {}
+    price = _num(str(offer.get("price") or ""))
+    heads = [clean(x) for x in re.findall(r'<td[^>]*class="variation1_item_names"[^>]*>(.*?)</td>', body, re.S)]
+    marks = [clean(x) for x in re.findall(r'<span class="stock_rest">(.*?)</span>', body, re.S)]
+    if heads and len(heads) == len(marks):
+        return _with_stock(price, [{"s": h, "ok": m != "×"} for h, m in zip(heads, marks)])
+    if not price:
+        return {"error": "일본 가격을 찾지 못함"}
+    if 'id="selVariation2"' in body:
+        return {"price": price, "soldOut": None}
+    sel = re.search(r'<select id="selVariation1"[^>]*>(.*?)</select>', body, re.S)
+    names = [clean(x) for x in re.findall(r'<option value="\d+"[^>]*>(.*?)</option>', sel.group(1), re.S)] if sel else []
+    if names:
+        return _with_stock(price, [{"s": _ko_label(re.sub(r"\s+\(", "(", n)), "ok": True} for n in names])
+    return {"price": price, "soldOut": "OutOfStock" in str(offer.get("availability") or "") or None}
+
+
 def _json_ld(body: str) -> list[dict]:
     out = []
     for t in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', body, re.S):
@@ -537,7 +588,7 @@ def _check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
-    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN) or host in JP_LD | JP_COLORME | JP_BASE | JP_MAKESHOP:
+    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN) or host in JP_LD | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
         st, final, body = fetch(url)
         if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
             st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
@@ -554,6 +605,10 @@ def _check_jp(item: dict) -> dict:
             return parse_ld_group(body, code)
         if host == JP_JACKMAN:
             return parse_jackman(body, code)
+        if host in JP_MAKESHOP2:
+            return parse_makeshop2(body, code)
+        if host in JP_XAAS:
+            return parse_xaas(body, code)
         return parse_makeshop(body, code) if host in JP_MAKESHOP else parse_se7en(body, item)
     if host in JP_META_HOSTS and "/shopdetail/" in url:
         return check_jp_meta(item)
