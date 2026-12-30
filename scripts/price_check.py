@@ -50,9 +50,11 @@ KST = dt.timezone(dt.timedelta(hours=9))
 JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp",
             "southstore-online.com", "onlinestore.nepenthes.co.jp",
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp", "www.rototo.jp",
-            "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com", "pherrows.tokyo"}
+            "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com", "pherrows.tokyo",
+            "shop.glad-hand.com"}
 # 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
-JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com", "pherrows.tokyo"}
+JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "store.anatomica.jp", "postoveralls.com", "pherrows.tokyo",
+                    "shop.glad-hand.com"}
 # 팔지 않는 색 하나에만 예전 가격이 남아 최저가가 틀리게 나오는 매장. 가장 많은 옵션에 붙은 가격을 쓴다(12/30 확인)
 JP_COMMON_PRICE_HOSTS = {"pherrows.tokyo"}
 # 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
@@ -68,6 +70,8 @@ JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같�
 JP_COLORME = {"store-phigvelers.com"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
 JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
 JP_MAKESHOP = {"www.montara-wh.com"}   # 메이크숍 매장: 색·사이즈별 줄에 장바구니나 재입고 버튼이 있다
+JP_DELUXE = "www.deluxeware.net"       # 디럭스웨어: 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
+JP_JACKMAN = "www.jackman.jp"          # 잭맨: 상품 페이지에 색 목록과 색마다의 사이즈 표(○△×)가 있다
 # 맥코이 서버는 보안 인증서의 중간 단계 파일을 빠뜨리고 보낸다(12/30). 확인을 끄지 않고, 발급 기관(Let's Encrypt)이 공개한 중간 인증서를 더해 끝까지 검증한다.
 # 2028-09-02 에 끝나므로 그전에 https://letsencrypt.org/certificates/ 에서 새로 받는다.
 EXTRA_CERTS = {JP_MCCOYS: Path(__file__).resolve().parent / "certs" / "letsencrypt-yr.pem"}
@@ -465,6 +469,52 @@ def parse_makeshop(body: str, code: str) -> dict:
     return out
 
 
+def _json_ld(body: str) -> list[dict]:
+    out = []
+    for t in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', body, re.S):
+        try:
+            j = json.loads(t, strict=False)
+        except ValueError:
+            continue
+        out += j if isinstance(j, list) else [j]
+    return [j for j in out if isinstance(j, dict)]
+
+
+def parse_deluxe(body: str, code: str) -> dict:
+    """디럭스웨어: 옵션마다 색·사이즈·재고가 적힌 JSON-LD. 사이즈 칸이 비면 옵션 이름에서 상품명과 색을 뺀 나머지가 사이즈다."""
+    g = next((j for j in _json_ld(body) if j.get("@type") == "ProductGroup"), None)
+    if not g or norm(code) not in norm(g.get("name") or ""):
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    stock, prices = [], []
+    for v in g.get("hasVariant") or []:
+        o = v.get("offers") or {}
+        color, size = str(v.get("color") or "").strip(), str(v.get("size") or "").strip()
+        if not size:
+            size = str(v.get("name") or "").replace(str(g["name"]), "", 1).strip()
+            size = size.removesuffix(color).strip() if color else size
+        prices.append(_num(str(o.get("price") or "")))
+        stock.append({"s": " / ".join(x for x in (color, "One Size" if size in ("", "-") else size) if x), "ok": "InStock" in str(o.get("availability") or "")})
+    return _with_stock(max(prices, default=0), stock)
+
+
+def parse_jackman(body: str, code: str) -> dict:
+    """잭맨: 색 이름 목록과 size-check-color1, 2 … 칸의 순서가 같다. 「M：○」에서 ×만 품절(△는 적게 남음)."""
+    g = next((j for j in _json_ld(body) if j.get("@type") == "Product"), None)
+    if not g or norm(code) not in norm(str(g.get("mpn") or "")):
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    text = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
+    colors = [re.sub(r"^\d+\s*[:：]\s*", "", text(x)) for x in re.findall(r'<dd[^>]*block-color--item-description[^>]*>(.*?)</dd>', body, re.S)]
+    parts = re.split(r'<span[^>]*id="size-check-color(\d+)"[^>]*>', body)
+    boxes = {int(parts[i]): parts[i + 1] for i in range(1, len(parts) - 1, 2)}
+    if not colors or len(colors) != len(boxes):
+        return {"error": "일본 재고 형식 이상"}
+    stock = []
+    for n, color in enumerate(colors, 1):
+        for size, mark in re.findall(r"<span>\s*([^<：:]+?)\s*[：:]\s*([○△×])\s*</span>", boxes.get(n, "")):
+            stock.append({"s": f"{color} / {'One Size' if size == 'F' else size}", "ok": mark != "×"})
+    return _with_stock(_num(str((g.get("offers") or {}).get("price") or "")), stock)
+
+
 def check_jp(item: dict) -> dict:
     return only_color(item, _check_jp(item))
 
@@ -477,7 +527,7 @@ def _check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
-    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN) or host in JP_COLORME | JP_BASE | JP_MAKESHOP:
+    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_DELUXE, JP_JACKMAN) or host in JP_COLORME | JP_BASE | JP_MAKESHOP:
         st, final, body = fetch(url)
         if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
             st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
@@ -490,6 +540,10 @@ def _check_jp(item: dict) -> dict:
             return parse_colorme(body)
         if host in JP_BASE:
             return parse_base(body)
+        if host == JP_DELUXE:
+            return parse_deluxe(body, code)
+        if host == JP_JACKMAN:
+            return parse_jackman(body, code)
         return parse_makeshop(body, code) if host in JP_MAKESHOP else parse_se7en(body, item)
     if host in JP_META_HOSTS and "/shopdetail/" in url:
         return check_jp_meta(item)
