@@ -8721,7 +8721,7 @@ function markRkt(){
     if (rktSeen) rktSeen.observe(el); else fillRkt(el);
     var list = el.closest('.frs,.rts,.grid') || (el.closest('a.card') && (el.closest('.bp-cell') || el.closest('a.card')).parentNode); if (!list || list.dataset.rktn) return;
     list.dataset.rktn = '1';
-    list.insertAdjacentHTML('beforebegin', '<p class="rkt-n' + (list.classList.contains('x-m') ? ' x-m' : '') + '"><span class="ib">「라쿠텐 ↗」 사진을 누르면</span> <span class="ib">라쿠텐이 새 창으로 열려요.</span> <span class="ib">제휴 링크라 구매하시면</span> <span class="ib">키라키라가 수수료를 받을 수 있어요.</span></p>');
+    list.insertAdjacentHTML('beforebegin', '<p class="rkt-n' + (list.classList.contains('x-m') ? ' x-m' : list.classList.contains('x-p') ? ' x-p' : '') + '"><span class="ib">「라쿠텐 ↗」 사진은 라쿠텐으로 가요.</span> <span class="ib">제휴 링크라 구매 시 수수료를 받을 수 있어요.</span></p>');
   });
 }
 var rktTimer = 0;
