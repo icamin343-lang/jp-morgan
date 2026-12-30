@@ -4035,6 +4035,103 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
   .ar{padding:6px 0}.ar>b{font-size:19px}
   .dcta.dcta>a.sim{padding:0 8px!important;font-size:15px!important}
 }
+/* ==== 12/30 휴대폰 첫 화면·검색·브랜드·순위 (C안 「물어보고 답 듣기」) ==== */
+@media (max-width:760px){
+  body:has(.abar) header.top{display:none!important}
+  .wrap:has(>.abar)>.back.back{display:none!important}
+  .abar.x-m{display:flex!important}
+  /* 첫 화면 */
+  html body .hz-hero.hz-hero{margin:0;padding:0;background:none;color:var(--n-ink)}
+  html body .hz-hero .hz-in.hz-in{display:block;margin:0;padding:22px 20px 0;border-radius:0;background:none}
+  .hz-hero :is(.hz-k,.hz-pick,.hz-hints){display:none!important}
+  html body .hz-hero h1.h1,html body .hz-hero.hz .hz-tx h1{margin:0;color:var(--n-ink);font:800 35px/46px var(--font-system)!important;letter-spacing:-.03em}
+  html body .hz-hero .hz-sr.hz-sr{margin:20px 0 0;padding:0;background:none}
+  html body .hz-hero .hz-search.hz-search{height:62px;padding:0 7px 0 16px;border:2.5px solid var(--n-ink)!important;border-radius:16px;background:#fff;box-shadow:none!important;transform:none!important}
+  html body .hz-hero .hz-search input{font-size:18px!important;color:var(--n-ink)}
+  html body .hz-hero .hz-search button{height:46px;min-height:46px;padding:0 20px;border-radius:11px;font-size:18px!important;font-weight:700}
+  .hz-res.hz-res{margin-top:0}
+  .fh{padding:28px 20px 8px}
+  .fh h2{margin:0 0 12px;font:700 20px/28px var(--font-system)}
+  .fbg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .fbg a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:96px;padding:8px 6px;border-radius:15px;background:#F6F6F8;color:var(--n-ink);text-decoration:none;text-align:center}
+  .fbg img{width:auto;max-width:82px;height:28px;object-fit:contain;mix-blend-mode:multiply}
+  .fbg span{font:600 16px/22px var(--font-system);word-break:keep-all}
+  .fbg .all{background:#E9E9EE}.fbg .all b{font:700 17px/24px var(--font-system)}
+  .fgo.fgo{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:60px;margin-top:10px;padding:12px 18px;border:0;border-radius:16px;background:var(--k-gray);color:var(--n-ink);font:600 18px/26px var(--font-system);text-align:left;text-decoration:none;word-break:keep-all;cursor:pointer}
+  .fgo.k{margin-top:16px;background:#111;color:#fff}
+  .fgo small{display:block;font:500 16px/22px var(--font-system);color:var(--n-2)}
+  .fgo svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .fres{padding-top:8px}
+  .hz-more .rc small,.hz-more .rc em{font-size:16px}
+  /* 상품 한 줄 */
+  .frs{list-style:none;margin:6px 0 0;padding:0}
+  .frs li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--n-line)}
+  .frs a{display:flex;flex:1;min-width:0;align-items:center;gap:14px;padding:14px 0;color:var(--n-ink);text-decoration:none}
+  .frs a>i{flex:none;min-width:20px;font:800 19px/24px var(--font-system);text-align:center}
+  .frs :is(.rel-th,.mi){display:flex;align-items:center;justify-content:center;width:78px;height:86px;flex:none;border:0;border-radius:14px;background:#F4F4F6!important;overflow:hidden}
+  .frs .rel-th img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+  .frs a>span:last-child{display:block;flex:1;min-width:0}
+  .frs b{display:block;font:600 17px/24px var(--font-system);word-break:keep-all;overflow-wrap:break-word}
+  .frs em{display:block;margin-top:2px;font:800 18px/26px var(--font-system);font-style:normal;color:var(--k-red-t)}
+  .frs em.k{color:var(--n-ink)}.frs em.g{font-weight:600;color:var(--n-2)}
+  .frs small{display:block;font:400 16px/23px var(--font-system);color:var(--n-2);word-break:keep-all}
+  .frs small.w{color:var(--warn-ink);font-weight:500}.frs small.w i{display:inline-block;margin-right:8px;font-style:normal}
+  .frs .rt-add.rt-add{position:static;flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;margin:0;padding:0;border:0!important;border-radius:50%;background:var(--k-gray);color:var(--n-ink);font:500 24px/1 var(--font-system);box-shadow:none}
+  .frs .rt-add.on{background:#111!important;color:#fff!important}
+  html body #jponly .jp-grid.x-p,html body .bp-grid.x-p{display:none!important}
+  /* 질문과 답 */
+  .fbh{padding-top:8px}
+  .fbh>img{display:block;width:auto;max-width:130px;height:34px;margin-bottom:8px;object-fit:contain;object-position:left center}
+  html body .fbh h1,html body .wrap:has(>.abar)>.sr-top h1{margin:0;font:800 28px/37px var(--font-system)!important;letter-spacing:-.03em;word-break:keep-all}
+  .wrap:has(>.abar)>.sr-top{margin:14px 0 0;padding:0}
+  .fans{margin:6px 0 0;font:600 19px/28px var(--font-system);color:var(--n-ink);word-break:keep-all}
+  .fans b{color:var(--k-red-t);font-weight:800}.fans.g{color:var(--n-2);font-weight:500;font-size:17px}
+  .fsd.fsd{display:flex!important;gap:8px;margin:16px -20px 0;padding:0 20px;overflow-x:auto;scrollbar-width:none}
+  .fsd::-webkit-scrollbar{display:none}
+  .fsd button{flex:none;min-height:46px;padding:0 17px;border:0;border-radius:99px;background:var(--k-gray);color:var(--n-ink);font:600 17px/24px var(--font-system);white-space:nowrap;cursor:pointer}
+  .fsd button[aria-pressed=true]{background:#111;color:#fff}
+  .wrap:has(>.abar) .sr-line,.wrap:has(>.abar) .bp-fline,.wrap:has(>.abar)>.bp-head,.wrap:has(>.abar)>.nokr-note,.kr-picks .home-calc,.sr-picks :is([data-srx=side],[data-bpx=side]),.sr-picks:not(:has(.rk-pick:not([data-srx=side]):not([data-bpx=side]))){display:none!important}
+  .sr-bar.sr-bar{margin-top:14px}.sr-bar.x-p{display:none!important}
+  html body :is(.rk-sort,.rk-fbtn,.rk-pick,.rk-clear){min-height:44px!important;font-size:16px!important}
+  .jp-note{font-size:16px!important;line-height:24px!important;color:var(--n-2)!important;margin:12px 0 0!important}
+  .search.fsq.fsq{display:flex!important;align-items:center;gap:8px;margin:0!important;padding:0 6px 0 14px!important;height:54px;min-height:0;border-radius:15px!important}
+  .search.fsq input{flex:1;min-width:0;width:auto!important;height:50px;padding:0!important;font-size:18px!important}
+  .search.fsq .go{flex:none;width:auto!important;min-height:42px!important;height:42px;margin:0!important;padding:0 15px!important;border-radius:11px!important;font-size:0!important}
+  .search.fsq .go::after{content:"검색";font-size:17px;font-weight:700}
+  /* 접어 두는 칸 */
+  html body .fst.fst{margin:10px 0 0!important;padding:0!important;border:0;border-radius:16px;background:var(--k-gray)}
+  .frs~.more+.fst,.bp-sec+.fst{margin-top:28px!important}
+  .fst:not(.on)>:not(.aq){display:none!important}
+  .bp-sec .count{display:none}
+  html body .fst.fst.on{padding:0 0 16px!important;background:#fff;box-shadow:inset 0 0 0 1px var(--n-line)}
+  .fst.on>.sh.sh{display:none!important}.fst.on>:not(.aq){margin-left:16px;margin-right:16px}
+  .fst .lead{margin-top:0;font-size:16px!important;line-height:25px!important}
+  .fst.on .aq::after{margin-top:4px;transform:rotate(-135deg)}
+  .fbt-b p,.fbt-b dt,.fbt-b dd{margin:0 0 10px;font:400 17px/27px var(--font-system);word-break:keep-all}
+  .fbt-b dl{margin:0}.fbt-b dl div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px}.fbt-b dt{color:var(--n-2)}
+  .fbt-b .s{font-size:16px;line-height:25px;color:var(--n-2)}.fbt-b a{color:inherit}
+  .bp-others{padding-top:36px!important}.bp-others .sn{font-size:15px!important}
+  /* 순위·일본에서만·브랜드 전체 */
+  #ranking .pg-h :is(.msearch),#ranking .rk-top,#jponly :is(.jh,.jp-h){display:none!important}
+  .sectabs a{font-size:17px!important}
+  .rk-say{font-size:16px!important;line-height:24px!important;color:var(--n-2)!important}.rk-say button{min-height:44px;font-size:16px!important}
+  html body :is(#ranking,#jponly,#brands) .chip{min-height:44px!important;font-size:16px!important}
+  .bcs.bcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .bc.bc{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:12px 6px;border:0;border-radius:15px;background:#F6F6F8;text-align:center}
+  .bc .bc-l{display:flex;align-items:center;justify-content:center;width:100%;height:44px;padding:0;border:0;background:none}
+  .bc .bc-l img{width:auto!important;max-width:84px!important;max-height:30px!important;object-fit:contain;mix-blend-mode:multiply}
+  .bc .bc-l span{font-size:14px;line-height:18px}
+  .bc .bc-n{display:block;margin-top:4px;padding:0;border:0}.bc .bc-n svg{display:none}
+  .bc .bc-n b{font:600 16px/22px var(--font-system);word-break:keep-all}
+  .bc .bc-m{display:block;margin:2px 0 0;padding:0}.bc .bc-m small{display:none}.bc .bc-m em{font-size:15px;line-height:21px;white-space:nowrap}
+  #brands .pg-d{display:none}.bc-note,.brands-sub .lead{font-size:16px!important;line-height:25px!important}
+}
+@media (max-width:359px){
+  html body .hz-hero.hz .hz-tx h1{font-size:31px!important;line-height:41px!important}
+  html body .fbh h1,html body .wrap:has(>.abar)>.sr-top h1{font-size:25px!important;line-height:33px!important}
+  .frs :is(.rel-th,.mi){width:64px;height:72px}.frs a{gap:11px}
+  .fbg a{min-height:88px}.fbg span{font-size:15px}.bc .bc-n b{font-size:15px}.bc .bc-m em{font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -4044,7 +4141,7 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
 <div class="fx"><i></i><span id="fxText"></span></div><a class="mybtn" id="myBtn" href="/#/me" hidden></a><button type="button" class="loginbtn" id="loginBtn" data-login="1" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg><span class="lfull">카카오 </span>로그인</button>
 </div></header>
 <main id="app"></main>
-<nav class="tabbar" aria-label="하단 메뉴"><a href="/#/" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10v9.5h11V10"/></svg>홈</a><a href="/#/ranking" data-tab="ranking"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>순위</a><a href="/#/stores" data-tab="stores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2A6.5 6.5 0 0 1 18.5 9.8C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="10" r="2.4"/></svg>매장 지도</a><a href="/#/trip" data-tab="trip" id="tripTab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7.5" width="14" height="12" rx="2.5"/><path d="M9 7.5V5.5h6v2M5 12.5h14"/></svg>내 여행<span class="fc" hidden></span></a></nav>
+<nav class="tabbar" aria-label="하단 메뉴"><a href="/#/" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg>찾기</a><a href="/#/ranking" data-tab="ranking"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>순위</a><a href="/#/stores" data-tab="stores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2A6.5 6.5 0 0 1 18.5 9.8C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="10" r="2.4"/></svg>매장 지도</a><a href="/#/trip" data-tab="trip" id="tripTab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7.5" width="14" height="12" rx="2.5"/><path d="M9 7.5V5.5h6v2M5 12.5h14"/></svg>내 여행<span class="fc" hidden></span></a></nav>
 <footer><div class="wrap">
 <span class="f-brand"><span class="lgw"><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg><i><svg viewBox="0 0 316 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H27V37L51 0H84L51 48 86 100H54L27 60V100H0ZM94 0H121V100H94ZM129 0H173C197 0 210 13 210 33 210 48 203 58 190 63L213 100H182L163 67H156V100H129ZM156 22V46H170C178 46 183 42 183 34 183 26 178 22 170 22ZM253 0H283L316 100H287L281 80H254L248 100H220ZM268 30L260 59H275Z"/></svg></i></span><strong class="sr-only">키라키라 KIRAKIRA</strong> 일본 여행 쇼핑 가격 비교</span>
 <span id="footNote"></span>
@@ -4777,7 +4874,7 @@ function resultsHtml(){
   var r = searchRes();
   if (!r) return '';
   if (!r.length) return noSearchHtml(S.q, true);
-  return '<div class="results"><div style="display:flex;justify-content:space-between;align-items:center;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:var(--n-3)"><span>' + r.length + '개 상품' + (r.length > 5 ? ' 중 5개 미리 보기' : '') + '</span><button type="button" class="chip" data-act="go" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh);padding:6px 14px">전체 비교와 매장 지도 보기 →</button></div>' + r.slice(0,5).map(function(d){
+  return '<div class="fres x-m">' + frows(r.slice(0, 5)) + '<button type="button" class="fgo k" data-act="go">' + (r.length > 5 ? r.length + '개 모두 보기' : '비교 결과 보기') + HZ_ARR + '</button></div><div class="results x-p"><div style="display:flex;justify-content:space-between;align-items:center;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:var(--n-3)"><span>' + r.length + '개 상품' + (r.length > 5 ? ' 중 5개 미리 보기' : '') + '</span><button type="button" class="chip" data-act="go" style="font-size:var(--t-subhead);line-height:var(--t-subhead-lh);padding:6px 14px">전체 비교와 매장 지도 보기 →</button></div>' + r.slice(0,5).map(function(d){
     var line = d.both ? krJp(d) : (d.yen ? (d.official==='jp' ? '국내 판매처 없음 · 일본에서만' : '한국가 확인 중') : '일본가 확인 중');
     return '<a class="res" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div style="display:flex;align-items:center;gap:12px;min-width:0">' + miniThumb(d) + '<div><small>' + esc(d.brandLine) + '</small><strong>' + esc(itemTitle(d)) + '</strong><em>' + line + '</em></div></div>' + badgeOf(d)[0] + '</a>';
   }).join('') + '</div>';
@@ -4854,6 +4951,23 @@ function cardRank(d, i){
     '</div></div></a>';
 }
 /* 순위 한 줄(12/29, 피그마 시안). 컴퓨터는 표처럼 칸을 맞추고, 휴대폰은 사진 옆에 글을 쌓는다 */
+/* ---- 휴대폰 목록의 상품 한 줄(12/30, C안). 이름 → 답 → 일본 가격. 검색·브랜드·순위·일본에서만·한국이 싼 상품이 모두 이 모양을 쓴다 ---- */
+function fAns(d){
+  if (!d.both) return !d.yen ? ['g', '일본 가격 확인 중'] : d.official === 'jp' && !d.kr ? ['g', '일본에서만 팔아요'] : ['g', '한국 가격 확인 중'];
+  var v = priceSide(d.krb, d.jpc);
+  return v === 'near' ? ['g', '가격이 비슷해요'] : v === 'jp' ? ['', '일본이 ' + Math.round(d.pct) + '% 싸요'] : ['k', '한국이 ' + fmt(d.jpc - d.krb) + '원 싸요'];
+}
+function frow(d, no, br){
+  var a = fAns(d), on = CART.indexOf(ckey(d)) >= 0, w = [gone(d) ? '온라인 판매 끝' : soldOut(d) ? '온라인 품절' : '', d.both && oldKr(d) ? esc(dt(priceCheckMeta(d).date)) + ' 가격' : '', needsBundle(d) ? '합쳐 사야 면세' : '', d.duty ? '관세 포함' : '', d.both && d.krSoldOut && !d.kmLow && !d.odLow ? '국내 품절' : '', d.both && d.kmLow ? 'KREAM 가격 기준' : d.both && d.slLow ? '한국 할인가 기준' : ''].filter(Boolean);
+  return '<li><a href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + (no ? '<i>' + no + '</i>' : '') + miniThumb(d) + '<span>' + (br ? '<small>' + esc(d.ko) + '</small>' : '') + '<b>' + esc(itemTitle(d)).replace(/(\S)\(/g, '$1<wbr>(').replace(/·/g, '\u2060·<wbr>') + '</b><em class="' + a[0] + '">' + a[1] + '</em>' + (d.yen ? '<small>일본 ' + fmt(d.jpc || d.jp) + '원</small>' : '') + (w.length ? '<small class="w"><i>' + w.join('</i> <i>') + '</i></small>' : '') + '</span></a>' +
+    (d.yen ? '<button type="button" class="rt-add' + (on ? ' on' : '') + '" data-cart="' + d.id + '" data-nm="' + esc(itemTitle(d)) + '" aria-label="' + esc(itemTitle(d)) + (on ? ' 쇼핑 리스트에서 빼기' : ' 쇼핑 리스트에 담기') + '">' + (on ? '✓' : '+') + '</button>' : '') + '</li>';
+}
+function frows(L, rank){ var br = L.some(function(d){ return d.brand !== L[0].brand; }); return L.length ? '<ul class="frs x-m">' + L.map(function(d, i){ return frow(d, rank ? i + 1 : 0, br); }).join('') + '</ul>' : ''; }
+function fbar(mid){ return '<div class="abar x-m"><button type="button" class="ab-b" data-back="1" aria-label="뒤로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>' + (mid || '<a class="ab-l" href="/" aria-label="키라키라 홈"><img src="/img/brand/emblem.svg?v=1" width="36" height="36" alt=""></a>') + '</div>'; }
+function fSide(cur, attr, L){
+  var n = function(k){ return L.filter(function(d){ return passSrSide(d, k); }).length; }, J = n('jp'), K = n('kr');
+  return J && K || cur !== '전체' ? '<div class="fsd x-m" role="group" aria-label="어디가 싼지로 고르기">' + [['전체', '전체'], ['jp', '일본이 싼 것 ' + J], ['kr', '한국이 싼 것 ' + K]].map(function(x){ return '<button type="button" ' + attr + '="' + x[0] + '" aria-pressed="' + (cur === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div>' : '';
+}
 function rowRank(d, i){
   var tag = (soldOut(d) ? '<span class="rr-tag so">' + soLabel(d) + '</span>' : partialStock(d) ? '<span class="rr-tag part">온라인 일부 재고</span>' : '') +
     (needsBundle(d) ? '<span class="rr-tag tax">합산 면세 시</span>' : '') + (d.duty ? '<span class="rr-tag tax">관세 포함</span>' : '') + (oldKr(d) ? '<span class="rr-tag old">' + esc(dt(priceCheckMeta(d).date)) + ' 확인</span>' : '');
@@ -4951,7 +5065,7 @@ function koreaSection(full){
   var L = ALL.filter(koreaPick).sort(function(a,b){ return a.save - b.save; });
   if (!L.length && !full) return '';
   var title = '한국에서 더 저렴한 상품';
-  var h = full ? '<div class="wrap kr-picks"><button type="button" class="back" data-back="1">← 뒤로</button><div class="sr-top"><h1>' + title + '</h1></div>' :
+  var h = full ? '<div class="wrap kr-picks"><button type="button" class="back" data-back="1">← 뒤로</button>' + fbar() + '<div class="sr-top"><h1><span class="x-p">' + title + '</span><span class="x-m">한국에서 사는 게 나아요</span></h1></div>' :
     '<section class="blk kr-picks kr-preview"><div class="wrap"><div class="sh"><h2>' + title + '</h2></div>';
   if (!L.length) return h + '<p class="lead">지금은 조건에 맞는 상품이 없어요.</p><a class="morebtn" href="/#/">홈으로</a></div>';
   var picks = full ? L : L.slice().sort(function(a,b){ return Number(!!b.ph) - Number(!!a.ph) || a.save - b.save; }).slice(0,3);
@@ -4959,7 +5073,8 @@ function koreaSection(full){
     '<p>한국가가 면세 환급 후 일본가보다 5,000원 이상, 한국가의 3% 이상 낮은 상품이에요. 예상 관세도 반영했어요.</p>' +
     '<p>두 나라에서 최근 30일 이내에 확인한 가격만 비교하고, 국내 할인가를 확인한 지 7일이 넘으면 제외해요. 품절로 확인된 상품과 KREAM·해외 직배송 가격도 뺐어요.</p></details>';
   else h += '<p class="lead">일본에서 면세를 받아도 한국에서 사는 편이 더 저렴해요.</p>';
-  h += '<div class="grid bp-grid">' + picks.map(function(d){return cardBrandItem(d, null, true);}).join('') + '</div>' +
+  if (full) h += '<p class="fans g x-m">일본에서 면세를 받아도 <span class="ib">한국이 더 싼 상품 ' + L.length + '개</span></p>' + frows(picks);
+  h += '<div class="grid bp-grid' + (full ? ' x-p' : '') + '">' + picks.map(function(d){return cardBrandItem(d, null, true);}).join('') + '</div>' +
     '<p class="note">할인과 환율에 따라 가격이 달라질 수 있어요. 구매 전에 색상과 사이즈, 재고를 확인해 주세요.</p>';
   return h + (full ? '</div>' : '<a class="morebtn" href="/#/korea">한국이 더 저렴한 상품 ' + L.length + '개 전체 보기</a></div></section>');
 }
@@ -5175,13 +5290,14 @@ function brandPage(b, keepScroll){
   }
   var sorted = filtered.slice().sort(bpCmp);
   var picks = bpFilterPicks();
-  var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button>';
+  var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button>' + fbar(), fjw = fair.filter(jpDeal).length;
+  h += '<div class="fbh x-m">' + (lg ? '<img src="' + lg + '" alt="' + esc(bkey) + ' 로고">' : '') + '<h1>' + esc(b.ko) + ', <span class="ib">어디가 쌀까요?</span></h1><p class="fans">' + (avgPct !== null && avgPct > 0 ? '일본이 평균 <b>' + avgPct + '%</b> 싸요' : isJpGuide ? '한국 가격은 아직 확인 중이에요' : isJpOnly ? '일본에서만 파는 브랜드예요' : !validPcts.length ? '한국 가격을 다시 확인하고 있어요' : fjw ? '비교한 ' + validPcts.length + '개 중 ' + fjw + '개만 일본이 더 싸요' : '한국이 더 싸거나 비슷해요') + '</p></div>';
   h += '<header class="bp-head' + (b.intro ? ' has-intro' : '') + '"><div class="bp-main"><div class="bp-top">' +
     (lg ? '<span class="bp-logo"><img src="' + lg + '" alt="' + esc(bkey) + ' 로고" loading="eager"></span>' : '') +
     '<div class="bp-titles"><h1>' + esc(b.ko) + ' <span class="bp-en">' + esc(bkey) + '</span></h1><div class="bp-badges">' + offBadges(b.official) + '</div></div></div>' +
     banHtml +
     '<p class="bp-meta">등록 상품 ' + allItems.length + '개' + chk + '<span class="bp-fx"> · 환율 기준 ' + esc(dt(FX.date)) + ' (100엔 = ' + RATE.toLocaleString('ko-KR',{maximumFractionDigits:2}) + '원)</span></p></div>' + brandIntroHtml(b) + '</header>';
-  h += '<section class="bp-sec">';
+  h += '<section class="bp-sec">' + fSide(S.bpSide, 'data-bpside', allItems);
   if (picks.length) {
     var bpWinN = sorted.filter(jpDeal).length;
     h += '<p class="bp-fline">전체 ' + allItems.length + '개 중 <b>' + sorted.length + '개</b>' + (sorted.length && bpWinN ? ' · 일본이 저렴 ' + bpWinN + '개' : '') + '</p>';
@@ -5205,14 +5321,15 @@ function brandPage(b, keepScroll){
   if (S.bpFOpen) h += bpFilterSheetHtml(b, allItems, compared, sorted);
   document.body.classList.toggle('srf-lock', !!S.bpFOpen);
   h += sorted.length
-    ? jpNote(sorted.slice(0, S.bpN)) + '<div class="grid bp-grid">' + sorted.slice(0, S.bpN).map(cardBrandItem).join('') + '</div><div class="count">' + Math.min(S.bpN, sorted.length) + ' / ' + sorted.length + '개 상품</div>' + (sorted.length > S.bpN ? '<button type="button" class="more" data-act="bpMore">상품 더 보기</button>' : '')
+    ? jpNote(sorted.slice(0, S.bpN)) + '<div class="grid bp-grid x-p">' + sorted.slice(0, S.bpN).map(cardBrandItem).join('') + '</div>' + frows(sorted.slice(0, S.bpN)) + '<div class="count">' + Math.min(S.bpN, sorted.length) + ' / ' + sorted.length + '개 상품</div>' + (sorted.length > S.bpN ? '<button type="button" class="more" data-act="bpMore">상품 더 보기</button>' : '')
     : '<div class="sr-fempty"><h2>선택한 조건에 맞는 상품이 없어요.</h2><p>' + esc(b.ko) + ' 등록 상품은 <b>' + allItems.length + '개</b>가 있어요. 가격 비교나 상품 종류를 바꿔 보세요.</p><div class="sr-fempty-acts"><button type="button" class="srf-apply" data-act="bpFilterOpen">필터 수정하기</button><button type="button" class="srf-reset" data-act="bpReset">전체 ' + allItems.length + '개 보기</button></div></div>';
   h += '</section>';
   var stKey = '#' + bkey, bStores = storesOf(stKey);
   if (bStores.length) {
     S.mapB = stKey;
-    h += '<section class="blk" id="buy"><div class="sh"><span class="no">STORE MAP</span><h2>일본 취급 매장</h2></div><p class="lead">' + esc(b.ko) + ' 취급 매장 ' + bStores.length + '곳이에요. 찾는 상품이 있는지 가기 전에 매장에 물어보세요.</p><div id="mapsec">' + mapSection([stKey]) + '</div></section>';
+    h += '<section class="blk fst" id="buy"><button type="button" class="aq x-m" data-aq="store" aria-expanded="false"><b>일본 어디서 사요?</b><em>매장 ' + bStores.length + '곳</em></button><div class="sh"><span class="no">STORE MAP</span><h2>일본 취급 매장</h2></div><p class="lead">' + esc(b.ko) + ' 취급 매장 ' + bStores.length + '곳이에요. 찾는 상품이 있는지 가기 전에 매장에 물어보세요.</p><div id="mapsec">' + mapSection([stKey]) + '</div></section>';
   }
+  if (b.intro) h += '<section class="fst fbt x-m"><button type="button" class="aq x-m" data-aq="about" aria-expanded="false"><b>어떤 브랜드예요?</b></button><div class="fbt-b"><p><b>' + esc(b.intro.lead) + '</b></p><p>' + esc(b.intro.more) + '</p><dl>' + b.intro.facts.map(function(f){ return '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('') + '</dl><p class="s">참고 ' + b.intro.src.map(function(x){ return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>'; }).join(', ') + '</p></div></section>';
   var otherBrands = PJ.brands.filter(function(x){ return x.key !== bkey && (x.official === 'jp' || ALL.some(function(d){ return d.brand === x.key && d.both; })); });
   h += '<section class="blk bp-others"><div class="sh"><span class="no">OTHER BRANDS</span><h2>다른 브랜드 바로가기</h2></div>' + brandStoriesHtml(otherBrands, '다른 브랜드 바로가기') + '</section>';
   h += '</div>';
@@ -5313,21 +5430,23 @@ function hzPh(d, w, eager){ return '<span class="hz-ph lbk-ph"><img class="pimg"
 function hzList(){ var seen = {}; return lbPool().filter(function(d){ if (seen[d.brand]) return false; return seen[d.brand] = 1; }).slice(0, 3); }
 function homeTop(ct){
   var d = hzPick(), jpItem = d && d.official === 'jp';
-  var h = '<section class="hz-hero hz"><div class="hz-in"><div class="hz-tx"><span class="hz-k">일본 편집샵 가격 비교</span><h1>일본에서 사면<br><em>얼마나 아낄까?</em></h1><p><span class="ib">' + PJ.brands.length + '개 브랜드 · ' + ct.total + '개 상품</span><br><span class="ib">한국가와 일본 면세 환급가 비교</span></p></div>';
+  var h = '<section class="hz-hero hz"><div class="hz-in"><div class="hz-tx"><span class="hz-k">일본 편집샵 가격 비교</span><h1><span class="x-p">일본에서 사면<br><em>얼마나 아낄까?</em></span><span class="x-m">사고 싶은 게<br>일본이 더 쌀까요?</span></h1><p class="x-p"><span class="ib">' + PJ.brands.length + '개 브랜드 · ' + ct.total + '개 상품</span><br><span class="ib">한국가와 일본 면세 환급가 비교</span></p></div>';
   if (d) h += '<a class="hz-pick" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + (jpItem ? '<span class="hz-tag">일본에서만</span>' : '') + hzPh(d, 900, true) + '<span class="hz-pc"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b><span><small>' + jpSubShort(d) + '</small><b>' + fmt(d.jpc || d.jp) + '원</b></span></span></a>';
-  h += '<div class="hz-sr"><label class="hz-search">' + HZ_FIND + '<span class="sr-only">브랜드, 상품명, 품번 검색</span><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="' + (innerWidth < 360 ? '브랜드, 품번 검색' : '브랜드, 상품명, 품번 검색') + '" value="' + esc(S.q) + '"><button type="button" data-act="go">검색</button></label>' +
+  h += '<div class="hz-sr"><label class="hz-search">' + HZ_FIND + '<span class="sr-only">브랜드, 상품명, 품번 검색</span><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="' + (innerWidth < 360 ? '브랜드, 품번' : innerWidth <= 760 ? '브랜드, 이름, 품번' : '브랜드, 상품명, 품번 검색') + '" value="' + esc(S.q) + '"><button type="button" data-act="go">검색</button></label>' +
     '<div class="hz-hints"><span>많이 찾는 검색어</span>' + ['오어슬로우 105', '포터 탱커', '오라리 셔츠'].map(function(x){ return '<button type="button" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div></div></div></section>';
   h += '<div class="wrap hz-res"><div id="res">' + resultsHtml() + '</div>' + favAlert() + '</div>';
-  h += '<nav class="hz-brs" aria-label="브랜드 바로가기"><div class="wrap">' + HZ_BR.filter(function(k){ return B[k]; }).map(function(k){ var lg = logoOf(k); return '<a href="' + brandHref(k) + '">' + (lg ? '<img src="' + lg + '" alt="" loading="lazy">' : '<i>' + esc(k) + '</i>') + '<span>' + esc(B[k].ko) + '</span></a>'; }).join('') + '<a class="all" href="/#/brands">브랜드 전체' + HZ_ARR + '</a></div></nav>';
+  h += '<div class="fh x-m"><h2>브랜드로 찾기</h2><div class="fbg">' + HZ_BR.slice(0, 5).filter(function(k){ return B[k]; }).map(function(k){ var lg = logoOf(k); return '<a href="' + brandHref(k) + '">' + (lg ? '<img src="' + lg + '" alt="" loading="lazy">' : '<i>' + esc(k) + '</i>') + '<span>' + esc(B[k].ko) + '</span></a>'; }).join('') + '<a class="all" href="/#/brands"><b>' + PJ.brands.length + '개<br>전체</b></a></div>' +
+    '<a class="fgo k" href="/#/ranking">많이 아끼는 상품 보기' + HZ_ARR + '</a>' + (ALL.some(koreaPick) ? '<a class="fgo" href="/#/korea">한국이 더 싼 상품도 있어요' + HZ_ARR + '</a>' : '') + (POSTS[0] ? '<a class="fgo" href="/read/' + esc(POSTS[0].slug) + '/"><span><small>읽을거리</small>' + esc(POSTS[0].title) + '</span>' + HZ_ARR + '</a>' : '') + '</div>';
+  h += '<nav class="hz-brs x-p" aria-label="브랜드 바로가기"><div class="wrap">' + HZ_BR.filter(function(k){ return B[k]; }).map(function(k){ var lg = logoOf(k); return '<a href="' + brandHref(k) + '">' + (lg ? '<img src="' + lg + '" alt="" loading="lazy">' : '<i>' + esc(k) + '</i>') + '<span>' + esc(B[k].ko) + '</span></a>'; }).join('') + '<a class="all" href="/#/brands">브랜드 전체' + HZ_ARR + '</a></div></nav>';
   var L = hzList();
-  h += '<section class="hz-deal hz"><div class="wrap"><div class="hz-h"><h2>일본에서 더 저렴해요</h2><a href="/#/ranking"><span class="hz-w">절약률 </span>순위 보기' + HZ_ARR + '</a></div><p class="hz-lead">일본가는 면세 환급 후 예상 금액이에요.</p><div class="hz-list">' +
+  h += '<section class="hz-deal hz x-p"><div class="wrap"><div class="hz-h"><h2>일본에서 더 저렴해요</h2><a href="/#/ranking"><span class="hz-w">절약률 </span>순위 보기' + HZ_ARR + '</a></div><p class="hz-lead">일본가는 면세 환급 후 예상 금액이에요.</p><div class="hz-list">' +
     L.map(function(x, i){
       return '<a class="hz-it" href="' + itemHref(x.id) + '" data-item="' + x.id + '"><span class="hz-no">0' + (i + 1) + '</span>' + hzPh(x, 700, false) +
         '<span class="hz-b"><small>' + esc(x.ko) + (codeOf(x) ? '<i> / ' + esc(codeOf(x).toUpperCase()) + '</i>' : '') + '</small><b>' + esc(itemTitle(x)) + '</b><span class="hz-p"><span><i>한국 </i>' + fmt(x.krb) + '원</span> → <strong><i>일본 </i>' + fmt(x.jpc) + '원</strong></span></span>' +
         '<span class="hz-s"><em>' + Math.round(x.pct) + '%<i> 절약</i></em><b>' + fmt(x.save) + '원 절약</b></span>' + HZ_ARR + '</a>';
     }).join('') + '</div><div class="hz-foot"><span>' + dt(FX.date) + ' 하나은행 고시 환율 기준 · <span class="ib">매장 사정에 따라 가격이 달라질 수 있어요.</span></span><a href="/#/guide">면세·계산 기준 보기' + HZ_ARR + '</a></div></div></section>';
   var C = ['tokyo', 'osaka', 'kyoto'].filter(function(k){ return SM.cities[k]; });
-  h += '<section class="hz-map"><div class="wrap"><div class="hz-h"><h2>여행지에서 매장 찾기</h2><a href="/#/stores">전체 지도 보기' + HZ_ARR + '</a></div><div class="hz-cs">' + C.map(function(k){
+  h += '<section class="hz-map x-p"><div class="wrap"><div class="hz-h"><h2>여행지에서 매장 찾기</h2><a href="/#/stores">전체 지도 보기' + HZ_ARR + '</a></div><div class="hz-cs">' + C.map(function(k){
       var c = SM.cities[k]; return '<a href="/#/stores/' + k + '">' + HZ_PIN + '<span><b>' + esc(c.ko) + '</b><small>매장 ' + stCount(k) + '곳</small></span>' + HZ_UP + '<em>' + esc(c.zones.filter(function(z){ return !z.out; }).slice(0, 2).map(function(z){ return z.n; }).join(', ')) + '</em></a>';
     }).join('') + '</div><a class="hz-m1" href="/#/stores"><i>' + HZ_PIN + '</i><span><b>여행지에서 매장 찾기</b><small>도쿄 · 오사카 · 교토 등 ' + allStores().length + '곳</small></span>' + HZ_UP + '</a></div></section>';
   var more = dropHtml() + recentHtml(2, false);
@@ -5424,7 +5543,7 @@ function home(scrollTo){
     if (rkOldOn) rkSay.push('확인한 지 오래된 가격 <b>' + oldHere + '개</b>' + (oldHidden ? '는 뺐어요' : '도 보여요'));
     if (!S.hideSo && ranked.some(soldOut)) rkSay.push('품절은 뒤쪽');
     if (rkSay.length) h += '<p class="rk-say"><span>' + rkSay.join(' · ') + '</span>' + (rkOldOn ? '<button type="button" data-act="showOld" aria-pressed="' + S.showOld + '">' + (oldHidden ? '함께 보기' : '빼고 보기') + '</button>' : '') + '</p>';
-    h += ranked.length ? rankList(ranked.slice(0, rkN)) + '<div class="count">' + rankCountLabel + '</div>' + (ranked.length > rkN ? '<button type="button" class="more" data-act="rankMore">순위 더 보기</button>' : '') : '<div class="sr-fempty"><h2>선택한 조건에 맞는 상품이 없어요.</h2><p>가격이나 브랜드, 종류 조건을 바꿔 보세요.</p><div class="sr-fempty-acts"><button type="button" class="srf-apply" data-act="rkFilterOpen">필터 수정하기</button><button type="button" class="srf-reset" data-act="rkClearAll">필터 지우기</button></div></div>';
+    h += ranked.length ? frows(ranked.slice(0, rkN), true) + '<div class="x-p">' + rankList(ranked.slice(0, rkN)) + '</div>' + '<div class="count x-p">' + rankCountLabel + '</div>' + (ranked.length > rkN ? '<button type="button" class="more" data-act="rankMore">순위 더 보기</button>' : '') : '<div class="sr-fempty"><h2>선택한 조건에 맞는 상품이 없어요.</h2><p>가격이나 브랜드, 종류 조건을 바꿔 보세요.</p><div class="sr-fempty-acts"><button type="button" class="srf-apply" data-act="rkFilterOpen">필터 수정하기</button><button type="button" class="srf-reset" data-act="rkClearAll">필터 지우기</button></div></div>';
   }
   h += '</div></section>';
   var rankH = h; h = '';
@@ -5434,12 +5553,12 @@ function home(scrollTo){
   // jp only
   if (scrollTo === 'jponly') {
     var jf = S.jpB === '전체' ? hzPick() : jp.filter(function(d){ return d.ph && !gone(d); }).sort(function(a, b){ return soldOut(a) - soldOut(b); })[0], jAll = S.jpB === '전체';
-    h += '<section class="blk jp-pg" id="jponly"><div class="wrap"><div class="jh hz"><div class="jh-t"><span>JAPAN ONLY</span><h1>일본에서만</h1><p>국내 공식 판매처가 없는 ' + jpBrands.length + '개 브랜드의 상품을 모았어요. <span class="ib">매장 결제액과 면세 환급 후 가격을 미리 확인하세요.</span></p>' +
+    h += '<section class="blk jp-pg" id="jponly"><div class="wrap"><div class="fbh x-m"><h1>한국에서는 <span class="ib">못 사는 상품이에요</span></h1><p class="fans g">' + jp.length + '개 상품, 면세 환급 후 가격이에요</p></div><div class="jh hz"><div class="jh-t"><span>JAPAN ONLY</span><h1>일본에서만</h1><p>국내 공식 판매처가 없는 ' + jpBrands.length + '개 브랜드의 상품을 모았어요. <span class="ib">매장 결제액과 면세 환급 후 가격을 미리 확인하세요.</span></p>' +
       (jf ? '<button type="button" data-jpb="' + esc(jAll ? jf.brand : '전체') + '">' + (jAll ? esc(jf.ko) + ' 상품 보기' : '전체 브랜드 보기') + HZ_UP + '</button>' : '') + '</div>' +
       (jf ? '<a class="jh-p" href="' + itemHref(jf.id) + '" data-item="' + jf.id + '">' + hzPh(jf, 900, true) + '<b>' + esc(jf.ko) + ' / ' + esc(itemTitle(jf)) + '</b></a>' : '') + '</div>' +
       '<div class="pg-h jp-h"><div class="pg-t"><h2>일본 전용 상품 <em>' + jp.length + '</em></h2><p class="pg-d">원화는 면세 환급 후 예상 금액이에요.</p></div>' + miniSearch() + '</div>' +
       hwrap('<div class="chips">' + ['전체'].concat(jpBrands.map(function(b){ return b.key; })).map(function(k){ return '<button type="button" class="chip blue' + (S.jpB===k?' on':'') + '" aria-pressed="' + (S.jpB===k) + '" data-jpb="' + esc(k) + '">' + esc(k==='전체'?'전체':B[k].ko) + '</button>'; }).join('') + '</div>') +
-      '<div class="grid jp-grid">' + jp.slice(0, S.jpN).map(cardJp).join('') + '</div>' + (jp.length > S.jpN ? '<button type="button" class="more" data-act="jpMore">일본 전용 상품 ' + jp.length + '개 모두 보기</button>' : '') + '</div></section>';
+      frows(jp.slice(0, S.jpN)) + '<div class="grid jp-grid x-p">' + jp.slice(0, S.jpN).map(cardJp).join('') + '</div>' + (jp.length > S.jpN ? '<button type="button" class="more" data-act="jpMore">일본 전용 상품 ' + jp.length + '개 모두 보기</button>' : '') + '</div></section>';
   }
   var jpH = h; h = '';
   // brands
@@ -5470,7 +5589,7 @@ function home(scrollTo){
   var secH = {ranking: rankH, jponly: jpH, brands: brH, guide: gdH}[scrollTo];
   if (secH) h = '<div class="wrap">' + (scrollTo === 'guide' ? miniSearch() : secTabs(scrollTo)) + '</div>' + secH;
   else {
-    h = topH + koreaSection(false) + readHome();
+    h = topH + '<div class="x-p">' + koreaSection(false) + readHome() + '</div>';
   }
   // 필터 줄을 옆으로 밀어 고른 뒤에도 그 위치를 지킨다
   var fsx = [].map.call(app.querySelectorAll('#ranking .frow'), function(x){ return x.scrollLeft; });
@@ -5877,7 +5996,7 @@ function apSize(s){
 }
 document.addEventListener('click', function(e){
   var q = e.target.closest('[data-aq]'), x = e.target.closest('[data-phx]');
-  if (q) { var on = q.parentNode.classList.toggle('on'); q.setAttribute('aria-expanded', on); S.aqOpen = on ? S.detailId : null; }
+  if (q) { var on = q.parentNode.classList.toggle('on'); q.setAttribute('aria-expanded', on); if (q.dataset.aq === 'spec') S.aqOpen = on ? S.detailId : null; }
   if (x) { var a = x.closest('.dl-a'), b = a.classList.toggle('big'); x.setAttribute('aria-label', b ? '사진 작게 보기' : '사진 크게 보기'); }
 });
 function detail(id){
@@ -6539,8 +6658,8 @@ function searchPage(q, keepScroll){
   var keys = []; r.forEach(function(d){ if (keys.indexOf(d.brand) === -1) keys.push(d.brand); });
   var picks = srFilterPicks();
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button>';
-  h += '<label class="search" style="margin-top:12px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">다시 검색</span><input id="q2" type="search" autocomplete="off" value="' + esc(q) + '"><button type="button" class="go" data-act="go2">다시 검색 →</button></label>';
-  h += '<div class="sr-top"><h1>‘<em>' + esc(q) + '</em>’ 가격 비교</h1></div>';
+  h += fbar() + '<label class="search fsq" style="margin-top:12px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 L21 21"></path></svg><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">다시 검색</span><input id="q2" type="search" autocomplete="off" value="' + esc(q) + '"><button type="button" class="go" data-act="go2">다시 검색 →</button></label>';
+  h += '<div class="sr-top"><h1><span class="x-p">‘<em>' + esc(q) + '</em>’ 가격 비교</span><span class="x-m">‘' + esc(q) + '’ <span class="ib">어디가 쌀까요?</span></span></h1></div>';
   if (!r0.length) {
     S.srFOpen = false;
     document.body.classList.remove('srf-lock');
@@ -6551,6 +6670,10 @@ function searchPage(q, keepScroll){
   track('search', {search_term: q, result_count: r.length});
   var allJpOnly = r.length > 0 && r.every(function(d){ return d.official === 'jp'; });
   var counts = [win.length ? '일본이 저렴 ' + win.length + '개' : '', domesticN ? '한국이 저렴 ' + domesticN + '개' : '', nearN ? '비슷한 가격 ' + nearN + '개' : ''].filter(Boolean);
+  var fj = r0.filter(jpDeal).length, fk = r0.filter(function(d){ return passSrSide(d, 'kr'); }).length, fn = function(n){ return r0.length === 1 ? '' : n === r0.length ? '모두 ' : r0.length + '개 중 ' + n + '개는 '; }; /* 고른 칸과 상관없이 검색한 상품 전체로 답한다 */
+  var fa = fj ? '<b>' + fn(fj) + '일본이</b> 더 싸요' : fk ? fn(fk) + '한국이 더 싸요' : r0.some(function(d){ return d.both; }) ? '한국과 일본 가격이 비슷해요' : allJpOnly ? '일본에서만 파는 상품이에요' : '한국 가격은 아직 확인 중이에요';
+  if (r0.length) h += '<p class="fans x-m">' + fa + '</p>';
+  h += fSide(S.srSide, 'data-srside', r0);
   if (picks.length) {
     h += '<p class="sr-line">전체 ' + r0.length + '개 중 <b>' + r.length + '개</b>' + (r.length && both.length && counts.length ? ' · ' + counts.join(' · ') : '') + '</p>';
   } else {
@@ -6561,7 +6684,7 @@ function searchPage(q, keepScroll){
   var srCur = srSorts.some(function(x){ return x[0] === S.sort; }) ? S.sort : 'pct';
   var srCurT = srSorts.filter(function(x){ return x[0] === srCur; })[0][1];
   var fIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>';
-  h += '<div class="rk-bar sr-bar">' +
+  h += '<div class="rk-bar sr-bar' + (r0.length < 4 && !picks.length ? ' x-p' : '') + '">' +
     '<div class="seg rk-sseg" role="group" aria-label="정렬">' + srSorts.map(function(x){ return '<button type="button" data-sort="' + x[0] + '" aria-pressed="' + (x[0] === srCur) + '" class="' + (x[0] === srCur ? 'on' : '') + '">' + x[1] + '</button>'; }).join('') + '</div>' +
     '<label class="rk-sort"><span aria-hidden="true">' + srCurT + '</span><select data-srsort="1" aria-label="정렬">' + srSorts.map(function(x){ return '<option value="' + x[0] + '"' + (x[0] === srCur ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label>' +
     '<button type="button" class="rk-fbtn' + (S.srFOpen ? ' open' : '') + '" data-act="srFilter" aria-expanded="' + (!!S.srFOpen) + '" aria-controls="srFPanel">' + fIcon + '필터' + (picks.length ? ' <span class="rk-fcnt">' + picks.length + '</span>' : '') + '</button></div>';
@@ -6578,8 +6701,8 @@ function searchPage(q, keepScroll){
     var sb1 = app.querySelector('.srf-body'); if (sb1 && prevSrfY) sb1.scrollTop = prevSrfY;
     if (!keepScroll) window.scrollTo(0, 0); return;
   }
-  h += jpNote(r.slice(0, S.srN)) + '<div class="grid bp-grid">' + r.slice(0, S.srN).map(cardBrandItem).join('') + '</div>' + (r.length > S.srN ? '<button type="button" class="more" data-act="srMore">' + (r.length - S.srN) + '개 더 보기</button>' : '');
-  h += '<section class="blk" id="buy" style="padding-top:48px"><div class="sh"><span class="no">STORE MAP</span><h2>일본 취급 매장</h2></div><p class="lead">검색한 브랜드를 파는 직영점과 취급 편집샵이에요. 찾는 상품이 있는지 가기 전에 매장에 물어보세요.</p><div id="mapsec">' + mapSection(keys) + '</div></section>';
+  h += jpNote(r.slice(0, S.srN)) + '<div class="grid bp-grid x-p">' + r.slice(0, S.srN).map(cardBrandItem).join('') + '</div>' + frows(r.slice(0, S.srN)) + (r.length > S.srN ? '<button type="button" class="more" data-act="srMore">' + (r.length - S.srN) + '개 더 보기</button>' : '');
+  h += '<section class="blk fst" id="buy" style="padding-top:48px"><button type="button" class="aq x-m" data-aq="store" aria-expanded="false"><b>일본 어디서 사요?</b></button><div class="sh"><span class="no">STORE MAP</span><h2>일본 취급 매장</h2></div><p class="lead">검색한 브랜드를 파는 직영점과 취급 편집샵이에요. 찾는 상품이 있는지 가기 전에 매장에 물어보세요.</p><div id="mapsec">' + mapSection(keys) + '</div></section>';
   h += '</div>';
   S.mapKeys = keys;
   app.innerHTML = h;
@@ -6666,7 +6789,7 @@ function tabState(){
   var pid = pathItemId(), bsl = pathBrandSlug();
   var h = (pid != null || bsl != null) ? '' : location.hash;
   var k = pid != null || pathRead() != null ? '' : (bsl != null || /^#\/b\//.test(location.hash) ? 'brands' : (/^#\/(saved|trip)/.test(h) ? 'trip' : ((h.match(/^#\/(ranking|jponly|guide|stores|brands)/) || [])[1] || (/^#\/?$|^$/.test(h) ? 'home' : ''))));
-  document.querySelectorAll('.tabbar a').forEach(function(a){ var on = a.dataset.tab === (k === 'jponly' || k === 'brands' ? 'ranking' : k); a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('.tabbar a').forEach(function(a){ var on = a.dataset.tab === (bsl != null || /^#\/(b|search|korea)\b/.test(h) ? 'home' : k === 'jponly' || k === 'brands' ? 'ranking' : k); a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.querySelectorAll('nav.menu a').forEach(function(a){
     var href = (a.getAttribute('href') || '').replace(/^\/(?=#\/)/, '');
     var on = !!(k && href === '#/' + k);

@@ -4002,3 +4002,100 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
   .ar{padding:6px 0}.ar>b{font-size:19px}
   .dcta.dcta>a.sim{padding:0 8px!important;font-size:15px!important}
 }
+/* ==== 12/30 휴대폰 첫 화면·검색·브랜드·순위 (C안 「물어보고 답 듣기」) ==== */
+@media (max-width:760px){
+  body:has(.abar) header.top{display:none!important}
+  .wrap:has(>.abar)>.back.back{display:none!important}
+  .abar.x-m{display:flex!important}
+  /* 첫 화면 */
+  html body .hz-hero.hz-hero{margin:0;padding:0;background:none;color:var(--n-ink)}
+  html body .hz-hero .hz-in.hz-in{display:block;margin:0;padding:22px 20px 0;border-radius:0;background:none}
+  .hz-hero :is(.hz-k,.hz-pick,.hz-hints){display:none!important}
+  html body .hz-hero h1.h1,html body .hz-hero.hz .hz-tx h1{margin:0;color:var(--n-ink);font:800 35px/46px var(--font-system)!important;letter-spacing:-.03em}
+  html body .hz-hero .hz-sr.hz-sr{margin:20px 0 0;padding:0;background:none}
+  html body .hz-hero .hz-search.hz-search{height:62px;padding:0 7px 0 16px;border:2.5px solid var(--n-ink)!important;border-radius:16px;background:#fff;box-shadow:none!important;transform:none!important}
+  html body .hz-hero .hz-search input{font-size:18px!important;color:var(--n-ink)}
+  html body .hz-hero .hz-search button{height:46px;min-height:46px;padding:0 20px;border-radius:11px;font-size:18px!important;font-weight:700}
+  .hz-res.hz-res{margin-top:0}
+  .fh{padding:28px 20px 8px}
+  .fh h2{margin:0 0 12px;font:700 20px/28px var(--font-system)}
+  .fbg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .fbg a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:96px;padding:8px 6px;border-radius:15px;background:#F6F6F8;color:var(--n-ink);text-decoration:none;text-align:center}
+  .fbg img{width:auto;max-width:82px;height:28px;object-fit:contain;mix-blend-mode:multiply}
+  .fbg span{font:600 16px/22px var(--font-system);word-break:keep-all}
+  .fbg .all{background:#E9E9EE}.fbg .all b{font:700 17px/24px var(--font-system)}
+  .fgo.fgo{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:60px;margin-top:10px;padding:12px 18px;border:0;border-radius:16px;background:var(--k-gray);color:var(--n-ink);font:600 18px/26px var(--font-system);text-align:left;text-decoration:none;word-break:keep-all;cursor:pointer}
+  .fgo.k{margin-top:16px;background:#111;color:#fff}
+  .fgo small{display:block;font:500 16px/22px var(--font-system);color:var(--n-2)}
+  .fgo svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .fres{padding-top:8px}
+  .hz-more .rc small,.hz-more .rc em{font-size:16px}
+  /* 상품 한 줄 */
+  .frs{list-style:none;margin:6px 0 0;padding:0}
+  .frs li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--n-line)}
+  .frs a{display:flex;flex:1;min-width:0;align-items:center;gap:14px;padding:14px 0;color:var(--n-ink);text-decoration:none}
+  .frs a>i{flex:none;min-width:20px;font:800 19px/24px var(--font-system);text-align:center}
+  .frs :is(.rel-th,.mi){display:flex;align-items:center;justify-content:center;width:78px;height:86px;flex:none;border:0;border-radius:14px;background:#F4F4F6!important;overflow:hidden}
+  .frs .rel-th img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+  .frs a>span:last-child{display:block;flex:1;min-width:0}
+  .frs b{display:block;font:600 17px/24px var(--font-system);word-break:keep-all;overflow-wrap:break-word}
+  .frs em{display:block;margin-top:2px;font:800 18px/26px var(--font-system);font-style:normal;color:var(--k-red-t)}
+  .frs em.k{color:var(--n-ink)}.frs em.g{font-weight:600;color:var(--n-2)}
+  .frs small{display:block;font:400 16px/23px var(--font-system);color:var(--n-2);word-break:keep-all}
+  .frs small.w{color:var(--warn-ink);font-weight:500}.frs small.w i{display:inline-block;margin-right:8px;font-style:normal}
+  .frs .rt-add.rt-add{position:static;flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;margin:0;padding:0;border:0!important;border-radius:50%;background:var(--k-gray);color:var(--n-ink);font:500 24px/1 var(--font-system);box-shadow:none}
+  .frs .rt-add.on{background:#111!important;color:#fff!important}
+  html body #jponly .jp-grid.x-p,html body .bp-grid.x-p{display:none!important}
+  /* 질문과 답 */
+  .fbh{padding-top:8px}
+  .fbh>img{display:block;width:auto;max-width:130px;height:34px;margin-bottom:8px;object-fit:contain;object-position:left center}
+  html body .fbh h1,html body .wrap:has(>.abar)>.sr-top h1{margin:0;font:800 28px/37px var(--font-system)!important;letter-spacing:-.03em;word-break:keep-all}
+  .wrap:has(>.abar)>.sr-top{margin:14px 0 0;padding:0}
+  .fans{margin:6px 0 0;font:600 19px/28px var(--font-system);color:var(--n-ink);word-break:keep-all}
+  .fans b{color:var(--k-red-t);font-weight:800}.fans.g{color:var(--n-2);font-weight:500;font-size:17px}
+  .fsd.fsd{display:flex!important;gap:8px;margin:16px -20px 0;padding:0 20px;overflow-x:auto;scrollbar-width:none}
+  .fsd::-webkit-scrollbar{display:none}
+  .fsd button{flex:none;min-height:46px;padding:0 17px;border:0;border-radius:99px;background:var(--k-gray);color:var(--n-ink);font:600 17px/24px var(--font-system);white-space:nowrap;cursor:pointer}
+  .fsd button[aria-pressed=true]{background:#111;color:#fff}
+  .wrap:has(>.abar) .sr-line,.wrap:has(>.abar) .bp-fline,.wrap:has(>.abar)>.bp-head,.wrap:has(>.abar)>.nokr-note,.kr-picks .home-calc,.sr-picks :is([data-srx=side],[data-bpx=side]),.sr-picks:not(:has(.rk-pick:not([data-srx=side]):not([data-bpx=side]))){display:none!important}
+  .sr-bar.sr-bar{margin-top:14px}.sr-bar.x-p{display:none!important}
+  html body :is(.rk-sort,.rk-fbtn,.rk-pick,.rk-clear){min-height:44px!important;font-size:16px!important}
+  .jp-note{font-size:16px!important;line-height:24px!important;color:var(--n-2)!important;margin:12px 0 0!important}
+  .search.fsq.fsq{display:flex!important;align-items:center;gap:8px;margin:0!important;padding:0 6px 0 14px!important;height:54px;min-height:0;border-radius:15px!important}
+  .search.fsq input{flex:1;min-width:0;width:auto!important;height:50px;padding:0!important;font-size:18px!important}
+  .search.fsq .go{flex:none;width:auto!important;min-height:42px!important;height:42px;margin:0!important;padding:0 15px!important;border-radius:11px!important;font-size:0!important}
+  .search.fsq .go::after{content:"검색";font-size:17px;font-weight:700}
+  /* 접어 두는 칸 */
+  html body .fst.fst{margin:10px 0 0!important;padding:0!important;border:0;border-radius:16px;background:var(--k-gray)}
+  .frs~.more+.fst,.bp-sec+.fst{margin-top:28px!important}
+  .fst:not(.on)>:not(.aq){display:none!important}
+  .bp-sec .count{display:none}
+  html body .fst.fst.on{padding:0 0 16px!important;background:#fff;box-shadow:inset 0 0 0 1px var(--n-line)}
+  .fst.on>.sh.sh{display:none!important}.fst.on>:not(.aq){margin-left:16px;margin-right:16px}
+  .fst .lead{margin-top:0;font-size:16px!important;line-height:25px!important}
+  .fst.on .aq::after{margin-top:4px;transform:rotate(-135deg)}
+  .fbt-b p,.fbt-b dt,.fbt-b dd{margin:0 0 10px;font:400 17px/27px var(--font-system);word-break:keep-all}
+  .fbt-b dl{margin:0}.fbt-b dl div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px}.fbt-b dt{color:var(--n-2)}
+  .fbt-b .s{font-size:16px;line-height:25px;color:var(--n-2)}.fbt-b a{color:inherit}
+  .bp-others{padding-top:36px!important}.bp-others .sn{font-size:15px!important}
+  /* 순위·일본에서만·브랜드 전체 */
+  #ranking .pg-h :is(.msearch),#ranking .rk-top,#jponly :is(.jh,.jp-h){display:none!important}
+  .sectabs a{font-size:17px!important}
+  .rk-say{font-size:16px!important;line-height:24px!important;color:var(--n-2)!important}.rk-say button{min-height:44px;font-size:16px!important}
+  html body :is(#ranking,#jponly,#brands) .chip{min-height:44px!important;font-size:16px!important}
+  .bcs.bcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .bc.bc{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:12px 6px;border:0;border-radius:15px;background:#F6F6F8;text-align:center}
+  .bc .bc-l{display:flex;align-items:center;justify-content:center;width:100%;height:44px;padding:0;border:0;background:none}
+  .bc .bc-l img{width:auto!important;max-width:84px!important;max-height:30px!important;object-fit:contain;mix-blend-mode:multiply}
+  .bc .bc-l span{font-size:14px;line-height:18px}
+  .bc .bc-n{display:block;margin-top:4px;padding:0;border:0}.bc .bc-n svg{display:none}
+  .bc .bc-n b{font:600 16px/22px var(--font-system);word-break:keep-all}
+  .bc .bc-m{display:block;margin:2px 0 0;padding:0}.bc .bc-m small{display:none}.bc .bc-m em{font-size:15px;line-height:21px;white-space:nowrap}
+  #brands .pg-d{display:none}.bc-note,.brands-sub .lead{font-size:16px!important;line-height:25px!important}
+}
+@media (max-width:359px){
+  html body .hz-hero.hz .hz-tx h1{font-size:31px!important;line-height:41px!important}
+  html body .fbh h1,html body .wrap:has(>.abar)>.sr-top h1{font-size:25px!important;line-height:33px!important}
+  .frs :is(.rel-th,.mi){width:64px;height:72px}.frs a{gap:11px}
+  .fbg a{min-height:88px}.fbg span{font-size:15px}.bc .bc-n b{font-size:15px}.bc .bc-m em{font-size:14px}
+}
