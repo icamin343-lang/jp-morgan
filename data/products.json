@@ -31050,23 +31050,23 @@
       "jpFrom": "2026-12-24",
       "jpStock": [
         {
-          "s": "��(S)",
+          "s": "S",
           "ok": false
         },
         {
-          "s": "��(M)",
+          "s": "M",
           "ok": false
         },
         {
-          "s": "��(L)",
+          "s": "L",
           "ok": true
         },
         {
-          "s": "����(XL)",
+          "s": "XL",
           "ok": true
         },
         {
-          "s": "�á���(XXL)",
+          "s": "XXL",
           "ok": false
         }
       ],
@@ -59599,73 +59599,6 @@
       "checkedAt": "2026-12-30",
       "krSale": 90000,
       "krSaleAt": "2026-12-30",
-      "jpStock": [
-        {
-          "s": "BLACK / S",
-          "ok": false
-        },
-        {
-          "s": "BLACK / M",
-          "ok": false
-        },
-        {
-          "s": "BLACK / L",
-          "ok": false
-        },
-        {
-          "s": "BLACK / XL",
-          "ok": false
-        },
-        {
-          "s": "GREEN / S",
-          "ok": false
-        },
-        {
-          "s": "GREEN / M",
-          "ok": false
-        },
-        {
-          "s": "GREEN / L",
-          "ok": false
-        },
-        {
-          "s": "GREEN / XL",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / S",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / M",
-          "ok": false
-        },
-        {
-          "s": "OLIVE / L",
-          "ok": true
-        },
-        {
-          "s": "OLIVE / XL",
-          "ok": false
-        },
-        {
-          "s": "NAVY �� H.GRAY / S",
-          "ok": false
-        },
-        {
-          "s": "NAVY �� H.GRAY / M",
-          "ok": false
-        },
-        {
-          "s": "NAVY �� H.GRAY / L",
-          "ok": false
-        },
-        {
-          "s": "NAVY �� H.GRAY / XL",
-          "ok": false
-        }
-      ],
-      "jpStockAt": "2026-12-30",
       "krTitle": "WHITESVILLE WV79146 Olive Whitesville 30/2 Border S/S T-Shirts | 모드맨",
       "krFrom": "2026-12-30",
       "jpFrom": "2026-12-30"
