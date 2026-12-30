@@ -384,14 +384,14 @@
       "key": "SUN SURF",
       "ko": "선서프",
       "alias": "sun surf sunsurf 선서프 선 서프 알로하",
-      "official": "jp",
+      "official": "no",
       "genre": "아메카지·데님"
     },
     {
       "key": "TAILOR TOYO",
       "ko": "테일러 토요",
       "alias": "tailor toyo 테일러토요 테일러 토요 스카잔 스카쟌 수베니어",
-      "official": "jp",
+      "official": "no",
       "genre": "아메카지·데님"
     },
     {
@@ -405,7 +405,7 @@
       "key": "PURE BLUE JAPAN",
       "ko": "퓨어블루재팬",
       "alias": "pure blue japan pbj 퓨어블루재팬 퓨어 블루 재팬",
-      "official": "jp",
+      "official": "no",
       "genre": "아메카지·데님"
     },
     {
@@ -31950,7 +31950,7 @@
       "code": "CCBE-003",
       "cat": "데님",
       "yen": 37400,
-      "kr": null,
+      "kr": 438000,
       "js": "HINOYA (일본 편집샵) 세금 포함가",
       "jsrc": "HN",
       "mat": "14oz 카멜코어 × 인디고 셀비지 데님 (면 100%)",
@@ -31999,7 +31999,12 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/ccbe003_aa.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-30",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "ksrc": "MM",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=16404",
+      "checkedAt": "2026-12-30",
+      "jpSoldOut": true
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -32007,7 +32012,7 @@
       "code": "XX-013",
       "cat": "데님",
       "yen": 33000,
-      "kr": null,
+      "kr": 286000,
       "js": "HINOYA (일본 편집샵) 세금 포함가",
       "jsrc": "HN",
       "mat": "14oz PBJ 오리지널 데님 (면 100%)",
@@ -32066,7 +32071,14 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_3d0f74cd-502e-45ff-9a43-7eee784ff00f.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-30",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "ksrc": "MM",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=502",
+      "checkedAt": "2026-12-30",
+      "jpSoldOut": true,
+      "krSale": 200000,
+      "krSaleAt": "2026-12-30"
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -32184,7 +32196,7 @@
       "code": "XX-002",
       "cat": "데님",
       "yen": 33000,
-      "kr": null,
+      "kr": 438000,
       "js": "HINOYA (일본 편집샵) 세금 포함가",
       "jsrc": "HN",
       "mat": "14oz 인디고 오리지널 데님 (면 100%) / 패치 양가죽",
@@ -32243,7 +32255,12 @@
       "it": "jeans",
       "ph": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/xx-002-_aaa.jpg",
       "phs": "HINOYA",
-      "jpCheckedAt": "2026-12-23"
+      "jpCheckedAt": "2026-12-30",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "ksrc": "MM",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=9554",
+      "checkedAt": "2026-12-30",
+      "jpSoldOut": true
     },
     {
       "brand": "PURE BLUE JAPAN",
@@ -65084,6 +65101,154 @@
       "krTitle": "PHERROW&#039;S 26S-PFSP1 Cargo Shorts Black | 모드맨",
       "krFrom": "2026-12-30",
       "jpFrom": "2026-12-30"
+    },
+    {
+      "brand": "SUN SURF",
+      "name": "Rayon Hawaiian Shirt Waikiki Map",
+      "name_ko": "레이온 하와이안 셔츠 와이키키 맵 (옐로)",
+      "code": "SS39424",
+      "cat": "셔츠",
+      "yen": 18480,
+      "kr": 248000,
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "레이온 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "토요 엔터프라이즈 공식몰",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002727/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
+      "it": "aloha",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13038",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "krSale": 174000,
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "NAVY / S",
+          "ok": false
+        },
+        {
+          "s": "NAVY / M",
+          "ok": true
+        },
+        {
+          "s": "NAVY / L",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XL",
+          "ok": true
+        },
+        {
+          "s": "NAVY / XXL",
+          "ok": false
+        },
+        {
+          "s": "YELLOW / S",
+          "ok": false
+        },
+        {
+          "s": "YELLOW / M",
+          "ok": true
+        },
+        {
+          "s": "YELLOW / L",
+          "ok": true
+        },
+        {
+          "s": "YELLOW / XL",
+          "ok": true
+        },
+        {
+          "s": "YELLOW / XXL",
+          "ok": false
+        },
+        {
+          "s": "RED / S",
+          "ok": true
+        },
+        {
+          "s": "RED / M",
+          "ok": true
+        },
+        {
+          "s": "RED / L",
+          "ok": true
+        },
+        {
+          "s": "RED / XL",
+          "ok": true
+        },
+        {
+          "s": "RED / XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30"
+    },
+    {
+      "brand": "TAILOR TOYO",
+      "name": "Acetate Souvenir Jacket Kosho & Co. Pit Viper x Eagle & Snake",
+      "name_ko": "아세테이트 수베니어 재킷 핏 바이퍼 × 이글 앤 스네이크 (블랙)",
+      "code": "TT15713",
+      "cat": "재킷",
+      "yen": 103400,
+      "kr": 1363000,
+      "js": "토요 엔터프라이즈 공식몰 정가 (세금 포함)",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "아세테이트 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "토요 엔터프라이즈 공식몰",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000002777/",
+      "urlShop": "토요 엔터프라이즈 공식몰",
+      "it": "souvenir",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12785",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "krSale": 954000,
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30"
     }
   ],
   "checkedFrom": "2026-11-18"
