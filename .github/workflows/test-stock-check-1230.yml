@@ -2,7 +2,7 @@ name: Stock check test (읽기만, 저장·배포 없음)
 on:
   push:
     branches: [feat/stock-check-1230]
-    paths: [scripts/price_check.py, .github/workflows/test-stock-check-1230.yml]
+    paths: [scripts/**, .github/workflows/test-stock-check-1230.yml]
 permissions:
   contents: read
 jobs:
@@ -11,18 +11,6 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: 중간 인증서 받아 검증 (한 번만)
-        run: |
-          CA=/etc/ssl/certs/ca-certificates.crt
-          for n in root-yr-by-x1 int-yr1 int-yr2 int-yr3; do curl -fsSL --max-time 20 https://letsencrypt.org/certs/gen-y/$n.pem -o $n.pem || echo "DIAG 받기 실패 $n"; done
-          for n in root-yr-by-x1 int-yr1 int-yr2 int-yr3; do
-            echo "DIAG $n $(openssl x509 -in $n.pem -noout -subject -issuer -enddate -fingerprint -sha256 | tr '\n' ' ')"
-            echo "DIAG $n $(openssl verify -CAfile $CA -untrusted root-yr-by-x1.pem $n.pem 2>&1 | tr '\n' ' ')"
-          done
-          openssl s_client -connect therealmccoys.jp:443 -servername therealmccoys.jp </dev/null 2>/dev/null | openssl x509 -out leaf.pem
-          cat root-yr-by-x1.pem int-yr1.pem int-yr2.pem int-yr3.pem > all.pem
-          echo "DIAG 매장까지 $(openssl verify -CAfile $CA -untrusted all.pem -verify_hostname therealmccoys.jp leaf.pem 2>&1 | tr '\n' ' ')"
-          for n in root-yr-by-x1 int-yr1 int-yr2 int-yr3; do openssl x509 -in $n.pem | sed 's/^/PEM /'; done
       - run: |
           python3 - <<'PY'
           import json, sys

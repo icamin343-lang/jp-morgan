@@ -27,6 +27,7 @@ import html as htmlmod
 import json
 import re
 import shutil
+import ssl
 import subprocess
 import sys
 import time
@@ -58,6 +59,9 @@ JP_NANAMICA = "www.nanamica.com"
 # 일본: 더 리얼 맥코이 공식몰, 세븐(캐피탈 취급점). robots.txt 가 상품 페이지를 막지 않는다(12/30 확인). 상품 페이지에 적힌 가격과 사이즈별 재고를 읽는다
 JP_MCCOYS = "therealmccoys.jp"
 JP_SE7EN = "se7en.jp"
+# 맥코이 서버는 보안 인증서의 중간 단계 파일을 빠뜨리고 보낸다(12/30). 확인을 끄지 않고, 발급 기관(Let's Encrypt)이 공개한 중간 인증서를 더해 끝까지 검증한다.
+# 2028-09-02 에 끝나므로 그전에 https://letsencrypt.org/certificates/ 에서 새로 받는다.
+EXTRA_CERTS = {JP_MCCOYS: Path(__file__).resolve().parent / "certs" / "letsencrypt-yr.pem"}
 # 한국: 카페24 매장 (ksrc 코드 → 주소)
 KR_SHOPS = {"SS": "https://slowsteadyclub.com", "IA": "https://iamshop-online.com"}
 EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 확인 화면", "kream.co.kr": "자동 접속 거부"}
@@ -71,6 +75,15 @@ def today() -> str:
 
 _CURL = shutil.which("curl")
 _MAC_CURL_HOSTS = {"www.diverse-web.com", "crouka.store"}
+
+
+def _tls(host: str) -> ssl.SSLContext | None:
+    """중간 인증서를 빠뜨리는 매장만 따로 준비한 인증서를 더한다. 나머지 매장은 기본 설정 그대로."""
+    if host not in EXTRA_CERTS:
+        return None
+    ctx = ssl.create_default_context()
+    ctx.load_verify_locations(cafile=str(EXTRA_CERTS[host]))
+    return ctx
 
 
 def fetch(url: str) -> tuple[int, str, str]:
@@ -109,7 +122,7 @@ def fetch(url: str) -> tuple[int, str, str]:
             return 0, url, f"ERROR {type(e).__name__}: {e}"
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko,ja;q=0.8,en;q=0.5"})
     try:
-        with urllib.request.urlopen(req, timeout=25) as r:
+        with urllib.request.urlopen(req, timeout=25, context=_tls(host)) as r:
             _last_hit[host] = time.time()
             return r.status, r.geturl(), r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
