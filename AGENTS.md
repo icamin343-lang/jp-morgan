@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 62개, 상품 749개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 69개, 상품 852개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(749개)·/b/slug/(62개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(852개)·/b/slug/(69개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -432,3 +432,8 @@ save = krb − jpc,   pct = save / krb
 - 6차(feat/iamshop-1230): 아이엠샵(4,550개)·슬로우스테디클럽(2,584개) 전체 목록을 일본 5개 매장의 재고 상품과 이름으로 맞춰 7개 추가. 새 브랜드 GOLDWIN, MIZUNO. 소재·성별이 달라 뺀 것: 템베아 바게트 토트(PVC↔니들펀치), 블러즘 루트스탁 52 치노·매키노 코트(일본은 여성 사이즈), 요코 사카모토 밀리터리 캡(코듀로이↔치노), 프레시 서비스 유니폼 셔츠(포플린↔트윌), 그라프페이퍼 파라슈트 팬츠(시즌 다름).
   - 문스타 공식몰(`store.moonstar.co.jp`)은 한국에서 열리지 않는다(12/30 내장 브라우저 403, 운영자 브라우저에서도 안 열림). 자동으로 읽지 않고, 이 주소를 구매 링크로 쓰지 않는다.
   - 문스타 810s(feat/moonstar-1230): 정가·소재·사이즈는 공식 소개 사이트(`www.bymoonstar.jp/810s/product/`)에서 확인해 16개를 추가. 온라인 재고는 확인할 수 없어 `jpStock`·`jpFrom` 을 넣지 않는다. 한국 할인가가 일본보다 싼 상품도 빼지 않고 함께 넣었다.
+- **모드맨(12/30, `ksrc: "MM"`)**: 운영자가 조사한 표(모드맨 1,007개)에서 일본 공식몰·편집샵에 있는 것부터 두 나라 재고와 색을 확인해 103개를 넣었다(새 브랜드 7: SHINZONE, PHIGVEL, ADDICT CLOTHES, ANATOMICA, BIG YANK, POST OVERALLS, WORKADAY). 모드맨은 카페24라 `krUrl`·`krTitle` 로 한국 가격과 품절도 매일 확인한다.
+  - 신존·디퓨전·어딕트 클로즈·아나토미카·포스트 오버올스 공식몰은 한국·미국에서 접속하면 원화나 달러가 나온다. `JP_COUNTRY_HOSTS` 로 `?country=JP` 를 붙여 엔 가격을 읽는다.
+  - **읽지도 링크하지도 않는다**: `thehwdogandco.com`(약관에 자동 수집 금지), `taigatakahashi.com`(약관에 허락 없는 링크 금지).
+  - 한국 상품과 같은 색이 일본에 없거나 그 색만 품절이면 넣지 않았다. 라쿠텐 링크 635개는 아직 넣지 않았다.
+  - 신존·아나토미카는 한국 공식 판매처가 있는지 확인하지 못해 `official` 을 비워 두었다(화면에 「공식처 확인 중」).
