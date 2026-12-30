@@ -830,28 +830,28 @@
       "key": "BLACK SIGN",
       "ko": "블랙 사인",
       "alias": "black sign blacksign 블랙사인 블랙 사인 ブラックサイン",
-      "official": "no",
+      "official": "",
       "genre": "아메카지·데님"
     },
     {
       "key": "GYPSY & SONS",
       "ko": "집시 앤 선즈",
       "alias": "gypsy & sons gypsy and sons 집시앤선즈 집시 앤 선즈 ジプシーアンドサンズ",
-      "official": "no",
+      "official": "",
       "genre": "아메카지·데님"
     },
     {
       "key": "ULTERIOR",
       "ko": "얼티리어",
       "alias": "ulterior 얼티리어 울테리어 アルテリア",
-      "official": "no",
+      "official": "",
       "genre": "미니멀"
     },
     {
       "key": "COMFY OUTDOOR GARMENT",
       "ko": "컴피 아웃도어 가먼트",
       "alias": "cmf outdoor garment comfy outdoor garment 컴피 아웃도어 가먼트 シーエムエフ",
-      "official": "no",
+      "official": "",
       "genre": "아웃도어·기능성"
     }
   ],
@@ -65370,7 +65370,17 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "가죽 100%",
-      "sz": [],
+      "sz": [
+        "7",
+        "7 - 1/2",
+        "8",
+        "8 - 1/2",
+        "9",
+        "9 - 1/2",
+        "10",
+        "10 - 1/2",
+        "11"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/1019",
       "urlShop": "블랙 사인 직영점",
@@ -65378,7 +65388,49 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14744",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "7",
+          "ok": true
+        },
+        {
+          "s": "7 - 1/2",
+          "ok": true
+        },
+        {
+          "s": "8",
+          "ok": false
+        },
+        {
+          "s": "8 - 1/2",
+          "ok": true
+        },
+        {
+          "s": "9",
+          "ok": true
+        },
+        {
+          "s": "9 - 1/2",
+          "ok": true
+        },
+        {
+          "s": "10",
+          "ok": true
+        },
+        {
+          "s": "10 - 1/2",
+          "ok": true
+        },
+        {
+          "s": "11",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN Embossed Calf Army Last Mid Cut Dress Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65393,7 +65445,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "폴리에스터 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/1004",
       "urlShop": "블랙 사인 직영점",
@@ -65401,7 +65460,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15578",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN BSSN-26302 Black Sign Logo Cooling Underwear Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65424,7 +65513,18 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15338",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN BSSA-26601 Chronicle Bag Sand White | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "Sand White"
     },
     {
       "brand": "BLACK SIGN",
@@ -65439,7 +65539,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/974",
       "urlShop": "블랙 사인 직영점",
@@ -65447,7 +65552,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15580",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN BSSP-26512 Military Ripstop Field Trousers Suprise Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65462,7 +65589,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/975",
       "urlShop": "블랙 사인 직영점",
@@ -65470,7 +65602,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15581",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN BSSP-26513 Ripstop Field Trousers Field Tiger | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65485,7 +65639,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 79%, 리넨 21%",
-      "sz": [],
+      "sz": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/969",
       "urlShop": "블랙 사인 직영점",
@@ -65493,7 +65653,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15712",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN BSSP-26508 CL Twill Wide Gurkha Pants Stealth Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65508,7 +65694,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/1018",
       "urlShop": "블랙 사인 직영점",
@@ -65516,7 +65708,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15577",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN BSSL-26107 Albatross Habana Shirt Midnight Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65539,7 +65757,17 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16246",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN BSFA-18603 Military Suspender Black x Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65554,7 +65782,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "나일론 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/1037",
       "urlShop": "블랙 사인 직영점",
@@ -65562,7 +65794,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16244",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN BSFC-26902 Field Camo Duality Cap Force Green x Field Camo | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65577,7 +65827,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/1045",
       "urlShop": "블랙 사인 직영점",
@@ -65585,7 +65840,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16243",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN BSFW-26801 Three-Way Collar Cardigan Dead Tree Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65600,7 +65877,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/672",
       "urlShop": "블랙 사인 직영점",
@@ -65608,7 +65892,37 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13897",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN Black Chino Wide Gurkha Pants Midnight Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65631,7 +65945,18 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14030",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN Paisley Figures Neck Tie Negroni | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "Negroni"
     },
     {
       "brand": "BLACK SIGN",
@@ -65654,7 +65979,17 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13898",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN Soldier Scarf Field Beige | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65669,7 +66004,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/658",
       "urlShop": "블랙 사인 직영점",
@@ -65677,7 +66018,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14742",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN Black Chino Double Breasted Swindler Vest Midnight Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65692,7 +66059,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/41",
       "urlShop": "블랙 사인 직영점",
@@ -65700,7 +66073,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13893",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN 6.5oz Chambray US Navy Shirts Royal Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "BLACK SIGN",
@@ -65715,7 +66114,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "블랙 사인 메인 로지",
       "url": "https://blacksign-lodge.jp/products/detail/33",
       "urlShop": "블랙 사인 직영점",
@@ -65723,7 +66128,33 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14024",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "BLACK SIGN Open Pocket Working Chambray Shirt Light Blue | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHIGVEL",
@@ -65746,7 +66177,17 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=11100",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PMAR-AC03 Black Leather Kit Bag | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHIGVEL",
@@ -65761,7 +66202,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "셀비지 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=187948964",
       "urlShop": "피그벨 공식몰",
@@ -65769,7 +66215,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=8124",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PM-PTPP01 Indigo Denim Painter Trousers | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHIGVEL",
@@ -65792,7 +66260,18 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=11101",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PM-ACPP02 Camel Truckers Wallet | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "Camel"
     },
     {
       "brand": "PHIGVEL",
@@ -65807,7 +66286,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=194939577",
       "urlShop": "피그벨 공식몰",
@@ -65815,7 +66299,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16691",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PMAW-PT08 Classic Faded Jeans Indigo | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHIGVEL",
@@ -65830,7 +66336,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=194939663",
       "urlShop": "피그벨 공식몰",
@@ -65838,7 +66349,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16690",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PMAW-SJ07 Classic Faded Jean Jacket Indigo | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "PHIGVEL",
@@ -65853,7 +66386,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (몰스킨)",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=195187519",
       "urlShop": "피그벨 공식몰",
@@ -65861,7 +66399,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16688",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": false
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PMAW-OT08 Moleskin Hunting Jacket Ink Black Faded | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "Ink Black(Faded)"
     },
     {
       "brand": "PHIGVEL",
@@ -65876,7 +66437,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (덕 캔버스)",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=194021244",
       "urlShop": "피그벨 공식몰",
@@ -65884,7 +66450,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16478",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": false
+        },
+        {
+          "s": "4",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PMAW-PT06 Duck Cloth Double Knee Painter Faded Ink Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "Ink Black(Faded)"
     },
     {
       "brand": "PHIGVEL",
@@ -65899,7 +66488,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=187949214",
       "urlShop": "피그벨 공식몰",
@@ -65907,7 +66501,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13590",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        },
+        {
+          "s": "5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PM-VTGT04 Henleyneck Tee Top Gray | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "Top Gray"
     },
     {
       "brand": "PHIGVEL",
@@ -65922,7 +66539,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=187948782",
       "urlShop": "피그벨 공식몰",
@@ -65930,7 +66552,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10016",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PM-401 K.Beige Officer Wide Trousers | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "Khaki Beige"
     },
     {
       "brand": "PHIGVEL",
@@ -65945,7 +66590,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=187949261",
       "urlShop": "피그벨 공식몰",
@@ -65953,7 +66603,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15690",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": false
+        },
+        {
+          "s": "5",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PM-VTGT03 Naval Tee Ink Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "Ink Black"
     },
     {
       "brand": "PHIGVEL",
@@ -65968,7 +66641,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=178341033",
       "urlShop": "피그벨 공식몰",
@@ -65976,7 +66654,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14106",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PM-VTWL01 Thermal Top Ink Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "Ink Black"
     },
     {
       "brand": "PHIGVEL",
@@ -65991,7 +66692,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "가죽 100%",
-      "sz": [],
+      "sz": [
+        "7.5",
+        "8.5",
+        "9.5",
+        "10.5",
+        "36",
+        "37",
+        "38"
+      ],
       "spSrc": "피그벨 공식 온라인몰",
       "url": "https://store-phigvelers.com/?pid=193665936",
       "urlShop": "피그벨 공식몰",
@@ -65999,7 +66708,41 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16481",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "7.5",
+          "ok": true
+        },
+        {
+          "s": "8.5",
+          "ok": true
+        },
+        {
+          "s": "9.5",
+          "ok": true
+        },
+        {
+          "s": "10.5",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "37",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "PHIGVEL MAKERS CO. PM-SH02 Aviator Zip Boots For Women Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GYPSY & SONS",
@@ -66014,7 +66757,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (12.5oz)",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "집시 앤 선즈 공식 온라인몰",
       "url": "https://store.gypsy-sons.jp/items/119784496",
       "urlShop": "집시 앤 선즈 공식몰",
@@ -66022,7 +66770,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16678",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GYPSY &amp; SONS GS2529917 Pitmans Denim Waist Overolls Indigo | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GYPSY & SONS",
@@ -66037,7 +66807,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (벤타일)",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "집시 앤 선즈 공식 온라인몰",
       "url": "https://store.gypsy-sons.jp/items/133342087",
       "urlShop": "집시 앤 선즈 공식몰",
@@ -66045,7 +66820,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16680",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GYPSY &amp; SONS GS2549905 Ventile M43 US Trousers Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "GYPSY & SONS",
@@ -66060,7 +66858,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 65%, 나일론 35%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "집시 앤 선즈 공식 온라인몰",
       "url": "https://store.gypsy-sons.jp/items/165720187",
       "urlShop": "집시 앤 선즈 공식몰",
@@ -66068,7 +66870,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16675",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GYPSY &amp; SONS GS2629925 Leader Jacket Ivory | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "IVORY"
     },
     {
       "brand": "GYPSY & SONS",
@@ -66083,7 +66904,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 61%, 면 39%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "집시 앤 선즈 공식 온라인몰",
       "url": "https://store.gypsy-sons.jp/items/162907187",
       "urlShop": "집시 앤 선즈 공식몰",
@@ -66091,7 +66917,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16671",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GYPSY &amp; SONS GS2629905 Salt & Pepper Santa-Fe Vest Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "GYPSY & SONS",
@@ -66106,7 +66955,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "폴리에스터 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "집시 앤 선즈 공식 온라인몰",
       "url": "https://store.gypsy-sons.jp/items/164642383",
       "urlShop": "집시 앤 선즈 공식몰",
@@ -66114,7 +66967,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16673",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GYPSY &amp; SONS GS2629908 VMC Quilted Coach Jacket Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "GYPSY & SONS",
@@ -66129,7 +67001,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 60%, 나일론 40%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "집시 앤 선즈 공식 온라인몰",
       "url": "https://store.gypsy-sons.jp/items/159534091",
       "urlShop": "집시 앤 선즈 공식몰",
@@ -66137,7 +67014,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16674",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GYPSY &amp; SONS GS2629907 V.M.C 60/40 Coach Jacket Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "GYPSY & SONS",
@@ -66152,7 +67052,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (12.5oz)",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "집시 앤 선즈 공식 온라인몰",
       "url": "https://store.gypsy-sons.jp/items/119784667",
       "urlShop": "집시 앤 선즈 공식몰",
@@ -66160,7 +67065,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16679",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GYPSY &amp; SONS GS2529917A Used Pitmans Denim Waist Overolls L.Blue | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "GYPSY & SONS",
@@ -66175,7 +67102,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "겉감 면 100% / 충전재 다운 90%, 페더 10%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L"
+      ],
       "spSrc": "집시 앤 선즈 공식 온라인몰",
       "url": "https://store.gypsy-sons.jp/items/162940799",
       "urlShop": "집시 앤 선즈 공식몰",
@@ -66183,7 +67113,22 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16669",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GYPSY &amp; SONS GS2629901 Ventile N-1 Deck Down Jacket Brick | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "BRICK"
     },
     {
       "brand": "GYPSY & SONS",
@@ -66198,7 +67143,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "집시 앤 선즈 공식 온라인몰",
       "url": "https://store.gypsy-sons.jp/items/165537312",
       "urlShop": "집시 앤 선즈 공식몰",
@@ -66206,7 +67155,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16682",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "GYPSY &amp; SONS GS2629920 NAVAL-CADET Crew Sweater Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "ULTERIOR",
@@ -66221,7 +67189,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 91%, 실크 9%",
-      "sz": [],
+      "sz": [
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "몬타라 (MONTARA)",
       "url": "https://www.montara-wh.com/view/item/000000004026",
       "urlShop": "몬타라 (MONTARA)",
@@ -66229,7 +67201,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15354",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": false
+        },
+        {
+          "s": "5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "ULTERIOR USH70-LA198-A Silky Soft Twill Shark Collar Shirt Navy | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "ULTERIOR",
@@ -66244,7 +67234,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 91%, 실크 9%",
-      "sz": [],
+      "sz": [
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "몬타라 (MONTARA)",
       "url": "https://www.montara-wh.com/view/item/000000003518",
       "urlShop": "몬타라 (MONTARA)",
@@ -66254,7 +67248,27 @@
       "jpCheckedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "krSale": 315000,
-      "krSaleAt": "2026-12-30"
+      "krSaleAt": "2026-12-30",
+      "jpSale": 24640,
+      "jpStock": [
+        {
+          "s": "3",
+          "ok": false
+        },
+        {
+          "s": "4",
+          "ok": false
+        },
+        {
+          "s": "5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "ULTERIOR ULSH59-KA198 Silky Soft Twill O/C Shirt Green | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "GREEN"
     },
     {
       "brand": "ULTERIOR",
@@ -66269,7 +67283,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 100%",
-      "sz": [],
+      "sz": [
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "몬타라 (MONTARA)",
       "url": "https://www.montara-wh.com/view/item/000000004197",
       "urlShop": "몬타라 (MONTARA)",
@@ -66277,7 +67295,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16317",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": false
+        },
+        {
+          "s": "5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "ULTERIOR UBS57-LC251 Super Fine Light Melton Cadet Jacket Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "jpColor": "BLACK"
     },
     {
       "brand": "ULTERIOR",
@@ -66292,7 +67329,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 100%",
-      "sz": [],
+      "sz": [
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "몬타라 (MONTARA)",
       "url": "https://www.montara-wh.com/view/item/000000004265",
       "urlShop": "몬타라 (MONTARA)",
@@ -66300,7 +67341,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16318",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "3",
+          "ok": false
+        },
+        {
+          "s": "4",
+          "ok": true
+        },
+        {
+          "s": "5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "ULTERIOR UBS58-LC261 Herringbone Pile Mosser Zip Up Jacket Shade Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "ULTERIOR",
@@ -66315,7 +67374,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "몬타라 (MONTARA)",
       "url": "https://www.montara-wh.com/view/item/000000003440",
       "urlShop": "몬타라 (MONTARA)",
@@ -66323,7 +67386,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=12408",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "3",
+          "ok": false
+        },
+        {
+          "s": "4",
+          "ok": true
+        },
+        {
+          "s": "5",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "ULTERIOR ULPT65-KA193-A Finx Cotton Gabardine Tucked Trousers Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     },
     {
       "brand": "COMFY OUTDOOR GARMENT",
@@ -66338,7 +67419,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "겉감 나일론 95%, 폴리우레탄 5% / 충전재 다운",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L"
+      ],
       "spSrc": "몬타라 (MONTARA)",
       "url": "https://www.montara-wh.com/view/item/000000004232",
       "urlShop": "몬타라 (MONTARA)",
@@ -66346,7 +67431,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16165",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-30",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "krTitle": "COMFY OUTDOOR GARMENT CMF2602-J05 CMF Woven Down Shirts Black | 모드맨",
+      "krFrom": "2026-12-30",
+      "jpFrom": "2026-12-30"
     }
   ],
   "checkedFrom": "2026-11-18"

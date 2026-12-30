@@ -397,6 +397,18 @@ def _with_stock(price: int, stock: list[dict]) -> dict:
     return {"price": price, "soldOut": not any(q["ok"] for q in stock), "stock": stock}
 
 
+def only_color(item: dict, r: dict) -> dict:
+    """상품에 jpColor 가 적혀 있으면 그 색의 재고만 남긴다. 다른 색이 남았다고 재고 있음으로 보이지 않게 한다."""
+    want = item.get("jpColor")
+    if not want or "price" not in r:
+        return r
+    mine = [q for q in r.get("stock") or [] if q["s"] == want or q["s"].startswith(want + " / ")]
+    if not mine:
+        return {"error": f"일본 매장 옵션에 우리 색({want})이 없음"}
+    stock = [{"s": q["s"][len(want) + 3:] or "One Size", "ok": q["ok"]} for q in mine]
+    return {**r, "soldOut": not any(q["ok"] for q in stock), "stock": stock}
+
+
 def parse_colorme(body: str) -> dict:
     """컬러미 매장: 페이지 안의 「var Colorme = {...}」에서 가격과 옵션별 재고 수를 읽는다."""
     m = re.search(r"var Colorme\s*=\s*(\{.*?\});", body, re.S)
@@ -471,10 +483,10 @@ def check_jp(item: dict) -> dict:
         if host == JP_MCCOYS:
             return parse_mccoys(body, code)
         if host in JP_COLORME:
-            return parse_colorme(body)
+            return only_color(item, parse_colorme(body))
         if host in JP_BASE:
-            return parse_base(body)
-        return parse_makeshop(body, code) if host in JP_MAKESHOP else parse_se7en(body, item)
+            return only_color(item, parse_base(body))
+        return only_color(item, parse_makeshop(body, code) if host in JP_MAKESHOP else parse_se7en(body, item))
     if host in JP_META_HOSTS and "/shopdetail/" in url:
         return check_jp_meta(item)
     if host not in JP_HOSTS:
