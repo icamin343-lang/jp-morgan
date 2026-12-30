@@ -11,6 +11,23 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: 접속 원인 보기 (한 번만)
+        run: |
+          python3 - <<'PY'
+          import socket, ssl, urllib.request
+          h = "therealmccoys.jp"
+          try:
+              print("DIAG 주소", socket.gethostbyname(h))
+              c = socket.create_connection((h, 443), 20); print("DIAG 연결 됨")
+              t = ssl.create_default_context().wrap_socket(c, server_hostname=h); print("DIAG 보안 연결", t.version())
+          except Exception as e:
+              print("DIAG 실패", type(e).__name__, e)
+          try:
+              r = urllib.request.urlopen(urllib.request.Request(f"https://{h}/robots.txt", headers={"User-Agent": "KIRAKIRA-PriceCheck/1.0"}), timeout=20)
+              print("DIAG robots", r.status)
+          except Exception as e:
+              print("DIAG robots 실패", type(e).__name__, e)
+          PY
       - run: |
           python3 - <<'PY'
           import json, sys
