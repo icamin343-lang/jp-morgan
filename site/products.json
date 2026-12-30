@@ -741,6 +741,20 @@
       "alias": "rhodolirion 로돌리리온 로도리리온",
       "official": "no",
       "genre": "디자이너"
+    },
+    {
+      "key": "GOLDWIN",
+      "ko": "골드윈",
+      "alias": "goldwin 골드윈 ゴールドウイン",
+      "official": "yes",
+      "genre": "아웃도어·기능성"
+    },
+    {
+      "key": "MIZUNO",
+      "ko": "미즈노",
+      "alias": "mizuno 미즈노 ミズノ",
+      "official": "yes",
+      "genre": "스니커즈"
     }
   ],
   "items": [
@@ -48617,6 +48631,446 @@
       ],
       "jpStockAt": "2026-12-30",
       "jpFrom": "2026-12-30"
+    },
+    {
+      "brand": "ENGINEERED GARMENTS",
+      "name": "RF Jeans - Cotton Cone Denim",
+      "name_ko": "RF 진 - 코튼 콘 데님 (블랙)",
+      "code": "CC-RF-JEANS-CONE-DENIM",
+      "cat": "데님",
+      "yen": 36300,
+      "kr": 510000,
+      "js": "네펜데스 일본 공식 온라인 정가 (세금 포함)",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": null,
+      "ksrc": "IA",
+      "mat": "코튼 콘 데님",
+      "sz": [
+        "S",
+        "M",
+        "L"
+      ],
+      "spSrc": "네펜데스 공식 온라인",
+      "url": "https://onlinestore.nepenthes.co.jp/products/rf-jeans-cotton-cone-denim",
+      "urlShop": "네펜데스 공식 온라인",
+      "it": "jeans",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65145",
+      "krTitle": "ENGINEERED GARMENTS 엔지니어드 가먼츠 COTTON CONE DENIM RF JEANS (BLACK) - ENGINEERED GARMENTS | IAMSHOP-ONLINE",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "krSale": 306000,
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "XXS",
+          "ok": false
+        },
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "ENGINEERED GARMENTS",
+      "name": "Cruiser Jacket - Polyester Fake Melton",
+      "name_ko": "크루저 재킷 - 폴리에스터 페이크 멜턴",
+      "code": "CC-CRUISER-JACKET-FAKE-MELTON",
+      "cat": "재킷",
+      "yen": 75900,
+      "kr": 1040000,
+      "js": "COVERCHORD (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "CC",
+      "ksrc": "IA",
+      "mat": "폴리에스터 페이크 멜턴",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "spSrc": "COVERCHORD",
+      "url": "https://coverchord.com/products/veg-j4504",
+      "urlShop": "COVERCHORD",
+      "it": "jacket",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=66014",
+      "krTitle": "ENGINEERED GARMENTS 엔지니어드 가먼츠 POLYESTER FAKE MELTON CRUISER JACKET (BROWN) - ENGINEERED GARMENTS | IAMSHOP-ONLINE",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "krSale": 624000,
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK / M",
+          "ok": true
+        },
+        {
+          "s": "BLACK / L",
+          "ok": true
+        },
+        {
+          "s": "GOLD / M",
+          "ok": false
+        },
+        {
+          "s": "GOLD / L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "STILL BY HAND",
+      "name": "Cashmere mixed easy pants",
+      "name_ko": "캐시미어 혼방 이지 팬츠",
+      "code": "PT04263",
+      "cat": "팬츠",
+      "yen": 33000,
+      "kr": 508000,
+      "js": "SOUTH STORE (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": null,
+      "ksrc": "IA",
+      "mat": "울 80%, 캐시미어 20%",
+      "sz": [
+        "46"
+      ],
+      "ms": [
+        [
+          "44",
+          "허리68~86 · 밑위35 · 인심67 · 허벅지35 · 밑단14.5~17.5"
+        ],
+        [
+          "46",
+          "허리72~90 · 밑위35.5 · 인심69 · 허벅지36 · 밑단15~18"
+        ],
+        [
+          "48",
+          "허리76~94 · 밑위36 · 인심71 · 허벅지37 · 밑단15.5~18.5"
+        ]
+      ],
+      "spSrc": "SOUTH STORE",
+      "url": "https://southstore-online.com/products/still-by-hand-pt04263-cashmere-mixed-easy-pants",
+      "urlShop": "SOUTH STORE",
+      "it": "trousers",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64764",
+      "krTitle": "STILL BY HAND 스틸 바이 핸드 PT04263OS - CASHMERE MIXED EASY PANTS (DARK BROWN) - STILL BY HAND | IAMSHOP-ONLINE",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "krSale": 406000,
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Dark Brown / 44",
+          "ok": false
+        },
+        {
+          "s": "Dark Brown / 46",
+          "ok": false
+        },
+        {
+          "s": "Dark Brown / 48",
+          "ok": false
+        },
+        {
+          "s": "Black / 44",
+          "ok": false
+        },
+        {
+          "s": "Black / 46",
+          "ok": true
+        },
+        {
+          "s": "Black / 48",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "SSSTEIN",
+      "name": "GOAT LEATHER SHIRRING HANDLE LEATHER SHOULDER BAG",
+      "name_ko": "고트 레더 셔링 핸들 숄더백",
+      "code": "ST.1843",
+      "cat": "가방",
+      "yen": 79200,
+      "kr": 1122000,
+      "js": "SOUTH STORE (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "jsrc": null,
+      "ksrc": "SS",
+      "mat": "염소가죽 100%",
+      "sz": [
+        "Free"
+      ],
+      "ms": [
+        [
+          "Free",
+          "세로43.3 · 가로64.8 · 폭11.5"
+        ]
+      ],
+      "spSrc": "SOUTH STORE",
+      "url": "https://southstore-online.com/products/ssstein-27ss-goat-leather-shirring-handle-leather-shoulder-bag",
+      "urlShop": "SOUTH STORE",
+      "it": "bag",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=26304",
+      "krTitle": "SHIRRING HANDLE LEATHER SHOULDER BAG (BLACK)",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "krSale": 785400,
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "Free",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "GOLDWIN",
+      "name": "Crystalite Down Parka",
+      "name_ko": "크리스탈라이트 다운 파카",
+      "code": "GL26338",
+      "cat": "재킷",
+      "yen": 69300,
+      "kr": 900000,
+      "js": "CROUKA (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "CR",
+      "ksrc": "IA",
+      "mat": "겉감·안감 나일론 100% / 충전재 다운 80%, 페더 20%",
+      "sz": [
+        "2"
+      ],
+      "ms": [
+        [
+          "2",
+          "총장71 · 가슴61 · 어깨53 · 소매65"
+        ],
+        [
+          "3",
+          "총장73 · 가슴63 · 어깨55 · 소매67"
+        ],
+        [
+          "4",
+          "총장75 · 가슴65 · 어깨57 · 소매68"
+        ]
+      ],
+      "spSrc": "CROUKA",
+      "url": "https://crouka.store/products/goldw-gm24312",
+      "urlShop": "CROUKA",
+      "it": "down",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=65317",
+      "krTitle": "GOLDWIN 골드윈 CRYSTALLITE DOWN PARKA (ESPRESSO) - GOLDWIN | IAMSHOP-ONLINE",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "krSale": 630000,
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "BLACK(BK) / 2",
+          "ok": false
+        },
+        {
+          "s": "WOODY-BEIGE(WJ) / 2",
+          "ok": false
+        },
+        {
+          "s": "ORCHID-PINK(OP) / 2",
+          "ok": false
+        },
+        {
+          "s": "PEWTER(PE) / 2",
+          "ok": true
+        },
+        {
+          "s": "ESPRESSO(EP) / 2",
+          "ok": false
+        },
+        {
+          "s": "BLACK(BK) / 3",
+          "ok": false
+        },
+        {
+          "s": "WOODY-BEIGE(WJ) / 3",
+          "ok": false
+        },
+        {
+          "s": "ORCHID-PINK(OP) / 3",
+          "ok": false
+        },
+        {
+          "s": "PEWTER(PE) / 3",
+          "ok": false
+        },
+        {
+          "s": "ESPRESSO(EP) / 3",
+          "ok": false
+        },
+        {
+          "s": "BLACK(BK) / 4",
+          "ok": false
+        },
+        {
+          "s": "WOODY-BEIGE(WJ) / 4",
+          "ok": false
+        },
+        {
+          "s": "ORCHID-PINK(OP) / 4",
+          "ok": false
+        },
+        {
+          "s": "PEWTER(PE) / 4",
+          "ok": false
+        },
+        {
+          "s": "ESPRESSO(EP) / 4",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "MIZUNO",
+      "name": "WAVE PROPHECY 1",
+      "name_ko": "웨이브 프로페시 1",
+      "code": "CC-WAVE-PROPHECY-1",
+      "cat": "신발",
+      "yen": 35200,
+      "kr": 369000,
+      "js": "CROUKA (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (아이엠샵 정가)",
+      "jsrc": "CR",
+      "ksrc": "IA",
+      "mat": "갑피 합성섬유, 인조 가죽 / 밑창 합성",
+      "sz": [
+        "27.0cm",
+        "27.5cm",
+        "28.5cm",
+        "29.0cm"
+      ],
+      "spSrc": "CROUKA",
+      "url": "https://crouka.store/products/mizun-d1ga265102",
+      "urlShop": "CROUKA",
+      "it": "runner",
+      "krUrl": "https://iamshop-online.com/product/detail.html?product_no=64794",
+      "krTitle": "MIZUNO 미즈노 WAVE PROPHECY 1 (IRON GATE/SILVER/BLACK) - MIZUNO | IAMSHOP-ONLINE",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "krSale": 295000,
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27.0cm",
+          "ok": true
+        },
+        {
+          "s": "27.5cm",
+          "ok": true
+        },
+        {
+          "s": "28.0cm",
+          "ok": false
+        },
+        {
+          "s": "28.5cm",
+          "ok": true
+        },
+        {
+          "s": "29.0cm",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
+    },
+    {
+      "brand": "MIZUNO",
+      "name": "WAVE PROPHECY LS GTX",
+      "name_ko": "웨이브 프로페시 LS GTX",
+      "code": "D1GA256002",
+      "cat": "신발",
+      "yen": 31900,
+      "kr": 329000,
+      "js": "CROUKA (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (슬로우스테디클럽 정가)",
+      "jsrc": "CR",
+      "ksrc": "SS",
+      "mat": "갑피 합성섬유, 인조 가죽 (고어텍스) / 밑창 합성",
+      "sz": [
+        "27.5cm",
+        "28.5cm"
+      ],
+      "spSrc": "CROUKA",
+      "url": "https://crouka.store/products/mizun-d1ga256002",
+      "urlShop": "CROUKA",
+      "it": "runner",
+      "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=25725",
+      "krTitle": "WAVE PROPHECY LS GTX (BLACK)",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "krSale": 263200,
+      "krSaleAt": "2026-12-30",
+      "jpStock": [
+        {
+          "s": "27.0cm",
+          "ok": false
+        },
+        {
+          "s": "27.5cm",
+          "ok": true
+        },
+        {
+          "s": "28.0cm",
+          "ok": false
+        },
+        {
+          "s": "28.5cm",
+          "ok": true
+        },
+        {
+          "s": "29.0cm",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-30",
+      "jpFrom": "2026-12-30",
+      "krFrom": "2026-12-30"
     }
   ],
   "checkedFrom": "2026-11-18"
