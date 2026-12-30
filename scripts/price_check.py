@@ -419,7 +419,9 @@ def parse_base(body: str) -> dict:
     """BASE 매장: 가격 메타 태그와 옵션 목록. 옵션은 「19:BLACK SIZE:01(M)」처럼 적히고, 품절이면 앞에 표시가 붙는다."""
     m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body)
     seen: dict[str, bool] = {}
-    for t in re.findall(r"<option[^>]*>([^<]*)", body):
+    opts = re.findall(r"<option([^>]*)>([^<]*)", body)
+    full = [t for a, t in opts if "data-stock" in a]  # 전체 목록(원래 순서). 없으면 있는 것을 모두 본다
+    for t in full or [t for _, t in opts]:
         t = " ".join(htmlmod.unescape(t).split())
         q = re.search(r"(?:\d+:)?([^:]+?) SIZE:(.+)$", t)
         if not q:
@@ -442,8 +444,13 @@ def parse_makeshop(body: str, code: str) -> dict:
         names = [" ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", x)).split()) for x in re.findall(r'<td[^>]*class="sku-option-name"[^>]*>(.*?)</td>', row, re.S)]
         if names:
             stock.append({"s": _ko_label(" / ".join(n for n in names if n)), "ok": "add-cart-btn" in row and "restock-btn" not in row})
-    m = re.search(r"￥\s*([\d,]+)\s*(?:<[^>]+>\s*)*（税込）", body)
-    return _with_stock(_num(m.group(1)) if m else 0, stock)
+    old = re.search(r'class="sale-text">\s*<span class="original">\s*￥([\d,]+)', body)
+    now = re.search(r'class="sale-price">\s*￥\s*(?:<[^>]+>\s*)*([\d,]+)', body) if old else re.search(r"￥\s*(?:<[^>]+>\s*)*([\d,]+)\s*(?:<[^>]+>\s*)*（税込）", body)
+    price = _num(now.group(1)) if now else 0
+    out = _with_stock(price, stock)
+    if old and price and _num(old.group(1)) > price:
+        out.update(price=_num(old.group(1)), sale=price)
+    return out
 
 
 def check_jp(item: dict) -> dict:

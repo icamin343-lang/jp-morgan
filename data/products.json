@@ -848,8 +848,8 @@
       "genre": "미니멀"
     },
     {
-      "key": "CMF OUTDOOR GARMENT",
-      "ko": "CMF 아웃도어 가먼트",
+      "key": "COMFY OUTDOOR GARMENT",
+      "ko": "컴피 아웃도어 가먼트",
       "alias": "cmf outdoor garment comfy outdoor garment 컴피 아웃도어 가먼트 シーエムエフ",
       "official": "no",
       "genre": "아웃도어·기능성"
@@ -66326,7 +66326,7 @@
       "checkedAt": "2026-12-30"
     },
     {
-      "brand": "CMF OUTDOOR GARMENT",
+      "brand": "COMFY OUTDOOR GARMENT",
       "name": "CMF Woven Down Shirts",
       "name_ko": "CMF 우븐 다운 셔츠 (블랙)",
       "code": "CMF2602-J05",
