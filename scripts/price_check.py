@@ -227,7 +227,7 @@ JA_LABELS = {
     # 세븐(12/30)
     "ターコイズ": "터키색", "オレンジ": "오렌지", "レッド": "레드",
     # 웨어하우스 공식몰(12/30)
-    "ナスコン": "진네이비", "キナリ": "에크루", "ボルドー": "보르도", "インディゴ": "인디고",
+    "ヘザーグレー": "헤더 그레이", "ナスコン": "진네이비", "キナリ": "에크루", "ボルドー": "보르도", "インディゴ": "인디고",
 }
 
 
@@ -425,7 +425,12 @@ def only_color(item: dict, r: dict) -> dict:
     want = item.get("jpColor")
     if not want or "price" not in r or (r.get("soldOut") and not r.get("stock")):
         return r
-    mine = [q for q in r.get("stock") or [] if q["s"] == want or q["s"].startswith(want + " / ")]
+    mine = []
+    for q in r.get("stock") or []:
+        if q["s"].endswith(" / " + want):  # 「32 / NAVY」처럼 사이즈를 먼저 적는 매장
+            mine.append({"s": f"{want} / {q['s'][:-len(want) - 3]}", "ok": q["ok"]})
+        elif q["s"] == want or q["s"].startswith(want + " / "):
+            mine.append(q)
     if not mine:
         return {"error": f"일본 매장 옵션에 우리 색({want})이 없음"}
     stock = [{"s": q["s"][len(want) + 3:] or "One Size", "ok": q["ok"]} for q in mine]

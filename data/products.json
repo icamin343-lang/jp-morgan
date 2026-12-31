@@ -69029,7 +69029,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000016267/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -69039,7 +69043,27 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 328000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "jpColor": "NAVY",
+      "krTitle": "BUZZ RICKSON'S BR42597 Aviation Associates Jungle Cloth Army Working Trousers Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "trousers--navy"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69054,7 +69078,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realdeal-rd.jp/?pid=186654692",
       "urlShop": "리얼딜 센다이 (REALDEAL)",
@@ -69062,7 +69091,31 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15717",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "119) BLACK",
+      "krTitle": "BUZZ RICKSON'S BR51904 Gold Tiger Patterns Shorts Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "shorts--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69076,8 +69129,13 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "면 100%",
-      "sz": [],
+      "mat": "면",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realdeal-rd.jp/?pid=194550096",
       "urlShop": "리얼딜 센다이 (REALDEAL)",
@@ -69085,7 +69143,31 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16651",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "119 BLACK",
+      "krTitle": "BUZZ RICKSON'S BR69801 Set-In Crew Neck Sweat Shirt Tiger & Mustang Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69100,7 +69182,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000015400",
       "urlShop": "반스토머 (BarnStormer)",
@@ -69110,7 +69197,30 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 209000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR52550 Trousers, Mens, Combat Tropical Shorts Olive | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "shorts--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69125,7 +69235,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% (헤링본 트윌)",
-      "sz": [],
+      "sz": [
+        "32",
+        "34",
+        "36"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.amebon.com/itemdetail.php?id=ABR0828",
       "urlShop": "아메리카본 (AMERICA BON)",
@@ -69133,7 +69247,25 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15718",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR52660 Trousers, Herringbone Twill Shorts Camoflage | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69148,7 +69280,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.harlem-store.jp/?pid=192109020",
       "urlShop": "할렘 스토어 (HARLEM STORE)",
@@ -69156,7 +69292,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15719",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR52661 Trousers, Shell, Field, M-1951 Shorts Olive | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "shorts--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69170,8 +69325,14 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "면 100%",
-      "sz": [],
+      "mat": "",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/BR65622/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -69179,7 +69340,11 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7001",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR65622 H.Grey Set-In Sweat Shirts | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "sweat--heather"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69194,7 +69359,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/BR69640/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -69204,7 +69375,11 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 174000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR69640 Sweat Parka U.S.Naval Academy Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "tone": "hoodie--navy"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69219,7 +69394,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.mil-mil.net/docs/buzz/sw/br65623/br65623.html",
       "urlShop": "밀워키 요코하마 (MILWAUKEE)",
@@ -69227,7 +69406,27 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16534",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "H・Gray",
+      "krTitle": "BUZZ RICKSON'S BR65623 Full Zip Parka H.Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "hoodie--heather"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69242,7 +69441,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.mil-mil.net/docs/buzz/sw/br69695/br69695.html",
       "urlShop": "밀워키 요코하마 (MILWAUKEE)",
@@ -69250,7 +69452,23 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14852",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "Navy",
+      "krTitle": "BUZZ RICKSON'S BR69695 Set-In Crew Neck Sweat Shirt Navy Bill The Goat Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--navy"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69265,7 +69483,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://earthmarket-online.com/products/br69630",
       "urlShop": "어스마켓 (EARTHMARKET)",
@@ -69275,7 +69499,35 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 160000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "jpColor": "블랙",
+      "krTitle": "BUZZ RICKSON'S BR69630 Set-In Crew Neck Sweat Shirt U.S.A.F Selfridge Field Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69290,7 +69542,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://earthmarket-online.com/products/br69631",
       "urlShop": "어스마켓 (EARTHMARKET)",
@@ -69300,7 +69558,35 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 160000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "jpColor": "네이비",
+      "krTitle": "BUZZ RICKSON'S BR69631 Set-In Crew Neck Sweat Shirt U.S.NAVY Seahawks Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--navy"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69314,8 +69600,12 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "면 100%",
-      "sz": [],
+      "mat": "",
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://permred66.ocnk.net/product/5013",
       "urlShop": "제트러그 (JET RUG)",
@@ -69325,7 +69615,26 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 160000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR69632 Set-In Crew Neck Sweat Shirt Airmens Mosquito Club Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--navy"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69339,8 +69648,12 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "면 100%",
-      "sz": [],
+      "mat": "",
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://permred66.ocnk.net/product/5016",
       "urlShop": "제트러그 (JET RUG)",
@@ -69350,7 +69663,26 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 160000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR69635 Set-In Crew Neck Sweat Shirt 64th Emergency Rescue SQDN. Olive | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69364,8 +69696,14 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "면 100%",
-      "sz": [],
+      "mat": "면",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://klaxon-store.com/products/br69799",
       "urlShop": "클랙슨 (Klaxon)",
@@ -69373,7 +69711,35 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16650",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "BLACK",
+      "krTitle": "BUZZ RICKSON'S BR69799 Set-In Crew Neck Sweat Shirt 772nd Bomb, SQ. Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69387,8 +69753,14 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "면 100%",
-      "sz": [],
+      "mat": "면",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://klaxon-store.com/products/br69800",
       "urlShop": "클랙슨 (Klaxon)",
@@ -69396,7 +69768,35 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16538",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "jpColor": "OATMEAL",
+      "krTitle": "BUZZ RICKSON'S BR69800 Set-In Crew Neck Sweat Shirt Flying Dice Oatmeal | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--oatmeal"
     }
   ],
   "checkedFrom": "2026-11-18"
