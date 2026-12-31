@@ -1,0 +1,50 @@
+name: Shop scan 7 (읽기만)
+on:
+  push:
+    branches: [feat/modeman7-1231]
+    paths: [.github/workflows/test-scan7.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, re, sys, html, urllib.parse as U, urllib.robotparser as RP
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          F = json.loads('{"24": "https://www.amebon.com/itemdetail.php?id=ABR0828", "25": "https://www.harlem-store.jp/?pid=192109020", "27": "https://www.mil-mil.net/docs/buzz/sw/br65623/br65623.html", "28": "https://earthmarket-online.com/products/br69630", "30": "https://permred66.ocnk.net/product/5013", "36": "https://klaxon-store.com/products/br69799"}')
+          RX = re.compile(r"スクレイ|クロール|クローラ|クローリング|ロボット|自動化|自動的に|商業|商用|営利|転載|無断|複製|リンク.{0,14}(?:禁止|許可|承諾|連絡|自由|フリー)|scrap|crawl|commercial|robot", re.I)
+          def txt(b):
+              b = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b)
+              return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", b)).split())
+          def get(u):
+              try: return P.fetch(u)
+              except Exception as e: return 0, u, repr(e)[:80]
+          for n, u in F.items():
+              h = U.urlparse(u); base = f"{h.scheme}://{h.netloc}"
+              st, _, rb = get(base + "/robots.txt")
+              ok = True
+              if st == 200 and "<html" not in rb[:500].lower():
+                  rp = RP.RobotFileParser(); rp.parse(rb.splitlines()); ok = rp.can_fetch("*", u)
+                  print("ROBOTS", n, st, "허용" if ok else "막음", json.dumps(rb[:900], ensure_ascii=False))
+              else: print("ROBOTS", n, st, "없음")
+              if not ok: continue
+              st, fin, b = get(u); print("PAGE", n, st, fin, len(b)); t = txt(b)
+              print("TITLE", re.findall(r"(?is)<title[^>]*>(.*?)</title>", b)[:1], "TXT", json.dumps(t[:2600], ensure_ascii=False))
+              s2, _, top = get(base + "/"); L = {}
+              for a, x in re.findall(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', b + top):
+                  x = txt(x)
+                  if re.search(r"規約|特定商|ガイド|GUIDE|プライバシ|FAQ|質問|ABOUT|会社|サイトポリシ|TERMS|LEGAL|POLICY|お問い合わせ|ご利用|ショッピング|店舗|注意", x + a, re.I) and len(x) < 40:
+                      v = U.urljoin(base + "/", html.unescape(a))
+                      if U.urlparse(v).netloc == h.netloc: L.setdefault(v.split("?")[0] if "shopify" in b else v, x)
+              print("LINKS", n, json.dumps(L, ensure_ascii=False)[:1500])
+              for v in list(L)[:12]:
+                  if not RP or (st and ok):
+                      s3, _, q = get(v); q = txt(q)
+                      hit = [q[max(0, m.start() - 70):m.end() + 90] for m in RX.finditer(q)]
+                      print("TERM", n, v, s3, len(q), json.dumps(hit[:6], ensure_ascii=False))
+          PY
