@@ -1443,7 +1443,8 @@
         "code": "<a href=\"https://hb.afl.rakuten.co.jp/ichiba/5bae65e1.5effa8ca.5bae65e2.4474b4ae/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Freggieshop%2Fwarehouse-rk0001008403%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjQwMHg0MDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\"><img src=\"https://hbb.afl.rakuten.co.jp/hgb/5bae65e1.5effa8ca.5bae65e2.4474b4ae/?me_id=1246215&item_id=10046948&pc=https%3A%2F%2Fimage.rakuten.co.jp%2Freggieshop%2Fcabinet%2F06014749%2F12642573%2Fimgrc0122435900.jpg%3F_ex%3D400x400&s=400x400&t=pict\" border=\"0\" style=\"margin:2px\" alt=\"\" title=\"\"></a>",
         "shop": "Reggie Shop",
         "note": "카키"
-      }
+      },
+      "tone": "deckjk"
     },
     {
       "brand": "WAREHOUSE",
@@ -32848,7 +32849,6 @@
       "spSrc": "더 리얼 맥코이 공식몰",
       "url": "https://therealmccoys.jp/products/ma23001/140-nvy",
       "urlShop": "더 리얼 맥코이 공식몰",
-      "tone": "cap--navy",
       "jpSoldOut": false,
       "jpStock": [
         {
@@ -32857,7 +32857,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "cap--navy"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -32882,7 +32883,6 @@
       "spSrc": "더 리얼 맥코이 공식몰",
       "url": "https://therealmccoys.jp/products/ma23001/090-red",
       "urlShop": "더 리얼 맥코이 공식몰",
-      "tone": "cap--red",
       "jpSoldOut": false,
       "jpStock": [
         {
@@ -32891,7 +32891,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "cap--red"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -32916,7 +32917,6 @@
       "spSrc": "더 리얼 맥코이 공식몰",
       "url": "https://therealmccoys.jp/products/ma23001/040-khk",
       "urlShop": "더 리얼 맥코이 공식몰",
-      "tone": "cap--khaki",
       "jpSoldOut": false,
       "jpStock": [
         {
@@ -32925,7 +32925,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "cap--khaki"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -34682,7 +34683,8 @@
       "krUrl": "https://slowsteadyclub.com/product/detail.html?product_no=27378",
       "krTitle": "OOAL GRAPHIC LONG SLEEVE TEE (CHARCOAL)",
       "checkedAt": "2026-12-31",
-      "krFrom": "2026-12-28"
+      "krFrom": "2026-12-28",
+      "tone": "longtee"
     },
     {
       "brand": "NANAMICA",
@@ -45057,8 +45059,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--chestnut",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--chestnut"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45105,8 +45107,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--gray",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--gray"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45153,8 +45155,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "sweat--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "longtee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45201,8 +45203,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45247,8 +45249,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "trousers--sage",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "trousers--sage"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45293,8 +45295,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "aloha--lightblue",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "aloha--lightblue"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45345,8 +45347,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "aloha--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "aloha--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45395,8 +45397,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45445,8 +45447,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--ivory",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--ivory"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45498,8 +45500,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "sweat--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "longtee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45543,8 +45545,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "polo--ecru",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "polo--ecru"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45589,8 +45591,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "sweat--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45622,8 +45624,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "hat--navy",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "hat--navy"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45672,8 +45674,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--burgundy",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--burgundy"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45723,8 +45725,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--white",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--white"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45776,8 +45778,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45834,8 +45836,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "flight--olive",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "flight--olive"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45885,8 +45887,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--ecru",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--ecru"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45932,8 +45934,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--white",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--white"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -45985,8 +45987,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--green",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--green"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46037,8 +46039,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--white",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--white"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46090,8 +46092,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--white",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--white"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46142,8 +46144,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "sweat--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46195,8 +46197,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "jacket--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "jacket--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46243,8 +46245,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "shorts--white",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "shorts--white"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46291,8 +46293,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "shorts--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "shorts--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46344,8 +46346,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "flight--sage",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "flight--sage"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46395,8 +46397,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "sweat--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "longtee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46428,8 +46430,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "cap--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "cap--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46486,8 +46488,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "jacket--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "jacket--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46539,8 +46541,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "sweat--gray",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "sweat--gray"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46592,8 +46594,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "flight--sage",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "flight--sage"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46645,8 +46647,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46703,8 +46705,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "leatherjk--sealbrown",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "leatherjk--sealbrown"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46766,8 +46768,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "jacket--khaki",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "deckjk--khaki"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46819,8 +46821,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "hoodie--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "hoodie--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46867,8 +46869,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "sweat--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "longtee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46920,8 +46922,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "jacket--olive",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "jacket--olive"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -46973,8 +46975,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "sweat--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "longtee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -47026,8 +47028,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "flight--sage",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "flight--sage"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -47078,8 +47080,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--black"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -47130,8 +47132,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "sweat--white",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "longtee--white"
     },
     {
       "brand": "THE REAL McCOY'S",
@@ -47183,8 +47185,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--black"
     },
     {
       "brand": "KAPITAL",
@@ -47240,8 +47242,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "aloha--brown",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "aloha--brown"
     },
     {
       "brand": "KAPITAL",
@@ -47295,8 +47297,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "shirt--indigo",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "shirt--indigo"
     },
     {
       "brand": "KAPITAL",
@@ -47451,8 +47453,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "tee--white",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "tee--white"
     },
     {
       "brand": "KAPITAL",
@@ -47524,8 +47526,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "jeans--brown",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "jeans--brown"
     },
     {
       "brand": "KAPITAL",
@@ -47595,8 +47597,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "jeans--charcoal",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "jeans--charcoal"
     },
     {
       "brand": "KAPITAL",
@@ -47628,8 +47630,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "hat--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "hat--black"
     },
     {
       "brand": "KAPITAL",
@@ -47683,8 +47685,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "jeans--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "jeans--black"
     },
     {
       "brand": "KAPITAL",
@@ -47811,8 +47813,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "shorts--indigo",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "shorts--indigo"
     },
     {
       "brand": "KAPITAL",
@@ -47880,8 +47882,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "scarf--indigo",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "scarf--indigo"
     },
     {
       "brand": "KAPITAL",
@@ -47967,8 +47969,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "hoodie--black",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "hoodie--black"
     },
     {
       "brand": "KAPITAL",
@@ -48031,8 +48033,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "coverall--brown",
-      "jpFrom": "2026-12-31"
+      "jpFrom": "2026-12-31",
+      "tone": "coverall--brown"
     },
     {
       "brand": "NEEDLES",
@@ -48230,7 +48232,7 @@
       ],
       "jpStockAt": "2026-12-31",
       "jpFrom": "2026-12-30",
-      "tone": "trousers--olive"
+      "tone": "cargo--olive"
     },
     {
       "brand": "NEEDLES",
@@ -48873,7 +48875,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "tone": "henley"
     },
     {
       "brand": "WAREHOUSE",
@@ -48999,7 +49002,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "tone": "longtee"
     },
     {
       "brand": "WAREHOUSE",
@@ -49126,7 +49130,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "tone": "henley-ls"
     },
     {
       "brand": "WAREHOUSE",
@@ -49251,7 +49256,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "tone": "longtee"
     },
     {
       "brand": "WAREHOUSE",
@@ -49717,7 +49723,8 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "jpFrom": "2026-12-30"
+      "jpFrom": "2026-12-30",
+      "tone": "longtee"
     },
     {
       "brand": "ENGINEERED GARMENTS",
@@ -55962,7 +55969,7 @@
         }
       ],
       "jpStockAt": "2026-12-31",
-      "tone": "jacket--black"
+      "tone": "parka--black"
     },
     {
       "brand": "WORKADAY",
@@ -56308,7 +56315,7 @@
         "shop": "ラグタイム",
         "note": ""
       },
-      "tone": "trousers--black"
+      "tone": "cargo--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56552,7 +56559,7 @@
         "shop": "cott-o",
         "note": ""
       },
-      "tone": "trousers--olive"
+      "tone": "cargo--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56735,7 +56742,7 @@
         "shop": "Junky Special",
         "note": ""
       },
-      "tone": "coat--black"
+      "tone": "parka--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -56980,7 +56987,7 @@
         "shop": "cott-o",
         "note": ""
       },
-      "tone": "tee--black"
+      "tone": "longtee--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -57365,7 +57372,7 @@
         "shop": "cott-o",
         "note": ""
       },
-      "tone": "trousers--olive"
+      "tone": "cargo--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -58890,7 +58897,7 @@
         "shop": "Gパン屋のFUJIYAMA",
         "note": ""
       },
-      "tone": "tee--ecru"
+      "tone": "henley-ls--ecru"
     },
     {
       "brand": "FULLCOUNT",
@@ -59336,7 +59343,7 @@
         "shop": "infinity-r",
         "note": ""
       },
-      "tone": "tee--eggplant"
+      "tone": "longtee--eggplant"
     },
     {
       "brand": "FULLCOUNT",
@@ -61467,7 +61474,7 @@
       "krFrom": "2026-12-30",
       "jpFrom": "2026-12-30",
       "jpColor": "WHITE",
-      "tone": "tee--white"
+      "tone": "henley--white"
     },
     {
       "brand": "PHERROW'S",
@@ -61643,7 +61650,7 @@
       "krFrom": "2026-12-30",
       "jpFrom": "2026-12-30",
       "jpColor": "HEATHER GRAY",
-      "tone": "tee--heather"
+      "tone": "longtee--heather"
     },
     {
       "brand": "PHERROW'S",
@@ -61986,7 +61993,7 @@
         "shop": "more-net",
         "note": ""
       },
-      "tone": "tee--oatmeal"
+      "tone": "henley-ls--oatmeal"
     },
     {
       "brand": "PHERROW'S",
@@ -62971,7 +62978,7 @@
         "shop": "ラグタイム",
         "note": ""
       },
-      "tone": "tee--white"
+      "tone": "longtee--white"
     },
     {
       "brand": "PHERROW'S",
@@ -64395,7 +64402,7 @@
       "krFrom": "2026-12-30",
       "jpFrom": "2026-12-30",
       "jpColor": "Top Gray",
-      "tone": "tee--heather"
+      "tone": "henley--heather"
     },
     {
       "brand": "PHIGVEL",
@@ -64551,7 +64558,7 @@
       "krFrom": "2026-12-30",
       "jpFrom": "2026-12-30",
       "jpColor": "Ink Black",
-      "tone": "tee--ink"
+      "tone": "longtee--ink"
     },
     {
       "brand": "PHIGVEL",
@@ -65011,7 +65018,7 @@
       "krFrom": "2026-12-30",
       "jpFrom": "2026-12-30",
       "jpColor": "BRICK",
-      "tone": "down--brick"
+      "tone": "deckjk--brick"
     },
     {
       "brand": "GYPSY & SONS",
@@ -65447,7 +65454,7 @@
         "shop": "BarnStormer3号店",
         "note": ""
       },
-      "tone": "tee--black"
+      "tone": "longtee--black"
     },
     {
       "brand": "GLADHAND",
@@ -65680,7 +65687,7 @@
         "shop": "lahaina",
         "note": ""
       },
-      "tone": "tee--black"
+      "tone": "henley-ls--black"
     },
     {
       "brand": "GLADHAND",
@@ -65858,7 +65865,7 @@
         "shop": "wolfpack",
         "note": ""
       },
-      "tone": "tee--black"
+      "tone": "henley--black"
     },
     {
       "brand": "WEIRDO",
@@ -66029,7 +66036,7 @@
         "shop": "rogues",
         "note": ""
       },
-      "tone": "tee--black"
+      "tone": "longtee--black"
     },
     {
       "brand": "OLD CROW",
@@ -67492,7 +67499,7 @@
         "shop": "americaya",
         "note": ""
       },
-      "tone": "jacket--armygreen"
+      "tone": "deckjk--armygreen"
     },
     {
       "brand": "COLIMBO",
@@ -68107,7 +68114,7 @@
         "shop": "CROUKA",
         "note": ""
       },
-      "tone": "trousers--armygreen"
+      "tone": "cargo--armygreen"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -68359,7 +68366,7 @@
       "krTitle": "BUZZ RICKSON'S BR12266 M-51 Parka \"Buzz Rickson Clothes\" Olive Drab | 모드맨",
       "krFrom": "2026-12-31",
       "jpFrom": "2026-12-31",
-      "tone": "coat--olive"
+      "tone": "parka--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68392,7 +68399,7 @@
       "krTitle": "BUZZ RICKSON'S BR15345 Type N-1 NAVY Department Demotex-ED Khaki | 모드맨",
       "krFrom": "2026-12-31",
       "jpFrom": "2026-12-31",
-      "tone": "jacket--khaki"
+      "tone": "deckjk--khaki"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68806,7 +68813,7 @@
       "krTitle": "BUZZ RICKSON'S BR16033 Type N-1 William Gibson Collection Black | 모드맨",
       "krFrom": "2026-12-31",
       "jpFrom": "2026-12-31",
-      "tone": "jacket--black"
+      "tone": "deckjk--black"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -68951,7 +68958,7 @@
       "krTitle": "BUZZ RICKSON'S BR42464 Olive Trousers, Jungle, War AID Buzz Rickson MFG. Co. | 모드맨",
       "krFrom": "2026-12-31",
       "jpFrom": "2026-12-31",
-      "tone": "trousers--olive"
+      "tone": "cargo--olive"
     },
     {
       "brand": "BUZZ RICKSON'S",

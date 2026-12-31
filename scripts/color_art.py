@@ -87,6 +87,23 @@ def tone_of(x: dict):
     return col, pat
 
 
+def art_of(x: dict):
+    """종류 그림보다 모양이 더 가까운 그림의 이름, 없으면 None. 이름에 적힌 것과 널리 알려진 군용 형식만 쓰고, 모르면 종류 그림 그대로 둔다."""
+    it, n = x.get("it") or "", f"{x.get('name_ko') or ''} {x.get('name') or ''}"
+    long = re.search(r"긴소매|롱 ?슬리브|L/S|Long Sleeve|서멀", n)
+    if x.get("cat") == "티셔츠" and it in {"tee", "sweat"}:
+        if re.search(r"헨리넥|Henley", n):
+            return "henley-ls" if long else "henley"
+        return "longtee" if long else None
+    if it == "trousers" and re.search(r"카고|BDU|M-51 필드|정글 트라우저|컴뱃 트로피컬", n):
+        return "cargo"
+    if x.get("cat") == "재킷" and it in {"jacket", "flight", "down"} and re.search(r"N-1(?!\d)", n):
+        return "deckjk"
+    if re.search(r"M-51 파카", n) or (it == "jacket" and re.search(r"필드 파카", n)):
+        return "parka"
+    return None
+
+
 def disk(r):
     y, x = np.ogrid[-r:r + 1, -r:r + 1]
     return x * x + y * y <= r * r
@@ -146,11 +163,14 @@ def main():
     made, n = {}, 0
     for x in d["items"]:
         x.pop("tone", None)
-        t = None if x.get("ph") else tone_of(x)
+        t, art = (None, None) if x.get("ph") else (tone_of(x), art_of(x))
         if t:
-            x["tone"] = f"{x['it']}--{t[0]}" + (f"-{t[1]}" if t[1] else "")
-            made[x["tone"]] = (x["it"], *t)
+            stem = art or x["it"]
+            x["tone"] = f"{stem}--{t[0]}" + (f"-{t[1]}" if t[1] else "")
+            made[x["tone"]] = (stem, *t)
             n += 1
+        elif art:  # 색을 모르면 새 모양의 선 그림만 쓴다
+            x["tone"] = art
     for f in CAT.glob("*--*.webp"):
         if f.stem not in made:
             f.unlink()
