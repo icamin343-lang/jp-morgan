@@ -70420,7 +70420,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 50%, 마 50%",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000015292/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70428,12 +70432,31 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13454",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "WAREHOUSE Lot 3055 Long Sleeve Check Work Shirts B Sax | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "shirt--lightblue-check"
     },
     {
       "brand": "WAREHOUSE",
       "name": "Lot 401 HQ & HQ CO",
-      "name_ko": "Lot 401 스웨트셔츠 HQ & HQ CO (그레이)",
+      "name_ko": "Lot 401 스웨트셔츠 HQ & HQ CO (헤더 그레이)",
       "code": "401 HQ & HQ CO",
       "cat": "스웨트",
       "yen": 19250,
@@ -70443,7 +70466,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000014747/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70452,7 +70480,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "H.GRAY"
+      "jpColor": "H.GRAY",
+      "krTitle": "WAREHOUSE Lot 401 HQ & HQ CO Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": true
+        },
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(L)",
+          "ok": true
+        },
+        {
+          "s": "44(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--heather"
     },
     {
       "brand": "WAREHOUSE",
@@ -70467,7 +70518,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000016224/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70476,12 +70532,35 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "DARK NAVY"
+      "jpColor": "DARK NAVY",
+      "krTitle": "WAREHOUSE Lot 403 Fort Bragg Dark Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": false
+        },
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(L)",
+          "ok": false
+        },
+        {
+          "s": "44(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--darknavy"
     },
     {
       "brand": "WAREHOUSE",
       "name": "Lot 403 Middlefield",
-      "name_ko": "Lot 403 스웨트셔츠 MIDDLEFIELD (그레이)",
+      "name_ko": "Lot 403 스웨트셔츠 MIDDLEFIELD (헤더 그레이)",
       "code": "403 MIDDLEFIELD",
       "cat": "스웨트",
       "yen": 20350,
@@ -70491,7 +70570,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000016297/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70500,7 +70584,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "H.GRAY"
+      "jpColor": "H.GRAY",
+      "krTitle": "WAREHOUSE Lot 403 Middlefield Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": true
+        },
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(L)",
+          "ok": true
+        },
+        {
+          "s": "44(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--heather"
     },
     {
       "brand": "WAREHOUSE",
@@ -70515,7 +70622,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000017551/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70524,7 +70636,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "CHARCOAL"
+      "jpColor": "CHARCOAL",
+      "krTitle": "WAREHOUSE Lot 4064 Cosstar-84 Charcoal | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--charcoal"
     },
     {
       "brand": "WAREHOUSE",
@@ -70539,7 +70674,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000014366/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70548,7 +70688,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "BLACK"
+      "jpColor": "BLACK",
+      "krTitle": "WAREHOUSE Lot 409 Black Schuyler | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": true
+        },
+        {
+          "s": "40(M)",
+          "ok": false
+        },
+        {
+          "s": "42(L)",
+          "ok": false
+        },
+        {
+          "s": "44(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "WAREHOUSE",
@@ -70563,7 +70726,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(XL)",
+        "44(XXL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000012733/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70572,7 +70740,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "GREEN"
+      "jpColor": "GREEN",
+      "krTitle": "WAREHOUSE Lot 409 Green Fort Polk | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": false
+        },
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--green"
     },
     {
       "brand": "WAREHOUSE",
@@ -70587,7 +70778,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 88%, 레이온 12%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000017303/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70596,7 +70792,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "GRAY"
+      "jpColor": "GRAY",
+      "krTitle": "WAREHOUSE Lot 4096 88/12 Crew Neck T Rock-On Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--gray"
     },
     {
       "brand": "WAREHOUSE",
@@ -70611,7 +70830,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000015286/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70622,7 +70846,30 @@
       "checkedAt": "2026-12-31",
       "krSale": 111000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "BLUE"
+      "jpColor": "BLUE",
+      "krTitle": "WAREHOUSE Lot 4104 Short Sleeve SW SURFER Blue | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--blue"
     },
     {
       "brand": "WAREHOUSE",
@@ -70637,7 +70884,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000015017/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70646,7 +70898,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "NAVY"
+      "jpColor": "NAVY",
+      "krTitle": "WAREHOUSE Lot 484 IRONDALE Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "hoodie--navy"
     },
     {
       "brand": "WAREHOUSE",
@@ -70661,7 +70936,17 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000003494/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -70670,7 +70955,50 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "ONE WASH"
+      "jpColor": "ONE WASH",
+      "krTitle": "WAREHOUSE Lot 800XX 14.5oz Selvedge Standard Straight OneWash | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "WAREHOUSE",
@@ -70685,7 +71013,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://jeans-station.com/c/brand/brand_w/warehouse/concordec",
       "urlShop": "진즈스테이션 (JEANS STATION)",
@@ -70694,12 +71026,31 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "네이비"
+      "jpColor": "네이비",
+      "krTitle": "WAREHOUSE Lot 401 Concord Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "40(M)",
+          "ok": false
+        },
+        {
+          "s": "42(L)",
+          "ok": false
+        },
+        {
+          "s": "44(XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--navy"
     },
     {
       "brand": "WAREHOUSE",
       "name": "Lot 4064 Booksin",
-      "name_ko": "Lot 4064 세컨드 핸드 반소매 티셔츠 BOOKSIN (그레이)",
+      "name_ko": "Lot 4064 세컨드 핸드 반소매 티셔츠 BOOKSIN (헤더 그레이)",
       "code": "4064 BOOKSIN",
       "cat": "티셔츠",
       "yen": 7040,
@@ -70709,7 +71060,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://jeans-station.com/c/brand/brand_w/warehouse/booksin",
       "urlShop": "진즈스테이션 (JEANS STATION)",
@@ -70718,12 +71074,35 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "헤더 그레이"
+      "jpColor": "헤더 그레이",
+      "krTitle": "WAREHOUSE Lot 4064 Booksin Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--heather"
     },
     {
       "brand": "WAREHOUSE",
       "name": "Lot 401 Drive On",
-      "name_ko": "Lot 401 스웨트셔츠 DRIVE ON (그레이)",
+      "name_ko": "Lot 401 스웨트셔츠 DRIVE ON (헤더 그레이)",
       "code": "401 DRIVE ON",
       "cat": "스웨트",
       "yen": 19250,
@@ -70733,7 +71112,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "모드맨",
       "url": "https://earthmarket-online.com/products/wh401-driveon",
       "urlShop": "어스마켓 (EARTHMARKET)",
@@ -70742,7 +71126,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "헤더 그레이"
+      "jpColor": "헤더 그레이",
+      "krTitle": "WAREHOUSE Lot 401 DRIVE ON Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--heather"
     },
     {
       "brand": "WAREHOUSE",
@@ -70757,7 +71164,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "",
-      "sz": [],
+      "sz": [
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.burnside-shop.com/?pid=190150376",
       "urlShop": "번사이드 (BURNSIDE)",
@@ -70766,7 +71177,26 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "BLK"
+      "jpColor": "BLK",
+      "krTitle": "WAREHOUSE Lot 401 Camp Pendalouan Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "WAREHOUSE",
@@ -70781,7 +71211,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "",
-      "sz": [],
+      "sz": [
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.burnside-shop.com/?pid=189840869",
       "urlShop": "번사이드 (BURNSIDE)",
@@ -70790,7 +71224,26 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "GRY"
+      "jpColor": "GRY",
+      "krTitle": "WAREHOUSE Lot 403 Army Mountain Climbing Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--gray"
     },
     {
       "brand": "WAREHOUSE",
@@ -70805,7 +71258,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "모드맨",
       "url": "https://delbombers.ocnk.net/product/3148",
       "urlShop": "델보마즈 (DELBOMBERS)",
@@ -70814,7 +71272,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "다크 네이비"
+      "jpColor": "다크 네이비",
+      "krTitle": "WAREHOUSE Lot 403 N.A.M.T.C. D.Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--darknavy"
     },
     {
       "brand": "WAREHOUSE",
@@ -70829,7 +71310,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.e-cream.jp/item/4059DEATHVALLEY/",
       "urlShop": "크림 (Cream)",
@@ -70838,12 +71324,35 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "크림/네이비"
+      "jpColor": "크림/네이비",
+      "krTitle": "WAREHOUSE Lot 4059 Ringer T Shirt Death Valley Cream x Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--ivory"
     },
     {
       "brand": "WAREHOUSE",
       "name": "Lot 4064 U.S.M.C.",
-      "name_ko": "Lot 4064 세컨드 핸드 반소매 티셔츠 U.S.M.C. (그레이)",
+      "name_ko": "Lot 4064 세컨드 핸드 반소매 티셔츠 U.S.M.C. (헤더 그레이)",
       "code": "4064 U.S.M.C.",
       "cat": "티셔츠",
       "yen": 7370,
@@ -70853,7 +71362,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.e-cream.jp/item/4064USMC/",
       "urlShop": "크림 (Cream)",
@@ -70862,7 +71376,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "멜란지 그레이"
+      "jpColor": "멜란지 그레이",
+      "krTitle": "WAREHOUSE Lot 4064 U.S.M.C. Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--heather"
     },
     {
       "brand": "WAREHOUSE",
@@ -70877,7 +71414,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://clever-id.com/?pid=190027083",
       "urlShop": "클레버 (CLEVER)",
@@ -70886,7 +71427,26 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "블랙"
+      "jpColor": "블랙",
+      "krTitle": "WAREHOUSE Lot 409 Marysville High Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(L)",
+          "ok": true
+        },
+        {
+          "s": "44(XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "WAREHOUSE",
@@ -70901,7 +71461,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "",
-      "sz": [],
+      "sz": [
+        "42"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.the-track-onlineshop.jp/product/6065",
       "urlShop": "트랙 (TRACK)",
@@ -70909,7 +71471,18 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=12164",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "WAREHOUSE Lot 409 Navy GLADEWATER | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "42",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--navy"
     },
     {
       "brand": "WAREHOUSE",
@@ -70924,7 +71497,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "",
-      "sz": [],
+      "sz": [
+        "S"
+      ],
       "spSrc": "모드맨",
       "url": "https://travis.ne.jp/?pid=189531299",
       "urlShop": "트래비스 (TRAVIS)",
@@ -70932,7 +71507,18 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14685",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "WAREHOUSE Lot 461 SW U/W (Sun Burned) Charcoal | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--charcoal"
     }
   ],
   "checkedFrom": "2026-11-18"
