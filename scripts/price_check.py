@@ -75,6 +75,7 @@ JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com"
 JP_AMEBON = "www.amebon.com"           # 아메리카본: 품절 옵션은 「…は売り切れました」, 살 수 있는 옵션은 선택 목록에 나온다(12/31)
 JP_MILWAUKEE = "www.mil-mil.net"       # 밀워키(요코하마): 색×사이즈 표에 ○×로 적는다(12/31)
 JP_JETRUG = "permred66.ocnk.net"       # 제트러그: 사이즈마다 남은 수나 ×를 적는다(12/31)
+JP_JEANSST = "jeans-station.com"       # 진즈스테이션: JSON-LD(ProductGroup)에 색·사이즈별 재고, 화면에 정가와 세일가(12/31)
 JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
 JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
 JP_XAAS = {"www.realmoon.co.jp", "pants-shop-avenue.com", "www.e-cream.jp"}  # 같은 매장 프로그램. 크림만 재고 표가 있고, 나머지는 가격만 읽는다(12/31)
@@ -526,7 +527,7 @@ def _tidy_stock(stock: list[dict]) -> list[dict]:
         parts = [p.strip() for p in q["s"].split(" / ")]
         if len(parts) == 2 and size.match(parts[0]) and not size.match(parts[1]):
             parts.reverse()
-        parts = [size.sub(r"\1", p) if size.match(p) else re.sub(r"^\d{3}\)?\s*", "", p) for p in parts]
+        parts = [size.sub(r"\1", p) if size.match(p) else re.sub(r"^\(?\d{3}\)?\s*", "", p) for p in parts]
         out.append({**q, "s": " / ".join(parts)})
     return out
 
@@ -563,6 +564,22 @@ def parse_milwaukee(body: str, code: str) -> dict:
         return {"error": "일본 재고 형식 이상"}
     stock = [{"s": f"{r[0]} / {s}", "ok": m in ("○", "◯", "△")} for r in rows[1:] for s, m in zip(rows[0][1:], r[1:])]
     return _with_stock(_num(price.group(1)) if price else 0, stock)
+
+
+def parse_jeansstation(body: str, code: str) -> dict:
+    """진즈스테이션: 「128(NVY/ネイビー)」를 「네이비」로, 「Mサイズ」를 「M」으로 적는다. 「メーカー希望小売価格」가 정가, 「価格」가 지금 파는 값."""
+    r = parse_ld_group(body, code)
+    if "price" not in r:
+        return r
+    for q in r["stock"]:
+        color, _, size = q["s"].rpartition(" / ")
+        color = re.sub(r"^\d+\([^/)]*/([^)]*)\)$", r"\1", color)
+        q["s"] = " / ".join(x for x in (_ko_label(color), size.replace("サイズ", "").strip()) if x)
+    full = re.search(r'productPrice--listed">.*?__value">([\d,]+)<', body, re.S)
+    full = _num(full.group(1)) if full else 0
+    if full > r["price"]:
+        r["price"], r["sale"] = full, r["price"]
+    return r
 
 
 def parse_jetrug(body: str, code: str) -> dict:
@@ -655,7 +672,7 @@ def _check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
-    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG) or host in JP_LD | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
+    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST) or host in JP_LD | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
         st, final, body = fetch(url)
         if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
             st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
@@ -664,8 +681,8 @@ def _check_jp(item: dict) -> dict:
         code = item.get("code") or ""
         if host == JP_MCCOYS:
             return parse_mccoys(body, code)
-        if host in (JP_AMEBON, JP_MILWAUKEE, JP_JETRUG):
-            return {JP_AMEBON: parse_amebon, JP_MILWAUKEE: parse_milwaukee, JP_JETRUG: parse_jetrug}[host](body, code)
+        if host in (JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST):
+            return {JP_AMEBON: parse_amebon, JP_MILWAUKEE: parse_milwaukee, JP_JETRUG: parse_jetrug, JP_JEANSST: parse_jeansstation}[host](body, code)
         if host in JP_COLORME:
             return parse_colorme(body)
         if host in JP_BASE:

@@ -16,10 +16,7 @@ jobs:
           import json, sys
           sys.path.insert(0, "scripts")
           import price_check as P
-          import re
-          b = P.fetch("https://jeans-station.com/c/brand/brand_b/buzzricksons/br79560ec")[2]
-          g = [j for j in P._json_ld(b) if j.get("@type") == "ProductGroup"][0]; g.pop("description", None)
-          print("G", json.dumps({k: v for k, v in g.items() if k != "hasVariant"}, ensure_ascii=False)[:800])
-          for v in g.get("hasVariant", []): v.pop("description", None); v.pop("image", None); print("V", json.dumps(v, ensure_ascii=False)[:600])
-          for m in re.finditer(r'fs-c-variationCart__variationName__name">|fs-c-variationList__item__\w+|variationName__stock--\w+|addToCart--variation|data-(?:vertical|horizontal)-admin-no="[^"]*"', b): print("T", re.sub(r"\s+", " ", b[m.start():m.end() + 60]))
+          for i, it in enumerate(json.load(open("data/products.json"))["items"]):
+              if i >= 1074:
+                  print("ROW " + json.dumps([i, it["code"], P.check_jp(it), P.check_kr(it) if i >= 1090 else 0], ensure_ascii=False), flush=True)
           PY
