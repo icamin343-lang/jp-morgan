@@ -16,11 +16,9 @@ jobs:
           import json, sys
           sys.path.insert(0, "scripts")
           import price_check as P
-          import re
+          H = ("jeans-station", "e-cream", "w-river", "toyo", "wolfpack", "topjimmy", "deluxeware", "burnside", "realdeal", "fresno", "phigvel", "harlem", "ocnk")
           for i, it in enumerate(json.load(open("data/products.json"))["items"]):
-              if i in (1118, 1119) or (i < 1101 and "e-cream" in (it.get("url") or "")):
-                  print("ROW " + json.dumps([i, it["code"], P._check_jp(it)], ensure_ascii=False), flush=True)
-              if i in (1118, 1119):
-                  b = P.fetch(it["url"])[2]; j = b.find('id="variation_table"'); t = re.sub(r' (?:style|align|cellspacing|cellpadding|border|bgcolor)="[^"]*"', "", b[j:j+12000])
-                  print("CT", i, json.dumps(re.sub(r"\s+", " ", t)[:3800], ensure_ascii=False))
+              if i >= 1101 or any(h in (it.get("url") or "") for h in H):
+                  r = P.check_jp(it); a = [[q["s"], q["ok"]] for q in it.get("jpStock") or []]; b = [[q["s"], q["ok"]] for q in r.get("stock") or []]
+                  print("ROW " + json.dumps([i, it["code"], r, r.get("price") == it["yen"], a == b, P.check_kr(it) if i >= 1101 else 0], ensure_ascii=False), flush=True)
           PY

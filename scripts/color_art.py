@@ -42,7 +42,7 @@ PAREN = [  # 괄호 안의 색 이름(긴 것부터 맞춘다)
     ("그라파이트", "graphite"), ("체스트넛", "chestnut"), ("체리", "burgundy"), ("브릭", "brick"), ("버건디", "burgundy"), ("머스터드", "mustard"), ("카멜", "camel"),
     ("내추럴", "natural"), ("샌드", "sand"), ("스톤", "stone"), ("차콜", "charcoal"), ("세이지", "sage"), ("크림", "ivory"), ("블랙", "black"), ("화이트", "white"),
     ("네이비", "navy"), ("올리브", "olive"), ("카키", "khaki"), ("베이지", "beige"), ("브라운", "brown"), ("그레이", "gray"), ("옐로", "yellow"), ("레드", "red"),
-    ("핑크", "pink"), ("그린", "green"), ("블루", "blue"), ("인디고", "indigo"),
+    ("핑크", "pink"), ("그린", "green"), ("색스", "lightblue"), ("블루", "blue"), ("인디고", "indigo"),
 ]
 WASHED = re.compile(r"유즈드|하드 워시|핸드 ?워시|빈티지 워시|페이드|페이디드|스톤|다트포드|이어 워시|빈티지 피니시")
 
