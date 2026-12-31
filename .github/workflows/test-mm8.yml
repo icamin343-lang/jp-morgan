@@ -1,0 +1,47 @@
+name: Item test 8 (읽기만)
+on:
+  push:
+    branches: [feat/modeman8-1231]
+    paths: [.github/workflows/test-mm8.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, sys
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          import re, html, urllib.parse as U, urllib.robotparser as RP
+          RX = re.compile(r"スクレイ|クロール|クローラ|クローリング|自動化|自動的に|商業|商用|営利|転載|無断|複製|リンク.{0,14}(?:禁止|許可|承諾|連絡|自由|フリー)|scrap|crawl|commercial", re.I)
+          def txt(b): return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b))).split())
+          def get(u):
+              try: return P.fetch(u)
+              except Exception as e: return 0, u, repr(e)[:80]
+          u = "https://jeans-station.com/c/brand/brand_b/buzzricksons/br79560ec"; base = "https://jeans-station.com"
+          st, _, rb = get(base + "/robots.txt"); rp = RP.RobotFileParser(); rp.parse(rb.splitlines() if st == 200 else []); ok = st != 200 or rp.can_fetch("*", u)
+          print("ROBOTS", st, ok, json.dumps(rb[:1500], ensure_ascii=False))
+          if ok:
+              st, fin, b = get(u); t = txt(b); print("PAGE", st, fin, len(b)); j = t.find("BR79560"); print("TXT", t[:300], "…", t[max(0,j-200):j+2500])
+              top = get(base + "/")[2]; L = {}
+              for a, x in re.findall(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', b + top):
+                  x = txt(x); v = U.urljoin(base + "/", html.unescape(a))
+                  if re.search(r"規約|特定商|ガイド|GUIDE|プライバシ|FAQ|質問|ABOUT|会社|サイトポリシ|TERMS|LEGAL|POLICY|ご利用|ショッピング|注意|law|privacy|member", x + a, re.I) and len(x) < 40 and U.urlparse(v).netloc == "jeans-station.com": L.setdefault(v, x)
+              print("LINKS", json.dumps(L, ensure_ascii=False)[:1500])
+              for v in list(L)[:14]:
+                  s3, _, q = get(v); q = txt(q); print("TERM", v, s3, len(q), json.dumps([q[max(0, m.start() - 70):m.end() + 90] for m in RX.finditer(q)][:6], ensure_ascii=False))
+              print("LD", json.dumps(P._json_ld(b), ensure_ascii=False)[:2500])
+              for k in ("7,546", "10,780", "カート", "在庫"):
+                  for m in list(re.finditer(k, b))[:3]: print("RAW", k, json.dumps(b[max(0, m.start() - 350):m.start() + 500], ensure_ascii=False))
+              for m in re.findall(r'(?is)<select.*?</select>|<table.*?</table>', b)[:6]: print("SEL", json.dumps(m[:2500], ensure_ascii=False))
+          for i, it in enumerate(json.load(open("data/products.json"))["items"]):
+              if i >= 1090:
+                  r = P.check_kr(it)
+                  print("ROW " + json.dumps([i, it["code"], P._check_jp(it), r, P.same_brand(it, r.get("brand", ""))], ensure_ascii=False), flush=True)
+                  if i > 1090:
+                      q = txt(get(it["url"])[2]); print("MAT", i, [q[max(0, m.start() - 25):m.end() + 35] for m in re.finditer(r"素材\s*[：:]|組成|Material|소재|100[%％]|HORSE|馬革|ホース", q, re.I)][:4], flush=True)
+          PY
