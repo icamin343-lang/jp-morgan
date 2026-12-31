@@ -36,7 +36,7 @@ C = {  # 색 이름: RGB
 PAREN = [  # 괄호 안의 색 이름(긴 것부터 맞춘다)
     ("인디고 빈티지 피니시", "indigolight"), ("인디고 딥 워시", "indigo"), ("먹 염색 블랙", "charcoal"), ("감물 염색 브라운", "brown"), ("그레이 베이지", "stone"),
     ("카키 베이지", "sand"), ("필드 베이지", "beige"), ("샌드 화이트", "ivory"), ("실버 그레이", "silver"), ("헤더 그레이", "heather"), ("더블 그레이", "gray"),
-    ("톱 그레이", "heather"), ("세이지 그린", "sage"), ("드라이 올리브", "olive"), ("모스 그린", "moss"), ("포스 그린", "sage"), ("아미 그린", "armygreen"),
+    ("톱 그레이", "heather"), ("세이지 그린", "sage"), ("드라이 올리브", "olive"), ("올리브 드랩", "olive"), ("모스 그린", "moss"), ("포스 그린", "sage"), ("아미 그린", "armygreen"),
     ("다크 네이비", "darknavy"), ("라이트 블루", "lightblue"), ("잉크 블랙", "ink"), ("셰이드 블랙", "washedblack"), ("씰 브라운", "sealbrown"), ("실 브라운", "sealbrown"),
     ("오프화이트", "ivory"), ("아이보리", "ivory"), ("에크루", "ecru"), ("밀크", "ivory"), ("오트밀", "oatmeal"), ("시탄", "dustypink"), ("에그플랜트", "eggplant"),
     ("그라파이트", "graphite"), ("체스트넛", "chestnut"), ("체리", "burgundy"), ("브릭", "brick"), ("버건디", "burgundy"), ("머스터드", "mustard"), ("카멜", "camel"),
