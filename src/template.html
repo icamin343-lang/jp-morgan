@@ -5170,10 +5170,10 @@ function miniThumb(d){
   var k = ckey(d), rk = typeof rkGet === 'function' ? rkGet(k) : null;
   var L = typeof rvList === 'function' ? rvList(k) : [];
   var rvImg = null; L.some(function(r){ if (r.photos && r.photos.length) { rvImg = r.photos[0].url; return true; } });
-  var src = rvImg || (rk && rk.img) || (ALLOW_SHOP_PHOTO && d.ph ? String(d.ph) + '?width=180' : '') || absAsset(CATIMG[d.tone] || CATIMG[d.it] || '');
+  var src = rvImg || (rk && rk.img) || (ALLOW_SHOP_PHOTO && d.ph ? photoUrl(d.ph, 180) : '') || absAsset(CATIMG[d.tone] || CATIMG[d.it] || '');
   if (src) {
     var example = !(rvImg || (rk && rk.img) || (ALLOW_SHOP_PHOTO && d.ph));
-    return '<span class="rel-th' + (example ? ' is-example' : '') + '"><img src="' + esc(src) + '" alt="' + esc(example ? d.cat + ' 예시 그림' : nameOf(d)) + '" loading="lazy" onerror="this.parentNode.innerHTML=iconSvg(\'' + esc(d.cat) + '\',28)"></span>';
+    return '<span class="rel-th' + (example ? ' is-example' : '') + '"><img src="' + esc(src) + '" alt="' + esc(example ? d.cat + ' 예시 그림' : nameOf(d)) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.innerHTML=iconSvg(\'' + esc(d.cat) + '\',28)"></span>';
   }
   return '<span class="mi" style="background:' + iconBg(d.cat) + '">' + iconSvg(d.cat, 30) + '</span>';
 }
@@ -5758,7 +5758,7 @@ function lbNow(){
   if (!S.lb) { S.lb = []; for (var i = 0; i < 5; i++) { var d = lbNext(-1); if (d) S.lb.push(d.id); } }
   return S.lb.map(function(id){ return ALL[id]; }).filter(Boolean);
 }
-function lbInner(d, i){ return '<span class="lbk-ph"><img class="pimg" src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" onerror="this.style.visibility=\'hidden\'"></span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b><span class="lbk-pct"><em>' + Math.round(d.pct) + '%</em></span><span class="lbk-money">' + fmt(d.save) + '원' + (needsBundle(d) ? ' (면세 시)' : ' 절약') + '</span></span>'; }
+function lbInner(d, i){ return '<span class="lbk-ph"><img class="pimg" src="' + esc(photoUrl(d.ph, i === 0 ? 900 : 500)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'"></span><span class="lbk-cap"><small>' + esc(d.ko) + '</small><b>' + esc(itemTitle(d)) + '</b><span class="lbk-pct"><em>' + Math.round(d.pct) + '%</em></span><span class="lbk-money">' + fmt(d.save) + '원' + (needsBundle(d) ? ' (면세 시)' : ' 절약') + '</span></span>'; }
 function lbTile(d, i){ return '<a class="lbk-t' + (i === 0 ? ' big' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + lbInner(d, i) + '</a>'; }
 /* 옷이 잘리지 않게 사진 전체를 보여 주고, 남는 칸은 사진의 가장자리 색으로 채운다 */
 function lbEdge(el){
@@ -5825,7 +5825,7 @@ function hzPick(){
   }
   return ALL[S.hzId];
 }
-function hzPh(d, w, eager){ return '<span class="hz-ph lbk-ph"><img class="pimg" src="' + esc(photoUrl(d.ph, w)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async"></span>'; }
+function hzPh(d, w, eager){ return '<span class="hz-ph lbk-ph"><img class="pimg" src="' + esc(photoUrl(d.ph, w)) + '" alt="' + esc(d.ko + ' ' + itemTitle(d)) + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async" referrerpolicy="no-referrer"></span>'; }
 /* 많이 아끼는 상품: 브랜드가 겹치지 않게 절약률 순서로 */
 function hzList(){ var seen = {}; return lbPool().filter(function(d){ if (seen[d.brand]) return false; return seen[d.brand] = 1; }).slice(0, 3); }
 function homeTop(ct){
