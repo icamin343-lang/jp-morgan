@@ -8,7 +8,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 14
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -16,33 +16,16 @@ jobs:
           import json, sys
           sys.path.insert(0, "scripts")
           import price_check as P
-          import re, html, collections, urllib.parse as U, urllib.robotparser as RP
-          RX = re.compile(r"スクレイ|クロール|クローラ|クローリング|ロボット|自動化された|自動的な手段|商業|商用|営利|転載|無断|二次利用|scrap|crawl|commercial|robot|spider", re.I)
+          import re, html, urllib.request as Q
           def txt(b): return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b))).split())
           def get(u):
               try: return P.fetch(u)
               except Exception as e: return 0, u, repr(e)[:80]
-          I = json.load(open("data/products.json"))["items"]
-          c = collections.Counter(U.urlparse(x.get("url") or "").netloc for x in I)
-          NEW = {"ragtime.shop-pro.jp": "https://ragtime.shop-pro.jp/?pid=185611271", "manufactures-company.com": "https://manufactures-company.com/?pid=185880230", "ote-shibata.shop-pro.jp": "https://ote-shibata.shop-pro.jp/?pid=189098041", "www.head69lock.com": "https://www.head69lock.com/"}
-          for h in [*NEW, *[k for k, _ in c.most_common() if k and k not in P.EXCLUDED]]:
-              base = "https://" + h
-              st, _, rb = get(base + "/robots.txt"); ok = True
-              if st == 200 and "<html" not in rb[:400].lower():
-                  rp = RP.RobotFileParser(); rp.parse(rb.splitlines()); ok = rp.can_fetch("*", NEW.get(h) or base + "/")
-              if not ok: print("HOST", h, c[h], "robots 막음"); continue
-              st, _, top = get(base + "/"); L = {}
-              for a, x in re.findall(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', top):
-                  x = txt(x); v = U.urljoin(base + "/", html.unescape(a))
-                  if re.search(r"規約|TERMS|LEGAL|サイトポリシ|SITE ?POLICY|ご利用(?:案内|ガイド|に)|著作権|mode=sk|特定商|利用条件|agreement", x + a, re.I) and len(x) < 40 and U.urlparse(v).netloc == h: L.setdefault(v.split("?")[0] if "mode=" not in v else v, x)
-              if "shopify" in top.lower(): L.setdefault(base + "/policies/terms-of-service", "terms")
-              pr = sorted(L, key=lambda v: 0 if re.search(r"terms|規約|policy|legal", v + L[v], re.I) else 1)[:4]
-              print("HOST", h, c[h], st, len(L), flush=True); seen = set()
-              for v in pr:
-                  s3, _, q = get(v); q = txt(q)
-                  for m in RX.finditer(q):
-                      s = q[max(0, m.start() - 90):m.end() + 110]
-                      k = s[60:120]
-                      if k in seen or len(seen) > 7: continue
-                      seen.add(k); print("HIT", h, v, json.dumps(s, ensure_ascii=False))
+          for u in ("https://pherrows.tokyo/policies/terms-of-service?country=JP&locale=ja", "https://pherrows.tokyo/ja/policies/terms-of-service"):
+              s, f, b = get(u); q = txt(b); print("PH", s, f, len(q))
+              for m in re.finditer(r"第\s*[56]\s*条|Article\s*[56]|SECTION\s*[56]|商業|営利|commercial use|無断|転載|reproduce", q): print("PHX", json.dumps(q[max(0, m.start() - 60):m.end() + 420], ensure_ascii=False))
+          for h in ("earthmarket-online.com", "coverchord.com", "www.diverse-web.com", "fullcount-online.com", "warehouse-shop.jp", "crouka.store", "addict-clothes-store.com", "shop.diffusion.jp", "shop.glad-hand.com", "onlinestore.nepenthes.co.jp", "southstore-online.com", "www.mcfly-store.com", "taion-wear.jp", "freshservice.jp", "graphpaper-tokyo.com", "klaxon-store.com", "www.head69lock.com"):
+              s, f, b = get(f"https://{h}/policies/terms-of-service?country=JP&locale=ja"); q = txt(b)
+              hit = [q[max(0, m.start() - 70):m.end() + 110] for m in re.finditer(r"商業|営利|商用|スクレイ|クロール|ロボット|情報の収集|無断|転載|commercial|scrape|crawl|spider|상업|영리|스크랩|크롤|무단", q)][:4]
+              print("SH", h, s, f[-60:], len(q), json.dumps(hit, ensure_ascii=False), flush=True)
           PY
