@@ -21,5 +21,6 @@ jobs:
               if i in (1118, 1119) or (i < 1101 and "e-cream" in (it.get("url") or "")):
                   print("ROW " + json.dumps([i, it["code"], P._check_jp(it)], ensure_ascii=False), flush=True)
               if i in (1118, 1119):
-                  b = P.fetch(it["url"])[2]; j = b.find('id="variation_table"'); print("CT", i, json.dumps(re.sub(r"\s+", " ", re.sub(r"\s(?:style|align|cellspacing|cellpadding|border|bgcolor)="[^"]*"", "", b[j:j+9000]))[:3500], ensure_ascii=False))
+                  b = P.fetch(it["url"])[2]; j = b.find('id="variation_table"'); t = re.sub(r' (?:style|align|cellspacing|cellpadding|border|bgcolor)="[^"]*"', "", b[j:j+12000])
+                  print("CT", i, json.dumps(re.sub(r"\s+", " ", t)[:3800], ensure_ascii=False))
           PY
