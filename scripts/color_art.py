@@ -99,6 +99,8 @@ def art_of(x: dict):
         return "cargo"
     if x.get("cat") == "재킷" and it in {"jacket", "flight", "down"} and re.search(r"N-1(?!\d)", n):
         return "deckjk"
+    if re.search(r"M-65.*파카", n) and re.search(r"후드 없음|No Hood", n):
+        return "parka-nohood"
     if re.search(r"M-51 파카", n) or (it == "jacket" and re.search(r"필드 파카", n)):
         return "parka"
     return None
