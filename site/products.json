@@ -69797,6 +69797,615 @@
       ],
       "jpStockAt": "2026-12-31",
       "tone": "sweat--oatmeal"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee 444th Bomb SQ",
+      "name_ko": "슬럽 얀 티셔츠 444th 폭격 비행대 (네이비)",
+      "code": "BR79560",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "진즈스테이션 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://jeans-station.com/c/brand/brand_b/buzzricksons/br79560ec",
+      "urlShop": "진즈스테이션 (JEANS STATION)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13340",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 104000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "네이비",
+      "krTitle": "BUZZ RICKSON'S BR79560 Slub Yarn T-Shirt 444th Bomb SQ Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "jpSale": 7546,
+      "tone": "tee--navy"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee 82nd Airborne Div",
+      "name_ko": "슬럽 얀 티셔츠 제82공수사단 (올리브)",
+      "code": "BR79564",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/br79564",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13345",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 104000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "올리브",
+      "krTitle": "BUZZ RICKSON'S BR79564 Slub Yarn T-Shirt 82nd Airborne Div Olive | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--olive"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Tee 14th Air Force Flying Tigers",
+      "name_ko": "티셔츠 제14공군 플라잉 타이거스 (화이트)",
+      "code": "BR79578",
+      "cat": "티셔츠",
+      "yen": 9790,
+      "kr": 128000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/br79578",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13034",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 90000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "화이트",
+      "krTitle": "BUZZ RICKSON'S BR79578 Government Issue T-Shirt 14th Air Force Flying Tigers White | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--white"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee Phantom Phlyer",
+      "name_ko": "슬럽 얀 티셔츠 팬텀 플라이어 (화이트)",
+      "code": "BR79730",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/br79730",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15645",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "화이트",
+      "krTitle": "BUZZ RICKSON'S BR79730 Slub Yarn T Shirt Phantom Phlyer White | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--white"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee VMA-223",
+      "name_ko": "슬럽 얀 티셔츠 VMA-223 (블랙)",
+      "code": "BR79732",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/br79732",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15646",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "블랙",
+      "krTitle": "BUZZ RICKSON'S BR79732 Slub Yarn T Shirt VMA-223 Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--black"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Tee 90th Bomb. Group Jolly Rogers",
+      "name_ko": "티셔츠 제90폭격단 졸리 로저스 (네이비)",
+      "code": "BR79577",
+      "cat": "티셔츠",
+      "yen": 9790,
+      "kr": 128000,
+      "js": "제트러그 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://permred66.ocnk.net/product/4907",
+      "urlShop": "제트러그 (JET RUG)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13033",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 90000,
+      "krSaleAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR79577 Government Issue T-Shirt 90th Bomb. Group Jolly Rogers Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--navy"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "S/S Tee Beat Army Go Navy",
+      "name_ko": "티셔츠 비트 아미 고 네이비 (화이트)",
+      "code": "BR79702",
+      "cat": "티셔츠",
+      "yen": 9790,
+      "kr": 128000,
+      "js": "스와트 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.swat.bz/view/item/000000009852",
+      "urlShop": "스와트 (SWAT)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15609",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "101)WHITE",
+      "krTitle": "BUZZ RICKSON'S BR79702 S/S T Shirt Beat Army Go Navy White | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--white"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee USAAF Harding Field",
+      "name_ko": "슬럽 얀 티셔츠 USAAF 하딩 필드 (올리브)",
+      "code": "BR79726",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "클랙슨 (일본 편집샵) 소비세 10% 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://klaxon-store.com/products/br79726",
+      "urlShop": "클랙슨 (Klaxon)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15642",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "OLIVE",
+      "krTitle": "BUZZ RICKSON'S BR79726 Slub Yarn T Shirt USAAF Harding Field Olive | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--olive"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee Great Lakes",
+      "name_ko": "슬럽 얀 티셔츠 그레이트 레이크스 (헤더 그레이)",
+      "code": "BR79727",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "클랙슨 (일본 편집샵) 소비세 10% 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://klaxon-store.com/products/br79727",
+      "urlShop": "클랙슨 (Klaxon)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15643",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "H.GRAY",
+      "krTitle": "BUZZ RICKSON'S BR79727 Slub Yarn T Shirt U.S.Navy Great Lakes H.Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--heather"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee 77th Fighter SQ.",
+      "name_ko": "슬럽 얀 티셔츠 77th 전투 비행대 (블랙)",
+      "code": "BR79728",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "클랙슨 (일본 편집샵) 소비세 10% 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://klaxon-store.com/products/br79728",
+      "urlShop": "클랙슨 (Klaxon)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15644",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "BLACK",
+      "krTitle": "BUZZ RICKSON'S BR79728 Slub Yarn T Shirt 77th Fighter SQ. Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--black"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Black A-2 Leather Jacket William Gibson",
+      "name_ko": "A-2 가죽 재킷 윌리엄 깁슨 컬렉션 (블랙)",
+      "code": "BR80596",
+      "cat": "재킷",
+      "yen": 297000,
+      "kr": 3788000,
+      "js": "울프팩 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "말가죽 / 안감 면 100% / 리브 울 100%",
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.wolfpack-webshop.com/shopdetail/000000008241/",
+      "urlShop": "울프팩 (WOLF PACK)",
+      "it": "leatherjk",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=8091",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR80596 Black Type A-2 William Gibson Collection | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "leatherjk--black"
     }
   ],
   "checkedFrom": "2026-11-18"

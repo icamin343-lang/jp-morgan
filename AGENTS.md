@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 86개, 상품 1090개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 86개, 상품 1101개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1090개)·/b/slug/(86개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1101개)·/b/slug/(86개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -459,10 +459,11 @@ save = krb − jpc,   pct = save / krb
 - **모드맨 5차(12/31)**: 콜림보 13, 브라운스 비치 3, 챔피온 재팬 2, 웨어하우스 2, 더 플랫 헤드 1, 오어슬로우 1, 올드조 1(새 브랜드 4). 새로 읽는 매장: `fresno-store.jp`·`www.burnside-shop.com`(컬러미), `www.mcfly-store.com`(Shopify), `www.topjimmy.jp`(디럭스웨어와 같은 프로그램, `parse_ld_group`).
   - 프레즈노는 품절 사이즈 이름 끝에 `×`를 붙인다. 떼어 내고 품절로 읽는다. 「Ｌ」 같은 넓은 글자는 보통 글자로 바꾼다(`_ko_label`).
 - **모드맨 6차(12/31)**: 운영자가 크롬으로 조사한 버즈릭슨 17개. 새 매장: 울프팩·웨스턴 리버(도요 공식몰과 같은 화면, `JP_META_HOSTS`), 반스토머·스와트(`parse_makeshop2`), 리얼딜 센다이(컬러미), 크림·리얼문·아베뉴(`parse_xaas`). 리얼문·아베뉴는 품절 사이즈도 선택 목록에 섞여 나와 **가격만** 읽고 재고는 적지 않는다(6개). 모두 이용 안내에서 수집·상업적 이용 금지 문구를 찾지 못했다(12/31).
+  - 약관 때문에 쓰지 않는 매장: `rogues.co.jp`(수집·상업적 이용 금지), `pine-avenue.com`(상품 정보 무단 수집·이용 금지).
+  - `www.waiper.co.jp` 는 약관에 자동 프로그램 금지가 있어 읽지 않는다(EXCLUDED).
 - **모드맨 7차(12/31)**: 운영자가 크롬으로 조사한 2차 목록에서 버즈릭슨 16개(20개 중 4개는 못 찾음: BR69692·BR69797·BR79180·BR79513). 새 매장 6곳: 할렘 스토어(컬러미), 어스마켓·클랙슨(쇼피파이), 아메리카본(`parse_amebon`), 밀워키 요코하마(`parse_milwaukee`), 제트러그(`parse_jetrug`). robots.txt 와 이용 안내·약관에서 수집·상업적 이용 금지 문구를 찾지 못했다(12/31).
   - **클랙슨은 화면 가격에 소비세가 빠져 있다.** 안내문에 일본 국내 주문은 결제할 때 소비세를 더한다고 적혀 있어 `JP_TAX_ADD` 로 10%를 더한 값을 쓴다(15,800엔 → 17,380엔).
   - 어스마켓·클랙슨은 옵션 이름을 `_tidy_stock` 으로 「색 / 사이즈」에 맞춘다. `only_color` 는 「32 / NAVY」처럼 사이즈를 먼저 적은 매장도 읽는다.
   - 쓰지 않는 매장: SEA BEES, 캡틴톰스(무단 전재 금지 문구). 마쓰야·Jah-haze 는 사이트가 열리지 않아 약관을 확인하지 못했으므로, 약관부터 확인하기 전에는 읽지 않는다.
-  - 약관 때문에 쓰지 않는 매장: `rogues.co.jp`(수집·상업적 이용 금지), `pine-avenue.com`(상품 정보 무단 수집·이용 금지).
-  - `www.waiper.co.jp` 는 약관에 자동 프로그램 금지가 있어 읽지 않는다(EXCLUDED).
+- **모드맨 8차(12/31)**: 3차 목록에서 버즈릭슨 11개(티셔츠 10, 가죽 재킷 1). 새 매장 진즈스테이션(`parse_jeansstation`, 세일가는 `jpSale`). 약관 때문에 쓰지 않는 매장: UNION(union-onlineshop.com), TOP(jeans-top.com), 비긴마켓(market.e-begin.jp), BEARS TOKYO. 못 찾은 9개: BR79515·BR79561·BR79563·BR79566·BR79575·BR79579·BR79581·BR79704, 반스 BH251002.
 - **자동 확인을 멈춘 매장(12/31, 운영자 요청)**: `store.anatomica.jp`(15개)·`postoveralls.com`(13개)·`www.rototo.jp`(5개)는 약관이 상업적 이용을 금지해 EXCLUDED 로 옮겼다. 상품과 마지막 확인 가격·날짜, 상품 페이지 링크는 남기고 `jpFrom`·재고·세일가는 지웠다(오래되면 틀리므로). 한국 쪽 확인은 계속한다. 이 매장의 일본 가격은 사람이 직접 확인한 날에만 바꾸고, 매장이 허락하면 `JP_HOSTS` 로 되돌린다.
