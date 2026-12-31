@@ -16,16 +16,11 @@ jobs:
           import json, sys
           sys.path.insert(0, "scripts")
           import price_check as P
-          import re, html, urllib.request as Q
+          import re, html
           def txt(b): return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b))).split())
-          def get(u):
-              try: return P.fetch(u)
-              except Exception as e: return 0, u, repr(e)[:80]
-          for u in ("https://pherrows.tokyo/policies/terms-of-service?country=JP&locale=ja", "https://pherrows.tokyo/ja/policies/terms-of-service"):
-              s, f, b = get(u); q = txt(b); print("PH", s, f, len(q))
-              for m in re.finditer(r"第\s*[56]\s*条|Article\s*[56]|SECTION\s*[56]|商業|営利|commercial use|無断|転載|reproduce", q): print("PHX", json.dumps(q[max(0, m.start() - 60):m.end() + 420], ensure_ascii=False))
-          for h in ("earthmarket-online.com", "coverchord.com", "www.diverse-web.com", "fullcount-online.com", "warehouse-shop.jp", "crouka.store", "addict-clothes-store.com", "shop.diffusion.jp", "shop.glad-hand.com", "onlinestore.nepenthes.co.jp", "southstore-online.com", "www.mcfly-store.com", "taion-wear.jp", "freshservice.jp", "graphpaper-tokyo.com", "klaxon-store.com", "www.head69lock.com"):
-              s, f, b = get(f"https://{h}/policies/terms-of-service?country=JP&locale=ja"); q = txt(b)
-              hit = [q[max(0, m.start() - 70):m.end() + 110] for m in re.finditer(r"商業|営利|商用|スクレイ|クロール|ロボット|情報の収集|無断|転載|commercial|scrape|crawl|spider|상업|영리|스크랩|크롤|무단", q)][:4]
-              print("SH", h, s, f[-60:], len(q), json.dumps(hit, ensure_ascii=False), flush=True)
+          for i, it in enumerate(json.load(open("data/products.json"))["items"]):
+              if i >= 1123:
+                  print("ROW " + json.dumps([i, it["code"], P._check_jp(it), P.check_kr(it)], ensure_ascii=False), flush=True)
+                  b = P.fetch(it["url"])[2]; q = txt(b); t = re.findall(r"(?is)<title[^>]*>(.*?)</title>", b)[:1]
+                  print("T", i, json.dumps([html.unescape(x.strip())[:110] for x in t], ensure_ascii=False), [q[max(0, m.start() - 15):m.end() + 40] for m in re.finditer(r"素材\s*[：:】]|組成|Material|소재|(?:綿|コットン|COTTON|Cotton|WOOL|ウール|モヘア)\s*[：:]?\s*\d+", q)][:4], flush=True)
           PY
