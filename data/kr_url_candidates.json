@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "items": [
   {
    "i": 59,
@@ -332,29 +332,6 @@
    "name": "Button Down Wind S/S Shirt",
    "kr": 333000,
    "candidates": []
-  },
-  {
-   "i": 293,
-   "brand": "IS-NESS",
-   "code": "1008SST01-B",
-   "name": "Border Balloon T-Shirt",
-   "kr": 288000,
-   "candidates": [
-    {
-     "url": "https://slowsteadyclub.com/product/detail.html?product_no=27688",
-     "title": "상품명 : BALLOON BORDER LONG-SLEEVE T-SHIRT (BLUE X WINE)",
-     "codeMatch": false,
-     "nameMatch": false,
-     "score": 1.0
-    },
-    {
-     "url": "https://slowsteadyclub.com/product/detail.html?product_no=24195",
-     "title": "상품명 : BALLOON BORDER T-SHIRT (BLUE/WHITE/D NAVY)",
-     "codeMatch": false,
-     "nameMatch": false,
-     "score": 1.0
-    }
-   ]
   },
   {
    "i": 311,

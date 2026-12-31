@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "items": [
   {
    "i": 204,
@@ -221,7 +221,7 @@
    "i": 66,
    "item": "AURALEE 블루페이스드 울 재킷",
    "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
    "i": 155,
@@ -230,10 +230,28 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
+   "i": 187,
+   "item": "YOKO SAKAMOTO BAL COLLAR COAT",
+   "side": "kr",
+   "reason": "한국 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 189,
+   "item": "AURALEE SUPER FINE WOOL MOSSER SOUTIEN COLLAR COAT",
+   "side": "kr",
+   "reason": "한국 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
    "i": 255,
    "item": "AURALEE SMOOTH SOFT SWEAT P/O",
    "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
+   "i": 312,
+   "item": "AURALEE PURE SILK COMFORT FLEECE ZIP BLOUSON",
+   "side": "kr",
+   "reason": "한국 페이지 읽기 실패 (HTTP 404)"
   },
   {
    "i": 385,
@@ -272,6 +290,12 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
+   "i": 425,
+   "item": "AURALEE WOOL HERRINGBONE DUFFLE COAT",
+   "side": "kr",
+   "reason": "한국 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
    "i": 426,
    "item": "AURALEE HAIRY WOOL MOHAIR CHAMBRAY BLOUSON",
    "side": "jp",
@@ -308,6 +332,12 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
+   "i": 431,
+   "item": "AURALEE GARMENT-DYED ORGANIC COTTON HEAVY MOLESKIN COAT",
+   "side": "kr",
+   "reason": "한국 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
    "i": 432,
    "item": "AURALEE SUPER LIGHT WOOL CHECK SHIRT",
    "side": "jp",
@@ -320,6 +350,12 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
+   "i": 433,
+   "item": "AURALEE SUPER FINE WOOL KNIT MOCK NECK P/O",
+   "side": "kr",
+   "reason": "한국 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
    "i": 434,
    "item": "AURALEE SUPER FINE WOOL KNIT SHIRT CARDIGAN",
    "side": "jp",
@@ -329,7 +365,7 @@
    "i": 435,
    "item": "AURALEE HOMESPUN TWEED PAINTER PANTS",
    "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
    "i": 436,
@@ -338,10 +374,16 @@
    "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
+   "i": 436,
+   "item": "AURALEE CASHMERE MOLESKIN ZIP BLOUSON",
+   "side": "kr",
+   "reason": "한국 페이지 읽기 실패 (HTTP 404)"
+  },
+  {
    "i": 437,
    "item": "AURALEE WOOL CASHMERE CORDUROY 5P PANTS",
    "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
    "i": 439,
@@ -359,7 +401,7 @@
    "i": 443,
    "item": "GRAPHPAPER LIGHT MELTON OVERSIZED COAT",
    "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
+   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   }
  ]
 }
