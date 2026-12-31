@@ -97,6 +97,8 @@ def art_of(x: dict):
         return "longtee" if long else None
     if it == "trousers" and re.search(r"카고|BDU|M-51 필드|정글 트라우저|컴뱃 트로피컬", n):
         return "cargo"
+    if it == "leatherjk" and re.search(r"A-2(?!\d)", n):  # A-2 는 앞이 곧은 지퍼, 밑단 시보리. 라이더 재킷 그림과 다르다
+        return "jacket"
     if x.get("cat") == "재킷" and it in {"jacket", "flight", "down"} and re.search(r"N-1(?!\d)", n):
         return "deckjk"
     if re.search(r"M-65.*파카", n) and re.search(r"후드 없음|No Hood", n):
