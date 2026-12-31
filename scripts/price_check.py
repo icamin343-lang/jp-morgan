@@ -647,6 +647,9 @@ def parse_xaas(body: str, code: str) -> dict:
     marks = [clean(x) for x in re.findall(r'<span class="stock_rest">(.*?)</span>', body, re.S)]
     if heads and len(heads) == len(marks):
         return _with_stock(price, [{"s": h, "ok": m != "×"} for h, m in zip(heads, marks)])
+    rows = [r for r in (clean(x) for x in re.findall(r'<td[^>]*class="variation2_item_names"[^>]*>(.*?)</td>', body, re.S)) if r]
+    if heads and rows and len(marks) == len(heads) * len(rows):  # 크림의 색×사이즈 표: 한 줄이 한 사이즈
+        return _with_stock(price, [{"s": f"{_ko_label(h)} / {r}", "ok": marks[i * len(heads) + j] != "×"} for j, h in enumerate(heads) for i, r in enumerate(rows)])
     if not price:
         return {"error": "일본 가격을 찾지 못함"}
     return {"price": price, "soldOut": None}
