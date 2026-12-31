@@ -16,35 +16,19 @@ jobs:
           import json, sys
           sys.path.insert(0, "scripts")
           import price_check as P
-          import re, html, urllib.parse as U, urllib.robotparser as RP
-          F = json.loads('''{"176": ["https://store.w-river.com/shopdetail/000000015292/", "13454"], "179": ["https://jeans-station.com/c/brand/brand_w/warehouse/concordec", "14882"], "180": ["https://store.w-river.com/shopdetail/000000014747/", "12515"], "181": ["https://earthmarket-online.com/products/wh401-driveon", "12567"], "182": ["https://www.burnside-shop.com/?pid=190150376", "14880"], "183": ["https://store.w-river.com/shopdetail/000000016224/", "14810"], "184": ["https://www.burnside-shop.com/?pid=189840869", "14809"], "185": ["https://store.w-river.com/shopdetail/000000016297/", "14884"], "186": ["https://delbombers.ocnk.net/product/3148", "12516"], "188": ["https://www.e-cream.jp/item/4059DEATHVALLEY/", "15856"], "189": ["https://www.e-cream.jp/item/4064USMC/", "16387"], "191": ["https://store.w-river.com/shopdetail/000000017551/", "16390"], "192": ["https://jeans-station.com/c/brand/brand_w/warehouse/booksin", "15664"], "194": ["https://store.w-river.com/shopdetail/000000014366/", "12112"], "195": ["https://clever-id.com/?pid=190027083", "14885"], "196": ["https://store.w-river.com/shopdetail/000000012733/", "10469"], "197": ["https://www.the-track-onlineshop.jp/product/6065", "12164"], "199": ["https://store.w-river.com/shopdetail/000000017303/", "16382"], "200": ["https://store.w-river.com/shopdetail/000000015286/", "13455"], "202": ["https://travis.ne.jp/?pid=189531299", "14685"], "203": ["https://store.w-river.com/shopdetail/000000015017/", "12935"], "205": ["https://store.w-river.com/shopdetail/000000003494/", "7313"]}''')
-          RX = re.compile(r"スクレイ|クロール|クローラ|クローリング|自動化|自動的に|商業|商用|営利|転載|無断|複製|リンク.{0,14}(?:禁止|許可|承諾|連絡|自由|フリー)|scrap|crawl|commercial", re.I)
+          import re, html
           def txt(b): return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b))).split())
-          def get(u):
-              try: return P.fetch(u)
-              except Exception as e: return 0, u, repr(e)[:80]
-          no = set()
-          for n, u in (("186", F["186"][0]), ("195", F["195"][0]), ("197", F["197"][0]), ("202", F["202"][0]), ("182", F["182"][0]), ("TJ", "https://www.topjimmy.jp/c/brand-list/b-warehouse/wah-1234")):
-              q = U.urlparse(u); base = f"{q.scheme}://{q.netloc}"
-              st, _, rb = get(base + "/robots.txt"); ok = True
-              if st == 200 and "<html" not in rb[:400].lower():
-                  rp = RP.RobotFileParser(); rp.parse(rb.splitlines()); ok = rp.can_fetch("*", u)
-              print("ROBOTS", n, st, ok, json.dumps(rb[:300], ensure_ascii=False))
-              if not ok: no.add(n); continue
-              b = get(u)[2]; top = get(base + "/")[2]; L = {}
-              for a, x in re.findall(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', b + top):
-                  x = txt(x); v = U.urljoin(base + "/", html.unescape(a))
-                  if re.search(r"規約|特定商|ガイド|GUIDE|プライバシ|FAQ|質問|ABOUT|会社|サイトポリシ|TERMS|LEGAL|POLICY|ご利用|ショッピング|注意|mode=sk|mode=privacy|/help|/info", x + a, re.I) and len(x) < 40 and U.urlparse(v).netloc == q.netloc: L.setdefault(v, x)
-              for v in list(L)[:10]:
-                  s3, _, t = get(v); t = txt(t); hit = [t[max(0, m.start() - 80):m.end() + 100] for m in RX.finditer(t)][:5]; print("TERM", n, v, L[v], s3, len(t), json.dumps(hit, ensure_ascii=False))
-          for n, (u, k) in F.items():
-              if n in no: continue
-              st, fin, b = get(u); t = re.findall(r"(?is)<title[^>]*>(.*?)</title>", b)[:1]; print("T", n, st, json.dumps([html.unescape(t[0].strip()) if t else ""], ensure_ascii=False), u)
-              it = {"url": u, "code": "", "krUrl": "https://mode-man.com/product/detail.html?product_no=" + k, "ksrc": "MM", "brand": "WAREHOUSE"}
-              try: print("JP", n, json.dumps(P._check_jp(it), ensure_ascii=False)[:900])
-              except Exception as e: print("JP", n, repr(e)[:200])
-              print("KR", n, json.dumps(P.check_kr(it), ensure_ascii=False)[:400], flush=True)
-              if n in ("186", "195", "197", "202"):
-                  m = re.search(r"var Colorme\s*=\s*(\{.*?\});", b, re.S); print("CM", n, bool(m), m.group(1)[:200] if m else "")
-                  q = txt(b); j = q.find("税込"); print("X", n, q[max(0, j-500):j+900])
+          for u in ("https://jeans-station.com/c/brand/brand_w/warehouse/concordec", "https://jeans-station.com/c/brand/brand_w/warehouse/booksin"):
+              b = P.fetch(u)[2]
+              g = [j for j in P._json_ld(b) if j.get("@type") == "ProductGroup"][0]; print("GN", g["name"])
+              for v in g.get("hasVariant", []): print("V", json.dumps([v.get("name")[-60:], v.get("color"), v.get("size"), v["offers"]["price"], v["offers"]["availability"][-10:]], ensure_ascii=False))
+              print("PR", re.findall(r'productPrice--(listed|selling)">.*?__value">([\d,]+)<', b, re.S))
+              for m in re.finditer(r'fs-c-variationList__item__title">([^<]*)<|variationName__name">([^<]*)<|(stock--outOfStock)|(addToCart--variation)', b): print("T", m.groups())
+          for u in ("https://www.e-cream.jp/item/4059DEATHVALLEY/", "https://www.e-cream.jp/item/4064USMC/"):
+              b = P.fetch(u)[2]; j = b.find('variation1_item_names'); k = b.rfind("<table", 0, j); print("CR", len(b), j, json.dumps(re.sub(r"\s+", " ", b[k:k+5200]), ensure_ascii=False))
+          b = P.fetch("https://delbombers.ocnk.net/product/3148")[2]; j = b.find('variation_list_item'); print("DB", json.dumps(re.sub(r"\s+", " ", b[j-200:j+3500]), ensure_ascii=False)); j = b.find("19,250"); print("DBP", json.dumps(b[j-500:j+80], ensure_ascii=False))
+          b = P.fetch("https://www.the-track-onlineshop.jp/product/6065")[2]; j = b.find('variation_list_item'); print("TR", json.dumps(re.sub(r"\s+", " ", b[j-200:j+3500]), ensure_ascii=False)); print("TRX", txt(b)[-2500:])
+          for u in ("https://clever-id.com/?pid=190027083", "https://travis.ne.jp/?pid=189531299"):
+              b = P.fetch(u)[2]; r = P.parse_colorme(b); print("CMJ", u, json.dumps(r, ensure_ascii=False))
+              p = json.loads(re.search(r"var Colorme\s*=\s*(\{.*?\});", b, re.S).group(1))["product"]; print("CMP", json.dumps({k: v for k, v in p.items() if k not in ("variants",)}, ensure_ascii=False)[:900]); print("CMV", json.dumps(p.get("variants"), ensure_ascii=False)[:900])
           PY
