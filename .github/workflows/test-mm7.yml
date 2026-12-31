@@ -1,0 +1,28 @@
+name: Item test 7 (읽기만)
+on:
+  push:
+    branches: [feat/modeman7-1231]
+    paths: [.github/workflows/test-mm7.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, sys
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          import re, html
+          def txt(b): return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b))).split())
+          for i, it in enumerate(json.load(open("data/products.json"))["items"]):
+              if i >= 1074:
+                  r = P.check_kr(it)
+                  print("ROW " + json.dumps([i, it["code"], P._check_jp(it), r, P.same_brand(it, r.get("brand", ""))], ensure_ascii=False), flush=True)
+                  b = P.fetch(it["url"])[2]; q = txt(b)
+                  print("MAT", i, [q[max(0, m.start() - 30):m.end() + 60] for m in re.finditer(r"素材|組成|COTTON|Cotton|コットン|綿|100[%％]", q)][:5], flush=True)
+                  if "realmoon" in it["url"]: print("SEL", i, [re.findall(r'<option value="\d+"[^>]*>\s*(.*?)\s*</option>', x, re.S) for x in re.findall(r'<select id="selVariation\d"[^>]*>(.*?)</select>', b, re.S)], flush=True)
+          PY
