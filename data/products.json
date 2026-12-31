@@ -56376,7 +56376,7 @@
         "shop": "cott-o",
         "note": ""
       },
-      "tone": "leatherjk--sealbrown"
+      "tone": "jacket--sealbrown"
     },
     {
       "brand": "BUZZ RICKSON'S",
@@ -69797,6 +69797,2459 @@
       ],
       "jpStockAt": "2026-12-31",
       "tone": "sweat--oatmeal"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee 444th Bomb SQ",
+      "name_ko": "슬럽 얀 티셔츠 444th 폭격 비행대 (네이비)",
+      "code": "BR79560",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "진즈스테이션 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://jeans-station.com/c/brand/brand_b/buzzricksons/br79560ec",
+      "urlShop": "진즈스테이션 (JEANS STATION)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13340",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 104000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "네이비",
+      "krTitle": "BUZZ RICKSON'S BR79560 Slub Yarn T-Shirt 444th Bomb SQ Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "jpSale": 7546,
+      "tone": "tee--navy"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee 82nd Airborne Div",
+      "name_ko": "슬럽 얀 티셔츠 제82공수사단 (올리브)",
+      "code": "BR79564",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/br79564",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13345",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 104000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "올리브",
+      "krTitle": "BUZZ RICKSON'S BR79564 Slub Yarn T-Shirt 82nd Airborne Div Olive | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--olive"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Tee 14th Air Force Flying Tigers",
+      "name_ko": "티셔츠 제14공군 플라잉 타이거스 (화이트)",
+      "code": "BR79578",
+      "cat": "티셔츠",
+      "yen": 9790,
+      "kr": 128000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/br79578",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13034",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 90000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "화이트",
+      "krTitle": "BUZZ RICKSON'S BR79578 Government Issue T-Shirt 14th Air Force Flying Tigers White | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--white"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee Phantom Phlyer",
+      "name_ko": "슬럽 얀 티셔츠 팬텀 플라이어 (화이트)",
+      "code": "BR79730",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/br79730",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15645",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "화이트",
+      "krTitle": "BUZZ RICKSON'S BR79730 Slub Yarn T Shirt Phantom Phlyer White | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--white"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee VMA-223",
+      "name_ko": "슬럽 얀 티셔츠 VMA-223 (블랙)",
+      "code": "BR79732",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/br79732",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15646",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "블랙",
+      "krTitle": "BUZZ RICKSON'S BR79732 Slub Yarn T Shirt VMA-223 Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--black"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Tee 90th Bomb. Group Jolly Rogers",
+      "name_ko": "티셔츠 제90폭격단 졸리 로저스 (네이비)",
+      "code": "BR79577",
+      "cat": "티셔츠",
+      "yen": 9790,
+      "kr": 128000,
+      "js": "제트러그 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "M",
+        "L"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://permred66.ocnk.net/product/4907",
+      "urlShop": "제트러그 (JET RUG)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13033",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 90000,
+      "krSaleAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR79577 Government Issue T-Shirt 90th Bomb. Group Jolly Rogers Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--navy"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "S/S Tee Beat Army Go Navy",
+      "name_ko": "티셔츠 비트 아미 고 네이비 (화이트)",
+      "code": "BR79702",
+      "cat": "티셔츠",
+      "yen": 9790,
+      "kr": 128000,
+      "js": "스와트 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.swat.bz/view/item/000000009852",
+      "urlShop": "스와트 (SWAT)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15609",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "101)WHITE",
+      "krTitle": "BUZZ RICKSON'S BR79702 S/S T Shirt Beat Army Go Navy White | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--white"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee USAAF Harding Field",
+      "name_ko": "슬럽 얀 티셔츠 USAAF 하딩 필드 (올리브)",
+      "code": "BR79726",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "클랙슨 (일본 편집샵) 소비세 10% 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://klaxon-store.com/products/br79726",
+      "urlShop": "클랙슨 (Klaxon)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15642",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "OLIVE",
+      "krTitle": "BUZZ RICKSON'S BR79726 Slub Yarn T Shirt USAAF Harding Field Olive | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--olive"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee Great Lakes",
+      "name_ko": "슬럽 얀 티셔츠 그레이트 레이크스 (헤더 그레이)",
+      "code": "BR79727",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "클랙슨 (일본 편집샵) 소비세 10% 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://klaxon-store.com/products/br79727",
+      "urlShop": "클랙슨 (Klaxon)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15643",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "H.GRAY",
+      "krTitle": "BUZZ RICKSON'S BR79727 Slub Yarn T Shirt U.S.Navy Great Lakes H.Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--heather"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Slub Yarn Tee 77th Fighter SQ.",
+      "name_ko": "슬럽 얀 티셔츠 77th 전투 비행대 (블랙)",
+      "code": "BR79728",
+      "cat": "티셔츠",
+      "yen": 10780,
+      "kr": 148000,
+      "js": "클랙슨 (일본 편집샵) 소비세 10% 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://klaxon-store.com/products/br79728",
+      "urlShop": "클랙슨 (Klaxon)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15644",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "BLACK",
+      "krTitle": "BUZZ RICKSON'S BR79728 Slub Yarn T Shirt 77th Fighter SQ. Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--black"
+    },
+    {
+      "brand": "BUZZ RICKSON'S",
+      "name": "Black A-2 Leather Jacket William Gibson",
+      "name_ko": "A-2 가죽 재킷 윌리엄 깁슨 컬렉션 (블랙)",
+      "code": "BR80596",
+      "cat": "재킷",
+      "yen": 297000,
+      "kr": 3788000,
+      "js": "울프팩 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "말가죽 / 안감 면 100% / 리브 울 100%",
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.wolfpack-webshop.com/shopdetail/000000008241/",
+      "urlShop": "울프팩 (WOLF PACK)",
+      "it": "leatherjk",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=8091",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krTitle": "BUZZ RICKSON'S BR80596 Black Type A-2 William Gibson Collection | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "jacket--black"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 3055 Long Sleeve Check Work Shirts B",
+      "name_ko": "Lot 3055 체크 워크 셔츠 B (색스)",
+      "code": "3055",
+      "cat": "셔츠",
+      "yen": 29700,
+      "kr": 439000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 50%, 마 50%",
+      "sz": [
+        "38",
+        "40",
+        "42"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000015292/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "shirt",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13454",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krTitle": "WAREHOUSE Lot 3055 Long Sleeve Check Work Shirts B Sax | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "shirt--lightblue-check"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 401 HQ & HQ CO",
+      "name_ko": "Lot 401 스웨트셔츠 HQ & HQ CO (헤더 그레이)",
+      "code": "401 HQ & HQ CO",
+      "cat": "스웨트",
+      "yen": 19250,
+      "kr": 279000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000014747/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12515",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "H.GRAY",
+      "krTitle": "WAREHOUSE Lot 401 HQ & HQ CO Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": true
+        },
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(L)",
+          "ok": true
+        },
+        {
+          "s": "44(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--heather"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 403 Fort Bragg",
+      "name_ko": "Lot 403 스웨트셔츠 FORT BRAGG (다크 네이비)",
+      "code": "403 FORT BRAGG",
+      "cat": "스웨트",
+      "yen": 20900,
+      "kr": 309000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000016224/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14810",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "DARK NAVY",
+      "krTitle": "WAREHOUSE Lot 403 Fort Bragg Dark Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": false
+        },
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(L)",
+          "ok": false
+        },
+        {
+          "s": "44(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--darknavy"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 403 Middlefield",
+      "name_ko": "Lot 403 스웨트셔츠 MIDDLEFIELD (헤더 그레이)",
+      "code": "403 MIDDLEFIELD",
+      "cat": "스웨트",
+      "yen": 20350,
+      "kr": 299000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000016297/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14884",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "H.GRAY",
+      "krTitle": "WAREHOUSE Lot 403 Middlefield Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": true
+        },
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(L)",
+          "ok": true
+        },
+        {
+          "s": "44(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--heather"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 4064 Cosstar-84",
+      "name_ko": "Lot 4064 세컨드 핸드 반소매 티셔츠 COSSTAR-84 (차콜)",
+      "code": "4064 COSSTAR-84",
+      "cat": "티셔츠",
+      "yen": 7370,
+      "kr": 109000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000017551/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=16390",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "CHARCOAL",
+      "krTitle": "WAREHOUSE Lot 4064 Cosstar-84 Charcoal | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--charcoal"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 409 Schuyler",
+      "name_ko": "Lot 409 래글런 크루 스웨트 SCHUYLER (블랙)",
+      "code": "409 SCHUYLER",
+      "cat": "스웨트",
+      "yen": 17050,
+      "kr": 249000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000014366/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12112",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "BLACK",
+      "krTitle": "WAREHOUSE Lot 409 Black Schuyler | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": true
+        },
+        {
+          "s": "40(M)",
+          "ok": false
+        },
+        {
+          "s": "42(L)",
+          "ok": false
+        },
+        {
+          "s": "44(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 409 Fort Polk",
+      "name_ko": "Lot 409 래글런 크루 스웨트 FORT POLK (그린)",
+      "code": "409 FORT POLK",
+      "cat": "스웨트",
+      "yen": 19250,
+      "kr": 279000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "38(S)",
+        "40(M)",
+        "42(XL)",
+        "44(XXL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000012733/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=10469",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "GREEN",
+      "krTitle": "WAREHOUSE Lot 409 Green Fort Polk | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38(S)",
+          "ok": false
+        },
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--green"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 4096 88/12 Rock-On",
+      "name_ko": "Lot 4096 크루넥 티셔츠 ROCK-ON (그레이)",
+      "code": "4096 88/12 ROCK-ON",
+      "cat": "티셔츠",
+      "yen": 8140,
+      "kr": 119000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 88%, 레이온 12%",
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000017303/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=16382",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "GRAY",
+      "krTitle": "WAREHOUSE Lot 4096 88/12 Crew Neck T Rock-On Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--gray"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 4104 Short Sleeve Sweat Surfer",
+      "name_ko": "Lot 4104 반소매 스웨트 SURFER (블루)",
+      "code": "4104 SURFER",
+      "cat": "티셔츠",
+      "yen": 10450,
+      "kr": 159000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000015286/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13455",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 111000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "BLUE",
+      "krTitle": "WAREHOUSE Lot 4104 Short Sleeve SW SURFER Blue | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--blue"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 484 Irondale Sweat Parka",
+      "name_ko": "Lot 484 스웨트 파카 IRONDALE (네이비)",
+      "code": "484 IRONDALE",
+      "cat": "스웨트",
+      "yen": 28050,
+      "kr": 409000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000015017/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "hoodie",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12935",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "NAVY",
+      "krTitle": "WAREHOUSE Lot 484 IRONDALE Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "hoodie--navy"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 800XX 14.5oz Standard Straight One Wash",
+      "name_ko": "Lot 800XX 14.5oz 스탠더드 스트레이트 데님 원 워시 (인디고)",
+      "code": "800XX",
+      "cat": "데님",
+      "yen": 29700,
+      "kr": 429000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "38"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000003494/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "jeans",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=7313",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "ONE WASH",
+      "krTitle": "WAREHOUSE Lot 800XX 14.5oz Selvedge Standard Straight OneWash | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "jeans--indigo"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 401 Concord",
+      "name_ko": "Lot 401 스웨트셔츠 CONCORD (네이비)",
+      "code": "401 CONCORD",
+      "cat": "스웨트",
+      "yen": 19800,
+      "kr": 289000,
+      "js": "진즈스테이션 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://jeans-station.com/c/brand/brand_w/warehouse/concordec",
+      "urlShop": "진즈스테이션 (JEANS STATION)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14882",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "네이비",
+      "krTitle": "WAREHOUSE Lot 401 Concord Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "40(M)",
+          "ok": false
+        },
+        {
+          "s": "42(L)",
+          "ok": false
+        },
+        {
+          "s": "44(XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--navy"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 4064 Booksin",
+      "name_ko": "Lot 4064 세컨드 핸드 반소매 티셔츠 BOOKSIN (헤더 그레이)",
+      "code": "4064 BOOKSIN",
+      "cat": "티셔츠",
+      "yen": 7040,
+      "kr": 103000,
+      "js": "진즈스테이션 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://jeans-station.com/c/brand/brand_w/warehouse/booksin",
+      "urlShop": "진즈스테이션 (JEANS STATION)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15664",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "헤더 그레이",
+      "krTitle": "WAREHOUSE Lot 4064 Booksin Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--heather"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 401 Drive On",
+      "name_ko": "Lot 401 스웨트셔츠 DRIVE ON (헤더 그레이)",
+      "code": "401 DRIVE ON",
+      "cat": "스웨트",
+      "yen": 19250,
+      "kr": 279000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/wh401-driveon",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12567",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "헤더 그레이",
+      "krTitle": "WAREHOUSE Lot 401 DRIVE ON Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--heather"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 401 Camp Pendalouan",
+      "name_ko": "Lot 401 스웨트셔츠 CAMP PENDALOUAN (블랙)",
+      "code": "401 CAMP PENDALOUAN",
+      "cat": "스웨트",
+      "yen": 18700,
+      "kr": 269000,
+      "js": "번사이드 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "40",
+        "42",
+        "44"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.burnside-shop.com/?pid=190150376",
+      "urlShop": "번사이드 (BURNSIDE)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14880",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "BLK",
+      "krTitle": "WAREHOUSE Lot 401 Camp Pendalouan Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 403 Army Mountain Climbing",
+      "name_ko": "Lot 403 스웨트셔츠 ARMY MOUNTAIN CLIMBING (그레이)",
+      "code": "403 ARMY MOUNTAIN CLIMBING",
+      "cat": "스웨트",
+      "yen": 20350,
+      "kr": 299000,
+      "js": "번사이드 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "40",
+        "42",
+        "44"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.burnside-shop.com/?pid=189840869",
+      "urlShop": "번사이드 (BURNSIDE)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14809",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "GRY",
+      "krTitle": "WAREHOUSE Lot 403 Army Mountain Climbing Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--gray"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 403 N.A.M.T.C.",
+      "name_ko": "Lot 403 스웨트셔츠 N.A.M.T.C. (다크 네이비)",
+      "code": "403 N.A.M.T.C.",
+      "cat": "스웨트",
+      "yen": 19250,
+      "kr": 279000,
+      "js": "델보마즈 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://delbombers.ocnk.net/product/3148",
+      "urlShop": "델보마즈 (DELBOMBERS)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12516",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "다크 네이비",
+      "krTitle": "WAREHOUSE Lot 403 N.A.M.T.C. D.Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--darknavy"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 4059 Ringer Tee Death Valley",
+      "name_ko": "Lot 4059 링거 티셔츠 DEATH VALLEY (크림 × 네이비)",
+      "code": "4059 DEATH VALLEY",
+      "cat": "티셔츠",
+      "yen": 7920,
+      "kr": 119000,
+      "js": "크림 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.e-cream.jp/item/4059DEATHVALLEY/",
+      "urlShop": "크림 (Cream)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15856",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "크림/네이비",
+      "krTitle": "WAREHOUSE Lot 4059 Ringer T Shirt Death Valley Cream x Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--ivory"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 4064 U.S.M.C.",
+      "name_ko": "Lot 4064 세컨드 핸드 반소매 티셔츠 U.S.M.C. (헤더 그레이)",
+      "code": "4064 U.S.M.C.",
+      "cat": "티셔츠",
+      "yen": 7370,
+      "kr": 109000,
+      "js": "크림 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.e-cream.jp/item/4064USMC/",
+      "urlShop": "크림 (Cream)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=16387",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "멜란지 그레이",
+      "krTitle": "WAREHOUSE Lot 4064 U.S.M.C. Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--heather"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 409 Marysville High",
+      "name_ko": "Lot 409 래글런 크루 스웨트 MARYSVILLE HIGH (블랙)",
+      "code": "409 MARYSVILLE HIGH",
+      "cat": "스웨트",
+      "yen": 19800,
+      "kr": 289000,
+      "js": "클레버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "40(M)",
+        "42(L)",
+        "44(XL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://clever-id.com/?pid=190027083",
+      "urlShop": "클레버 (CLEVER)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14885",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "블랙",
+      "krTitle": "WAREHOUSE Lot 409 Marysville High Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "40(M)",
+          "ok": true
+        },
+        {
+          "s": "42(L)",
+          "ok": true
+        },
+        {
+          "s": "44(XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 409 Gladewater",
+      "name_ko": "Lot 409 래글런 크루 스웨트 GLADEWATER (네이비)",
+      "code": "409 GLADEWATER",
+      "cat": "스웨트",
+      "yen": 19250,
+      "kr": 279000,
+      "js": "트랙 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "42"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.the-track-onlineshop.jp/product/6065",
+      "urlShop": "트랙 (TRACK)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12164",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krTitle": "WAREHOUSE Lot 409 Navy GLADEWATER | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "42",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--navy"
+    },
+    {
+      "brand": "WAREHOUSE",
+      "name": "Lot 461 Raglan Crew Sweat U/W (Sun Burned)",
+      "name_ko": "Lot 461 래글런 크루 스웨트 선 번 가공 (차콜)",
+      "code": "461",
+      "cat": "스웨트",
+      "yen": 25300,
+      "kr": 339000,
+      "js": "트래비스 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "",
+      "sz": [
+        "S"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://travis.ne.jp/?pid=189531299",
+      "urlShop": "트래비스 (TRAVIS)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14685",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krTitle": "WAREHOUSE Lot 461 SW U/W (Sun Burned) Charcoal | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--charcoal"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "23W-PLT3 WOOLLY'S L/S T-Shirt",
+      "name_ko": "23W-PLT3 울리스 롱슬리브 티셔츠 (네이비)",
+      "code": "23W-PLT3",
+      "cat": "티셔츠",
+      "yen": 9680,
+      "kr": 128000,
+      "js": "크림 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.e-cream.jp/item/23W-PLT3/",
+      "urlShop": "크림 (Cream)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=10067",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 90000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "S.네이비",
+      "krTitle": "PHERROW&#039;S 23W-PLT3 S.Navy WOOLLY'S L/S T-Shirts | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "longtee--navy"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "24W-PMSC1 Mohair Cardigan",
+      "name_ko": "24W-PMSC1 모헤어 카디건 (머스터드)",
+      "code": "24W-PMSC1",
+      "cat": "니트",
+      "yen": 33000,
+      "kr": 395000,
+      "js": "크림 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "아크릴 34%, 나일론 32%, 울 20%, 모헤어 14%",
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.e-cream.jp/item/24W-PMSC1MUSTARD/",
+      "urlShop": "크림 (Cream)",
+      "it": "cardigan",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=11774",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 276000,
+      "krSaleAt": "2026-12-31",
+      "krTitle": "PHERROW&#039;S 24W-PMSC1 Mustard x Brown Mohair Cardigan | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "cardigan--mustard"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "25S-PT14 S/S T-Shirt",
+      "name_ko": "25S-PT14 프린트 티셔츠 (라이트 그레이)",
+      "code": "25S-PT14",
+      "cat": "티셔츠",
+      "yen": 6930,
+      "kr": 85000,
+      "js": "크림 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.e-cream.jp/item/25S-PT14/",
+      "urlShop": "크림 (Cream)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12767",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 59000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "라이트 그레이",
+      "krTitle": "PHERROW&#039;S 25S-PT14 SS T Shirts Light Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--silver"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "25S-PT6 S/S T-Shirt",
+      "name_ko": "25S-PT6 프린트 티셔츠 (내추럴)",
+      "code": "25S-PT6",
+      "cat": "티셔츠",
+      "yen": 6600,
+      "kr": 85000,
+      "js": "크림 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.e-cream.jp/item/25S-PT6/",
+      "urlShop": "크림 (Cream)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12763",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 59000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "내추럴",
+      "krTitle": "PHERROW&#039;S 25S-PT6 SS T Shirt Natural | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--ecru"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "24S-PIS1 Bandana Hawaiian S/S Shirt",
+      "name_ko": "24S-PIS1 반다나 하와이안 셔츠 (인디고)",
+      "code": "24S-PIS1",
+      "cat": "셔츠",
+      "yen": 20900,
+      "kr": 268000,
+      "js": "웨스턴 리버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://store.w-river.com/shopdetail/000000013457/",
+      "urlShop": "웨스턴 리버 (WESTERN RIVER)",
+      "it": "aloha",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=11048",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 188000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "BANDANA",
+      "krTitle": "PHERROW&#039;S 24S-PIS1 Indigo Bandana Hawaiian S/S Shirts | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "aloha--indigo"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "24W-720WS-C Flannel Work Shirt",
+      "name_ko": "24W-720WS-C 플란넬 워크 셔츠 (핑크 × 그린 체크)",
+      "code": "24W-720WS-C",
+      "cat": "셔츠",
+      "yen": 25300,
+      "kr": 305000,
+      "js": "할렘 스토어 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.harlem-store.jp/?pid=182839905",
+      "urlShop": "할렘 스토어 (HARLEM STORE)",
+      "it": "shirt",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=11778",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 213000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "PINK×GREEN CHECK",
+      "krTitle": "PHERROW&#039;S 24W-720WS-C Pink x Green Flannel Work Shirts | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "shirt--pink-check"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "25S-PMT3 S/S T-Shirt",
+      "name_ko": "25S-PMT3 프린트 티셔츠 (블루 그레이)",
+      "code": "25S-PMT3",
+      "cat": "티셔츠",
+      "yen": 7480,
+      "kr": 98000,
+      "js": "라그타임 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://ragtime.shop-pro.jp/?pid=185611271",
+      "urlShop": "라그타임 (RAGTIME)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12761",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 69000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "블루 그레이",
+      "krTitle": "PHERROW&#039;S 25S-PMT3 SS T Shirts Blue Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--chambray"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "25S-PPT1 Pocket T-Shirt",
+      "name_ko": "25S-PPT1 포켓 티셔츠 (블루)",
+      "code": "25S-PPT1",
+      "cat": "티셔츠",
+      "yen": 6600,
+      "kr": 88000,
+      "js": "매뉴팩처스 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://manufactures-company.com/?pid=185880230",
+      "urlShop": "매뉴팩처스 (MANUFACTURES)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12770",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 62000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "S.BLUE",
+      "krTitle": "PHERROW&#039;S 25S-PPT1 SS T Shirts Blue | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--blue"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "25S-PT10 S/S T-Shirt",
+      "name_ko": "25S-PT10 프린트 티셔츠 (모닝 스카이)",
+      "code": "25S-PT10",
+      "cat": "티셔츠",
+      "yen": 6000,
+      "kr": 85000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/25s-pt10",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12765",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 59000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "모닝 스카이",
+      "krTitle": "PHERROW&#039;S 25S-PT10 SS T Shirts Sky | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--lightblue"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "25W-PVGS1 Print Sweat Shirt",
+      "name_ko": "25W-PVGS1 프린트 스웨트셔츠 (블랙)",
+      "code": "25W-PVGS1",
+      "cat": "스웨트",
+      "yen": 14850,
+      "kr": 208000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://earthmarket-online.com/products/25w-pvgs1",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14115",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krSale": 146000,
+      "krSaleAt": "2026-12-31",
+      "jpColor": "S블랙",
+      "krTitle": "PHERROW&#039;S 25W-PVGS1 Sweat Shirt S.Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "25W-P.30CPO 1930s CPO Shirt",
+      "name_ko": "25W-P.30CPO 1930년대 CPO 셔츠 (다크 네이비)",
+      "code": "25W-P.30CPO",
+      "cat": "셔츠",
+      "yen": 35200,
+      "kr": 458000,
+      "js": "반스토머 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "울 87%, 나일론 10%, 폴리에스터 1%, 레이온 1%, 아크릴 1%",
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.barnstormer.jp/view/item/000000016491",
+      "urlShop": "반스토머 (BarnStormer)",
+      "it": "shirt",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14352",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "DARK NAVY",
+      "krTitle": "PHERROW&#039;S 25W-P.30CPO 1930s CPO Shirts D.Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "shirt--darknavy"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "25W-PHZS1 Half Zip Sweatshirt",
+      "name_ko": "25W-PHZS1 하프집 스웨트셔츠 (블랙)",
+      "code": "25W-PHZS1",
+      "cat": "스웨트",
+      "yen": 22000,
+      "kr": 298000,
+      "js": "시바타 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100% / 리브 면 96%, 폴리우레탄 4%",
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://ote-shibata.shop-pro.jp/?pid=189098041",
+      "urlShop": "시바타 (OT&E-shibata)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14353",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "S.블랙",
+      "krTitle": "PHERROW&#039;S 25W-PHZS1 Half Zip Sweatshirt S.Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "PCT3-SB Border S/S T-Shirt",
+      "name_ko": "PCT3-SB 보더 티셔츠 (내추럴 × 그레이)",
+      "code": "PCT3-SB",
+      "cat": "티셔츠",
+      "yen": 9130,
+      "kr": 115000,
+      "js": "클레버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://clever-id.com/?pid=173601509",
+      "urlShop": "클레버 (CLEVER)",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=7665",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "jpColor": "내추럴/그레이",
+      "krTitle": "PHERROW&#039;S PCT3-SB NAxGR Border S/S T-Shirts | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--ecru-border"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "26S-L-2A(TEST)DECO Test Flight Jacket",
+      "name_ko": "26S-L-2A(TEST)DECO 테스트 플라이트 재킷 (에어포스 블루)",
+      "code": "26S-L-2A(TEST)DECO",
+      "cat": "재킷",
+      "yen": 68200,
+      "kr": 798000,
+      "js": "헤드록 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "나일론 100% / 안감 레이온 50%, 울 50%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.head69lock.com/products/pherrows-%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA-l-2a%E3%83%95%E3%83%A9%E3%82%A4%E3%83%88%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88-%E6%97%A5%E6%9C%AC%E8%A3%BD-%E3%83%91%E3%83%83%E3%83%81-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0-26s-l-2atestdeco",
+      "urlShop": "헤드록 (HEAD LOCK)",
+      "it": "flight",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15147",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "krTitle": "PHERROW&#039;S 26S-L-2A(TEST)DECO Air Force Blue | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "flight--airforce"
     }
   ],
   "checkedFrom": "2026-11-18"

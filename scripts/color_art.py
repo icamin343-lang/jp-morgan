@@ -31,9 +31,10 @@ C = {  # 색 이름: RGB
     "brick": (160, 78, 62), "pink": (226, 170, 172), "dustypink": (196, 140, 130), "eggplant": (82, 66, 84),
     "navy": (40, 50, 78), "darknavy": (30, 37, 58), "blue": (96, 124, 164), "lightblue": (160, 187, 214), "chambray": (122, 150, 182),
     "indigo": (46, 59, 92), "indigolight": (98, 122, 158), "indigofade": (124, 146, 176),
-    "olive": (99, 101, 70), "sage": (122, 130, 114), "green": (62, 98, 74), "armygreen": (88, 98, 68), "moss": (104, 110, 70), "graphite": (88, 90, 94),
+    "olive": (99, 101, 70), "sage": (122, 130, 114), "green": (62, 98, 74), "armygreen": (88, 98, 68), "moss": (104, 110, 70), "graphite": (88, 90, 94), "airforce": (72, 88, 122),
 }
 PAREN = [  # 괄호 안의 색 이름(긴 것부터 맞춘다)
+    ("에어포스 블루", "airforce"), ("블루 그레이", "chambray"), ("라이트 그레이", "silver"), ("모닝 스카이", "lightblue"), ("색스", "lightblue"),
     ("인디고 빈티지 피니시", "indigolight"), ("인디고 딥 워시", "indigo"), ("먹 염색 블랙", "charcoal"), ("감물 염색 브라운", "brown"), ("그레이 베이지", "stone"),
     ("카키 베이지", "sand"), ("필드 베이지", "beige"), ("샌드 화이트", "ivory"), ("실버 그레이", "silver"), ("헤더 그레이", "heather"), ("더블 그레이", "gray"),
     ("톱 그레이", "heather"), ("세이지 그린", "sage"), ("드라이 올리브", "olive"), ("올리브 드랩", "olive"), ("모스 그린", "moss"), ("포스 그린", "sage"), ("아미 그린", "armygreen"),
@@ -97,6 +98,8 @@ def art_of(x: dict):
         return "longtee" if long else None
     if it == "trousers" and re.search(r"카고|BDU|M-51 필드|정글 트라우저|컴뱃 트로피컬", n):
         return "cargo"
+    if it == "leatherjk" and re.search(r"A-2(?!\d)", n):  # A-2 는 앞이 곧은 지퍼, 밑단 시보리. 라이더 재킷 그림과 다르다
+        return "jacket"
     if x.get("cat") == "재킷" and it in {"jacket", "flight", "down"} and re.search(r"N-1(?!\d)", n):
         return "deckjk"
     if re.search(r"M-65.*파카", n) and re.search(r"후드 없음|No Hood", n):
