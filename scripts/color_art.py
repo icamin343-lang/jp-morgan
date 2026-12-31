@@ -31,9 +31,10 @@ C = {  # 색 이름: RGB
     "brick": (160, 78, 62), "pink": (226, 170, 172), "dustypink": (196, 140, 130), "eggplant": (82, 66, 84),
     "navy": (40, 50, 78), "darknavy": (30, 37, 58), "blue": (96, 124, 164), "lightblue": (160, 187, 214), "chambray": (122, 150, 182),
     "indigo": (46, 59, 92), "indigolight": (98, 122, 158), "indigofade": (124, 146, 176),
-    "olive": (99, 101, 70), "sage": (122, 130, 114), "green": (62, 98, 74), "armygreen": (88, 98, 68), "moss": (104, 110, 70), "graphite": (88, 90, 94),
+    "olive": (99, 101, 70), "sage": (122, 130, 114), "green": (62, 98, 74), "armygreen": (88, 98, 68), "moss": (104, 110, 70), "graphite": (88, 90, 94), "airforce": (72, 88, 122),
 }
 PAREN = [  # 괄호 안의 색 이름(긴 것부터 맞춘다)
+    ("에어포스 블루", "airforce"), ("블루 그레이", "chambray"), ("라이트 그레이", "silver"), ("모닝 스카이", "lightblue"), ("색스", "lightblue"),
     ("인디고 빈티지 피니시", "indigolight"), ("인디고 딥 워시", "indigo"), ("먹 염색 블랙", "charcoal"), ("감물 염색 브라운", "brown"), ("그레이 베이지", "stone"),
     ("카키 베이지", "sand"), ("필드 베이지", "beige"), ("샌드 화이트", "ivory"), ("실버 그레이", "silver"), ("헤더 그레이", "heather"), ("더블 그레이", "gray"),
     ("톱 그레이", "heather"), ("세이지 그린", "sage"), ("드라이 올리브", "olive"), ("올리브 드랩", "olive"), ("모스 그린", "moss"), ("포스 그린", "sage"), ("아미 그린", "armygreen"),
@@ -42,7 +43,7 @@ PAREN = [  # 괄호 안의 색 이름(긴 것부터 맞춘다)
     ("그라파이트", "graphite"), ("체스트넛", "chestnut"), ("체리", "burgundy"), ("브릭", "brick"), ("버건디", "burgundy"), ("머스터드", "mustard"), ("카멜", "camel"),
     ("내추럴", "natural"), ("샌드", "sand"), ("스톤", "stone"), ("차콜", "charcoal"), ("세이지", "sage"), ("크림", "ivory"), ("블랙", "black"), ("화이트", "white"),
     ("네이비", "navy"), ("올리브", "olive"), ("카키", "khaki"), ("베이지", "beige"), ("브라운", "brown"), ("그레이", "gray"), ("옐로", "yellow"), ("레드", "red"),
-    ("핑크", "pink"), ("그린", "green"), ("색스", "lightblue"), ("블루", "blue"), ("인디고", "indigo"),
+    ("핑크", "pink"), ("그린", "green"), ("블루", "blue"), ("인디고", "indigo"),
 ]
 WASHED = re.compile(r"유즈드|하드 워시|핸드 ?워시|빈티지 워시|페이드|페이디드|스톤|다트포드|이어 워시|빈티지 피니시")
 

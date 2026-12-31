@@ -19,8 +19,8 @@ jobs:
           import re, html
           def txt(b): return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b))).split())
           for i, it in enumerate(json.load(open("data/products.json"))["items"]):
-              if i >= 1123:
-                  print("ROW " + json.dumps([i, it["code"], P._check_jp(it), P.check_kr(it)], ensure_ascii=False), flush=True)
-                  b = P.fetch(it["url"])[2]; q = txt(b); t = re.findall(r"(?is)<title[^>]*>(.*?)</title>", b)[:1]
-                  print("T", i, json.dumps([html.unescape(x.strip())[:110] for x in t], ensure_ascii=False), [q[max(0, m.start() - 15):m.end() + 40] for m in re.finditer(r"素材\s*[：:】]|組成|Material|소재|(?:綿|コットン|COTTON|Cotton|WOOL|ウール|モヘア)\s*[：:]?\s*\d+", q)][:4], flush=True)
+              if i >= 1123 or (i >= 1050 and it.get("jpColor")) or "coverchord" in (it.get("url") or "") and i < 60:
+                  r = P.check_jp(it); a = [[q["s"], q["ok"]] for q in it.get("jpStock") or []]; b = [[q["s"], q["ok"]] for q in r.get("stock") or []]
+                  print("ROW " + json.dumps([i, it["code"], r, r.get("price") == it.get("yen"), a == b, P.check_kr(it) if i >= 1123 else 0], ensure_ascii=False), flush=True)
+              if i in (1133, 1136): q = txt(P.fetch(it["url"])[2]); print("MT", i, [q[max(0, m.start() - 60):m.end() + 60] for m in re.finditer(r"表地|裏地|素材|ウール|Wool|生地", q)][:4])
           PY
