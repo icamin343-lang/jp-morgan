@@ -71533,7 +71533,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.e-cream.jp/item/23W-PLT3/",
       "urlShop": "크림 (Cream)",
@@ -71544,7 +71550,34 @@
       "checkedAt": "2026-12-31",
       "krSale": 90000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "S.네이비"
+      "jpColor": "S.네이비",
+      "krTitle": "PHERROW&#039;S 23W-PLT3 S.Navy WOOLLY'S L/S T-Shirts | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "longtee--navy"
     },
     {
       "brand": "PHERROW'S",
@@ -71559,7 +71592,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "아크릴 34%, 나일론 32%, 울 20%, 모헤어 14%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.e-cream.jp/item/24W-PMSC1MUSTARD/",
       "urlShop": "크림 (Cream)",
@@ -71569,7 +71606,26 @@
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
       "krSale": 276000,
-      "krSaleAt": "2026-12-31"
+      "krSaleAt": "2026-12-31",
+      "krTitle": "PHERROW&#039;S 24W-PMSC1 Mustard x Brown Mohair Cardigan | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "cardigan--mustard"
     },
     {
       "brand": "PHERROW'S",
@@ -71584,7 +71640,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.e-cream.jp/item/25S-PT14/",
       "urlShop": "크림 (Cream)",
@@ -71595,7 +71657,34 @@
       "checkedAt": "2026-12-31",
       "krSale": 59000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "라이트 그레이"
+      "jpColor": "라이트 그레이",
+      "krTitle": "PHERROW&#039;S 25S-PT14 SS T Shirts Light Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--silver"
     },
     {
       "brand": "PHERROW'S",
@@ -71610,7 +71699,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.e-cream.jp/item/25S-PT6/",
       "urlShop": "크림 (Cream)",
@@ -71621,7 +71716,34 @@
       "checkedAt": "2026-12-31",
       "krSale": 59000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "내추럴"
+      "jpColor": "내추럴",
+      "krTitle": "PHERROW&#039;S 25S-PT6 SS T Shirt Natural | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--ecru"
     },
     {
       "brand": "PHERROW'S",
@@ -71636,7 +71758,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.w-river.com/shopdetail/000000013457/",
       "urlShop": "웨스턴 리버 (WESTERN RIVER)",
@@ -71647,7 +71772,22 @@
       "checkedAt": "2026-12-31",
       "krSale": 188000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "BANDANA"
+      "jpColor": "BANDANA",
+      "krTitle": "PHERROW&#039;S 24S-PIS1 Indigo Bandana Hawaiian S/S Shirts | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "aloha--indigo"
     },
     {
       "brand": "PHERROW'S",
@@ -71662,7 +71802,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.harlem-store.jp/?pid=182839905",
       "urlShop": "할렘 스토어 (HARLEM STORE)",
@@ -71673,7 +71817,26 @@
       "checkedAt": "2026-12-31",
       "krSale": 213000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "PINK×GREEN CHECK"
+      "jpColor": "PINK×GREEN CHECK",
+      "krTitle": "PHERROW&#039;S 24W-720WS-C Pink x Green Flannel Work Shirts | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "shirt--pink-check"
     },
     {
       "brand": "PHERROW'S",
@@ -71688,7 +71851,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://ragtime.shop-pro.jp/?pid=185611271",
       "urlShop": "라그타임 (RAGTIME)",
@@ -71699,7 +71866,26 @@
       "checkedAt": "2026-12-31",
       "krSale": 69000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "블루 그레이"
+      "jpColor": "블루 그레이",
+      "krTitle": "PHERROW&#039;S 25S-PMT3 SS T Shirts Blue Grey | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--chambray"
     },
     {
       "brand": "PHERROW'S",
@@ -71714,7 +71900,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://manufactures-company.com/?pid=185880230",
       "urlShop": "매뉴팩처스 (MANUFACTURES)",
@@ -71725,7 +71916,30 @@
       "checkedAt": "2026-12-31",
       "krSale": 62000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "S.BLUE"
+      "jpColor": "S.BLUE",
+      "krTitle": "PHERROW&#039;S 25S-PPT1 SS T Shirts Blue | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--blue"
     },
     {
       "brand": "PHERROW'S",
@@ -71740,7 +71954,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://earthmarket-online.com/products/25s-pt10",
       "urlShop": "어스마켓 (EARTHMARKET)",
@@ -71751,7 +71970,30 @@
       "checkedAt": "2026-12-31",
       "krSale": 59000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "모닝 스카이"
+      "jpColor": "모닝 스카이",
+      "krTitle": "PHERROW&#039;S 25S-PT10 SS T Shirts Sky | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--lightblue"
     },
     {
       "brand": "PHERROW'S",
@@ -71766,7 +72008,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://earthmarket-online.com/products/25w-pvgs1",
       "urlShop": "어스마켓 (EARTHMARKET)",
@@ -71777,7 +72024,30 @@
       "checkedAt": "2026-12-31",
       "krSale": 146000,
       "krSaleAt": "2026-12-31",
-      "jpColor": "S블랙"
+      "jpColor": "S블랙",
+      "krTitle": "PHERROW&#039;S 25W-PVGS1 Sweat Shirt S.Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "PHERROW'S",
@@ -71791,8 +72061,13 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "울 87%, 나일론 10%, 폴리에스터 1%, 레이온 1%, 아크릴 1%",
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000016491",
       "urlShop": "반스토머 (BarnStormer)",
@@ -71801,7 +72076,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "DARK NAVY"
+      "jpColor": "DARK NAVY",
+      "krTitle": "PHERROW&#039;S 25W-P.30CPO 1930s CPO Shirts D.Navy | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "shirt--darknavy"
     },
     {
       "brand": "PHERROW'S",
@@ -71816,7 +72114,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% / 리브 면 96%, 폴리우레탄 4%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://ote-shibata.shop-pro.jp/?pid=189098041",
       "urlShop": "시바타 (OT&E-shibata)",
@@ -71825,7 +72127,26 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "S.블랙"
+      "jpColor": "S.블랙",
+      "krTitle": "PHERROW&#039;S 25W-PHZS1 Half Zip Sweatshirt S.Black | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "sweat--black"
     },
     {
       "brand": "PHERROW'S",
@@ -71840,7 +72161,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://clever-id.com/?pid=173601509",
       "urlShop": "클레버 (CLEVER)",
@@ -71849,7 +72175,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
       "checkedAt": "2026-12-31",
-      "jpColor": "내추럴/그레이"
+      "jpColor": "내추럴/그레이",
+      "krTitle": "PHERROW&#039;S PCT3-SB NAxGR Border S/S T-Shirts | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "tee--ecru-border"
     },
     {
       "brand": "PHERROW'S",
@@ -71863,8 +72212,13 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "나일론 100% / 안감 레이온 50%, 울 50%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.head69lock.com/products/pherrows-%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA-l-2a%E3%83%95%E3%83%A9%E3%82%A4%E3%83%88%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88-%E6%97%A5%E6%9C%AC%E8%A3%BD-%E3%83%91%E3%83%83%E3%83%81-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0-26s-l-2atestdeco",
       "urlShop": "헤드록 (HEAD LOCK)",
@@ -71872,7 +72226,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15147",
       "jpSoldOut": false,
       "jpCheckedAt": "2026-12-31",
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2026-12-31",
+      "krTitle": "PHERROW&#039;S 26S-L-2A(TEST)DECO Air Force Blue | 모드맨",
+      "krFrom": "2026-12-31",
+      "jpFrom": "2026-12-31",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2026-12-31",
+      "tone": "flight--airforce"
     }
   ],
   "checkedFrom": "2026-11-18"

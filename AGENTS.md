@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 86개, 상품 1123개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 86개, 상품 1137개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1123개)·/b/slug/(86개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1137개)·/b/slug/(86개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -472,4 +472,7 @@ save = krb − jpc,   pct = save / krb
   - 트랙은 살 수 있는 옵션만 화면에 나온다. 품절되면 옵션 표가 사라질 수 있어, 품절 글자가 있을 때만 품절로 본다.
   - 못 찾은 7개: 2224, 401 TRI-VALLEY, 401 CHALMETTE, 403 SIGMA OMICRON DELTA, 409 GARRIGAN, 4093, 450. SAMURAI CRAFT 는 무단 복제 금지 문구가 있어 쓰지 않았다.
   - 톱지미의 「サイト内の文章、画像などの著作物は…複製、無断転載を禁止」는 글과 사진에 대한 문구다. 우리는 가격·재고만 읽고 글과 사진을 옮기지 않는다.
+- **페로우즈(12/31)**: 모드맨 목록 206~235번에서 14개. 새 매장: 라그타임·매뉴팩처스·시바타(컬러미), 헤드록(쇼피파이). 모두 공식몰이 아닌 매장 상품이다.
+  - 품번 앞의 `25S`·`26S` 는 시즌이다. 뒤가 같아도 시즌이 다르면 다른 상품이므로 값을 옮겨 쓰지 않는다.
+  - 못 찾거나 확인 못 한 16개는 넣지 않았다. ORIGINAL(original-freeandeasy.net)은 정보의 상업적 이용과 무단 전재 금지 문구가 있어 쓰지 않는다.
 - **자동 확인을 멈춘 매장(12/31, 운영자 요청)**: `store.anatomica.jp`(15개)·`postoveralls.com`(13개)·`www.rototo.jp`(5개)는 약관이 상업적 이용을 금지해 EXCLUDED 로 옮겼다. 상품과 마지막 확인 가격·날짜, 상품 페이지 링크는 남기고 `jpFrom`·재고·세일가는 지웠다(오래되면 틀리므로). 한국 쪽 확인은 계속한다. 이 매장의 일본 가격은 사람이 직접 확인한 날에만 바꾸고, 매장이 허락하면 `JP_HOSTS` 로 되돌린다.
