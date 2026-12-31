@@ -18,17 +18,10 @@ jobs:
           import price_check as P
           import re, html
           def txt(b): return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b))).split())
-          for u in ("https://jeans-station.com/c/brand/brand_w/warehouse/concordec", "https://jeans-station.com/c/brand/brand_w/warehouse/booksin"):
-              b = P.fetch(u)[2]
-              g = [j for j in P._json_ld(b) if j.get("@type") == "ProductGroup"][0]; print("GN", g["name"])
-              for v in g.get("hasVariant", []): print("V", json.dumps([v.get("name")[-60:], v.get("color"), v.get("size"), v["offers"]["price"], v["offers"]["availability"][-10:]], ensure_ascii=False))
-              print("PR", re.findall(r'productPrice--(listed|selling)">.*?__value">([\d,]+)<', b, re.S))
-              for m in re.finditer(r'fs-c-variationList__item__title">([^<]*)<|variationName__name">([^<]*)<|(stock--outOfStock)|(addToCart--variation)', b): print("T", m.groups())
-          for u in ("https://www.e-cream.jp/item/4059DEATHVALLEY/", "https://www.e-cream.jp/item/4064USMC/"):
-              b = P.fetch(u)[2]; j = b.find('variation1_item_names'); k = b.rfind("<table", 0, j); print("CR", len(b), j, json.dumps(re.sub(r"\s+", " ", b[k:k+5200]), ensure_ascii=False))
-          b = P.fetch("https://delbombers.ocnk.net/product/3148")[2]; j = b.find('variation_list_item'); print("DB", json.dumps(re.sub(r"\s+", " ", b[j-200:j+3500]), ensure_ascii=False)); j = b.find("19,250"); print("DBP", json.dumps(b[j-500:j+80], ensure_ascii=False))
-          b = P.fetch("https://www.the-track-onlineshop.jp/product/6065")[2]; j = b.find('variation_list_item'); print("TR", json.dumps(re.sub(r"\s+", " ", b[j-200:j+3500]), ensure_ascii=False)); print("TRX", txt(b)[-2500:])
-          for u in ("https://clever-id.com/?pid=190027083", "https://travis.ne.jp/?pid=189531299"):
-              b = P.fetch(u)[2]; r = P.parse_colorme(b); print("CMJ", u, json.dumps(r, ensure_ascii=False))
-              p = json.loads(re.search(r"var Colorme\s*=\s*(\{.*?\});", b, re.S).group(1))["product"]; print("CMP", json.dumps({k: v for k, v in p.items() if k not in ("variants",)}, ensure_ascii=False)[:900]); print("CMV", json.dumps(p.get("variants"), ensure_ascii=False)[:900])
+          for i, it in enumerate(json.load(open("data/products.json"))["items"]):
+              if i >= 1101 or i == 1090:
+                  print("ROW " + json.dumps([i, it["code"], P._check_jp(it), P.check_kr(it)], ensure_ascii=False), flush=True)
+                  b = P.fetch(it["url"])[2]; q = txt(b); print("MAT", i, [q[max(0, m.start() - 20):m.end() + 45] for m in re.finditer(r"素材\s*[：:】]|組成|Material|소재|(?:綿|コットン|COTTON|Cotton)\s*[：:]?\s*\d+", q)][:4], flush=True)
+                  if "e-cream" in it["url"]:
+                      j = b.find("variation1_item_names"); print("CR", json.dumps(re.sub(r"\s+", " ", b[j-600:j+6500]), ensure_ascii=False)[:6000]); k = b.find("hidVariation"); print("CRV", json.dumps(re.sub(r"\s+", " ", b[k-200:k+2500]), ensure_ascii=False))
           PY
