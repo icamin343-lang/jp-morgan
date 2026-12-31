@@ -4457,6 +4457,10 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
   .st-pg .gob .fsd button{font-size:16px;padding-inline:13px}
   .st-pg .gob h1 .ib{white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
 }
+/* 예시 그림 바로 아래의 안내. 실제 사진이 나오거나 사진을 불러오지 못했을 때는 숨긴다 */
+.nph{display:none;margin:12px 0 0;font:400 15px/23px var(--font-system);color:var(--n-2);text-align:center;word-break:keep-all}
+.dimg.exph:not([data-example^="사진을"])~.nph{display:block}
+@media (max-width:760px){.dl-a>.nph{grid-column:1/-1;margin:10px 0 0;font-size:16px;line-height:24px}}
 /* 라쿠텐 제휴 사진과 안내(상품 화면 아래쪽 #rkt). 목록·순위와 상품 화면 맨 위에는 쓰지 않는다 */
 .rkt-c{display:block;width:100%;max-width:320px;aspect-ratio:1;background:#fff;border-radius:16px;box-shadow:inset 0 0 0 1px var(--n-line);padding:12px;box-sizing:border-box}
 .rkt-c a{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:8px}.rkt-c a:focus-visible{outline:3px solid var(--n-ink);outline-offset:3px}

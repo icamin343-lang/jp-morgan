@@ -1990,7 +1990,7 @@ function detail(id){
     : (oneDate ? '<span class="nb">가격 확인일 ' + esc(dt(oneDate)) + '</span>' + (s.jpFrom && (s.krFrom || !s.kr) && daysAgo(oneDate) <= 3 ? ' <span class="ib">(매일 확인)</span>' : '') : '가격 확인일 미기록');
 
   /* 왼쪽(PC) / 맨 위(모바일): 사진·이름 */
-  var dlA = '<div class="panel dl-a"><div class="dimg" data-rk="' + esc(ckey(s)) + '" data-cat="' + esc(s.it || '') + '" style="background:' + tileColor(s.brand) + ';color:' + tileFg(s.brand) + '">' + brandMark(s.brand, Math.round(tileSize(s.brand) * 1.5)) + '<span class="bk">' + esc(s.ko) + '</span><span class="ci">' + iconSvg(s.cat, 26) + '</span></div><button type="button" class="ph-x x-m" data-phx aria-label="사진 크게 보기"></button><div class="ap-p x-m" id="apPrice">' + apPrice(s) + '</div>' +
+  var dlA = '<div class="panel dl-a"><div class="dimg" data-rk="' + esc(ckey(s)) + '" data-cat="' + esc(s.it || '') + '" style="background:' + tileColor(s.brand) + ';color:' + tileFg(s.brand) + '">' + brandMark(s.brand, Math.round(tileSize(s.brand) * 1.5)) + '<span class="bk">' + esc(s.ko) + '</span><span class="ci">' + iconSvg(s.cat, 26) + '</span></div><button type="button" class="ph-x x-m" data-phx aria-label="사진 크게 보기"></button><div class="ap-p x-m" id="apPrice">' + apPrice(s) + '</div><p class="nph">' + (s.rkt ? NPH_R : NPH) + '</p>' +
     '<div class="ap-result x-m"><div id="apAns">' + apAns(s) + '</div><div id="apWarn">' + apWarn(s, pm, c1) + '</div></div>' +
     (s.code ? '<div class="item-ask x-m" style="grid-column:1/-1">' + (codeOf(s) ? '<span>품번 ' + esc(codeOf(s).toUpperCase()) + '</span>' : '') + '<a href="#jpAsk" data-jump="jpAsk">일본어로 재고 묻기</a></div>' : '') +
     '<div class="dbrand"><a class="dsrc" target="_blank" rel="noopener" hidden></a><a class="meta dbrand-link" href="' + brandHref(s.brand) + '" data-brandgo="' + esc(s.brand) + '">' + esc(s.brandLine) + '</a></div>' +
@@ -4152,12 +4152,13 @@ function clearPhoto(el){ Array.prototype.slice.call(el.children).forEach(functio
 /* 라쿠텐 제휴 사진(12/30). 라쿠텐 링크 작성 화면이 준 HTML 코드(products.json 의 rkt.code)를 한 글자도 바꾸지 않고 그대로 넣는다.
    규칙: 코드에서 주소만 꺼내 쓰거나 태그·속성을 고치지 않는다. 사진을 자르거나 위에 글자를 얹지 않는다. 누르면 라쿠텐으로 가야 하므로,
    누르면 우리 상품 화면이 열리는 목록·순위와 공유 이미지에는 쓰지 않고 상품 화면 아래쪽에만 둔다 */
+var NPH = '<span class="ib">사진을 아직 못 구했습니다.</span> <span class="ib">죄송합니다.</span>', NPH_R = '<span class="ib">실제 사진은</span> <span class="ib">화면 아래쪽에 있습니다.</span>';
 function rktSection(d){
   return '<section class="blk rkt-b" id="rkt"><h2>라쿠텐에서 실제 사진 보기</h2><div class="rkt-r"><span class="rkt-c" role="group" aria-label="' + esc(d.ko + ' ' + itemTitle(d)) + ' 사진. 누르면 라쿠텐 이치바가 새 창으로 열려요(제휴 링크)">' + d.rkt.code + '</span>' +
     '<div class="rkt"><p><b><span class="ib">사진을 누르면</span> <span class="ib">라쿠텐 이치바의</span> <span class="ib">이 상품 페이지로 가요.</span></b></p><p>사진: 라쿠텐 이치바 · ' + esc(d.rkt.shop) + (d.rkt.note ? ' <span class="ib">(' + esc(d.rkt.note) + ')</span>' : '') + '</p><p><b>제휴 링크 안내</b> <span class="ib">이 링크로 구매하시면</span> <span class="ib">키라키라가 수수료를</span> <span class="ib">받을 수 있어요.</span></p></div></div></section>';
 }
 /* 라쿠텐 사진이 뜨지 않으면 빈 칸을 남기지 않는다 */
-app.addEventListener('error', function(e){ var b = e.target && e.target.closest && e.target.closest('.rkt-b'); if (b) b.hidden = true; }, true);
+app.addEventListener('error', function(e){ var b = e.target && e.target.closest && e.target.closest('.rkt-b'), n = b && app.querySelector('.nph'); if (b) b.hidden = true; if (n) n.innerHTML = NPH; }, true);
 /* 캐시에 이미 들어 있는 사진과 나중에 도착하는 사진에 똑같이 적용한다. */
 function watchPhoto(box, img, fail){
   var wait = document.createElement('span'), ended = false;
