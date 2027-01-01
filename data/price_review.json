@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "items": [
   {
    "i": 204,
@@ -254,6 +254,12 @@
    "reason": "한국 페이지 읽기 실패 (HTTP 404)"
   },
   {
+   "i": 331,
+   "item": "GRAPHPAPER Cotton Double Serge Two Tuck Pants",
+   "side": "jp",
+   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
+  },
+  {
    "i": 385,
    "item": "CIOTA Chino Cloth Cap",
    "side": "jp",
@@ -378,12 +384,6 @@
    "item": "AURALEE CASHMERE MOLESKIN ZIP BLOUSON",
    "side": "kr",
    "reason": "한국 페이지 읽기 실패 (HTTP 404)"
-  },
-  {
-   "i": 437,
-   "item": "AURALEE WOOL CASHMERE CORDUROY 5P PANTS",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (HTTP 404)"
   },
   {
    "i": 439,
