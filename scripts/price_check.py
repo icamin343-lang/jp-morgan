@@ -73,7 +73,8 @@ JP_NANAMICA = "www.nanamica.com"
 JP_MCCOYS = "therealmccoys.jp"
 JP_SE7EN = "se7en.jp"
 JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같은 EC-CUBE (12/30)
-JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com", "www.realdeal-rd.jp", "www.harlem-store.jp", "clever-id.com", "travis.ne.jp", "ragtime.shop-pro.jp", "manufactures-company.com", "ote-shibata.shop-pro.jp"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
+JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com", "www.realdeal-rd.jp", "www.harlem-store.jp", "clever-id.com", "travis.ne.jp", "ragtime.shop-pro.jp", "manufactures-company.com", "ote-shibata.shop-pro.jp",
+              "clothes-tile.com", "store.silver-and-gold.com"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
 JP_AMEBON = "www.amebon.com"           # 아메리카본: 품절 옵션은 「…は売り切れました」, 살 수 있는 옵션은 선택 목록에 나온다(12/31)
 JP_MILWAUKEE = "www.mil-mil.net"       # 밀워키(요코하마): 색×사이즈 표에 ○×로 적는다(12/31)
 JP_JETRUG = "permred66.ocnk.net"       # 제트러그: 사이즈마다 남은 수나 ×를 적는다(12/31)
@@ -83,8 +84,8 @@ JP_JEANSST = "jeans-station.com"       # 진즈스테이션: JSON-LD(ProductGrou
 JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
 JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
 JP_XAAS = {"www.realmoon.co.jp", "pants-shop-avenue.com", "www.e-cream.jp"}  # 같은 매장 프로그램. 크림만 재고 표가 있고, 나머지는 가격만 읽는다(12/31)
-JP_MAKESHOP = {"www.montara-wh.com"}   # 메이크숍 매장: 색·사이즈별 줄에 장바구니나 재입고 버튼이 있다
-JP_LD = {"www.deluxeware.net", "www.topjimmy.jp"}  # 디럭스웨어·톱지미(같은 매장 프로그램): 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
+JP_MAKESHOP = {"www.montara-wh.com", "woodyhouse.shop", "www.bluebeat.shop"}   # 메이크숍 매장: 색·사이즈별 줄에 장바구니나 재입고 버튼이 있다
+JP_LD = {"www.deluxeware.net", "www.topjimmy.jp", "www.bigamericanshop.com"}  # 디럭스웨어·톱지미(같은 매장 프로그램): 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
 JP_JACKMAN = "www.jackman.jp"          # 잭맨: 상품 페이지에 색 목록과 색마다의 사이즈 표(○△×)가 있다
 # 맥코이 서버는 보안 인증서의 중간 단계 파일을 빠뜨리고 보낸다(12/30). 확인을 끄지 않고, 발급 기관(Let's Encrypt)이 공개한 중간 인증서를 더해 끝까지 검증한다.
 # 2028-09-02 에 끝나므로 그전에 https://letsencrypt.org/certificates/ 에서 새로 받는다.
@@ -467,7 +468,9 @@ def parse_colorme(body: str) -> dict:
         label = re.sub(r"^((?:X{0,3}[SL]|M)サイズ)\s+[^/]*\d(?:cm)? / (.+)$", r"\2 / \1", label)  # 트래비스: 「Sサイズ 身幅約57cm… / 色」
         n = v.get("stock_num")
         # 프레즈노는 품절 사이즈 이름 끝에 ×를 붙이고 「Mサイズ」처럼 적는다
-        gone = bool(re.search(r"\s*[×✕]$", label))
+        label = re.sub(r"\s*／\s*|(?<=[A-Z]) - (?=\d\()", " / ", label)  # 클로즈 타일 「KHAKI／0」, 실버 앤 골드 「A.GRN - 3(L)」
+        gone = bool(re.search(r"\s*[×✕]$|完売", label))
+        label = re.sub(r"【完売】", "", label)
         label = re.sub(r"\s*[×✕]$", "", label).replace("サイズ", "").strip()
         label = re.sub(r"(?<=\b\d\d)in$", "", label)  # 라그타임: 「32in」
         stock.append({"s": _ko_label(label) or "One Size", "ok": not gone and (n is None or n > 0)})
@@ -506,8 +509,12 @@ def parse_makeshop(body: str, code: str) -> dict:
         names = [" ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", x)).split()) for x in re.findall(r'<td[^>]*class="sku-option-name"[^>]*>(.*?)</td>', row, re.S)]
         if names:
             stock.append({"s": _ko_label(" / ".join(n for n in names if n)), "ok": "add-cart-btn" in row and "restock-btn" not in row})
+        cell = re.search(r'<td[^>]*class="sku-name"[^>]*>(.*?)(?:<div|</td>)', row, re.S)  # 블루비트: 「SKYBLUE(スカイブルー) x 00」
+        if cell:
+            stock.append({"s": _ko_label(" / ".join(htmlmod.unescape(cell.group(1)).replace("\u3000", " ").split()).replace(" / x / ", "\0").replace(" / ", " ").replace("\0", " / ")),
+                          "ok": "item-sku-cart-entry-url" in row})
     old = re.search(r'class="sale-text">\s*<span class="original">\s*￥([\d,]+)', body)
-    now = re.search(r'class="sale-price">\s*￥\s*(?:<[^>]+>\s*)*([\d,]+)', body) if old else re.search(r"￥\s*(?:<[^>]+>\s*)*([\d,]+)\s*(?:<[^>]+>\s*)*（税込）", body)
+    now = re.search(r'class="sale-price">\s*￥\s*(?:<[^>]+>\s*)*([\d,]+)', body) if old else re.search(r"￥\s*(?:<[^>]+>\s*)*([\d,]+)\s*(?:<[^>]+>\s*)*（?税込", body)
     price = _num(now.group(1)) if now else 0
     out = _with_stock(price, stock)
     if old and price and _num(old.group(1)) > price:
@@ -692,6 +699,7 @@ def parse_ld_group(body: str, code: str) -> dict:
         if not size:
             size = str(v.get("name") or "").replace(str(g["name"]), "", 1).strip()
             size = size.removesuffix(color).strip() if color else size
+        size = re.sub(r"^.*?(\S+)\([A-Z]+\)-size$", r"\1", size)  # 빅 아메리칸 숍: 「GREEN 0(XS)-size」
         prices.append(_num(str(o.get("price") or "")))
         stock.append({"s": " / ".join(x for x in (color, "One Size" if size in ("", "-") else size) if x), "ok": "InStock" in str(o.get("availability") or "")})
     return _with_stock(max(prices, default=0), stock)
