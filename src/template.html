@@ -4527,6 +4527,50 @@ html body .dec .dec-h em{display:inline-block;min-width:max-content;white-space:
 :root:root body :is(.more,.morebtn,.sw-more,.si-ask,.back,.copybtn,.favbtn,.sharebtn,.telbtn,.bp-cbtn:not(.on),.rk-fbtn:not(.on):not(.open),.jm-ch,.rp-link,.st-go,.szg-link,.rv-retry,.pwa-link,.sy button,.sb-a,.kr2 a,.loginbtn,.nf-acts a:not(.pri),.gbt a:not(.go),.gbt button,.mapbox .mf a,.mapbox .mf button,.srf-reset):hover{background:var(--ds-surface-h)!important}
 :root:root body :is(.ak,.tps-a .tps-2,.dcta>a,.rv-cancel,.gbt .go,.me-btn.sec):hover{background:#FDF3F4!important}
 }
+/* ==== 2027-01-01 디자인 시스템 2단계: 입력 칸 · 선택 버튼 · 알림창 ====
+   입력 칸 = 흰 바탕, #636366 테두리 1px, 모서리 12, 누르면 빨간 테두리 2px. 체크 = 20px 네모, 고르면 빨강. 하나만 고르는 칸 = 동그라미.
+   알림창 = #F3F3F5 바탕, 모서리 20, 「취소」는 테두리 버튼·「저장」은 빨강으로 나란히. 글자 크기는 지금 기준(입력 16px 이상)을 지킨다 */
+:root{--ds-line:#636366}
+:root:root body :is(.msearch label,.st-q,.trip,.rp-box input[type=text],.rp-box input[type=number],.rp-box input[type=url],.rp-box textarea,.rv-form input:not([type=radio]):not([type=checkbox]),.rv-form select,.rv-form textarea,.pf input[type=text],.lnw-g select,.lnw-g textarea,.lnw-g input:not([type=radio])){border:1px solid var(--ds-line)!important;border-radius:var(--ds-r)!important;background-color:#fff!important;box-shadow:none;outline:0;transition:border-color .15s,box-shadow .15s}
+:root:root body :is(.rp-box,.rv-form,.pf,.lnw-g) :is(input[type=text],input[type=number],input[type=url],input[type=date],input[type=month],input:not([type]),select){min-height:48px}
+:root:root body :is(.msearch label,.st-q,.trip):focus-within,:root:root body :is(.rp-box,.rv-form,.pf,.lnw-g) :is(input:not([type=radio]):not([type=checkbox]),select,textarea):focus{border-color:var(--ds-action)!important;box-shadow:inset 0 0 0 1px var(--ds-action)!important;outline:0!important}
+:root:root body .hz-hero.hz-hero .hz-search.hz-search{border:1px solid var(--ds-line)!important;border-radius:16px!important;box-shadow:none!important}
+:root:root body .hz-hero.hz-hero .hz-search.hz-search:focus-within{border-color:var(--ds-action)!important;box-shadow:inset 0 0 0 1px var(--ds-action)!important}
+:root:root body :is(input,textarea)::placeholder{color:var(--ds-line);opacity:1}
+/* 체크 상자 */
+:root:root body :is(.chk-box,.srf-cbox){width:20px;height:20px;margin-top:1px;border:2px solid var(--ds-line)!important;border-radius:5px!important;background:#fff!important}
+:root:root body input:checked+:is(.chk-box,.srf-cbox){background:var(--ds-action)!important;border-color:var(--ds-action)!important;color:#fff!important}
+:root:root body input[type=checkbox],:root:root body input[type=radio]{accent-color:var(--ds-action)}
+:root:root body input:focus-visible+:is(.chk-box,.srf-cbox){outline:2px solid var(--ds-action);outline-offset:2px}
+/* 하나만 고르는 칸: 동그라미로 고른 것을 보인다 */
+:root:root body :is(.rp-kinds,.seg4,.lnw-seg) span{display:flex;align-items:center;justify-content:flex-start;gap:8px;min-height:48px;box-sizing:border-box;padding:8px 12px;border:1px solid var(--n-lt);border-radius:var(--ds-r);background:#fff;color:var(--n-ink);text-align:left;line-height:1.35}
+:root:root body :is(.rp-kinds,.seg4,.lnw-seg) span::before{content:"";flex:none;box-sizing:border-box;width:20px;height:20px;border:2px solid var(--ds-line);border-radius:50%;background:#fff}
+:root:root body :is(.rp-kinds,.seg4,.lnw-seg) input:checked+span{background:#fff;border-color:var(--ds-action);color:var(--n-ink)}
+:root:root body :is(.rp-kinds,.seg4,.lnw-seg) input:checked+span::before{border-color:var(--ds-action);background:radial-gradient(circle,var(--ds-action) 0 4.5px,#fff 5.2px)}
+:root:root body :is(.rp-kinds,.seg4,.lnw-seg) input:focus-visible+span{outline:2px solid var(--ds-action);outline-offset:2px}
+@media(max-width:480px){:root:root body .seg4{grid-template-columns:repeat(2,1fr)}}
+/* 알림창 */
+:root:root body :is(.pf,.pt-c){border-radius:20px!important;background:var(--ds-surface)!important}
+:root:root body .pf .pf-top h2,:root:root body .pt-c h2{font-size:20px;line-height:29px;font-weight:700;letter-spacing:-.02em}
+:root:root body :is(.pf-now,.hi-what){background:#fff!important}
+:root:root body .pf-x:hover{background:var(--ds-surface-h)}
+:root:root body .pf-a{grid-template-columns:1fr 1fr;gap:12px}
+:root:root body .pf-a:is(.one,.pwa-guide *),:root:root body .pf-a:not(:has(button:not([hidden])~button:not([hidden]))){grid-template-columns:1fr}
+:root:root body .pf-a button:not(.ok){background:#fff!important;color:var(--ds-action)!important;border:1px solid var(--ds-action)!important;font-weight:700!important}
+:root:root body .pt-ok{border-radius:var(--ds-r)!important;background:var(--ds-action)!important;font-weight:700}
+:root:root body .hi .pf-a{background:var(--ds-surface)}
+:root:root body .hi .pf-a::before{background:linear-gradient(rgba(243,243,245,0),#F3F3F5)}
+:root:root body .hello>img{mix-blend-mode:multiply}
+@media(hover:hover){:root:root body .pf-a button:not(.ok):hover{background:#FDF3F4!important}:root:root body .pt-ok:hover{background:var(--ds-action-h)!important}}
+/* 큰 그림 칸의 예시 그림: 잘리지 않게 전체를 보이고, 아래 설명 글자와 겹치지 않게 자리를 비운다 */
+:root:root body .hz-ph.exph{box-sizing:border-box;padding:14px 16px 34px;background-color:#fff!important;background-size:contain!important;background-position:center!important;background-repeat:no-repeat!important;background-origin:content-box!important}
+/* 후기·매장 글 양식 */
+:root:root body .lnw-b :is(.lnw-go,.lnw-no){flex:1 1 0;padding:0 16px;font-size:16px}
+:root:root body .lnw-b .lnw-go{background:var(--ds-action)!important;color:#fff!important;font-weight:700}
+:root:root body .lnw-b .lnw-no{background:#fff!important;color:var(--ds-action)!important;border:1px solid var(--ds-action)!important;font-weight:700}
+:root:root body .rv-form .ck input{-webkit-appearance:none;appearance:none;flex:none;box-sizing:border-box;width:20px;height:20px;margin:1px 0 0;border:2px solid var(--ds-line);border-radius:5px;background:#fff center/14px no-repeat;cursor:pointer}
+:root:root body .rv-form .ck input:checked{border-color:var(--ds-action);background-color:var(--ds-action);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E")}
+:root:root body .rv-form .ck input:focus-visible{outline:2px solid var(--ds-action);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -8378,7 +8422,7 @@ function nwForm(kind, p){
     h += '<div class="lnw-g"><label for="nwSz">남아 있던 사이즈 (선택)</label><input id="nwSz" name="sizes" maxlength="40" placeholder="예: M, L"></div>';
   }
   h += '<div class="lnw-g"><label for="nwTx">' + (kind === 'seen' ? '한마디 (선택)' : kind === 'ask' ? '무엇이 궁금한가요?' : '답글') + '</label><textarea id="nwTx" name="body" rows="3" maxlength="300" placeholder="' + (kind === 'seen' ? '예: 입어 볼 수 있었고 면세도 됐어요' : kind === 'ask' ? '예: 평소 32 입는데 몇 사이즈가 맞을까요?' : '아는 만큼 알려 주세요') + '"></textarea></div>';
-  return h + '<p class="lnw-n">누구나 볼 수 있어요. 연락처, 링크, 대리구매·거래 글은 올릴 수 없어요.</p><p class="k-err" id="nwErr" role="alert"></p><div class="lnw-b"><button type="submit" class="lnw-go">올리기</button><button type="button" class="lnw-no" data-nw="x">취소</button></div></form>';
+  return h + '<p class="lnw-n">누구나 볼 수 있어요. 연락처, 링크, 대리구매·거래 글은 올릴 수 없어요.</p><p class="k-err" id="nwErr" role="alert"></p><div class="lnw-b"><button type="button" class="lnw-no" data-nw="x">취소</button><button type="submit" class="lnw-go">올리기</button></div></form>';
 }
 function nwHtml(s){
   var T = NW.list.filter(function(r){ return !r.parent; }), V = NW.all ? T : T.slice(0, 5), lg = RV.db && RV.uid ? '' : ' data-login="1"', h = '';

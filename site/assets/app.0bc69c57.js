@@ -3826,7 +3826,7 @@ function nwForm(kind, p){
     h += '<div class="lnw-g"><label for="nwSz">남아 있던 사이즈 (선택)</label><input id="nwSz" name="sizes" maxlength="40" placeholder="예: M, L"></div>';
   }
   h += '<div class="lnw-g"><label for="nwTx">' + (kind === 'seen' ? '한마디 (선택)' : kind === 'ask' ? '무엇이 궁금한가요?' : '답글') + '</label><textarea id="nwTx" name="body" rows="3" maxlength="300" placeholder="' + (kind === 'seen' ? '예: 입어 볼 수 있었고 면세도 됐어요' : kind === 'ask' ? '예: 평소 32 입는데 몇 사이즈가 맞을까요?' : '아는 만큼 알려 주세요') + '"></textarea></div>';
-  return h + '<p class="lnw-n">누구나 볼 수 있어요. 연락처, 링크, 대리구매·거래 글은 올릴 수 없어요.</p><p class="k-err" id="nwErr" role="alert"></p><div class="lnw-b"><button type="submit" class="lnw-go">올리기</button><button type="button" class="lnw-no" data-nw="x">취소</button></div></form>';
+  return h + '<p class="lnw-n">누구나 볼 수 있어요. 연락처, 링크, 대리구매·거래 글은 올릴 수 없어요.</p><p class="k-err" id="nwErr" role="alert"></p><div class="lnw-b"><button type="button" class="lnw-no" data-nw="x">취소</button><button type="submit" class="lnw-go">올리기</button></div></form>';
 }
 function nwHtml(s){
   var T = NW.list.filter(function(r){ return !r.parent; }), V = NW.all ? T : T.slice(0, 5), lg = RV.db && RV.uid ? '' : ' data-login="1"', h = '';
