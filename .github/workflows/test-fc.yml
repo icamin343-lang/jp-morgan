@@ -20,11 +20,7 @@ jobs:
           for x in I[1137:]:
               print("RJ", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False))
               print("RK", x["code"], x["kr"], json.dumps(P.check_kr(x), ensure_ascii=False)[:300])
-              u = x["url"] + (".js" if "rodeobros" in x["url"] else "")
-              t = P._page_text(P.fetch(u)[2])
-              if "rodeobros" in u: t = P._page_text(json.loads(P.fetch(u)[2])["description"])
-              for m in list(re.finditer(r"素材|Material|コットン ?1?\d\d?％|COTTON|綿 ?\d|%|％", t))[:6]: print("MT", x["code"], t[max(0, m.start()-50):m.start()+70])
           for x in I[:1137]:
-              if "ocnk.net" in (x.get("url") or "") or "the-track" in (x.get("url") or "") or "se7en" in (x.get("url") or ""):
-                  print("OLD", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)[:200])
+              if (x.get("url") or "").split("/")[2:3] and x["url"].split("/")[2] in P.JP_COLORME:
+                  print("OLD", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)[:260])
           PY

@@ -391,7 +391,7 @@ def parse_se7en(body: str, item: dict) -> dict:
     m = re.search(r"<title>([^<]*)", body)
     if not m or norm(item["brand"]) not in norm(htmlmod.unescape(m.group(1))):
         return {"error": "일본 페이지의 브랜드가 우리 상품과 다름"}
-    m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body) or re.search(r'class="ec-price__price[^"]*">\s*￥([\d,]+)', body)
+    m = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body) or re.search(r'class="(?:[^"]* )?ec-price__price[^"]*">\s*￥([\d,]+)', body)
     if not m or not _num(m.group(1)):
         return {"error": "일본 가격을 찾지 못함"}
     out: dict = {"price": _num(m.group(1))}
@@ -469,6 +469,7 @@ def parse_colorme(body: str) -> dict:
         # 프레즈노는 품절 사이즈 이름 끝에 ×를 붙이고 「Mサイズ」처럼 적는다
         gone = bool(re.search(r"\s*[×✕]$", label))
         label = re.sub(r"\s*[×✕]$", "", label).replace("サイズ", "").strip()
+        label = re.sub(r"(?<=\b\d\d)in$", "", label)  # 라그타임: 「32in」
         stock.append({"s": _ko_label(label) or "One Size", "ok": not gone and (n is None or n > 0)})
     if not stock:
         n = p.get("stock_num")
