@@ -1,0 +1,32 @@
+name: 매장 주소 위치 시험 (읽기만)
+on:
+  push:
+    branches: [chore/geo-test-0101]
+    paths: [.github/workflows/test-geo.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, time, urllib.parse, urllib.request
+          d = json.load(open("data/stores.json"))
+          seen = {}
+          for g in ("stores", "shops"):
+              for k, v in d[g].items():
+                  for x in (v if isinstance(v, list) else [v]):
+                      if isinstance(x, dict) and x.get("address"): seen.setdefault(x["address"], (x.get("name"), x.get("zone")))
+          for a, (n, z) in seen.items():
+              u = "https://msearch.gsi.go.jp/address-search/AddressSearch?q=" + urllib.parse.quote(a)
+              try:
+                  r = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "kirakira-jp.shop store map (one-time)"}), timeout=20))
+                  b = r[0] if r else None
+                  print("GEO", json.dumps([n, z, a, b and b["geometry"]["coordinates"], b and b["properties"]["title"], len(r)], ensure_ascii=False))
+              except Exception as e:
+                  print("GEO", json.dumps([n, z, a, None, str(e)[:60], 0], ensure_ascii=False))
+              time.sleep(1)
+          PY
