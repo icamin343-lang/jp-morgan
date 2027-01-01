@@ -50,17 +50,17 @@ KST = dt.timezone(dt.timedelta(hours=9))
 JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp",
             "southstore-online.com", "onlinestore.nepenthes.co.jp",
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp",
-            "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "pherrows.tokyo",
+            "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
             "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com"}
 # 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
-JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com", "pherrows.tokyo",
+JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
                     "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com"}
 # 화면 가격에 소비세가 빠져 있고, 일본 안에서 사면 결제할 때 10%를 더하는 매장(12/31 매장 안내문으로 확인)
 JP_TAX_ADD = {"klaxon-store.com"}
 # 옵션이 「L / 119ブラック」, 「119) BLACK / L(40)」처럼 적힌 매장. 「블랙 / L」 모양으로 맞춘다(12/31)
 JP_TIDY = {"earthmarket-online.com", "klaxon-store.com"}
 # 팔지 않는 색 하나에만 예전 가격이 남아 최저가가 틀리게 나오는 매장. 가장 많은 옵션에 붙은 가격을 쓴다(12/30 확인)
-JP_COMMON_PRICE_HOSTS = {"pherrows.tokyo"}
+JP_COMMON_PRICE_HOSTS: set[str] = set()  # 페로우즈 공식몰에 썼다(1/1 부터 읽지 않음)
 # 나라에 따라 해외용 매장(원화 등)으로 넘길 수 있는 공식몰. 넘어가면 값을 읽지 않는다(12/27 확인)
 JP_GEO_HOSTS = {"graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp"}
 # 일본: 상품 페이지의 가격 메타 태그를 읽는 매장(도요 공식몰). 재고는 상품 페이지의 색×사이즈 표에서 읽는다(parse_toyo_stock)
@@ -93,7 +93,8 @@ EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 
             "trophy-general-store.myshopify.com": "약관상 수집 금지", "remiinc.net": "약관상 상업적 이용 금지", "barns.jp": "약관상 상업적 이용 금지",
             "haku-clothing.com": "약관상 상업적 이용 금지",
             # 12/31 운영자 요청으로 멈춤. 매장이 허락하기 전에는 다시 넣지 않는다
-            "store.anatomica.jp": "약관상 상업적 이용 금지", "postoveralls.com": "약관상 상업적 이용 금지", "www.rototo.jp": "약관상 상업적 이용 금지"}
+            "store.anatomica.jp": "약관상 상업적 이용 금지", "postoveralls.com": "약관상 상업적 이용 금지", "www.rototo.jp": "약관상 상업적 이용 금지",
+            "pherrows.tokyo": "약관상 상업적 이용 금지"}  # 페로우즈는 1/1
 
 _last_hit: dict[str, float] = {}
 
