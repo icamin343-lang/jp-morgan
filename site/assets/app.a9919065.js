@@ -46,7 +46,7 @@ function pwaGuide(){
   ] : [
     'Chrome이나 Edge에서 키라키라를 열어요.',
     '주소창의 <b>설치 아이콘</b>이 보이면 누르고 <b>설치</b>를 선택해요.',
-    '휴대폰에 추가하려면 휴대폰에서 키라키라를 열고 <b>내 쇼핑</b>에서 다시 확인해 주세요.'
+    '휴대폰에 추가하려면 휴대폰에서 키라키라를 열고 <b>내 여행</b>에서 다시 확인해 주세요.'
   ];
   var d = document.createElement('dialog');
   d.className = 'pf pwa-guide'; d.id = 'pwaGuide'; d.setAttribute('aria-labelledby','pwaTitle');
@@ -56,7 +56,7 @@ function pwaGuide(){
     (embedded ? '<p>지금은 앱 안에서 보고 있어요. 앱 메뉴에서 <b>외부 브라우저로 열기</b>를 먼저 선택해 주세요.</p>' : '') +
     '<ol class="hi-how">' + steps.map(function(t,i){return '<li><i aria-hidden="true">' + (i+1) + '</i><div>' + t + '</div></li>';}).join('') + '</ol>' +
     (ios ? '<p class="pwa-note">‘홈 화면에 추가’가 없다면 공유 목록 맨 아래 ‘동작 편집’을 확인해 주세요.</p>' : '') +
-    '<p class="pwa-note">브라우저에만 저장한 ' + (innerWidth <= 760 ? '내 쇼핑은' : '쇼핑 리스트는') + ' 앱에서 보이지 않을 수 있어요.</p>' +
+    '<p class="pwa-note">브라우저에만 저장한 ' + '내 여행 목록은 앱에서 보이지 않을 수 있어요.</p>' +
     '<p class="pwa-note" role="status"></p><div class="pf-a"><button type="button" class="ok" data-install hidden>키라키라 설치</button><button type="button" data-close>닫기</button></div>';
   d.querySelector('.pf-x').onclick = d.querySelector('[data-close]').onclick = function(){ d.close(); };
   d.querySelector('[data-install]').onclick = async function(){
@@ -1032,7 +1032,7 @@ function cardBrandItem(d, note, pick){
       (d.jp ? '<div class="row r-sv"><span class="rl" style="font-weight:600"><span class="rl-pc">' + jpcLabel(d) + '</span><span class="rl-mb">일본가' + (jpSub ? '<small class="rl-src">' + esc(jpSub) + '</small>' : '') + '</span></span><strong class="rv-p" style="font-weight:600">' + fmt(d.jp) + '원</strong></div>' : '') +
       '</div>';
   }
-  var cbtn = d.yen && pick !== true ? '<button type="button" class="bp-cbtn' + (inC ? ' on' : '') + '" data-cart="' + d.id + '">' + (inC ? '✓ 쇼핑 리스트 담김' : '+ 쇼핑 리스트') + '</button>' : '';
+  var cbtn = d.yen && pick !== true ? '<button type="button" class="bp-cbtn' + (inC ? ' on' : '') + '" data-cart="' + d.id + '">' + (inC ? '✓ 내 여행에 담김' : '+ 내 여행에 담기') + '</button>' : '';
   return '<div class="bp-cell"><a class="card' + (soldOut(d) ? ' so' : '') + '" href="' + itemHref(d.id) + '" data-item="' + d.id + '"><div class="thumb"' + (d.pf ? ' data-edge="1"' : '') + ' data-rk="' + esc(ckey(d)) + '" data-cat="' + esc(d.it || '') + '" style="background:' + tileColor(d.brand) + ';color:' + tileFg(d.brand) + '">' + favTag(d) + brandMark(d.brand, Math.round(tileSize(d.brand))) + '<span class="bk">' + esc(d.ko) + '</span><span class="ci">' + iconSvg(d.cat, 20) + '</span></div><div class="cb"><span class="cbn">' + esc(d.ko) + '</span><span class="nm">' + itemNameHtml(d) + '</span>' + itemBadgesHtml(d, pick) + body + '</div></a>' + (typeof note === 'string' ? note : '') + cbtn + '</div>';
 }
 function brandIntroHtml(b){
@@ -1501,7 +1501,7 @@ function tripStart(){
 function tripPage(){
   var L = FAV.map(function(k){ return ALL.filter(function(d){ return ckey(d) === k; })[0]; }).filter(Boolean);
   var none = tripNone(), cn = cartSummary().its.length;
-  var h = '<div class="wrap trippg' + (none ? ' tp0' : '') + '">' + (none ? '' : '<div class="x-m" id="tpAns">' + tripAns() + '</div>') + '<div class="pg-h' + (none ? '' : ' x-p') + '"><div class="pg-t">' + (none ? '<h1><span class="x-p">내 여행</span><span class="x-m">내 쇼핑</span></h1><p class="pg-d x-m">상품 옆 <b>+</b>를 눌러 담아 보세요.<br>예상 지출과 들를 매장을 알려 드려요.</p>' : '<h1>내 여행</h1>') + '<p class="pg-d x-p">담아 둔 상품의 예상 지출과 <span class="ib">여행 준비를 한곳에서 관리하세요.</span></p></div><div class="tp-act"><button type="button" class="pwa-link" data-pwa hidden>홈 화면에 추가</button><button type="button" class="tp-share" id="tpShare" data-sharecart="1"' + (cartSummary().its.length ? '' : ' hidden') + '>리스트 공유 ↗</button></div></div>';
+  var h = '<div class="wrap trippg' + (none ? ' tp0' : '') + '">' + (none ? '' : '<div class="x-m" id="tpAns">' + tripAns() + '</div>') + '<div class="pg-h' + (none ? '' : ' x-p') + '"><div class="pg-t">' + (none ? '<h1>내 여행</h1><p class="pg-d x-m">상품 옆 <b>+</b>를 눌러 담아 보세요.<br>예상 지출과 들를 매장을 알려 드려요.</p>' : '<h1>내 여행</h1>') + '<p class="pg-d x-p">담아 둔 상품의 예상 지출과 <span class="ib">여행 준비를 한곳에서 관리하세요.</span></p></div><div class="tp-act"><button type="button" class="pwa-link" data-pwa hidden>홈 화면에 추가</button><button type="button" class="tp-share" id="tpShare" data-sharecart="1"' + (cartSummary().its.length ? '' : ' hidden') + '>리스트 공유 ↗</button></div></div>';
   h += '<div id="tripSum">' + tripSumInner() + '</div>' + '<div class="tp-g"><div class="tp-m">';
   if (none) h += tripStart(); else {
   h += '<section class="tp-sec" id="tpCart"><div id="homeCartBox">' + homeCartInner() + '</div></section>';
@@ -1527,7 +1527,7 @@ function tripAns(){
   var amount = function(k,v){return '<p class="amount">' + k + '<b>' + fmt(v) + '원</b></p>';};
   var tax = c.noUsd ? '입국 세금 계산 불가' : c.over ? '예상 입국 세금 ' + fmt(c.self) + '원' : '입국 면세 한도 이내';
   var gain = !s.nKr ? '한국 가격 비교 불가' : '한국보다 ' + ib(fmt(Math.abs(s.real)) + (s.real < 0 ? '원 더 비싸요' : '원 절약')) + (n !== s.nKr ? ' (' + s.nKr + '개 기준)' : '');
-  return '<div class="plan"><h1>내 쇼핑<span role="status">구매 완료 ' + done + ' / ' + n + '</span></h1>' +
+  return '<div class="plan"><h1>내 여행<span role="status">구매 완료 ' + done + ' / ' + n + '</span></h1>' +
     '<div class="budget">전체 예상 지출<strong>' + fmt(total) + '원</strong><div class="gain">' + gain + '</div>' +
     '<details id="taxPlan"><summary>' + tax + '</summary>' +
     amount('일본 구매 예상액',c.total) + (s.fee ? amount('카드 수수료',s.fee) : '') +
@@ -2023,15 +2023,15 @@ function detail(id){
   if (s.note) dp += noteBox('info', '가격 안내', esc(s.note));
   if (s.rare) dp += noteBox('info', '한정판', esc(s.rare));
   if (c1 && c1.noUsd) {
-    dp += '<div class="cus"><div class="ct"><span class="tag">달러 환율 확인 불가</span><b>달러 환율을 불러오지 못해 입국 관세($800 한도) 계산을 잠시 중단했어요</b></div><p class="ch">잠시 후 새로고침하거나 관세청 예상세액 조회에서 확인해 주세요.</p><button type="button" class="addc' + (inC ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC ? '✓ 쇼핑 리스트에 담김 (빼기)' : '+ 쇼핑 리스트에 담기') + '</button></div>';
+    dp += '<div class="cus"><div class="ct"><span class="tag">달러 환율 확인 불가</span><b>달러 환율을 불러오지 못해 입국 관세($800 한도) 계산을 잠시 중단했어요</b></div><p class="ch">잠시 후 새로고침하거나 관세청 예상세액 조회에서 확인해 주세요.</p><button type="button" class="addc' + (inC ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC ? '✓ 내 여행에 담김 (빼기)' : '+ 내 여행에 담기') + '</button></div>';
   } else if (c1 && c1.over) {
     dp += '<div class="cus over"><div class="ct"><span class="tag">면세 한도 초과</span><b>이 상품 하나만으로 <span class="nb">입국 면세 한도($800)를 넘어요</span></b></div>' +
       '<div class="row"><span>예상 세금 (자진신고 30% 감면)</span><span>' + fmt(c1.self) + '원</span></div>' +
       '<div class="row"><span>신고 안 하다 적발되면</span><span>' + fmt(c1.caught) + '원</span></div>' +
       (s.both ? '<div class="row tot"><span>관세 포함 가격 차이</span><span id="dReal">' + realInner(s) + '</span></div>' : '') +
-      '<button type="button" class="addc' + (inC ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC ? '✓ 쇼핑 리스트에 담김 (빼기)' : '+ 쇼핑 리스트에 담기') + '</button></div>';
+      '<button type="button" class="addc' + (inC ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC ? '✓ 내 여행에 담김 (빼기)' : '+ 내 여행에 담기') + '</button></div>';
   } else if (s.yen) {
-    dp += '<div class="dpanel-cart"><button type="button" class="addc' + (inC ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC ? '✓ 쇼핑 리스트에 담김 (빼기)' : '+ 쇼핑 리스트에 담기') + '</button></div>';
+    dp += '<div class="dpanel-cart"><button type="button" class="addc' + (inC ? ' on' : '') + '" data-cart="' + s.id + '">' + (inC ? '✓ 내 여행에 담김 (빼기)' : '+ 내 여행에 담기') + '</button></div>';
   }
   dp += '</div>';
 
@@ -2076,7 +2076,7 @@ function detail(id){
     (s.code ? '<a href="#jpAsk" data-jump="jpAsk">재고 문의</a>' : '');
   h += '<div class="dcta" role="group" aria-label="상품 바로가기">' +
     '<button type="button" class="save-item' + (isFav(s) ? ' on' : '') + '" data-fav="' + esc(ckey(s)) + '" aria-label="관심 상품 저장" aria-pressed="' + isFav(s) + '">' + HEART + '</button>' +
-    storeAction + (s.yen ? '<button type="button" class="dcta-cart' + (inC2 ? ' on' : '') + '" aria-pressed="' + inC2 + '" data-cart="' + s.id + '">' + (inC2 ? '✓ 내 쇼핑 담김' : '+ 내 쇼핑 담기') + '</button>' : '') + '</div>';
+    storeAction + (s.yen ? '<button type="button" class="dcta-cart' + (inC2 ? ' on' : '') + '" aria-pressed="' + inC2 + '" data-cart="' + s.id + '">' + (inC2 ? '✓ 내 여행에 담김' : '+ 내 여행에 담기') + '</button>' : '') + '</div>';
   if (s.rkt) h += rktSection(s);
   h += '<section class="blk lnw" id="local" data-nw="' + esc(ckey(s)) + '" hidden><div class="sh"><span class="no">LOCAL NOTES · 현지 소식</span><h2>현지 소식</h2></div><p class="lead"><span class="ib">매장에서 본 가격과 재고를 나눠요.</span> <span class="ib">궁금한 점도 물어보세요.</span></p><div id="nwBody"></div></section>';
   var mergedSim = simMerged(s);
@@ -2304,32 +2304,37 @@ function jmJapan(){
   var ks = Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); });
   return '<div class="jm-l"><div class="jm-map">' + jmLand('jm-svg') + '<div class="jm-ps">' + ks.map(function(k){ var c = SM.cities[k]; return jmPin('#/stores/' + k, c.ko, stCount(k), c.x, c.y, c.left); }).join('') + '</div></div>' + jmCredit('지도 자료 <span lang="ja">' + esc(SM.credit) + '</span>') + '</div>';
 }
-/* 도시 지도에서 보이는 범위(%). 동네를 고르면 그 동네를 가운데 두고 가까이 본다 */
-var JM_FULL = {x: 0, y: 0, w: 100}, JM_W = 46, JM_KM = {tokyo: 13, osaka: 8.6, kyoto: 5.5, fukuoka: 5.5, nagoya: 11}; /* 너비(km)는 scripts/make_city_maps.py 의 at 과 같게 */
-function jmView(k, sel){
-  var z = sel >= 0 ? SM.cities[k].zones[sel] : null, f = function(n){ return Math.max(0, Math.min(100 - JM_W, n - JM_W / 2)); };
-  return !z || z.out ? JM_FULL : {x: f(z.x), y: f(z.y), w: JM_W};
+/* 지도의 단계: 일본 → 도시 → 동네(골목 지도와 매장 번호) → 매장. 자리는 모두 도시 지도를 100으로 본 % 이고, v 는 지금 보이는 범위다 */
+var JM_FULL = {x: 0, y: 0, w: 100}, JM_KM = {tokyo: 13, osaka: 8.6, kyoto: 5.5, fukuoka: 5.5, nagoya: 11}; /* 너비(km)는 scripts/make_city_maps.py 의 at 과 같게 */
+function jmZ(k, sel){ return sel >= 0 ? SM.cities[k].zones[sel] : null; }
+function jmPt(x){ return x && SM.pts ? SM.pts[x.address] : null; }
+function jmView(k, sel, p){
+  var z = jmZ(k, sel), m = z && z.m; if (!m) return JM_FULL;
+  if (!p) return {x: m[0], y: m[1], w: m[2]};
+  var w = Math.max(m[2] / 3, Math.min(m[2] / 2, 60 / JM_KM[k])), f = function(n, o){ return Math.max(o, Math.min(o + m[2] - w, n - w / 2)); };
+  return {x: f(p[0], m[0]), y: f(p[1], m[1]), w: w};
 }
 function jmAt(n, o, w){ return Math.round((n - o) / w * 1e4) / 100; }
-function jmOut(x, y){ return x < 4 || x > 96 || y < 4 || y > 96; }
-function jmCity(k, sel){
-  var c = SM.cities[k], u = '#/stores/' + k + '/', v = jmView(k, sel), near = v.w < 100, sz = 1e4 / v.w;
-  /* 「← 도쿄 전체」가 놓일 왼쪽 위(0)·왼쪽 아래(1)에 동네나 이름표가 있는지 */
-  function hit(low){ return c.zones.concat(c.tags).some(function(z){
-    if (z.out) return false; var x = jmAt(z.x, v.x, v.w), y = jmAt(z.y, v.y, v.w), lf = !z.n || x > 66 || (x >= 34 && z.left);
-    return !jmOut(x, y) && (low ? y > 78 : y < 23) && x - (z.left === undefined && c.tags.indexOf(z) >= 0 ? 15 : lf ? 34 : 7) < 42;
-  }); }
-  var far = c.zones.map(function(z, i){ return z.out ? '<a href="' + u + i + '"' + (i === sel ? ' class="on" aria-current="true"' : '') + '>' + ({n: '↑', s: '↓', w: '←'})[z.out] + ' ' + esc(z.n) + ' <b>' + stCount(k, i) + '</b></a>' : ''; }).join('');
-  return '<div class="jm-l"><div class="jm-map"><img class="jm-svg jm-ci" src="' + absAsset(c.img) + '" alt="" width="600" height="600" style="inset:auto;left:' + -v.x * sz / 100 + '%;top:' + -v.y * sz / 100 + '%;width:' + sz + '%;height:' + sz + '%">' +
-    '<div class="jm-ps">' + c.tags.map(function(t){ var x = jmAt(t.x, v.x, v.w), y = jmAt(t.y, v.y, v.w); return '<span class="jm-rn' + (t.dot ? ' dot' : '') + '" data-x="' + t.x + '" data-y="' + t.y + '" style="left:' + x + '%;top:' + y + '%' + (near && (x < 12 || x > 88 || y < 6 || y > 94) ? ';visibility:hidden' : '') + '" aria-hidden="true">' + esc(t.n) + '</span>'; }).join('') +
-    c.zones.map(function(z, i){
-      if (z.out) return '';
-      var x = jmAt(z.x, v.x, v.w), y = jmAt(z.y, v.y, v.w), left = !near ? z.left : x > 66 ? 1 : x < 34 ? 0 : z.left;
-      return jmPin(u + i, z.n, stCount(k, i), x, y, left, i === sel).replace('<a ', '<a data-x="' + z.x + '" data-y="' + z.y + '" ').replace('%"', '%' + (near && jmOut(x, y) ? ';visibility:hidden' : '') + '"');
-    }).join('') + '</div>' +
-    '<a class="jm-up' + (near && hit(0) ? hit(1) ? ' up-r' : ' up-d' : '') + '" href="#/stores' + (sel >= 0 ? '/' + k : '') + '">← ' + (sel >= 0 ? esc(c.ko) : '일본') + ' 전체</a>' +
-    (far && !near ? '<div class="jm-far">' + far + '</div>' : '') + '</div>' + jmCredit('동네 위치는 대략적이에요. <a href="https://www.openstreetmap.org/copyright" class="nb" target="_blank" rel="noopener">© OpenStreetMap contributors</a>') + '</div>';
+function jmCity(k){
+  var c = SM.cities[k], u = '#/stores/' + k + '/';
+  var far = c.zones.map(function(z, i){ return z.out ? '<a href="' + u + i + '">' + ({n: '↑', s: '↓', w: '←'})[z.out] + ' ' + esc(z.n) + ' <b>' + stCount(k, i) + '</b></a>' : ''; }).join('');
+  return '<div class="jm-l"><div class="jm-map"><img class="jm-svg jm-ci" src="' + absAsset(c.img) + '" alt="" width="600" height="600"><div class="jm-ps">' +
+    c.tags.map(function(t){ return '<span class="jm-rn' + (t.dot ? ' dot' : '') + '" data-x="' + t.x + '" data-y="' + t.y + '" style="left:' + t.x + '%;top:' + t.y + '%" aria-hidden="true">' + esc(t.n) + '</span>'; }).join('') +
+    c.zones.map(function(z, i){ return z.out ? '' : jmPin(u + i, z.n, stCount(k, i), z.x, z.y, z.left).replace('<a ', '<a data-x="' + z.x + '" data-y="' + z.y + '" '); }).join('') + '</div>' +
+    '<a class="jm-up" href="#/stores">← 일본 전체</a>' + (far ? '<div class="jm-far' + (c.tags.some(function(t){ return t.x < 50 && t.y > 82; }) ? ' up-r' : '') + '">' + far + '</div>' : '') + '</div>' + jmCredit('동네 위치는 대략적이에요. <a href="https://www.openstreetmap.org/copyright" class="nb" target="_blank" rel="noopener">© OpenStreetMap contributors</a>') + '</div>';
 }
+/* 동네 지도: 번호는 옆(휴대폰은 아래) 매장 목록의 번호와 같다. 누르면 그 매장으로 더 다가가고 목록 맨 위에 그 매장이 열린다 */
+function jmZone(k, sel, list){
+  var z = jmZ(k, sel); if (!z || !z.m) return jmCity(k);
+  return '<div class="jm-l"><div class="jm-map jm-zm" data-k="' + k + '" data-z="' + sel + '"><img class="jm-svg jm-zi" src="' + absAsset(z.img) + '" alt="" width="600" height="600"><div class="jm-ps">' +
+    (z.st || []).map(function(t){ return '<span class="jm-rn dot" data-x="' + t.x + '" data-y="' + t.y + '" style="left:' + jmAt(t.x, z.m[0], z.m[2]) + '%;top:' + jmAt(t.y, z.m[1], z.m[2]) + '%" aria-hidden="true">' + esc(t.n) + '</span>'; }).join('') +
+    list.map(function(x, i){
+      var p = jmPt(x), n = stKo(x) || stOrg(x), on = i === S.stI; if (!p) return '';
+      return '<button type="button" class="jm-p jm-sp' + (on ? ' on' : '') + '" data-stpin="' + i + '" data-x="' + p[0] + '" data-y="' + p[1] + '" style="left:' + jmAt(p[0], z.m[0], z.m[2]) + '%;top:' + jmAt(p[1], z.m[1], z.m[2]) + '%" aria-pressed="' + on + '" aria-label="' + (i + 1) + '번 ' + esc(n) + '"><i>' + (i + 1) + '</i><span>' + esc(n) + '</span></button>';
+    }).join('') + '</div>' + jmUp(k, sel) + '</div>' +
+    jmCredit('매장 위치는 주소로 찾은 대략적인 자리예요. <span class="ib">위치 <span lang="ja">国土地理院</span></span> · <a href="https://www.openstreetmap.org/copyright" class="nb" target="_blank" rel="noopener">© OpenStreetMap contributors</a>') + '</div>';
+}
+function jmUp(k, sel){ return S.stZ ? '<button type="button" class="jm-up" data-stout="1">← 동네 전체</button>' : '<a class="jm-up" href="#/stores/' + k + '">← ' + esc(SM.cities[k].ko) + ' 전체</a>'; }
 /* 1단계: 일본 전체 */
 function stJapan(){
   var ks = Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); });
@@ -2338,10 +2343,13 @@ function stJapan(){
 /* 2단계: 동네 지도 */
 function stCity(k){
   var c = SM.cities[k], u = '#/stores/' + k + '/';
-  return jmOpen() + jmCity(k, -1) + '<div class="jm-side"><h2 tabindex="-1">' + esc(c.ko) + ' 매장 ' + stCount(k) + '곳</h2>' + c.zones.map(function(z, i){ return jmRow(u + i, z.n, '', stBrands(k, i), stCount(k, i)); }).join('') + '</div></div>';
+  return jmOpen() + jmCity(k) + '<div class="jm-side"><h2 tabindex="-1">' + esc(c.ko) + ' 매장 ' + stCount(k) + '곳</h2>' + c.zones.map(function(z, i){ return jmRow(u + i, z.n, '', stBrands(k, i), stCount(k, i)); }).join('') + '</div></div>';
 }
 /* 저장한 매장: 이 기기에만 둔다(jp_store, 매장 주소 목록). 서버로 보내지 않는다 */
 var STSV = []; try { STSV = JSON.parse(localStorage.getItem('jp_store') || '[]'); if (!Array.isArray(STSV)) STSV = []; } catch (e) { STSV = []; }
+/* 주소를 번지까지 채운 매장(1/1). 예전 주소로 저장해 둔 사람의 목록이 끊기지 않게 바꿔 읽는다 */
+var ST_MOVED = {"東京都渋谷区神宮前 PORTER表参道": "東京都渋谷区神宮前5-6-8", "東京都渋谷区恵比寿 ウエアハウス 恵比寿店": "東京都渋谷区恵比寿西1-29-8 恵比寿ウエスト1F", "東京都渋谷区恵比寿 スキマ恵比寿": "東京都渋谷区恵比寿2-17 長谷川ビル1F", "東京都台東区元浅草 スキマ合羽橋": "東京都台東区元浅草4-2-10 高橋ビル1F", "大阪府大阪市北区豊崎 スキマ大阪": "大阪府大阪市北区豊崎3-8-17", "福岡県福岡市中央区 赤坂けやき通り": "福岡県福岡市中央区赤坂3-8-26 1F", "福岡県福岡市博多区店屋町": "福岡県福岡市博多区店屋町2-28"};
+STSV = STSV.map(function(k){ return ST_MOVED[k] || k; });
 function stKeyOf(x){ return x.address || x.city + '|' + x.name; }
 function stSaved(x){ return STSV.indexOf(stKeyOf(x)) >= 0; }
 function stSave(k){
@@ -2368,7 +2376,7 @@ var ST_GO = false; /* 내 여행에서 매장을 눌러 왔을 때 그 줄을 �
 function stOpen(k){
   var x = allStores().filter(function(q){ return stKeyOf(q) === k; })[0]; if (!x) return;
   var c = String(x.zone || '').split(':')[0], z = SM.cities[c] ? SM.cities[c].zones.map(function(q){ return q.n; }).indexOf(String(x.zone).slice(c.length + 1)) : -1, h = z < 0 ? '#/stores' : '#/stores/' + c + '/' + z;
-  S.stHash = h; S.stQ = z < 0 ? x.name : ''; ST_MORE = false; ST_GO = true;
+  S.stHash = h; S.stQ = z < 0 ? x.name : ''; S.stZ = S.stTop = false; ST_MORE = false; ST_GO = true;
   S.stI = z < 0 ? 0 : Math.max(0, allStores().filter(function(q){ return stIn(q, {c: c, z: z}); }).indexOf(x));
   goHash(h);
 }
@@ -2376,12 +2384,13 @@ function stOpen(k){
 var ST_MORE = false;
 function stRow(x, i, q){
   var on = i === S.stI, tel = on ? telHref(x) : '', go = on ? stGoLabel(x) : '';
-  return '<div class="sw' + (on ? ' on' : '') + '"><button type="button" class="sw-b" data-stidx="' + i + '" aria-pressed="' + on + '"><b class="x-p">' + esc(x.name) + '</b><span class="x-m stn">' + stNm(x) + '</span><span>' + [q ? x.city : '', x.cardBrand || x.ko, x.area].filter(Boolean).map(function(t){ return '<span class="ib">' + esc(t) + '</span>'; }).join(' · ') + '</span><span class="store-hours' + (/^영업시간/.test(stHours(x)) ? ' unknown' : '') + '">' + stHours(x) + '</span>' + (on ? '<span class="sw-ad" lang="ja">' + esc(x.address) + '</span>' : '') + '</button>' +
+  return '<div class="sw' + (on ? ' on' : '') + '"><button type="button" class="sw-b" data-stidx="' + i + '" aria-pressed="' + on + '">' + (!q && jmPt(x) ? '<i class="sw-n" aria-hidden="true">' + (i + 1) + '</i>' : '') + '<b class="x-p">' + esc(x.name) + '</b><span class="x-m stn">' + stNm(x) + '</span><span>' + [q ? x.city : '', x.cardBrand || x.ko, x.area].filter(Boolean).map(function(t){ return '<span class="ib">' + esc(t) + '</span>'; }).join(' · ') + '</span><span class="store-hours' + (/^영업시간/.test(stHours(x)) ? ' unknown' : '') + '">' + stHours(x) + '</span>' + (on ? '<span class="sw-ad" lang="ja">' + esc(x.address) + '</span>' : '') + '</button>' +
     (on ? stBtns(x) : '') + '<div class="sw-a"><a class="x-p" href="' + gUrl(x) + '" target="_blank" rel="noopener" aria-label="' + esc(x.name) + ' 구글 지도에서 길찾기">구글 지도 ↗</a><button type="button" class="sw-s' + (stSaved(x) ? ' on' : '') + '" data-stsave="' + esc(stKeyOf(x)) + '" aria-pressed="' + stSaved(x) + '" aria-label="' + esc(x.name) + ' 저장">' + stSvT(stSaved(x)) + '</button>' + (on ? '<button type="button" class="x-p" data-copyaddr="' + esc(x.address) + '">주소 복사</button>' + (tel ? '<a class="g" href="' + esc(tel) + '">전화 걸기</a>' : '') + (go ? '<button type="button" data-sigo="1">' + go + '</button>' : '') : '') + '</div></div>';
 }
 function stRows(list){
-  var n = ST_MORE ? list.length : Math.max(6, S.stI + 1), q = !!(S.stQ || '').trim();
-  return list.slice(0, n).map(function(x, i){ return stRow(x, i, q); }).join('') + (list.length > n ? '<button type="button" class="sw-more" data-stmore="1">매장 ' + (list.length - n) + '곳 더 보기</button>' : '');
+  var top = S.stTop && list[S.stI], n = ST_MORE ? list.length : Math.max(6, top ? 0 : S.stI + 1), q = !!(S.stQ || '').trim();
+  var od = list.map(function(x, i){ return i; }); if (top) { od.splice(S.stI, 1); od.unshift(S.stI); } /* 지도에서 고른 매장은 맨 위에 연다 */
+  return od.slice(0, n).map(function(i){ return stRow(list[i], i, q); }).join('') + (list.length > n ? '<button type="button" class="sw-more" data-stmore="1">매장 ' + (list.length - n) + '곳 더 보기</button>' : '');
 }
 function stList(at){
   var list = filteredStores(); if (S.stI >= list.length) S.stI = 0;
@@ -2389,7 +2398,7 @@ function stList(at){
   if (q) h = '<div class="jm-head"><h2 tabindex="-1">「' + esc(q) + '」 매장 ' + list.length + '곳</h2><button type="button" class="jm-ch" data-stclear="1">검색 지우기</button></div>';
   else { var c = SM.cities[at.c]; h = '<div class="jm-head"><h2 tabindex="-1">' + esc(c.zones[at.z].n) + ' <em>' + list.length + '</em></h2><a class="jm-ch" href="#/stores/' + at.c + '">동네 변경</a></div>'; }
   h += list.length ? '<div id="stRows">' + stRows(list) + '</div>' : '<p class="sw-no">조건에 맞는 매장이 없어요. 도시나 동네, 브랜드 이름으로 다시 찾아보세요.</p>';
-  return jmOpen() + (q ? jmJapan() : jmCity(at.c, at.z)) + '<div class="jm-side st-l">' + h + '</div></div><div id="stItemsWrap">' + storeItemsHtml(list[S.stI] || null) + '</div>';
+  return jmOpen() + (q ? jmJapan() : jmZone(at.c, at.z, list)) + '<div class="jm-side st-l">' + h + '</div></div><div id="stItemsWrap">' + storeItemsHtml(list[S.stI] || null) + '</div>';
 }
 /* scripts/make_city_maps.py 동네 기준점. 지도 위 핀의 화면 좌표와 구분한다. */
 var ST_CENTERS = {"하라주쿠·오모테산도":[35.6675,139.7085],"시부야":[35.6585,139.699],"에비스·나카메구로":[35.645,139.705],"우에노·아사쿠사":[35.711,139.777],"긴자·도쿄역":[35.6755,139.766],"신주쿠·요요기":[35.687,139.6985],"롯폰기":[35.6615,139.7305],"지유가오카":[35.6073,139.6688],"오미야":[35.9062,139.6237],"우메다":[34.704,135.4955],"혼마치·교마치보리":[34.686,135.496],"신사이바시·호리에":[34.6745,135.4975],"난바":[34.6617,135.502],"다니마치":[34.677,135.517],"시조·가라스마":[35.005,135.7625],"기온·히가시야마":[35.0055,135.777],"후쿠치야마":[35.3,135.13],"텐진·다이묘":[33.5885,130.3965],"게고·아카사카":[33.5835,130.389],"하카타":[33.5965,130.4085],"오스":[35.16,136.902],"우에다":[35.133,136.979]};
@@ -2424,7 +2433,7 @@ function storesBody(){
 }
 function storesPage(){
   var key = location.hash || '#/stores', was = S.stHash, inside = !!was && was !== key && !!document.getElementById('stBody');
-  if (was !== key) { S.stI = 0; S.stQ = ''; S.stHash = key; }
+  if (was !== key) { S.stI = 0; S.stQ = ''; S.stHash = key; S.stZ = S.stTop = false; }
   var y = window.scrollY, at0 = stAt();
   if (was !== key) ST_MORE = false;
   var root = !at0.c && !(S.stQ || '').trim(), gb = root ? goBox() : '', sv = root ? stSavedList().length : 0;
@@ -2434,11 +2443,11 @@ function storesPage(){
   h += '<nav class="st-cs" aria-label="도시"><a href="#/stores"' + (at0.c ? '' : ' class="on" aria-current="page"') + '>일본 전체</a>' + Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); }).map(function(k){ return '<a href="#/stores/' + k + '"' + (at0.c === k ? ' class="on" aria-current="page"' : '') + '>' + esc(SM.cities[k].ko) + '</a>'; }).join('') + '</nav>';
   h += '<div id="stBody">' + storesBody() + '</div>';
   h += '<p class="note">매장 정보 ' + dt(SJ.checkedAt) + ' 확인 · 방문 전 구글 지도에서 최신 영업시간과 휴무일을 확인해 주세요.</p></div>';
-  /* 지도를 연 채로 옮겨 다닐 때: 그림을 다시 받지 않게 이어 쓰고, 지도가 보이던 자리에 그대로 둔다 */
-  var oi = inside ? app.querySelector('.jm-ci') : null, om = inside && S.stMap && innerWidth <= 760 ? app.querySelector('.jm-map') : null, or = om ? om.getBoundingClientRect() : null;
+  /* 지도를 연 채로 옮겨 다닐 때 지도가 보이던 자리에 그대로 둔다 */
+  var oz = S.jmV, om = inside && S.stMap && innerWidth <= 760 ? app.querySelector('.jm-map') : null, or = om ? om.getBoundingClientRect() : null;
   app.innerHTML = h;
-  var ni = oi && app.querySelector('.jm-ci');
-  if (ni && ni.getAttribute('src') === oi.getAttribute('src')) { oi.style.cssText = ni.style.cssText; ni.replaceWith(oi); }
+  S.jmV = null; jmSettle();
+  if (at0.c && at0.z < 0 && (S.stMap || innerWidth > 760)) SM.cities[at0.c].zones.forEach(function(z){ if (z.img) new Image().src = absAsset(z.img); }); /* 누르자마자 이어서 커지게 미리 받는다 */
   if (inside) {
     var bd = document.getElementById('stBody'), top = bd.getBoundingClientRect().top + window.scrollY - 76;
     window.scrollTo({top: Math.min(y, Math.max(0, top)), behavior: 'instant'});
@@ -2447,72 +2456,141 @@ function storesPage(){
     if (nm) window.scrollTo({top: Math.max(0, window.scrollY + nm.getBoundingClientRect().top - (or.top > 56 && or.top + or.height * .7 < innerHeight ? or.top : 128)), behavior: 'instant'});
     var sh = nm && or.top > 56 ? or.top - nm.getBoundingClientRect().top : 0;
     if (!RM && Math.abs(sh) > 2 && Math.abs(sh) < 200 && nm.animate) nm.animate([{transform: 'translateY(' + sh + 'px)'}, {transform: 'none'}], {duration: 420, easing: 'ease'});
-    jmMove(stAt(was), stAt(), oi);
+    jmMove(stAt(was), stAt(), oz);
   } else window.scrollTo(0, 0);
   if (ST_GO) { ST_GO = false; var gR = app.querySelector('.sw.on'); if (gR) { gR.scrollIntoView({block: 'center', behavior: 'instant'}); gR.querySelector('.sw-b').focus({preventScroll: true}); } }
 }
 /* 일본 전체 ↔ 도시 ↔ 동네를 오갈 때 지도가 이어서 확대·축소되는 움직임. 움직임 줄이기를 켠 사람에게는 바로 보여 준다.
    화면은 이미 도착한 모습으로 그려져 있고, 여기서는 떠난 곳에서 도착한 곳까지 잠깐 움직여 보이기만 한다 */
 function jmPreload(){ Object.keys(SM.cities).forEach(function(k){ new Image().src = absAsset(SM.cities[k].img); }); }
-function jmMove(a, b, old){
-  var box = app.querySelector('.jm-map'); if (RM || !box || !box.offsetWidth || (!a.c && !b.c) || (a.c && b.c && a.c !== b.c)) return;
-  var k = b.c || a.c, c = SM.cities[k], W = box.offsetWidth, ps = box.querySelector('.jm-ps'), im = box.querySelector('.jm-ci'), up = box.querySelectorAll('.jm-up,.jm-far'), tmp = [], T = [], V = SM.view;
-  var v1 = b.c ? jmView(k, b.z) : JM_FULL, land = null, ghost = null, unit = JM_KM[k] / 3.7476; /* 일본 지도 한 칸 = 3.7476km */
-  function ease(p){ return p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; }
-  /* 도시 지도를 v 범위가 보이게 놓고, 가운데를 기준으로 f배 한다 */
-  function put(v, f){
-    var s = 100 / v.w, s1 = 100 / v1.w, L = function(o, o1){ return ((50 + (-o * s - 50) * f) + o1 * s1) / 100 * W; };
-    im.style.transformOrigin = '0 0'; im.style.transform = 'translate(' + L(v.x, v1.x) + 'px,' + L(v.y, v1.y) + 'px) scale(' + s * f / s1 + ')';
-  }
-  function cam(v0, v2, ms){ T.push([ms, function(p){
-    var e = ease(p), w = v0.w * Math.pow(v2.w / v0.w, e), q = v0.w === v2.w ? e : (v0.w - w) / (v0.w - v2.w), v = {x: v0.x + (v2.x - v0.x) * q, y: v0.y + (v2.y - v0.y) * q, w: w};
-    put(v, 1); ps.style.opacity = '';
-    ps.querySelectorAll('[data-x]').forEach(function(n){ n.style.left = jmAt(+n.dataset.x, v.x, w) + '%'; n.style.top = jmAt(+n.dataset.y, v.y, w) + '%'; });
-  }]); }
-  /* 일본 전체 ↔ 도시: 일본 모양을 확대하면서 그 자리에 도시 지도가 떠오른다 */
-  function fly(back){ T.push([1150, function(p){
-    var e = ease(back ? 1 - p : p), w = V[2] * Math.pow(unit / V[2], e), q = (V[2] - w) / (V[2] - unit), x = V[0] * (1 - q) + (c.to[0] - unit / 2) * q, y = V[1] * (1 - q) + (c.to[1] - unit / 2) * q, f = unit / w;
-    var show = Math.max(0, Math.min(1, (f - .04) / .3)), m = f < .5 ? 100 : 100 + (f - .5) * 240, g = 'radial-gradient(circle closest-side,#000 ' + (m - 75) + '%,transparent ' + m + '%)';
-    land.setAttribute('viewBox', [x, y, w, w].join(' ')); land.style.opacity = 1 - Math.max(0, Math.min(1, (f - .06) / .5));
-    put(JM_FULL, f); im.style.opacity = show; im.style.webkitMaskImage = im.style.maskImage = f > .95 ? 'none' : g;
-    if (ghost) { ghost.style.opacity = Math.max(0, 1 - p * 2.6); [].forEach.call(ghost.children, function(n, i){ var d = SM.cities[gk[i]], h = Math.min(1, q * 1.6), mx = V[0] + d.x / 100 * V[2], my = V[1] + d.y / 100 * V[3]; n.style.left = ((mx + (d.to[0] - mx) * h) - x) / w * 100 + '%'; n.style.top = ((my + (d.to[1] - my) * h) - y) / w * 100 + '%'; }); }
-    ps.style.opacity = Math.max(0, (p - .8) / .2);
-  }]); }
-  var gk = Object.keys(SM.cities);
-  if (!a.c) {
-    im.insertAdjacentHTML('beforebegin', jmLand('jm-svg jm-z')); land = im.previousSibling; tmp.push(land);
-    box.insertAdjacentHTML('beforeend', '<div class="jm-ps" aria-hidden="true">' + gk.map(function(n){ var d = SM.cities[n]; return jmPin('#/stores/' + n, d.ko, stCount(n), d.x, d.y, d.left).replace('<a ', '<a tabindex="-1" '); }).join('') + '</div>'); ghost = box.lastChild; ghost.style.pointerEvents = 'none'; tmp.push(ghost);
-    fly(); if (v1.w < 100) cam(JM_FULL, v1, 650);
-  } else if (!b.c) {
-    land = box.querySelector('.jm-svg'); land.classList.add('jm-z');
-    im = old || new Image(); if (!old) im.src = absAsset(c.img); im.className = 'jm-svg jm-ci'; im.alt = ''; im.style.cssText = 'inset:auto;left:0;top:0;width:100%;height:100%'; land.after(im); tmp.push(im);
-    fly(true);
-  } else {
-    var v0 = jmView(k, a.z); if (v0.w === v1.w && v0.x === v1.x && v0.y === v1.y) return;
-    cam(v0, v1, v0.w === v1.w ? 520 : 760);
-  }
+/* 그림 im(도시 지도에서 차지하는 자리 rc)을 범위 v 가 보이는 크기로 놓는다 */
+function jmLay(im, rc, v){
+  im._r = rc; im._v = v;
+  im.style.cssText = 'inset:auto;left:' + (rc.x - v.x) / v.w * 100 + '%;top:' + (rc.y - v.y) / v.w * 100 + '%;width:' + rc.w / v.w * 100 + '%;height:' + rc.w / v.w * 100 + '%';
+}
+/* 놓아 둔 그림을 그대로 두고 v 가 보이게 옮겨 보인다(움직이는 동안만) */
+function jmTf(im, v, W){
+  var r = im._r, l = im._v, d = function(o, a, b){ return ((o - a) / v.w - (o - b) / l.w) * W; };
+  im.style.transformOrigin = '0 0'; im.style.transform = 'translate(' + d(r.x, v.x, l.x) + 'px,' + d(r.y, v.y, l.y) + 'px) scale(' + l.w / v.w + ')';
+}
+/* 겹친 매장 번호를 조금씩 벌린다. 고른 매장은 제자리 */
+function jmSpread(ps, v, W){
+  var q = ps.map(function(n){ return {n: n, x: (n.dataset.x - v.x) / v.w * W, y: (n.dataset.y - v.y) / v.w * W, on: n.classList.contains('on')}; }), D = 29, M = 30;
+  q.forEach(function(a, i){ a.X = a.x + Math.cos(i * 2.4) * .01; a.Y = a.y + Math.sin(i * 2.4) * .01; });
+  for (var t = 0; t < 60; t++) q.forEach(function(a, i){ for (var j = i + 1; j < q.length; j++) { var b = q[j], dx = b.X - a.X, dy = b.Y - a.Y, h = Math.hypot(dx, dy) || .01, need = a.on || b.on ? D + 4 : D; if (h >= need) continue; var k = (need - h) / h / (a.on || b.on ? 1 : 2); if (!a.on) { a.X -= dx * k; a.Y -= dy * k; } if (!b.on) { b.X += dx * k; b.Y += dy * k; } } });
+  q.forEach(function(a){ var dx = a.X - a.x, dy = a.Y - a.y, h = Math.hypot(dx, dy), k = h > M ? M / h : 1; a.n._o = h < .5 ? [0, 0] : [dx * k, dy * k]; });
+}
+function jmPut(ps, v, f){
+  ps.querySelectorAll('[data-x]').forEach(function(n){
+    var x = (n.dataset.x - v.x) / v.w * 100, y = (n.dataset.y - v.y) / v.w * 100, o = n._o || [0, 0], p = n._p || o;
+    n.style.left = 'calc(' + x + '% + ' + (p[0] + (o[0] - p[0]) * f) + 'px)'; n.style.top = 'calc(' + y + '% + ' + (p[1] + (o[1] - p[1]) * f) + 'px)';
+  });
+}
+/* 동네 지도를 지금 단계(동네 전체 또는 고른 매장)에 맞춰 가만히 놓고, 글자끼리 겹치는 역 이름은 숨긴다 */
+function jmSettle(from){
+  var box = app.querySelector('.jm-zm'); if (!box) return;
+  var k = box.dataset.k, z = +box.dataset.z, m = jmView(k, z), list = filteredStores(), v = jmView(k, z, S.stZ && jmPt(list[S.stI])), W = box.offsetWidth, ps = box.querySelector('.jm-ps'), sp = [].slice.call(ps.querySelectorAll('.jm-sp'));
+  S.jmV = v; jmLay(box.querySelector('.jm-zi'), m, v); if (!W) return v;
+  sp.forEach(function(n){ n._p = from ? n._o : null; }); jmSpread(sp, v, W);
+  /* 이름표는 다른 번호를 덜 가리는 쪽에 단다 */
+  var at = sp.map(function(n){ return [(n.dataset.x - v.x) / v.w * W + n._o[0], (n.dataset.y - v.y) / v.w * W + n._o[1]]; });
+  /* 「← 전체」 단추는 매장 번호가 가장 적은 모서리에 둔다 */
+  var up = box.querySelector('.jm-up'), uw = up.offsetWidth + 30, cs = [['', 0, 0], ['up-r', 1, 0], ['up-d', 0, 1], ['up-r up-d', 1, 1]].map(function(c){ return [c[0], at.filter(function(q, i){ var nm = sp[i].classList.contains('on') ? 60 : 0; return (c[1] ? q[0] > W - uw - nm : q[0] < uw + nm) && (c[2] ? q[1] > W - 66 : q[1] < 66); }).length]; });
+  up.className = 'jm-up ' + cs.reduce(function(a, b){ return b[1] < a[1] ? b : a; })[0];
+  sp.forEach(function(n, i){ var x = at[i][0], y = at[i][1], hit = function(a, b){ return at.filter(function(q, j){ return j !== i && Math.abs(q[1] - y) < 26 && q[0] > a && q[0] < b; }).length; }, L = hit(x - 140, x) + (x < 130 ? 9 : 0), R = hit(x, x + 140) + (W - x < 130 ? 9 : 0), l = L === R ? x > W / 2 : L < R; n.classList.toggle('l', l); n.lastChild.style.maxWidth = Math.max(70, (l ? x : W - x) - 32) + 'px'; });
+  if (!from) { sp.forEach(function(n){ n._p = null; }); jmPut(ps, v, 1); jmClean(box); }
+  return v;
+}
+function jmClean(box){
+  var b = box.getBoundingClientRect(), keep = [].map.call(box.querySelectorAll('.jm-sp i,.jm-sp.on span,.jm-up'), function(n){ return n.getBoundingClientRect(); });
+  box.querySelectorAll('.jm-sp').forEach(function(n){ var q = n.getBoundingClientRect(), x = q.left + q.width / 2 - b.left, y = q.top + q.height / 2 - b.top; n.style.visibility = x < 4 || y < 4 || x > b.width - 4 || y > b.height - 4 ? 'hidden' : ''; });
+  box.querySelectorAll('.jm-rn').forEach(function(n){
+    var q = n.getBoundingClientRect(), t = {left: q.left - 2, right: q.right + 2, top: q.top - 14, bottom: q.bottom};
+    var bad = t.left < b.left + 4 || t.right > b.right - 4 || t.top < b.top || t.bottom > b.bottom - 2 || keep.some(function(c){ return c.width && c.left < t.right && c.right > t.left && c.top < t.bottom && c.bottom > t.top; });
+    n.style.visibility = bad ? 'hidden' : ''; if (!bad) keep.push({left: t.left, right: t.right, top: t.top, bottom: t.bottom, width: 1});
+  });
+}
+function jmRun(box, T, end){
   var t0 = 0, n = 0, over = false;
-  function end(){
-    if (over) return; over = true; if (!box.isConnected) return; /* 이미 다른 단계로 옮겨 갔다(그림은 그쪽에서 이어 쓴다) */
-    tmp.forEach(function(x){ x.remove(); });
-    if (im.isConnected) im.style.transform = im.style.opacity = im.style.maskImage = im.style.webkitMaskImage = '';
-    if (!b.c) { land.setAttribute('viewBox', V.join(' ')); land.style.opacity = ''; land.classList.remove('jm-z'); }
-    else ps.querySelectorAll('[data-x]').forEach(function(x){ x.style.left = jmAt(+x.dataset.x, v1.x, v1.w) + '%'; x.style.top = jmAt(+x.dataset.y, v1.y, v1.w) + '%'; });
-    ps.style.opacity = ''; up.forEach(function(x){ x.style.opacity = ''; });
-  }
-  up.forEach(function(x){ if (!a.c) x.style.opacity = 0; });
-  T[0][1](0);
-  setTimeout(end, T.reduce(function(x, y){ return x + y[0]; }, 900)); /* 느린 기기에서 멈춰도 도착한 모습으로 끝낸다 */
+  function fin(){ if (over) return; over = true; if (box._run === fin) box._run = null; end(); }
+  if (box._run) box._run(); box._run = fin; T[0][1](0);
+  setTimeout(fin, T.reduce(function(x, y){ return x + y[0]; }, 900)); /* 느린 기기에서 멈춰도 도착한 모습으로 끝낸다 */
   requestAnimationFrame(function step(t){
     if (over || !box.isConnected) return; t0 = t0 || t;
     var p = Math.min(1, (t - t0) / T[n][0]); T[n][1](p);
-    if (p === 1) { if (!T[++n]) return end(); t0 = t; }
+    if (p === 1) { if (!T[++n]) return fin(); t0 = t; }
     requestAnimationFrame(step);
   });
 }
-function pickAllStore(i){
-  var list = filteredStores(), box = document.getElementById('stRows'); if (!list[i] || !box) return; S.stI = i;
-  box.innerHTML = stRows(list); var b = box.querySelector('[data-stidx="' + i + '"]'); if (b) b.focus({preventScroll: true});
+function jmEase(p){ return p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; }
+function jmMix(a, b, p){ var e = jmEase(p), w = a.w * Math.pow(b.w / a.w, e), q = Math.abs(a.w - b.w) < 1e-6 ? e : (a.w - w) / (a.w - b.w); return {x: a.x + (b.x - a.x) * q, y: a.y + (b.y - a.y) * q, w: w}; }
+/* 같은 동네 안에서 매장으로 다가가거나 물러난다 */
+function jmStep(v0){
+  var box = app.querySelector('.jm-zm'); if (!box) return;
+  if (box._run) box._run();
+  var v1 = jmSettle(true), W = box.offsetWidth, im = box.querySelector('.jm-zi'), ps = box.querySelector('.jm-ps');
+  function end(){ if (box.isConnected) jmSettle(); }
+  if (RM || !W || !v0) return end();
+  jmLay(im, im._r, v0.w < v1.w ? v0 : v1);
+  box.querySelectorAll('.jm-rn,.jm-sp').forEach(function(n){ n.style.visibility = ''; });
+  jmRun(box, [[Math.abs(v0.w - v1.w) < 1e-6 ? 480 : 620, function(p){ var v = jmMix(v0, v1, p); jmTf(im, v, W); jmPut(ps, v, jmEase(p)); }]], end);
+}
+function jmPick(i, zoom){
+  var box = app.querySelector('.jm-zm'), v0 = S.jmV; if (!box) return;
+  S.stZ = !!(zoom && jmPt(filteredStores()[i]));
+  box.querySelectorAll('.jm-sp').forEach(function(n){ var on = +n.dataset.stpin === i; n.classList.toggle('on', on); n.setAttribute('aria-pressed', on); });
+  box.querySelector('.jm-up').outerHTML = jmUp(box.dataset.k, +box.dataset.z); jmStep(v0);
+}
+function jmMove(a, b, old){
+  var box = app.querySelector('.jm-map'); if (RM || !box || !box.offsetWidth || (!a.c && !b.c) || (a.c && b.c && a.c !== b.c)) return;
+  var k = b.c || a.c, c = SM.cities[k], W = box.offsetWidth, ps = box.querySelector('.jm-ps'), up = box.querySelectorAll('.jm-up,.jm-far'), tmp = [], T = [], V = SM.view, gk = Object.keys(SM.cities);
+  var zb = jmZ(k, b.z), za = jmZ(k, a.z), v1 = jmView(k, b.z), land = null, ghost = null, city = box.querySelector('.jm-ci'), zi = box.querySelector('.jm-zi'), unit = JM_KM[k] / 3.7476; /* 일본 지도 한 칸 = 3.7476km */
+  function add(src, cls, ref){ var n = new Image(); n.src = absAsset(src); n.alt = ''; n.className = 'jm-svg ' + cls; if (ref) ref.before(n); else ps.before(n); tmp.push(n); return n; }
+  function ghosts(h){ box.insertAdjacentHTML('beforeend', '<div class="jm-ps" aria-hidden="true">' + h + '</div>'); var g = box.lastChild; g.style.pointerEvents = 'none'; g.querySelectorAll('a').forEach(function(n){ n.tabIndex = -1; }); tmp.push(g); return g; }
+  function mask(im, f){ var m = f < .5 ? 100 : 100 + (f - .5) * 240; im.style.webkitMaskImage = im.style.maskImage = f > .95 ? 'none' : 'radial-gradient(circle closest-side,#000 ' + (m - 75) + '%,transparent ' + m + '%)'; }
+  function cl(n){ return Math.max(0, Math.min(1, n)); }
+  /* 일본 전체 ↔ 도시: 일본 모양을 확대하면서 그 자리에 도시 지도가 떠오른다 */
+  function fly(back, last){ T.push([1150, function(p){
+    var e = jmEase(back ? 1 - p : p), w = V[2] * Math.pow(unit / V[2], e), q = (V[2] - w) / (V[2] - unit), x = V[0] * (1 - q) + (c.to[0] - unit / 2) * q, y = V[1] * (1 - q) + (c.to[1] - unit / 2) * q, f = unit / w;
+    land.setAttribute('viewBox', [x, y, w, w].join(' ')); land.style.opacity = 1 - cl((f - .06) / .5);
+    jmTf(city, {x: 50 - 50 / f, y: 50 - 50 / f, w: 100 / f}, W); city.style.opacity = cl((f - .04) / .3); mask(city, f);
+    if (ghost) { ghost.style.opacity = Math.max(0, 1 - p * 2.6); [].forEach.call(ghost.children, function(n, i){ var d = SM.cities[gk[i]], h = Math.min(1, q * 1.6), mx = V[0] + d.x / 100 * V[2], my = V[1] + d.y / 100 * V[3]; n.style.left = ((mx + (d.to[0] - mx) * h) - x) / w * 100 + '%'; n.style.top = ((my + (d.to[1] - my) * h) - y) / w * 100 + '%'; }); }
+    if (zi) zi.style.opacity = 0; ps.style.opacity = last ? cl((p - .8) / .2) : 0;
+  }]); }
+  /* 도시 ↔ 동네: 도시 지도가 커지면서 골목 지도가 떠오른다 */
+  function dive(v0, v2, zv, g){ T.push([900, function(p){
+    var v = jmMix(v0, v2, p), f = zv.w / v.w;
+    jmTf(city, v, W); jmTf(zi, v, W); zi.style.opacity = cl((f - .22) / .45); mask(zi, f);
+    if (g) { g.style.opacity = cl(1 - p * 2.2); jmPut(g, v, 1); }
+    ps.style.opacity = cl((p - .55) / .45); jmPut(ps, v, 1);
+  }]); }
+  function fade(){ T.push([260, function(p){ (zi || city).style.opacity = p; ps.style.opacity = p; }]); }
+  function cityPins(){ var d = document.createElement('div'); d.innerHTML = jmCity(k); return d.querySelector('.jm-ps').innerHTML; }
+  var full = {x: JM_FULL.x, y: JM_FULL.y, w: 100}, near = function(z){ return z && z.m && !z.out; };
+  if (!a.c) { /* 일본 → 도시(→ 동네) */
+    if (!city) city = add(c.img, 'jm-ci', zi); jmLay(city, full, zi && near(zb) ? {x: 25, y: 25, w: 50} : full);
+    city.insertAdjacentHTML('beforebegin', jmLand('jm-svg jm-z')); land = city.previousSibling; tmp.push(land);
+    ghost = ghosts(gk.map(function(n){ var d = SM.cities[n]; return jmPin('#/stores/' + n, d.ko, stCount(n), d.x, d.y, d.left); }).join(''));
+    fly(false, b.z < 0); if (b.z >= 0) { if (near(zb)) dive(full, v1, v1); else fade(); }
+  } else if (!b.c) { /* 도시·동네 → 일본 */
+    land = box.querySelector('.jm-svg'); land.classList.add('jm-z'); city = add(c.img, 'jm-ci'); jmLay(city, full, full); fly(true, true);
+  } else if (a.z < 0 && near(zb)) {
+    city = add(c.img, 'jm-ci', zi); jmLay(city, full, {x: 25, y: 25, w: 50}); dive(full, v1, v1, ghosts(cityPins()));
+  } else if (b.z < 0 && near(za)) {
+    zi = add(za.img, 'jm-zi'); var vz = jmView(k, a.z), vo = old || vz; jmLay(zi, vz, vo); jmLay(city, full, {x: 25, y: 25, w: 50}); dive(vo, full, vz);
+  } else fade();
+  up.forEach(function(x){ if (!a.c) x.style.opacity = 0; });
+  jmRun(box, T, function(){
+    if (!box.isConnected) return;
+    tmp.forEach(function(x){ x.remove(); }); ps.style.opacity = ''; up.forEach(function(x){ x.style.opacity = ''; });
+    if (!b.c) { land.setAttribute('viewBox', V.join(' ')); land.style.opacity = ''; land.classList.remove('jm-z'); }
+    else if (b.z < 0) { if (city.isConnected) city.style.cssText = ''; jmPut(ps, full, 1); }
+    else { ['opacity', 'maskImage', 'webkitMaskImage', 'transform'].forEach(function(x){ zi && (zi.style[x] = ''); }); jmSettle(); }
+  });
+}
+function pickAllStore(i, map){
+  var list = filteredStores(), box = document.getElementById('stRows'); if (!list[i] || !box) return; S.stI = i; S.stTop = !!map; jmPick(i, true);
+  box.innerHTML = stRows(list); var b = map ? null : box.querySelector('[data-stidx="' + i + '"]'); if (b) b.focus({preventScroll: true});
   drawStoreItems();
 }
 function telHref(st){
@@ -2862,7 +2940,7 @@ function savedPage(){
   var sv = L.filter(function(d){ return d.both && d.save > 0; }).reduce(function(a, d){ return a + d.save; }, 0);
   var h = '<div class="wrap"><button type="button" class="back" data-back="1">← 뒤로</button><div class="sr-top"><h1>관심 상품</h1></div>';
   if (!L.length) { h += '<div class="empty" style="margin-top:18px">아직 저장한 상품이 없어요. 상품 사진 오른쪽 위의 하트를 누르면 여기에 모여요.<a class="chip" href="#/ranking" style="text-decoration:none">절약률 순위 보러 가기</a></div></div>'; app.innerHTML = h; window.scrollTo(0, 0); return; }
-  h += '<div class="sv-top"><div class="sr-sum" style="margin:0"><span>저장 ' + L.length + '개</span>' + (sv ? '<span class="r">모두 일본에서 사면 ' + fmt(sv) + '원 절약</span>' : '') + '</div><button type="button" class="chip on" data-act="favAll">모두 쇼핑 리스트에 담기</button></div>';
+  h += '<div class="sv-top"><div class="sr-sum" style="margin:0"><span>저장 ' + L.length + '개</span>' + (sv ? '<span class="r">모두 일본에서 사면 ' + fmt(sv) + '원 절약</span>' : '') + '</div><button type="button" class="chip on" data-act="favAll">모두 내 여행에 담기</button></div>';
   h += '<div class="toolbar" style="margin-bottom:4px">' + sortSeg() + '</div>' + filterBar(L);
   h += r.length ? jpNote(r) + '<div class="grid bp-grid">' + r.map(cardBrandItem).join('') + '</div>' : '<div class="empty" style="margin-top:14px">필터에 맞는 상품이 없어요. <button type="button" class="chip" data-act="freset">필터 지우기</button></div>';
   h += '<p class="note">관심 상품은 이 기기의 브라우저에 저장돼요. 다른 기기에서는 따로 저장해야 해요.</p></div>';
@@ -2959,7 +3037,7 @@ function listPage(){
   }
   var c = cartSummary(its), dif = c.kr - c.jp;
   S.zbL = its;
-  app.innerHTML = '<div class="wrap trippg lspg"><div class="ls-top"><h1><span class="x-p">친구가 보낸 일본 쇼핑 리스트</span><span class="x-m">친구가 일본에서 <span class="ib">살 상품이에요</span></span></h1><p class="lead">상품 ' + its.length + '개의 지금 가격이에요. 마음에 들면 ' + (innerWidth <= 760 ? '내 쇼핑에' : '내 리스트에') + ' 담아 두세요.</p>' +
+  app.innerHTML = '<div class="wrap trippg lspg"><div class="ls-top"><h1><span class="x-p">친구가 보낸 일본 쇼핑 리스트</span><span class="x-m">친구가 일본에서 <span class="ib">살 상품이에요</span></span></h1><p class="lead">상품 ' + its.length + '개의 지금 가격이에요. 마음에 들면 ' + '내 여행에 담아 두세요.</p>' +
     (c.nKr ? '<dl class="ls-sum"><div><dt>한국에서 사면</dt><dd>' + fmt(c.kr) + '원</dd></div><div><dt>일본에서 사면<small>' + (c.hasSmall ? '단독 면세 불가 상품은 세금 포함' : '면세 환급 후') + '</small></dt><dd>' + fmt(c.jp) + '원</dd></div>' + (dif > 0 ? '<div class="got"><dt>아끼는 금액</dt><dd>' + fmt(dif) + '원</dd></div>' : '') + '</dl>' +
       '<p class="note">' + (c.nKr < its.length ? '한국가가 있는 상품 ' + c.nKr + '개만 더한 값이에요. ' : '') + (c.c.over ? '모두 한 사람이 사면 입국 면세 한도 ' + (innerWidth <= 760 ? '800달러를' : '$800를') + ' 넘어 세금이 붙을 수 있어요.' : c.c.noUsd ? '' : '한 사람이 모두 사도 입국 면세 한도 $800 안이에요.') + '</p>' : '') +
     '<div class="ls-act" id="lsAct">' + listCta(its) + '</div></div>' +
@@ -2972,7 +3050,7 @@ document.addEventListener('click', function(e){
   if (!e.target.closest('[data-listadd]')) return;
   var its = listItems(), n = 0;
   its.forEach(function(d){ var k = ckey(d); if (CART.indexOf(k) < 0) { CART.push(k); n++; } });
-  if (n) { saveCart(); track('list_add', {items: n}); toast('<b>' + n + '개를 담았어요</b><span>「' + (innerWidth <= 760 ? '내 쇼핑' : '내 여행') + '」에서 매장과 세금까지 볼 수 있어요.</span>'); }
+  if (n) { saveCart(); track('list_add', {items: n}); toast('<b>' + n + '개를 담았어요</b><span>「' + '내 여행」에서 매장과 세금까지 볼 수 있어요.</span>'); }
   var a = document.getElementById('lsAct'); if (a) { a.innerHTML = listCta(its); var f = a.querySelector('a'); if (f) f.focus({preventScroll: true}); }
 });
 function route(ev){
@@ -3072,7 +3150,7 @@ function route(ev){
   if (/^#\/me/.test(location.hash)) { setSeo('내 절약 금액', '카카오 로그인 후 후기를 남기면 내가 아낀 일본 쇼핑 금액이 쌓입니다.'); return mePage(); }
   if (/^#\/report/.test(location.hash)) { setSeo('상품·가격 제보하기', '찾는 일본 편집샵 브랜드나 변경된 가격을 제보해 주세요.'); return reportPage(); }
   if (/^#\/stores/.test(location.hash)) { var sa = stAt(), sc = sa.c ? SM.cities[sa.c].ko + ' ' : '일본 '; setSeo(sc + '편집샵·직영점 지도', sc + '편집샵과 직영점 매장을 동네별로 나눠 지도에서 찾아보세요.'); storesPage(); if (restored) restoreMobileList(); return; }
-  if (/^#\/(saved|trip)/.test(location.hash)) { setSeo(innerWidth <= 760 ? '내 쇼핑' : '내 여행', '쇼핑 리스트, 관심 상품, 출국·귀국 체크리스트를 한곳에서 봅니다.'); if (!restored) S.fvOpen = /^#\/saved/.test(location.hash); tripPage(); if (restored) restoreMobileList(); else if (/^#\/saved/.test(location.hash)) { var tf = document.getElementById('tpFav'); if (tf) tf.scrollIntoView(); } else window.scrollTo(0, 0); return; }
+  if (/^#\/(saved|trip)/.test(location.hash)) { setSeo('내 여행', '쇼핑 리스트, 관심 상품, 출국·귀국 체크리스트를 한곳에서 봅니다.'); if (!restored) S.fvOpen = /^#\/saved/.test(location.hash); tripPage(); if (restored) restoreMobileList(); else if (/^#\/saved/.test(location.hash)) { var tf = document.getElementById('tpFav'); if (tf) tf.scrollIntoView(); } else window.scrollTo(0, 0); return; }
   var lg = location.hash.match(/^#\/(privacy|terms)/); if (lg) { setSeo(lg[1] === 'privacy' ? '개인정보처리방침' : '이용약관'); return legalPage(lg[1]); }
   var m = location.hash.match(/^#\/item\/(\d+)$/);
   if (m) {
@@ -3182,7 +3260,7 @@ app.addEventListener('click', function(e){
   if (d.near) return locateStores(t);
   if (d.mapview) {
     var show = app.querySelector('#stBody .jm').classList.toggle('show-map');
-    S.stMap = show; if (show) jmPreload();
+    S.stMap = show; if (show) { jmPreload(); jmSettle(); }
     t.setAttribute('aria-expanded',show); t.textContent = show ? '지도 접기' : '지도 펼치기'; return;
   }
   if (d.copyname) return copyAddr(d.copyname,'매장명');
@@ -3192,6 +3270,8 @@ app.addEventListener('click', function(e){
   if (d.jpsz != null) { S.jpSz = S.jpSz === d.jpsz ? '' : d.jpsz; return paintJpAsk(); }
   if (d.jpcopy) return copyJp();
   if (d.stclear) { S.stQ = ''; S.stI = 0; return goHash('#/stores'); }
+  if (d.stpin != null) return pickAllStore(Number(d.stpin), true);
+  if (d.stout) { jmPick(S.stI, false); var uB = app.querySelector('.jm-up'); if (uB) uB.focus({preventScroll: true}); return; }
   if (d.stidx != null) return pickAllStore(Number(d.stidx));
   if (d.stsave) { var svOn = stSave(d.stsave); t.classList.toggle('on', svOn); t.setAttribute('aria-pressed', svOn); t.textContent = stSvT(svOn); return; }
   if (d.stgo) return stOpen(d.stgo);
@@ -3292,14 +3372,14 @@ var CART = []; try { CART = JSON.parse(localStorage.getItem('jp_cart') || '[]');
 function ckey(d){ return d.brand + '|' + d.code; }
 function saveCart(){ saveBought(); if (!CART.length) S.onlyLeft = false; try { localStorage.setItem('jp_cart', JSON.stringify(CART)); } catch (e) {} drawCartBtn(); sySoon(); }
 function cartItems(){ return CART.map(function(k){ return ALL.filter(function(d){ return ckey(d) === k; })[0]; }).filter(function(d){ return d && d.yen; }); }
-/* 담는 곳의 이름. 휴대폰은 하단 메뉴와 같은 「내 쇼핑」 */
-function myR(){ return innerWidth <= 760 ? '내 쇼핑' : '내 쇼핑 리스트'; }
-function myL(){ return innerWidth <= 760 ? '내 쇼핑' : '쇼핑 리스트'; }
+/* 담는 곳의 이름은 어디서나 「내 여행」(1/1, 디자인 시스템 3단계) */
+function myR(){ return '내 여행'; }
+function myL(){ return '내 여행'; }
 function cartTxt(b, on){
   var c = b.classList;
-  if (c.contains('dcta-cart')) { b.setAttribute('aria-pressed', on); b.textContent = on ? '✓ 내 쇼핑 담김' : '+ 내 쇼핑 담기'; return; }
+  if (c.contains('dcta-cart')) { b.setAttribute('aria-pressed', on); b.textContent = on ? '✓ 내 여행에 담김' : '+ 내 여행에 담기'; return; }
   if (c.contains('rt-add')) { b.textContent = on ? '✓' : '+'; b.setAttribute('aria-label', b.dataset.nm + ' ' + myL() + (on ? '에서 빼기' : '에 담기')); }
-  else b.textContent = c.contains('bp-cbtn') ? (on ? '✓ 쇼핑 리스트 담김' : '+ 쇼핑 리스트') : c.contains('short') ? (on ? '✓ 담음' : '+ 담기') : c.contains('dcta-cart') ? (on ? '✓ ' + myL() + '에 담김' : '+ ' + myL() + '에 담기') : (on ? '✓ 쇼핑 리스트에 담김 (빼기)' : '+ 쇼핑 리스트에 담기');
+  else b.textContent = c.contains('bp-cbtn') ? (on ? '✓ 내 여행에 담김' : '+ 내 여행에 담기') : c.contains('short') ? (on ? '✓ 담음' : '+ 담기') : c.contains('dcta-cart') ? (on ? '✓ ' + myL() + '에 담김' : '+ ' + myL() + '에 담기') : (on ? '✓ 내 여행에 담김 (빼기)' : '+ 내 여행에 담기');
 }
 function toggleCart(id){
   var d = ALL[id]; if (!d) return; var k = ckey(d), i = CART.indexOf(k);
@@ -3466,7 +3546,7 @@ document.addEventListener('click', function(e){
 });
 function homeCartInner(){
   var s = cartSummary(), head = '<div class="tp-h"><h2>쇼핑 리스트 <em>' + s.its.length + '</em></h2>' + (s.its.length ? '<button type="button" class="tp-lk" data-open-cart="1">편집</button>' : '') + '</div>';
-  if (!s.its.length) return undoRow('div') + head + '<p class="tp-empty tp-ns x-m">상품을 담으면 들를 매장을 <span class="ib">동네별로 모아 드려요.</span></p><div class="tp-empty tp-no"><p class="x-m">아직 담은 상품이 없어요. <span class="ib">상품에서 「쇼핑 리스트에 담기」를 눌러 보세요.</span></p><p class="x-p">아직 담은 상품이 없어요. 상품 화면에서 「쇼핑 리스트에 담기」를 누르면 $800 면세 한도와 관세까지 함께 계산해 드려요.</p><a href="#/ranking">순위에서 상품 보기 →</a></div>';
+  if (!s.its.length) return undoRow('div') + head + '<p class="tp-empty tp-ns x-m">상품을 담으면 들를 매장을 <span class="ib">동네별로 모아 드려요.</span></p><div class="tp-empty tp-no"><p class="x-m">아직 담은 상품이 없어요. <span class="ib">상품에서 「내 여행에 담기」를 눌러 보세요.</span></p><p class="x-p">아직 담은 상품이 없어요. 상품 화면에서 「내 여행에 담기」를 누르면 $800 면세 한도와 관세까지 함께 계산해 드려요.</p><a href="#/ranking">순위에서 상품 보기 →</a></div>';
   var M = 6, more = s.its.length - M;
   return head + '<ul class="frs x-m' + (S.onlyLeft ? ' packing' : '') + '">' + tripRows(s.its) + '</ul><p class="trip-note x-m">구매 체크는 이 기기에만 저장돼요. 완료한 상품도 전체 금액과 입국 세금에 포함돼요.</p><div class="tcs">' + s.its.slice(0, M).map(function(d){
     return '<a class="tc" href="' + itemHref(d.id) + '" data-item="' + d.id + '">' + miniThumb(d) + '<span class="tc-b"><small>' + esc(d.ko) + '</small><b>' + titleHtml(d) + '</b></span><span class="tc-p"><strong>' + fmt(singlePrice(d)) + '원</strong><small>¥' + d.yen.toLocaleString('ja-JP') + '</small></span></a>';
@@ -3475,8 +3555,8 @@ function homeCartInner(){
 }
 function tripHint(s){
   return s.its.length
-    ? '<b>쇼핑 리스트에 ' + s.its.length + '개 담았어요</b><small>도시별 취급 매장과 예상 세금을 확인해 보세요.</small>'
-    : '<b>일본에서 어디로 쇼핑을 갈까요?</b><small>상품을 쇼핑 리스트에 담으면 취급 매장을 동네별로 모아 볼 수 있어요.</small>';
+    ? '<b>내 여행에 ' + s.its.length + '개 담았어요</b><small>도시별 취급 매장과 예상 세금을 확인해 보세요.</small>'
+    : '<b>일본에서 어디로 쇼핑을 갈까요?</b><small>상품을 내 여행에 담으면 취급 매장을 동네별로 모아 볼 수 있어요.</small>';
 }
 function drawCartBtn(){
   var cdL = document.getElementById('cartDrawer'); if (cdL) cdL.setAttribute('aria-label', myR());
@@ -4806,7 +4886,7 @@ function helloDlg(){
 function guideDlg(){
   var d = document.createElement('dialog'); if (!d.showModal || document.querySelector('dialog[open]')) return;
   hiDone = true; d.className = 'pf hi'; d.id = 'hiDlg'; d.setAttribute('aria-labelledby', 'hiH');
-  var ST = [['찾아보기', '브랜드나 품번을 검색하거나, 절약률 순위에서 골라 보세요.'], ['비교하기', '상품을 누르면 한국가와 세금을 돌려받은 일본가가 나란히 나와요.'], ['담아 두기', '쇼핑 리스트에 담으면 면세 한도 $800와 세금까지 계산해 드려요.'], ['일본에서 쓰기', '매장 지도로 찾아가서, 재고를 묻는 일본어 문장을 직원에게 보여 주세요.']];
+  var ST = [['찾아보기', '브랜드나 품번을 검색하거나, 절약률 순위에서 골라 보세요.'], ['비교하기', '상품을 누르면 한국가와 세금을 돌려받은 일본가가 나란히 나와요.'], ['담아 두기', '내 여행에 담으면 면세 한도 $800와 세금까지 계산해 드려요.'], ['일본에서 쓰기', '매장 지도로 찾아가서, 재고를 묻는 일본어 문장을 직원에게 보여 주세요.']];
   if (innerWidth <= 760) ST = [['찾기', '브랜드나 품번을 검색하세요.'], ['비교', '어디가 얼마나 싼지 바로 알려 드려요.'], ['담기', '면세 한도와 세금까지 계산해 드려요.'], ['매장', '길 찾기와 재고를 묻는 일본어 문구가 있어요.']];
   d.innerHTML = '<div class="hi-bow"><img src="' + hiPic() + '" alt="여행 가방을 든 사람이 고개 숙여 인사하는 그림" width="260" height="295"></div>' +
     '<h2 id="hiH" tabindex="-1" autofocus>키라키라 사용 방법</h2>' +

@@ -1202,6 +1202,12 @@ def build(skip_seo: bool = False) -> None:
     # 도시별 밤 지도: 그 도시를 볼 때만 내려받는다
     for cid, c in smap["cities"].items():
         c["img"] = write_hashed(assets_dir, f"map-{cid}", "svg", (DATA_DIR / "citymap" / f"{cid}.svg").read_text(encoding="utf-8"))
+        for zi, z in enumerate(c["zones"]):  # 동네 골목 지도
+            zf = DATA_DIR / "zonemap" / f"{cid}-{zi}.svg"
+            if z.get("m") and zf.exists():
+                z["img"] = write_hashed(assets_dir, f"zone-{cid}-{zi}", "svg", zf.read_text(encoding="utf-8"))
+            else:
+                z.pop("m", None)
     # 로고마다 가로세로 비율이 달라, 비슷한 크기로 보이게 화면에서 쓸 비율
     logo_ratio = {}
     for key, f in logos.items():
