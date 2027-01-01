@@ -2297,28 +2297,48 @@ function jmRow(href, name, sub, inner, n){
   return '<a class="jm-row" href="' + href + '"><span><strong>' + esc(name) + (sub ? ' <em>' + esc(sub) + '</em>' : '') + '</strong>' + inner + '</span><b>' + n + '곳</b></a>';
 }
 function jmLand(cls){ return '<svg class="' + cls + '" viewBox="' + SM.view.join(' ') + '" aria-hidden="true"><path class="jm-land" d="' + SM.land + '"/></svg>'; }
+/* 휴대폰에서 「지도 펼치기」를 누르면 도시·동네를 옮겨 다녀도 접기 전까지 펼쳐 둔다 */
+function jmOpen(){ return '<div class="jm' + (S.stMap ? ' show-map' : '') + '">'; }
 function jmCredit(t){ return '<p class="jm-cr">' + t + '</p>'; }
 function jmJapan(){
   var ks = Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); });
-  return '<div class="jm-l"><div class="jm-map">' + jmLand('jm-svg') + ks.map(function(k){ var c = SM.cities[k]; return jmPin('#/stores/' + k, c.ko, stCount(k), c.x, c.y, c.left); }).join('') + '</div>' + jmCredit('지도 자료 <span lang="ja">' + esc(SM.credit) + '</span>') + '</div>';
+  return '<div class="jm-l"><div class="jm-map">' + jmLand('jm-svg') + '<div class="jm-ps">' + ks.map(function(k){ var c = SM.cities[k]; return jmPin('#/stores/' + k, c.ko, stCount(k), c.x, c.y, c.left); }).join('') + '</div></div>' + jmCredit('지도 자료 <span lang="ja">' + esc(SM.credit) + '</span>') + '</div>';
 }
+/* 도시 지도에서 보이는 범위(%). 동네를 고르면 그 동네를 가운데 두고 가까이 본다 */
+var JM_FULL = {x: 0, y: 0, w: 100}, JM_W = 46, JM_KM = {tokyo: 13, osaka: 8.6, kyoto: 5.5, fukuoka: 5.5, nagoya: 11}; /* 너비(km)는 scripts/make_city_maps.py 의 at 과 같게 */
+function jmView(k, sel){
+  var z = sel >= 0 ? SM.cities[k].zones[sel] : null, f = function(n){ return Math.max(0, Math.min(100 - JM_W, n - JM_W / 2)); };
+  return !z || z.out ? JM_FULL : {x: f(z.x), y: f(z.y), w: JM_W};
+}
+function jmAt(n, o, w){ return Math.round((n - o) / w * 1e4) / 100; }
+function jmOut(x, y){ return x < 4 || x > 96 || y < 4 || y > 96; }
 function jmCity(k, sel){
-  var c = SM.cities[k], u = '#/stores/' + k + '/';
+  var c = SM.cities[k], u = '#/stores/' + k + '/', v = jmView(k, sel), near = v.w < 100, sz = 1e4 / v.w;
+  /* 「← 도쿄 전체」가 놓일 왼쪽 위(0)·왼쪽 아래(1)에 동네나 이름표가 있는지 */
+  function hit(low){ return c.zones.concat(c.tags).some(function(z){
+    if (z.out) return false; var x = jmAt(z.x, v.x, v.w), y = jmAt(z.y, v.y, v.w), lf = !z.n || x > 66 || (x >= 34 && z.left);
+    return !jmOut(x, y) && (low ? y > 78 : y < 23) && x - (z.left === undefined && c.tags.indexOf(z) >= 0 ? 15 : lf ? 34 : 7) < 42;
+  }); }
   var far = c.zones.map(function(z, i){ return z.out ? '<a href="' + u + i + '"' + (i === sel ? ' class="on" aria-current="true"' : '') + '>' + ({n: '↑', s: '↓', w: '←'})[z.out] + ' ' + esc(z.n) + ' <b>' + stCount(k, i) + '</b></a>' : ''; }).join('');
-  return '<div class="jm-l"><div class="jm-map"><img class="jm-svg" src="' + absAsset(c.img) + '" alt="" width="600" height="600">' +
-    c.tags.map(function(x){ return '<span class="jm-rn' + (x.dot ? ' dot' : '') + '" style="left:' + x.x + '%;top:' + x.y + '%" aria-hidden="true">' + esc(x.n) + '</span>'; }).join('') +
-    c.zones.map(function(z, i){ return z.out ? '' : jmPin(u + i, z.n, stCount(k, i), z.x, z.y, z.left, i === sel); }).join('') +
-    (far ? '<div class="jm-far">' + far + '</div>' : '') + '</div>' + jmCredit('동네 위치는 대략적이에요. <a href="https://www.openstreetmap.org/copyright" class="nb" target="_blank" rel="noopener">© OpenStreetMap contributors</a>') + '</div>';
+  return '<div class="jm-l"><div class="jm-map"><img class="jm-svg jm-ci" src="' + absAsset(c.img) + '" alt="" width="600" height="600" style="inset:auto;left:' + -v.x * sz / 100 + '%;top:' + -v.y * sz / 100 + '%;width:' + sz + '%;height:' + sz + '%">' +
+    '<div class="jm-ps">' + c.tags.map(function(t){ var x = jmAt(t.x, v.x, v.w), y = jmAt(t.y, v.y, v.w); return '<span class="jm-rn' + (t.dot ? ' dot' : '') + '" data-x="' + t.x + '" data-y="' + t.y + '" style="left:' + x + '%;top:' + y + '%' + (near && (x < 12 || x > 88 || y < 6 || y > 94) ? ';visibility:hidden' : '') + '" aria-hidden="true">' + esc(t.n) + '</span>'; }).join('') +
+    c.zones.map(function(z, i){
+      if (z.out) return '';
+      var x = jmAt(z.x, v.x, v.w), y = jmAt(z.y, v.y, v.w), left = !near ? z.left : x > 66 ? 1 : x < 34 ? 0 : z.left;
+      return jmPin(u + i, z.n, stCount(k, i), x, y, left, i === sel).replace('<a ', '<a data-x="' + z.x + '" data-y="' + z.y + '" ').replace('%"', '%' + (near && jmOut(x, y) ? ';visibility:hidden' : '') + '"');
+    }).join('') + '</div>' +
+    '<a class="jm-up' + (near && hit(0) ? hit(1) ? ' up-r' : ' up-d' : '') + '" href="#/stores' + (sel >= 0 ? '/' + k : '') + '">← ' + (sel >= 0 ? esc(c.ko) : '일본') + ' 전체</a>' +
+    (far && !near ? '<div class="jm-far">' + far + '</div>' : '') + '</div>' + jmCredit('동네 위치는 대략적이에요. <a href="https://www.openstreetmap.org/copyright" class="nb" target="_blank" rel="noopener">© OpenStreetMap contributors</a>') + '</div>';
 }
 /* 1단계: 일본 전체 */
 function stJapan(){
   var ks = Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); });
-  return '<div class="jm">' + jmJapan() + '<div class="jm-side"><h2 tabindex="-1">어느 도시에 가세요?</h2>' + ks.map(function(k){ var c = SM.cities[k]; return jmRow('#/stores/' + k, c.ko, c.sub, stBrands(k), stCount(k)); }).join('') + '</div></div>';
+  return jmOpen() + jmJapan() + '<div class="jm-side"><h2 tabindex="-1">어느 도시에 가세요?</h2>' + ks.map(function(k){ var c = SM.cities[k]; return jmRow('#/stores/' + k, c.ko, c.sub, stBrands(k), stCount(k)); }).join('') + '</div></div>';
 }
 /* 2단계: 동네 지도 */
 function stCity(k){
   var c = SM.cities[k], u = '#/stores/' + k + '/';
-  return '<div class="jm">' + jmCity(k, -1) + '<div class="jm-side"><h2 tabindex="-1">' + esc(c.ko) + ' 매장 ' + stCount(k) + '곳</h2>' + c.zones.map(function(z, i){ return jmRow(u + i, z.n, '', stBrands(k, i), stCount(k, i)); }).join('') + '</div></div>';
+  return jmOpen() + jmCity(k, -1) + '<div class="jm-side"><h2 tabindex="-1">' + esc(c.ko) + ' 매장 ' + stCount(k) + '곳</h2>' + c.zones.map(function(z, i){ return jmRow(u + i, z.n, '', stBrands(k, i), stCount(k, i)); }).join('') + '</div></div>';
 }
 /* 저장한 매장: 이 기기에만 둔다(jp_store, 매장 주소 목록). 서버로 보내지 않는다 */
 var STSV = []; try { STSV = JSON.parse(localStorage.getItem('jp_store') || '[]'); if (!Array.isArray(STSV)) STSV = []; } catch (e) { STSV = []; }
@@ -2369,7 +2389,7 @@ function stList(at){
   if (q) h = '<div class="jm-head"><h2 tabindex="-1">「' + esc(q) + '」 매장 ' + list.length + '곳</h2><button type="button" class="jm-ch" data-stclear="1">검색 지우기</button></div>';
   else { var c = SM.cities[at.c]; h = '<div class="jm-head"><h2 tabindex="-1">' + esc(c.zones[at.z].n) + ' <em>' + list.length + '</em></h2><a class="jm-ch" href="#/stores/' + at.c + '">동네 변경</a></div>'; }
   h += list.length ? '<div id="stRows">' + stRows(list) + '</div>' : '<p class="sw-no">조건에 맞는 매장이 없어요. 도시나 동네, 브랜드 이름으로 다시 찾아보세요.</p>';
-  return '<div class="jm">' + (q ? jmJapan() : jmCity(at.c, at.z)) + '<div class="jm-side st-l">' + h + '</div></div><div id="stItemsWrap">' + storeItemsHtml(list[S.stI] || null) + '</div>';
+  return jmOpen() + (q ? jmJapan() : jmCity(at.c, at.z)) + '<div class="jm-side st-l">' + h + '</div></div><div id="stItemsWrap">' + storeItemsHtml(list[S.stI] || null) + '</div>';
 }
 /* scripts/make_city_maps.py 동네 기준점. 지도 위 핀의 화면 좌표와 구분한다. */
 var ST_CENTERS = {"하라주쿠·오모테산도":[35.6675,139.7085],"시부야":[35.6585,139.699],"에비스·나카메구로":[35.645,139.705],"우에노·아사쿠사":[35.711,139.777],"긴자·도쿄역":[35.6755,139.766],"신주쿠·요요기":[35.687,139.6985],"롯폰기":[35.6615,139.7305],"지유가오카":[35.6073,139.6688],"오미야":[35.9062,139.6237],"우메다":[34.704,135.4955],"혼마치·교마치보리":[34.686,135.496],"신사이바시·호리에":[34.6745,135.4975],"난바":[34.6617,135.502],"다니마치":[34.677,135.517],"시조·가라스마":[35.005,135.7625],"기온·히가시야마":[35.0055,135.777],"후쿠치야마":[35.3,135.13],"텐진·다이묘":[33.5885,130.3965],"게고·아카사카":[33.5835,130.389],"하카타":[33.5965,130.4085],"오스":[35.16,136.902],"우에다":[35.133,136.979]};
@@ -2400,7 +2420,7 @@ function storesBody(){
   var at = stAt();
   if ((S.stQ || '').trim()) return stList(at);
   var content = !at.c ? stJapan() : at.z < 0 ? stCity(at.c) : stList(at);
-  return '<div class="store-tools x-m">' + (!at.c ? '<button type="button" class="near-zone" data-near="1">내 위치로 찾기</button>' : '<a href="#/stores">도시 변경</a>') + '<button type="button" data-mapview="1" aria-expanded="false">지도 펼치기</button></div><div class="x-m" id="nearMsg" role="status"></div>' + content;
+  return '<div class="store-tools x-m">' + (!at.c ? '<button type="button" class="near-zone" data-near="1">내 위치로 찾기</button>' : '<a href="#/stores">도시 변경</a>') + '<button type="button" data-mapview="1" aria-expanded="' + !!S.stMap + '">' + (S.stMap ? '지도 접기' : '지도 펼치기') + '</button></div><div class="x-m" id="nearMsg" role="status"></div>' + content;
 }
 function storesPage(){
   var key = location.hash || '#/stores', was = S.stHash, inside = !!was && was !== key && !!document.getElementById('stBody');
@@ -2414,28 +2434,80 @@ function storesPage(){
   h += '<nav class="st-cs" aria-label="도시"><a href="#/stores"' + (at0.c ? '' : ' class="on" aria-current="page"') + '>일본 전체</a>' + Object.keys(SM.cities).sort(function(a, b){ return stCount(b) - stCount(a); }).map(function(k){ return '<a href="#/stores/' + k + '"' + (at0.c === k ? ' class="on" aria-current="page"' : '') + '>' + esc(SM.cities[k].ko) + '</a>'; }).join('') + '</nav>';
   h += '<div id="stBody">' + storesBody() + '</div>';
   h += '<p class="note">매장 정보 ' + dt(SJ.checkedAt) + ' 확인 · 방문 전 구글 지도에서 최신 영업시간과 휴무일을 확인해 주세요.</p></div>';
+  /* 지도를 연 채로 옮겨 다닐 때: 그림을 다시 받지 않게 이어 쓰고, 지도가 보이던 자리에 그대로 둔다 */
+  var oi = inside ? app.querySelector('.jm-ci') : null, om = inside && S.stMap && innerWidth <= 760 ? app.querySelector('.jm-map') : null, or = om ? om.getBoundingClientRect() : null;
   app.innerHTML = h;
+  var ni = oi && app.querySelector('.jm-ci');
+  if (ni && ni.getAttribute('src') === oi.getAttribute('src')) { oi.style.cssText = ni.style.cssText; ni.replaceWith(oi); }
   if (inside) {
     var bd = document.getElementById('stBody'), top = bd.getBoundingClientRect().top + window.scrollY - 76;
     window.scrollTo({top: Math.min(y, Math.max(0, top)), behavior: 'instant'});
     var hd = bd.querySelector('h2'); if (hd) hd.focus({preventScroll: true});
-    if (was === '#/stores') jmZoom(stAt().c);
+    var nm = or && or.height ? app.querySelector('.jm.show-map .jm-map') : null;
+    if (nm) window.scrollTo({top: Math.max(0, window.scrollY + nm.getBoundingClientRect().top - (or.top > 56 && or.top + or.height * .7 < innerHeight ? or.top : 128)), behavior: 'instant'});
+    var sh = nm && or.top > 56 ? or.top - nm.getBoundingClientRect().top : 0;
+    if (!RM && Math.abs(sh) > 2 && Math.abs(sh) < 200 && nm.animate) nm.animate([{transform: 'translateY(' + sh + 'px)'}, {transform: 'none'}], {duration: 420, easing: 'ease'});
+    jmMove(stAt(was), stAt(), oi);
   } else window.scrollTo(0, 0);
   if (ST_GO) { ST_GO = false; var gR = app.querySelector('.sw.on'); if (gR) { gR.scrollIntoView({block: 'center', behavior: 'instant'}); gR.querySelector('.sw-b').focus({preventScroll: true}); } }
 }
-/* 일본 전체에서 도시로 다가가는 움직임. 움직임 줄이기를 켠 사람에게는 바로 보여 준다 */
-function jmZoom(k){
-  var c = SM.cities[k], box = app.querySelector('.jm-map'); if (RM || !c || !box) return;
-  box.insertAdjacentHTML('beforeend', jmLand('jm-z'));
-  var z = box.lastChild, v = SM.view, t0 = 0;
-  setTimeout(function(){ z.remove(); }, 950); /* 느린 기기에서 움직임이 멈춰도 지도를 가리지 않게 */
+/* 일본 전체 ↔ 도시 ↔ 동네를 오갈 때 지도가 이어서 확대·축소되는 움직임. 움직임 줄이기를 켠 사람에게는 바로 보여 준다.
+   화면은 이미 도착한 모습으로 그려져 있고, 여기서는 떠난 곳에서 도착한 곳까지 잠깐 움직여 보이기만 한다 */
+function jmPreload(){ Object.keys(SM.cities).forEach(function(k){ new Image().src = absAsset(SM.cities[k].img); }); }
+function jmMove(a, b, old){
+  var box = app.querySelector('.jm-map'); if (RM || !box || !box.offsetWidth || (!a.c && !b.c) || (a.c && b.c && a.c !== b.c)) return;
+  var k = b.c || a.c, c = SM.cities[k], W = box.offsetWidth, ps = box.querySelector('.jm-ps'), im = box.querySelector('.jm-ci'), up = box.querySelectorAll('.jm-up,.jm-far'), tmp = [], T = [], V = SM.view;
+  var v1 = b.c ? jmView(k, b.z) : JM_FULL, land = null, ghost = null, unit = JM_KM[k] / 3.7476; /* 일본 지도 한 칸 = 3.7476km */
+  function ease(p){ return p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; }
+  /* 도시 지도를 v 범위가 보이게 놓고, 가운데를 기준으로 f배 한다 */
+  function put(v, f){
+    var s = 100 / v.w, s1 = 100 / v1.w, L = function(o, o1){ return ((50 + (-o * s - 50) * f) + o1 * s1) / 100 * W; };
+    im.style.transformOrigin = '0 0'; im.style.transform = 'translate(' + L(v.x, v1.x) + 'px,' + L(v.y, v1.y) + 'px) scale(' + s * f / s1 + ')';
+  }
+  function cam(v0, v2, ms){ T.push([ms, function(p){
+    var e = ease(p), w = v0.w * Math.pow(v2.w / v0.w, e), q = v0.w === v2.w ? e : (v0.w - w) / (v0.w - v2.w), v = {x: v0.x + (v2.x - v0.x) * q, y: v0.y + (v2.y - v0.y) * q, w: w};
+    put(v, 1); ps.style.opacity = '';
+    ps.querySelectorAll('[data-x]').forEach(function(n){ n.style.left = jmAt(+n.dataset.x, v.x, w) + '%'; n.style.top = jmAt(+n.dataset.y, v.y, w) + '%'; });
+  }]); }
+  /* 일본 전체 ↔ 도시: 일본 모양을 확대하면서 그 자리에 도시 지도가 떠오른다 */
+  function fly(back){ T.push([1150, function(p){
+    var e = ease(back ? 1 - p : p), w = V[2] * Math.pow(unit / V[2], e), q = (V[2] - w) / (V[2] - unit), x = V[0] * (1 - q) + (c.to[0] - unit / 2) * q, y = V[1] * (1 - q) + (c.to[1] - unit / 2) * q, f = unit / w;
+    var show = Math.max(0, Math.min(1, (f - .04) / .3)), m = f < .5 ? 100 : 100 + (f - .5) * 240, g = 'radial-gradient(circle closest-side,#000 ' + (m - 75) + '%,transparent ' + m + '%)';
+    land.setAttribute('viewBox', [x, y, w, w].join(' ')); land.style.opacity = 1 - Math.max(0, Math.min(1, (f - .06) / .5));
+    put(JM_FULL, f); im.style.opacity = show; im.style.webkitMaskImage = im.style.maskImage = f > .95 ? 'none' : g;
+    if (ghost) { ghost.style.opacity = Math.max(0, 1 - p * 2.6); [].forEach.call(ghost.children, function(n, i){ var d = SM.cities[gk[i]], h = Math.min(1, q * 1.6), mx = V[0] + d.x / 100 * V[2], my = V[1] + d.y / 100 * V[3]; n.style.left = ((mx + (d.to[0] - mx) * h) - x) / w * 100 + '%'; n.style.top = ((my + (d.to[1] - my) * h) - y) / w * 100 + '%'; }); }
+    ps.style.opacity = Math.max(0, (p - .8) / .2);
+  }]); }
+  var gk = Object.keys(SM.cities);
+  if (!a.c) {
+    im.insertAdjacentHTML('beforebegin', jmLand('jm-svg jm-z')); land = im.previousSibling; tmp.push(land);
+    box.insertAdjacentHTML('beforeend', '<div class="jm-ps" aria-hidden="true">' + gk.map(function(n){ var d = SM.cities[n]; return jmPin('#/stores/' + n, d.ko, stCount(n), d.x, d.y, d.left).replace('<a ', '<a tabindex="-1" '); }).join('') + '</div>'); ghost = box.lastChild; ghost.style.pointerEvents = 'none'; tmp.push(ghost);
+    fly(); if (v1.w < 100) cam(JM_FULL, v1, 650);
+  } else if (!b.c) {
+    land = box.querySelector('.jm-svg'); land.classList.add('jm-z');
+    im = old || new Image(); if (!old) im.src = absAsset(c.img); im.className = 'jm-svg jm-ci'; im.alt = ''; im.style.cssText = 'inset:auto;left:0;top:0;width:100%;height:100%'; land.after(im); tmp.push(im);
+    fly(true);
+  } else {
+    var v0 = jmView(k, a.z); if (v0.w === v1.w && v0.x === v1.x && v0.y === v1.y) return;
+    cam(v0, v1, v0.w === v1.w ? 520 : 760);
+  }
+  var t0 = 0, n = 0, over = false;
+  function end(){
+    if (over) return; over = true; if (!box.isConnected) return; /* 이미 다른 단계로 옮겨 갔다(그림은 그쪽에서 이어 쓴다) */
+    tmp.forEach(function(x){ x.remove(); });
+    if (im.isConnected) im.style.transform = im.style.opacity = im.style.maskImage = im.style.webkitMaskImage = '';
+    if (!b.c) { land.setAttribute('viewBox', V.join(' ')); land.style.opacity = ''; land.classList.remove('jm-z'); }
+    else ps.querySelectorAll('[data-x]').forEach(function(x){ x.style.left = jmAt(+x.dataset.x, v1.x, v1.w) + '%'; x.style.top = jmAt(+x.dataset.y, v1.y, v1.w) + '%'; });
+    ps.style.opacity = ''; up.forEach(function(x){ x.style.opacity = ''; });
+  }
+  up.forEach(function(x){ if (!a.c) x.style.opacity = 0; });
+  T[0][1](0);
+  setTimeout(end, T.reduce(function(x, y){ return x + y[0]; }, 900)); /* 느린 기기에서 멈춰도 도착한 모습으로 끝낸다 */
   requestAnimationFrame(function step(t){
-    if (!z.isConnected) return; t0 = t0 || t;
-    var p = Math.min(1, (t - t0) / 460), e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
-    var w = v[2] * Math.pow(9 / v[2], e), q = (v[2] - w) / (v[2] - 9), cx = (v[0] + v[2] / 2) * (1 - q) + c.to[0] * q, cy = (v[1] + v[3] / 2) * (1 - q) + c.to[1] * q;
-    z.setAttribute('viewBox', [cx - w / 2, cy - w / 2, w, w].join(' '));
-    if (p < 1) return requestAnimationFrame(step);
-    z.classList.add('out'); setTimeout(function(){ z.remove(); }, 200);
+    if (over || !box.isConnected) return; t0 = t0 || t;
+    var p = Math.min(1, (t - t0) / T[n][0]); T[n][1](p);
+    if (p === 1) { if (!T[++n]) return end(); t0 = t; }
+    requestAnimationFrame(step);
   });
 }
 function pickAllStore(i){
@@ -3110,6 +3182,7 @@ app.addEventListener('click', function(e){
   if (d.near) return locateStores(t);
   if (d.mapview) {
     var show = app.querySelector('#stBody .jm').classList.toggle('show-map');
+    S.stMap = show; if (show) jmPreload();
     t.setAttribute('aria-expanded',show); t.textContent = show ? '지도 접기' : '지도 펼치기'; return;
   }
   if (d.copyname) return copyAddr(d.copyname,'매장명');
