@@ -51,10 +51,12 @@ JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-
             "southstore-online.com", "onlinestore.nepenthes.co.jp",
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp",
             "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
-            "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com"}
+            "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
+            "store.rodeobros.tokyo"}
 # 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
 JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
-                    "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com"}
+                    "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
+            "store.rodeobros.tokyo"}
 # 화면 가격에 소비세가 빠져 있고, 일본 안에서 사면 결제할 때 10%를 더하는 매장(12/31 매장 안내문으로 확인)
 JP_TAX_ADD = {"klaxon-store.com"}
 # 옵션이 「L / 119ブラック」, 「119) BLACK / L(40)」처럼 적힌 매장. 「블랙 / L」 모양으로 맞춘다(12/31)
@@ -75,7 +77,8 @@ JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com"
 JP_AMEBON = "www.amebon.com"           # 아메리카본: 품절 옵션은 「…は売り切れました」, 살 수 있는 옵션은 선택 목록에 나온다(12/31)
 JP_MILWAUKEE = "www.mil-mil.net"       # 밀워키(요코하마): 색×사이즈 표에 ○×로 적는다(12/31)
 JP_JETRUG = "permred66.ocnk.net"       # 제트러그: 사이즈마다 남은 수나 ×를 적는다(12/31)
-JP_OCNK = {"delbombers.ocnk.net", "www.the-track-onlineshop.jp"}  # 델보마즈·트랙(12/31)
+JP_OCNK = {"delbombers.ocnk.net", "www.the-track-onlineshop.jp", "village.ocnk.net"}  # 델보마즈·트랙(12/31), 빌리지(1/1)
+JP_UNIQUE = "unique-jean.co.jp"         # 유니크 진 스토어: 세븐과 같은 EC-CUBE. 품번까지 같을 때만 믿는다(1/1)
 JP_JEANSST = "jeans-station.com"       # 진즈스테이션: JSON-LD(ProductGroup)에 색·사이즈별 재고, 화면에 정가와 세일가(12/31)
 JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
 JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
@@ -415,6 +418,15 @@ def parse_se7en(body: str, item: dict) -> dict:
     return out
 
 
+def parse_unique(body: str, item: dict) -> dict:
+    """유니크 진 스토어: 세븐과 같은 화면. 제목의 [1150HW] 품번이 우리 상품과 똑같을 때만 읽는다."""
+    m = re.search(r"<title>([^<]*)", body)
+    codes = re.findall(r"\[([^\]]+)\]", htmlmod.unescape(m.group(1))) if m else []
+    if norm(item.get("code") or "") not in {norm(c) for c in codes}:
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    return parse_se7en(body, item)
+
+
 def _with_stock(price: int, stock: list[dict]) -> dict:
     if not price:
         return {"error": "일본 가격을 찾지 못함"}
@@ -593,17 +605,17 @@ def parse_jeansstation(body: str, code: str) -> dict:
 
 def parse_ocnk(body: str, code: str) -> dict:
     """델보마즈·트랙(같은 매장 프로그램): 재고 표에 색 칸(rowgroup)과 사이즈 칸이 있다. 델보마즈는 「在庫なし」가 품절,
-    트랙은 살 수 있는 옵션만 「ネイビー/42」로 보여 준다. 세금 별도 값이 함께 나오면 세금 포함 값을 쓴다."""
+    트랙은 살 수 있는 옵션만 「ネイビー/42」로, 빌리지는 「BLACK : 38」로 보여 준다. 세금 별도 값이 함께 나오면 세금 포함 값을 쓴다."""
     if norm(code) not in norm(_page_text(body)):
         return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
     price = re.search(r'id="tax_included_price"[^>]*>\s*([\d,]+)', body)
-    if not price and re.search(r'class="tax_label"[^>]*>\s*[(（]税込', body):
+    if not price and re.search(r'class="(?:[^"]* )?tax_label"[^>]*>\s*[(（]税込', body):
         price = re.search(r'id="pricech"[^>]*>\s*([\d,]+)', body)
     box = re.search(r'id="variation_list_item"(.*?)</table>', body, re.S)
     stock, color = [], ""
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", box.group(1) if box else "", re.S):
-        heads = re.findall(r'<th[^>]*class="[^"]*stocklist_option[^"]*"([^>]*)>(.*?)</th>', row, re.S)
-        cell = re.search(r'<td[^>]*class="([^"]*)"[^>]*>(.*)</td>', row, re.S)
+        heads = re.findall(r'<t[hd][^>]*class="[^"]*stocklist_option[^"]*"([^>]*)>(.*?)</t[hd]>', row, re.S)
+        cell = re.search(r'<td[^>]*class="((?![^"]*stocklist_option)[^"]*)"[^>]*>(.*)</td>', row, re.S)
         if not heads or not cell:
             continue
         names = []
@@ -614,7 +626,7 @@ def parse_ocnk(body: str, code: str) -> dict:
                 names.append(_page_text(h))
         label = " / ".join(x for x in [color, *names] if x)
         if not color:
-            label = re.sub(r"\s*/\s*", " / ", label)
+            label = re.sub(r"\s*/\s*|\s*:\s*", " / ", label)  # 빌리지는 「BLACK : 38」
         stock.append({"s": _ko_label(label), "ok": "soldout" not in cell.group(1) and "在庫なし" not in cell.group(2)})
     if not stock and re.search(r"SOLD ?OUT|売り切れ|在庫なし|品切れ", _page_text(body), re.I) and price:
         return {"price": _num(price.group(1)), "soldOut": True}
@@ -714,7 +726,7 @@ def _check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
-    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST) or host in JP_LD | JP_OCNK | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
+    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST, JP_UNIQUE) or host in JP_LD | JP_OCNK | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
         st, final, body = fetch(url)
         if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
             st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
@@ -725,6 +737,8 @@ def _check_jp(item: dict) -> dict:
             return parse_mccoys(body, code)
         if host in (JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST):
             return {JP_AMEBON: parse_amebon, JP_MILWAUKEE: parse_milwaukee, JP_JETRUG: parse_jetrug, JP_JEANSST: parse_jeansstation}[host](body, code)
+        if host == JP_UNIQUE:
+            return parse_unique(body, item)
         if host in JP_OCNK:
             return parse_ocnk(body, code)
         if host in JP_COLORME:

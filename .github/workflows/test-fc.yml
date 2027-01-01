@@ -16,9 +16,15 @@ jobs:
           import json, sys, re
           sys.path.insert(0, "scripts")
           import price_check as P
-          for n in ("6245","6177","6252"):
-              s, u, b = P.fetch(f"https://village.ocnk.net/product/{n}"); print("VIL", n, s, len(b))
-              for k in ("pricech","tax_included_price","tax_label","variation","stocklist","soldout","SOLD","在庫","47,300","63,800","39,380","43,000","58,000","<select","cart_button","FULLCOUNT"):
-                  ms=list(re.finditer(re.escape(k), b)); print("N", k, len(ms))
-                  for m in ms[:4 if n=="6245" else 2]: print("V", k, "::", re.sub(r"\s+"," ",b[max(0,m.start()-160):m.start()+420]))
+          I = json.load(open("data/products.json"))["items"]
+          for x in I[1137:]:
+              print("RJ", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False))
+              print("RK", x["code"], x["kr"], json.dumps(P.check_kr(x), ensure_ascii=False)[:300])
+              u = x["url"] + (".js" if "rodeobros" in x["url"] else "")
+              t = P._page_text(P.fetch(u)[2])
+              if "rodeobros" in u: t = P._page_text(json.loads(P.fetch(u)[2])["description"])
+              for m in list(re.finditer(r"素材|Material|コットン ?1?\d\d?％|COTTON|綿 ?\d|%|％", t))[:6]: print("MT", x["code"], t[max(0, m.start()-50):m.start()+70])
+          for x in I[:1137]:
+              if "ocnk.net" in (x.get("url") or "") or "the-track" in (x.get("url") or "") or "se7en" in (x.get("url") or ""):
+                  print("OLD", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)[:200])
           PY
