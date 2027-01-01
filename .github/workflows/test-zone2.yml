@@ -1,0 +1,20 @@
+name: 받은 지도 자료를 임시 브랜치에 두기
+on:
+  push:
+    branches: [chore/zone-raw-0101]
+    paths: [.github/workflows/test-zone2.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  put:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: zones, run-id: 53079852990, github-token: "${{ github.token }}"}
+      - run: |
+          ls -la zones.json.gz
+          git config user.name github-actions && git config user.email actions@users.noreply.github.com
+          git add zones.json.gz && git commit -m "임시 자료" && git push origin HEAD:chore/zone-raw-0101
