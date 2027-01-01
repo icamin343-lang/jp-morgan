@@ -74,12 +74,12 @@ JP_MCCOYS = "therealmccoys.jp"
 JP_SE7EN = "se7en.jp"
 JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같은 EC-CUBE (12/30)
 JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com", "www.realdeal-rd.jp", "www.harlem-store.jp", "clever-id.com", "travis.ne.jp", "ragtime.shop-pro.jp", "manufactures-company.com", "ote-shibata.shop-pro.jp",
-              "clothes-tile.com", "store.silver-and-gold.com"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
+              "clothes-tile.com", "store.silver-and-gold.com", "conur.jp", "allkeyedup.shop-pro.jp", "www.karbe.biz"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
 JP_AMEBON = "www.amebon.com"           # 아메리카본: 품절 옵션은 「…は売り切れました」, 살 수 있는 옵션은 선택 목록에 나온다(12/31)
 JP_MILWAUKEE = "www.mil-mil.net"       # 밀워키(요코하마): 색×사이즈 표에 ○×로 적는다(12/31)
 JP_JETRUG = "permred66.ocnk.net"       # 제트러그: 사이즈마다 남은 수나 ×를 적는다(12/31)
 JP_OCNK = {"delbombers.ocnk.net", "www.the-track-onlineshop.jp", "village.ocnk.net"}  # 델보마즈·트랙(12/31), 빌리지(1/1)
-JP_UNIQUE = "unique-jean.co.jp"         # 유니크 진 스토어: 세븐과 같은 EC-CUBE. 품번까지 같을 때만 믿는다(1/1)
+JP_UNIQUE = {"unique-jean.co.jp", "tight.jp"}  # 유니크 진 스토어·타이트: 세븐과 같은 EC-CUBE. 품번까지 같을 때만 믿는다(1/1)
 JP_JEANSST = "jeans-station.com"       # 진즈스테이션: JSON-LD(ProductGroup)에 색·사이즈별 재고, 화면에 정가와 세일가(12/31)
 JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
 JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
@@ -420,9 +420,10 @@ def parse_se7en(body: str, item: dict) -> dict:
 
 
 def parse_unique(body: str, item: dict) -> dict:
-    """유니크 진 스토어: 세븐과 같은 화면. 제목의 [1150HW] 품번이 우리 상품과 똑같을 때만 읽는다."""
+    """유니크 진 스토어·타이트: 세븐과 같은 화면. 제목의 [1150HW]나 品番 칸의 품번이 우리 상품과 똑같을 때만 읽는다."""
     m = re.search(r"<title>([^<]*)", body)
     codes = re.findall(r"\[([^\]]+)\]", htmlmod.unescape(m.group(1))) if m else []
+    codes += re.findall(r'class="product-code-default">\s*([^<\s]+)', body)  # 타이트
     if norm(item.get("code") or "") not in {norm(c) for c in codes}:
         return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
     return parse_se7en(body, item)
@@ -735,7 +736,7 @@ def _check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
-    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST, JP_UNIQUE) or host in JP_LD | JP_OCNK | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
+    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST) or host in JP_UNIQUE | JP_LD | JP_OCNK | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
         st, final, body = fetch(url)
         if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
             st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
@@ -746,7 +747,7 @@ def _check_jp(item: dict) -> dict:
             return parse_mccoys(body, code)
         if host in (JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST):
             return {JP_AMEBON: parse_amebon, JP_MILWAUKEE: parse_milwaukee, JP_JETRUG: parse_jetrug, JP_JEANSST: parse_jeansstation}[host](body, code)
-        if host == JP_UNIQUE:
+        if host in JP_UNIQUE:
             return parse_unique(body, item)
         if host in JP_OCNK:
             return parse_ocnk(body, code)
