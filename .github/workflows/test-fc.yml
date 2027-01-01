@@ -16,34 +16,9 @@ jobs:
           import json, sys, re
           sys.path.insert(0, "scripts")
           import price_check as P
-          H = ["1128-2","1136hw","1136hw-25","1136hw-26","1137hw","1138hw","1141hw-1","1142-1","1144ve","1150hw","1152ca","1201hw","1201hw-24a","1344-1101","1351-0105","1354-1101","2015-15","2054-3","2060","2102bksshw-htc","2107e","2978d-2107","4106","5504-2","5964"]
-          for h in H:
-              s, u, b = P.fetch(f"https://fullcount-online.com/products/{h}.js")
-              try:
-                  p = json.loads(b); print("OFF", h, p["title"], [(v["title"], v["price"]//100, v["available"]) for v in p["variants"]], p.get("tags"))
-              except Exception as e: print("OFF", h, s, u[:80], str(e)[:40])
-          for h in ["fullcount-2","fullcount-53"]:
-              s, u, b = P.fetch(f"https://store.rodeobros.tokyo/products/{h}.js")
-              try:
-                  p = json.loads(b); print("ROD", h, p["title"], [(v["title"], v["price"]//100, v["available"]) for v in p["variants"]]); print("DESC", re.sub(r"<[^>]+>", " ", p["description"] or "")[:900])
-              except Exception as e: print("ROD", h, s, u[:80], b[:200])
-          for u0 in ["https://store.rodeobros.tokyo/robots.txt","https://village.ocnk.net/robots.txt","https://unique-jean.co.jp/robots.txt"]:
-              s, u, b = P.fetch(u0); print("ROBOT", s, u, b[:700].replace("\n", " / "))
-          for u0 in ["https://village.ocnk.net/product/6245","https://village.ocnk.net/product/6177","https://village.ocnk.net/product/6252"]:
-              s, u, b = P.fetch(u0); print("VIL", s, u, len(b)); print("PARSE", P.parse_ocnk(b, {"6245":"2015-15","6177":"2054-3","6252":"4106"}[u0[-4:]]))
-              t = P._page_text(b); i = max(0, t.find("FULLCOUNT") ); print("TXT", t[i:i+1500])
-          s, u, b = P.fetch("https://unique-jean.co.jp/products/detail/16160"); print("UNI", s, u, len(b))
-          for m in re.finditer(r"<select.*?</select>", b, re.S): print("SEL", m.group(0)[:900])
-          for k in ("eccube.classCategories", "price02", "ec-price", "og:title", "<title", "1150", "STOCK", "在庫", "売り切れ", "品切"):
-              for m in list(re.finditer(re.escape(k), b))[:3]: print("K", k, b[max(0, m.start()-120):m.start()+500].replace("\n", " "))
-          print("UTXT", P._page_text(b)[:2500])
-          for h, c in (("clever-id.com/?pid=191632382", "1141HW-1"), ("ragtime.shop-pro.jp/?pid=194482333", "1152CA"), ("ragtime.shop-pro.jp/?pid=193618678", "2060"), ("www.celluloid1984.com/?pid=145910208","5964")):
-              s, u, b = P.fetch("https://" + h); print("CME", h, s, P.parse_colorme(b)); print("T", P._page_text(b)[:200])
-          for n in (15464,16631,16437,14945,16439,15405,16201,16062,16443,14227,16457,14290,14292,14293,15205,15401,13236,11723,6370,15466,13877,13466,15407,8858):
-              s, u, b = P.fetch(f"https://mode-man.com/product/detail.html?product_no={n}")
-              m = re.search(r"option_stock_data\s*=\s*'(.*?)';", b, re.S); o = {}
-              try:
-                  o = {v["option_value"]: (v["stock_number"], v["is_selling"], v["is_display"]) for v in json.loads(m.group(1).encode().decode("unicode_escape")).values()}
-              except Exception as e: o = str(e)[:50]
-              print("KR", n, re.search(r"<title>(.*?)</title>", b, re.S).group(1)[:90] if "<title>" in b else s, re.findall(r'product:(?:sale_)?price:amount" content="(\d+)', b), o)
+          for n in ("6245","6177","6252"):
+              s, u, b = P.fetch(f"https://village.ocnk.net/product/{n}"); print("VIL", n, s, len(b))
+              for k in ("pricech","tax_included_price","tax_label","variation","stocklist","soldout","SOLD","在庫","47,300","63,800","39,380","43,000","58,000","<select","cart_button","FULLCOUNT"):
+                  ms=list(re.finditer(re.escape(k), b)); print("N", k, len(ms))
+                  for m in ms[:4 if n=="6245" else 2]: print("V", k, "::", re.sub(r"\s+"," ",b[max(0,m.start()-160):m.start()+420]))
           PY
