@@ -17,11 +17,12 @@ jobs:
           sys.path.insert(0, "scripts")
           import price_check as P
           sq = lambda t: re.sub(r"\s+", " ", t)
-          for h, c in (("woodyhouse.shop/view/item/000000031626","03-6165"),("woodyhouse.shop/view/item/000000003994",""),("www.bluebeat.shop/view/item/000000000722","")):
-              s, u, b = P.fetch("https://"+h); b = re.sub(r"<!--.*?-->", "", b, flags=re.S)
-              for k in ("<h1","<h2","sku-cart-entry","sku-cart","<select","カートに入れる","再入荷","option","sku"):
-                  ms = list(re.finditer(re.escape(k), b)); print("N", h[-6:], k, len(ms))
-                  for m in ms[:5 if c and k in ("sku-cart-entry","<h1","<h2","sku") else 2]: print("V", k, "::", sq(b[max(0,m.start()-150):m.start()+650]))
-          for h, c in (("www.bigamericanshop.com/c/bigamericanshop/bas_b_brand/bas_b_o/bas_b_o_orslow/bas_b_o_orslow_ladies/5002z-16","00-5002Z"),("www.news-ec.jp/c/brand/brand_o/orslow/03-V5260RIP","03-V5260RIP")):
-              s, u, b = P.fetch("https://"+h); print("FS", c, json.dumps(P.parse_ld_group(b, c), ensure_ascii=False))
+          I = json.load(open("data/products.json"))["items"]
+          for x in I[1146:]:
+              print("RJ", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)); print("RK", x["code"], x["kr"], json.dumps(P.check_kr(x), ensure_ascii=False)[:400])
+          for x in I[:1146]:
+              h = (x.get("url") or "///").split("/")[2]
+              if h in P.JP_COLORME | P.JP_MAKESHOP | P.JP_LD:
+                  r = P.check_jp(x); a = [(q["s"], q["ok"]) for q in r.get("stock", [])]; o = [(q["s"], q["ok"]) for q in x.get("jpStock") or []]
+                  print("OLD", x["code"], h, "같음" if a == o and r.get("price") == x["yen"] else f"다름 {x['yen']} {r} / {o}")
           PY
