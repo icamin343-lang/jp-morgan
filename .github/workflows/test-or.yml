@@ -17,28 +17,11 @@ jobs:
           sys.path.insert(0, "scripts")
           import price_check as P
           sq = lambda t: re.sub(r"\s+", " ", t)
-          for h in ("clothes-tile.com","woodyhouse.shop","www.bluebeat.shop","www.bigamericanshop.com","store.silver-and-gold.com","www.news-ec.jp"):
-              s, u, b = P.fetch(f"https://{h}/robots.txt"); print("ROBOT", h, s, u, sq(b[:500]))
-          for h in ("clothes-tile.com/?pid=135296335","clothes-tile.com/?pid=176968762","clothes-tile.com/?pid=183484975","store.silver-and-gold.com/?pid=163696490"):
-              s, u, b = P.fetch("https://"+h); m = re.search(r"<title>([^<]*)", b); print("CME", h, s, sq(m.group(1)) if m else "", json.dumps(P.parse_colorme(b), ensure_ascii=False))
-              for m in list(re.finditer(r"素材|綿 ?\d|コットン ?\d|cotton ?\d", b, re.I))[:3]: print("MT", h, sq(P._page_text(b[max(0,m.start()-60):m.start()+160])))
-          for h, c in (("woodyhouse.shop/view/item/000000015633","01-5120"),("woodyhouse.shop/view/item/000000031626","03-6165"),("woodyhouse.shop/view/item/000000023331","03-V5002"),("woodyhouse.shop/view/item/000000003994","03-V5260RIP"),("www.bluebeat.shop/view/item/000000000722","00-1050WZ")):
-              s, u, b = P.fetch("https://"+h); m = re.search(r"<title>([^<]*)", b); print("MS", h, s, sq(m.group(1)) if m else "", json.dumps(P.parse_makeshop2(b, c), ensure_ascii=False))
-              for m in list(re.finditer(r"素材|綿 ?\d|コットン ?\d|cotton ?\d", b, re.I))[:3]: print("MT", h, sq(P._page_text(b[max(0,m.start()-60):m.start()+160])))
-              if h.endswith("15633") or "bluebeat" in h:
-                  for k in ("税込","cart","在庫","売り切れ","SOLD","variation","ONE WASH","SKYBLUE"):
-                      ms = list(re.finditer(re.escape(k), b)); print("N", h[-6:], k, len(ms))
-                      for m in ms[:3]: print("V", k, "::", sq(b[max(0,m.start()-200):m.start()+400]))
-          for h in ("www.bigamericanshop.com/c/bigamericanshop/bas_b_brand/bas_b_o/bas_b_o_orslow/bas_b_o_orslow_ladies/5002z-16","www.news-ec.jp/c/brand/brand_o/orslow/03-V5260RIP"):
-              s, u, b = P.fetch("https://"+h); m = re.search(r"<title>([^<]*)", b); print("FS", h, s, len(b), sq(m.group(1)) if m else "")
-              for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', b, re.S): print("LD", sq(m.group(1))[:1500])
-              for k in ("税込","fs-c-variation","在庫","stock","品切","variationCart","goodsNo","GREEN","ARMYGRN","price","素材"):
-                  ms = list(re.finditer(re.escape(k), b)); print("N", h[-9:], k, len(ms))
-                  for m in ms[:3]: print("V", k, "::", sq(b[max(0,m.start()-200):m.start()+450]))
-          for n in (6152,9095,7600,4091,9092,7210,16605,15902,11577,7257,5243,3485):
-              s, u, b = P.fetch(f"https://mode-man.com/product/detail.html?product_no={n}")
-              m = re.search(r"option_stock_data\s*=\s*'(.*?)';", b, re.S)
-              try: o = {v["option_value"]: v["stock_number"] for v in json.loads(m.group(1).encode().decode("unicode_escape")).values()}
-              except Exception as e: o = str(e)[:50]
-              print("KR", n, re.search(r"<title>(.*?)</title>", b, re.S).group(1)[:100] if "<title>" in b else s, re.findall(r'product:(?:sale_)?price:amount" content="(\d+)', b), o)
+          for h, c in (("woodyhouse.shop/view/item/000000031626","03-6165"),("woodyhouse.shop/view/item/000000003994",""),("www.bluebeat.shop/view/item/000000000722","")):
+              s, u, b = P.fetch("https://"+h); b = re.sub(r"<!--.*?-->", "", b, flags=re.S)
+              for k in ("<h1","<h2","sku-cart-entry","sku-cart","<select","カートに入れる","再入荷","option","sku"):
+                  ms = list(re.finditer(re.escape(k), b)); print("N", h[-6:], k, len(ms))
+                  for m in ms[:5 if c and k in ("sku-cart-entry","<h1","<h2","sku") else 2]: print("V", k, "::", sq(b[max(0,m.start()-150):m.start()+650]))
+          for h, c in (("www.bigamericanshop.com/c/bigamericanshop/bas_b_brand/bas_b_o/bas_b_o_orslow/bas_b_o_orslow_ladies/5002z-16","00-5002Z"),("www.news-ec.jp/c/brand/brand_o/orslow/03-V5260RIP","03-V5260RIP")):
+              s, u, b = P.fetch("https://"+h); print("FS", c, json.dumps(P.parse_ld_group(b, c), ensure_ascii=False))
           PY
