@@ -35,7 +35,7 @@ GOOGLE_VERIFY = "cgpoKXwqfOOKtnE8_uvTlobZSAbQtEwjWDwJRdudhXc"
 IMG_EXTS = {"svg", "png", "webp", "jpg", "jpeg"}
 
 SEO_CSS = """
-:root{--red:#E50914;--red2:#B20710;--red-txt:#C40812;--ink:#1C1C1E;--sub:#3A3A3C;--muted:#636366;--bg:#F4F4F4;--card:#FFFFFF;--line:#EAEAEA}
+:root{--red:#C0101E;--red2:#9C0D18;--red-txt:#C0101E;--ink:#1C1C1E;--sub:#3A3A3C;--muted:#636366;--bg:#F4F4F4;--card:#FFFFFF;--line:#EAEAEA}
 *{box-sizing:border-box}
 html,body{overflow-x:clip}
 body{margin:0;font-family:var(--font-system);color:var(--ink);background:var(--bg);line-height:1.55;word-break:keep-all;overflow-wrap:break-word}
@@ -82,7 +82,7 @@ nav.menu a:hover{color:var(--red)}
 h1{margin:6px 0 6px;font-size:clamp(var(--t-large),3.2vw,32px);line-height:max(var(--t-large-lh),1.1em);font-weight:900;letter-spacing:-.02em}
 .meta{font-size:var(--t-subhead);line-height:var(--t-subhead-lh);color:var(--muted)}
 .ban{margin:0 0 14px;padding:16px 18px;border-radius:16px;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.ban.win{background:#D10812}.ban.lose{background:#111}.ban.jp{background:#1F1F1F}
+.ban.win{background:#C0101E}.ban.lose{background:#111}.ban.jp{background:#1F1F1F}
 .ban b{font-family:var(--font-system);font-weight:700;font-size:clamp(var(--t-title1),2.6vw,26px);line-height:max(var(--t-title1-lh),1.1em);letter-spacing:-.01em}
 .ban span{background:#fff;color:#111;font-weight:900;padding:5px 14px;border-radius:999px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh)}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -94,10 +94,10 @@ h1{margin:6px 0 6px;font-size:clamp(var(--t-large),3.2vw,32px);line-height:max(v
 .box .src{font-size:var(--t-caption);line-height:var(--t-caption-lh);color:var(--muted)}
 .pchk{margin-top:12px;padding:10px 14px;border-radius:12px;background:#F6F6F6;font-size:var(--t-caption);line-height:var(--t-caption-lh);color:#595959;word-break:keep-all}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 18px;border-radius:999px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:800;text-decoration:none}
-.btn.pri{background:#D10812;color:#fff}.btn.pri:hover{background:var(--red2)}
-.btn.sec{background:#1C1C1E;color:#fff}.btn.sec:hover{background:#333}
-.btn.out{background:#fff;color:#111;border:1.5px solid #D8D8D8}.btn.out:hover{border-color:#111}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 18px;border-radius:12px;font-size:var(--t-subhead);line-height:var(--t-subhead-lh);font-weight:800;text-decoration:none}
+.btn.pri{background:#C0101E;color:#fff}.btn.pri:hover{background:var(--red2)}
+.btn.sec{background:#F3F3F5;color:#1C1C1E}.btn.sec:hover{background:#E8E8EC}
+.btn.out{background:#fff;color:#C0101E;border:1px solid #C0101E}.btn.out:hover{background:#FDF3F4}
 .list{display:grid;gap:10px;margin-top:12px}
 .it{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:14px;background:#F8F8F8;text-decoration:none;color:var(--ink)}
 .it:hover{background:#EFEFEF}
@@ -143,7 +143,7 @@ footer .flinks a:hover{color:#fff;text-decoration:underline}
   /* 강조색 (라이트 모드) */
   --ios-blue:#0088FF;--ios-green:#34C759;
   /* 빨강은 키라키라 원래 색 유지 */
-  --red:#E50914;--red2:#B20710;--red-txt:#C40812;
+  --red:#C0101E;--red2:#9C0D18;--red-txt:#C0101E;
   /* 예전 초록 이름도 같은 색을 가리키게 연결 */
   --green:var(--ios-green);
 }
@@ -1055,9 +1055,9 @@ def generate_seo_pages(
                 f'<ul style="padding-left:18px;line-height:1.8"><li>{kr_txt}</li><li>{jp_txt}</li></ul>'
                 f'<p style="font-size:14px;color:#595959">{chk_html} · 환율 기준 {esc(fmt_date_kr(fx_date))} (100엔 = {rate:,.2f}원)</p>'
                 + (
-                    '<p style="font-size:14px;color:#B20710">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값이에요.</p>"
+                    '<p style="font-size:14px;color:#C0101E">'+"<strong>일본 온라인 판매 페이지가 없어졌어요.</strong> 판매가 끝났을 수 있으니 매장에 먼저 물어보세요. 가격은 페이지가 있을 때 확인한 값이에요.</p>"
                     if it.get("jpGone") is True
-                    else f'<p style="font-size:14px;color:#B20710"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(online_name(it))} 최근 확인 기준 품절).</p>'
+                    else f'<p style="font-size:14px;color:#C0101E"><strong>온라인 품절이어도 매장에는 있을 수 있어요</strong> — 상품 상세의 일본어 재고 문의 문구로 확인하세요 ({esc(online_name(it))} 최근 확인 기준 품절).</p>'
                     if it.get("jpSoldOut") is True
                     else ""
                 )
