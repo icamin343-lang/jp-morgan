@@ -16,26 +16,9 @@ jobs:
           import json, sys, re
           sys.path.insert(0, "scripts")
           import price_check as P
-          sq = lambda t: re.sub(r"\s+", " ", t)
-          for h in ("tight.jp","conur.jp","allkeyedup.shop-pro.jp","www.karbe.biz","www.montara-wh.com","kaddish.jp"):
-              s, u, b = P.fetch(f"https://{h}/robots.txt"); print("ROBOT", h, s, sq(b[:400]))
-          def mt(h, b):
-              t = sq(P._page_text(re.sub(r"<(script|style).*?</\1>", " ", b, flags=re.S)))
-              for m in list(re.finditer(r"素材|material|cotton ?\d|\d+% ?cotton|\d+%", t, re.I))[:4]: print("MT", h, t[max(0,m.start()-60):m.start()+120])
-          for h in ("conur.jp/?pid=186409801","conur.jp/?pid=191415248","allkeyedup.shop-pro.jp/?pid=185820662","www.karbe.biz/?pid=191707020"):
-              s, u, b = P.fetch("https://"+h); m = re.search(r"<title>([^<]*)", b); print("CME", h, s, sq(m.group(1)) if m else "", json.dumps(P.parse_colorme(b), ensure_ascii=False)); mt(h, b)
-          for n, c in (("3656","251OJ-JK19"),("3599","251OJ-SH13"),("3868","252OJ-AC08"),("4149","261OJ-PT28"),("4268","262OJ-JK13")):
-              h = f"www.montara-wh.com/view/item/00000000{n}"; s, u, b = P.fetch("https://"+h); m = re.search(r'og:title"\s+content="([^"]*)', b); print("MON", n, s, sq(m.group(1)) if m else "", json.dumps(P.parse_makeshop(b, c), ensure_ascii=False)); mt(h, b)
-          for n in ("4674","6061","6177","6470","7407"):
-              s, u, b = P.fetch(f"https://tight.jp/products/detail/{n}"); m = re.search(r"<title>([^<]*)", b); print("TI", n, s, sq(m.group(1)) if m else "", json.dumps(P.parse_se7en(b, {"brand":"OLD JOE"}), ensure_ascii=False)); mt(n, b)
-              i = b.find("classCategories"); print("CC", n, sq(b[i:i+1500]))
-              for m in re.finditer(r"<select.*?</select>", b, re.S): print("SEL", n, sq(m.group(0))[:700])
-              for k in ("product:price","ec-price","price02","OJ-"):
-                  for m in list(re.finditer(re.escape(k), b))[:2]: print("K", n, k, sq(b[max(0,m.start()-150):m.start()+250]))
-          for n in (13828,12363,12903,13491,13009,14929,14931,15129,15551,15710,16094,15547,16705):
-              s, u, b = P.fetch(f"https://mode-man.com/product/detail.html?product_no={n}")
-              m = re.search(r"option_stock_data\s*=\s*'(.*?)';", b, re.S)
-              try: o = {v["option_value"]: v["stock_number"] for v in json.loads(m.group(1).encode().decode("unicode_escape")).values()}
-              except Exception as e: o = str(e)[:50]
-              print("KR", n, re.search(r"<title>(.*?)</title>", b, re.S).group(1)[:110] if "<title>" in b else s, re.findall(r'product:(?:sale_)?price:amount" content="(\d+)', b), o)
+          I = json.load(open("data/products.json"))["items"]
+          for x in I[1156:]:
+              print("RJ", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)); print("RK", x["code"], x["kr"], json.dumps(P.check_kr(x), ensure_ascii=False)[:400])
+          for x in I[:1156]:
+              if "unique-jean" in (x.get("url") or "") or "se7en.jp" in (x.get("url") or ""): print("OLD", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)[:120])
           PY
