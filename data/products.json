@@ -72050,8 +72050,13 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "8oz 데님 (짐바브웨 코튼 100%)",
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
       "spSrc": "모드맨",
       "url": "https://clever-id.com/?pid=191632382",
       "urlShop": "클레버 (CLEVER)",
@@ -72059,7 +72064,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15464",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "FULLCOUNT 1141HW-1 USN Seamens Trousers HW Master Of Reality Indigo Blue | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "trousers--indigo"
     },
     {
       "brand": "FULLCOUNT",
@@ -72073,8 +72101,12 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "면 100%",
+      "sz": [
+        "32",
+        "34",
+        "36"
+      ],
       "spSrc": "모드맨",
       "url": "https://unique-jean.co.jp/products/detail/16160",
       "urlShop": "유니크 진 스토어 (UNIQUE JEAN STORE)",
@@ -72082,7 +72114,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16631",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "FULLCOUNT 1150HW Black Wabash Stripe Work Trousers Hand Washed Black | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "trousers--black"
     },
     {
       "brand": "FULLCOUNT",
@@ -72096,8 +72147,13 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "면 100%",
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
       "spSrc": "모드맨",
       "url": "https://ragtime.shop-pro.jp/?pid=194482333",
       "urlShop": "라그타임 (RAGTIME)",
@@ -72105,12 +72161,35 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16437",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "FULLCOUNT 1152CA Double Knee Duck Pants Brown | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "trousers--brown"
     },
     {
       "brand": "FULLCOUNT",
       "name": "2060 Skajan Tyger Head",
-      "name_ko": "2060 타이거 헤드 스카잔 (핑크 × 블랙)",
+      "name_ko": "2060 타이거 헤드 스카잔 (핑크·블랙)",
       "code": "2060",
       "cat": "재킷",
       "yen": 143000,
@@ -72119,8 +72198,12 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "큐프라 55%, 면 45%",
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://ragtime.shop-pro.jp/?pid=193618678",
       "urlShop": "라그타임 (RAGTIME)",
@@ -72128,7 +72211,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16201",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "FULLCOUNT 2060 Skajan Tyger Head Pink x Black | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "souvenir--pink"
     },
     {
       "brand": "FULLCOUNT",
@@ -72143,7 +72245,16 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "",
-      "sz": [],
+      "sz": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.rodeobros.tokyo/products/fullcount-2",
       "urlShop": "로데오 브로스 (RODEO BROS)",
@@ -72151,7 +72262,46 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14945",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "FULLCOUNT 1351-0105 Half Half (Works Of Artseries) Indigo | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "31",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "35",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "FULLCOUNT",
@@ -72165,8 +72315,14 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "11.5oz 블랙 데님",
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.rodeobros.tokyo/products/fullcount-53",
       "urlShop": "로데오 브로스 (RODEO BROS)",
@@ -72174,7 +72330,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16062",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "FULLCOUNT 2102BKSSHW-HTC 11.5oz Type 2 Dartford On Studs By Zip Stevenson HTC Black | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "denimjk--washedblack"
     },
     {
       "brand": "FULLCOUNT",
@@ -72188,8 +72371,14 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "면 100%",
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "모드맨",
       "url": "https://village.ocnk.net/product/6245",
       "urlShop": "빌리지 (VILLAGE)",
@@ -72197,7 +72386,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16439",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "FULLCOUNT 2015-15 Hickoly Stripe Chore Jacket Charcoal Black | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "coverall--charcoal"
     },
     {
       "brand": "FULLCOUNT",
@@ -72211,8 +72427,12 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "면 100%",
+      "sz": [
+        "38",
+        "40",
+        "42"
+      ],
       "spSrc": "모드맨",
       "url": "https://village.ocnk.net/product/6177",
       "urlShop": "빌리지 (VILLAGE)",
@@ -72220,7 +72440,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15405",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "FULLCOUNT 2054-3 Mock Sport Jacket Covert Black | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "jacket--black"
     },
     {
       "brand": "FULLCOUNT",
@@ -72234,8 +72473,12 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "mat": "면 100%",
+      "sz": [
+        "38",
+        "40",
+        "42"
+      ],
       "spSrc": "모드맨",
       "url": "https://village.ocnk.net/product/6252",
       "urlShop": "빌리지 (VILLAGE)",
@@ -72243,7 +72486,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16443",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "FULLCOUNT 4106 Original Cotton Check Flannel Work Shirt Beige | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "shirt--beige-check"
     }
   ],
   "checkedFrom": "2026-11-18"
