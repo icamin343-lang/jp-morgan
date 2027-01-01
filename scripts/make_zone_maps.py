@@ -43,6 +43,28 @@ def get(url: str, data: bytes | None = None, tries: int = 5):
     raise SystemExit("자료를 받지 못했습니다.")
 
 
+# 공개 Overpass 서버. 앞의 것이 안 되면 다음 것을 쓴다
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
+# 지번으로는 못 찾아 시설 이름으로 찾는 곳: 주소 → (이름, 찾을 범위)
+NAMED = {
+    "大阪府大阪市北区大深町5-54 グラングリーン大阪 南館 2F": ("グラングリーン大阪", "34.700,135.485,34.715,135.500"),
+    "京都府福知山市堀今岡6 ゆらのガーデン内": ("ゆらのガーデン", "35.25,135.08,35.34,135.18"),
+}
+
+
+def osm(q: str) -> list:
+    d = urllib.parse.urlencode({"data": q}).encode()
+    for t in range(4):
+        for u in OVERPASS:
+            try:
+                return json.load(urllib.request.urlopen(urllib.request.Request(u, data=d, headers=UA), timeout=120))["elements"]
+            except Exception as e:
+                print("다시", u.split("/")[2], str(e)[:70], flush=True)
+                time.sleep(6)
+        time.sleep(30)
+    raise SystemExit("자료를 받지 못했습니다.")
+
+
 def places() -> dict:
     d, out = json.loads((DATA / "stores.json").read_text(encoding="utf-8")), {}
     for g in ("stores", "shops"):
@@ -63,6 +85,15 @@ def fetch(raw: Path) -> None:
         pts[a] = {"zone": z, "title": t, "ok": ok, **({"at": b["geometry"]["coordinates"]} if b else {})}
         print("GEO", ok, a, "→", t)
         time.sleep(1)
+    for a, (n, bb) in NAMED.items():
+        if pts.get(a, {}).get("ok"):
+            continue
+        e = osm(f'[out:json][timeout:60];nwr["name"~"{n}"]({bb});out center tags;')
+        print("이름", n, [(x.get("tags", {}).get("name"), x.get("center") or (x.get("lat"), x.get("lon"))) for x in e][:12])
+        pts[a]["osm"] = [[x.get("tags", {}).get("name"), *((x["center"]["lon"], x["center"]["lat"]) if "center" in x else (x["lon"], x["lat"]))] for x in e]
+        if e:
+            c = [q[1:] for q in pts[a]["osm"]]
+            pts[a].update(ok=True, title="OSM " + n, at=[sum(q[0] for q in c) / len(c), sum(q[1] for q in c) / len(c)])
     for z in sorted({p["zone"] for p in pts.values()}):
         p = [q["at"] for q in pts.values() if q["zone"] == z and q["ok"]] or [q["at"] for q in pts.values() if q["zone"] == z and "at" in q]
         if not p:
@@ -78,7 +109,7 @@ def fetch(raw: Path) -> None:
              f'way["natural"~"^(water|coastline)$"]({bb});relation["natural"="water"]({bb});way["waterway"~"^(river|canal)$"]({bb});'
              f'way["leisure"~"^(park|garden)$"]({bb});relation["leisure"="park"]({bb});node["railway"="station"]({bb}););out geom qt;')
         els, st, s = [], [], 1000 / km
-        for e in get("https://overpass-api.de/api/interpreter", urllib.parse.urlencode({"data": q}).encode())["elements"]:
+        for e in osm(q):
             t = e.get("tags", {})
             pr = lambda g: [[round(500 + (n["lon"] - lo) * cx * s, 1), round(500 - (n["lat"] - la) * 110.95 * s, 1)] for n in g if n]
             if e["type"] == "node":
@@ -95,7 +126,7 @@ def fetch(raw: Path) -> None:
             else:
                 els += [[c, (m.get("role") or "outer")[:1], t.get("name", ""), pr(m["geometry"])] for m in e.get("members", []) if m.get("geometry")]
         zones[z] = {"at": [round(lo, 6), round(la, 6), km], "els": els, "st": st}
-        print("OSM", z, km, "km", len(els), [x[0] for x in st])
+        print("OSM", z, [round(lo, 4), round(la, 4)], km, "km", len(els), [x[0] for x in st])
         time.sleep(8)
     raw.write_text(json.dumps({"pts": pts, "zones": zones}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 

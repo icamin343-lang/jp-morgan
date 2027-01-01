@@ -14,3 +14,4 @@ jobs:
       - run: pip install -q shapely && python3 scripts/make_zone_maps.py --raw zones.json --fetch && ls -la zones.json && gzip -k zones.json
       - uses: actions/upload-artifact@v4
         with: {name: zones, path: zones.json.gz, retention-days: 1}
+# 2
