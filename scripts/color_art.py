@@ -77,6 +77,8 @@ def tone_of(x: dict):
         return None
     if denim and washed:
         col = {"indigo": "indigolight", "black": "washedblack"}.get(col, col)
+    if it == "trousers" and col == "green" and "퍼티그" in n:  # 군용 작업 바지의 그린
+        col = "armygreen"
     if it == "jeans" and col == "blue":  # 청바지의 「블루」는 물 빠진 데님 색
         col = "indigolight"
     if col == "natural" and it not in {"belt", "wallet", "bag", "boots"}:  # 천의 「내추럴」은 염색하지 않은 색
@@ -102,6 +104,8 @@ def art_of(x: dict):
         return "jacket"
     if x.get("cat") == "재킷" and it in {"jacket", "flight", "down"} and re.search(r"N-1(?!\d)", n):
         return "deckjk"
+    if it == "coat" and re.search(r"M-65 피쉬테일 코트", n):  # 군용 피쉬테일 코트는 정장 코트 그림과 모양이 다르다
+        return "parka-nohood"
     if re.search(r"M-65.*파카", n) and re.search(r"후드 없음|No Hood", n):
         return "parka-nohood"
     if re.search(r"M-51 파카", n) or (it == "jacket" and re.search(r"필드 파카", n)):

@@ -72520,7 +72520,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "spSrc": "모드맨",
       "url": "https://clothes-tile.com/?pid=135296335",
       "urlShop": "클로즈 타일 (clothes tile)",
@@ -72528,7 +72533,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=6152",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "ORSLOW 00-1040 High Waist Denim \"Jasmin\" For Women | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "orSlow",
@@ -72543,7 +72571,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "0",
+        "1",
+        "2"
+      ],
       "spSrc": "모드맨",
       "url": "https://clothes-tile.com/?pid=176968762",
       "urlShop": "클로즈 타일 (clothes tile)",
@@ -72551,7 +72583,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=9092",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "ORSLOW 03-5021 Khaki 2 Tuck Wide Trouser | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "0",
+          "ok": true
+        },
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "trousers--khaki"
     },
     {
       "brand": "orSlow",
@@ -72566,7 +72617,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
       "spSrc": "모드맨",
       "url": "https://clothes-tile.com/?pid=183484975",
       "urlShop": "클로즈 타일 (clothes tile)",
@@ -72574,7 +72630,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7210",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "ORSLOW 03-6011 Onewash 1st Type Pleated Front Blouse | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "0",
+          "ok": true
+        },
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": false
+        },
+        {
+          "s": "3",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "denimjk--indigo"
     },
     {
       "brand": "orSlow",
@@ -72589,7 +72668,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "00",
+        "0",
+        "1"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.bluebeat.shop/view/item/000000000722",
       "urlShop": "블루비트 (bluebeat)",
@@ -72599,7 +72682,26 @@
       "jpCheckedAt": "2027-01-01",
       "checkedAt": "2027-01-01",
       "krSale": 274000,
-      "krSaleAt": "2027-01-01"
+      "krSaleAt": "2027-01-01",
+      "krTitle": "ORSLOW 00-1050WZ S.Blue 90s Short Length Denim For Women | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "00",
+          "ok": true
+        },
+        {
+          "s": "0",
+          "ok": true
+        },
+        {
+          "s": "1",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "jeans--indigolight"
     },
     {
       "brand": "orSlow",
@@ -72614,7 +72716,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "00",
+        "0",
+        "1",
+        "2"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.bigamericanshop.com/c/bigamericanshop/bas_b_brand/bas_b_o/bas_b_o_orslow/bas_b_o_orslow_ladies/5002z-16",
       "urlShop": "빅 아메리칸 숍 (BIG AMERICAN SHOP)",
@@ -72622,7 +72729,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7600",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "ORSLOW 00-5002Z Green US Army Fatigue Short Length Pants For Women | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "00",
+          "ok": false
+        },
+        {
+          "s": "0",
+          "ok": true
+        },
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "trousers--armygreen"
     },
     {
       "brand": "orSlow",
@@ -72637,7 +72767,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "모드맨",
       "url": "https://woodyhouse.shop/view/item/000000015633",
       "urlShop": "우디 하우스 (WOODY HOUSE)",
@@ -72645,7 +72781,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=4091",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "ORSLOW 01-5120 Painter Pants One Wash | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        },
+        {
+          "s": "5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "trousers--indigo"
     },
     {
       "brand": "orSlow",
@@ -72660,7 +72823,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "겉감 폴리에스터 83%, 아크릴 17%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "spSrc": "모드맨",
       "url": "https://woodyhouse.shop/view/item/000000031626",
       "urlShop": "우디 하우스 (WOODY HOUSE)",
@@ -72668,7 +72836,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15902",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "ORSLOW 03-6165-67 M-65 Fish Tail Coat Liner Beige | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": false
+        },
+        {
+          "s": "3",
+          "ok": false
+        },
+        {
+          "s": "4",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "fleece--beige"
     },
     {
       "brand": "orSlow",
@@ -72683,7 +72874,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "모드맨",
       "url": "https://woodyhouse.shop/view/item/000000023331",
       "urlShop": "우디 하우스 (WOODY HOUSE)",
@@ -72691,7 +72888,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=11577",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "ORSLOW 03-V5002 D.Olive Vintage Fit Fatigue Pants | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        },
+        {
+          "s": "5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "trousers--olive"
     },
     {
       "brand": "orSlow",
@@ -72706,7 +72930,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100% 립스탑",
-      "sz": [],
+      "sz": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
       "spSrc": "모드맨",
       "url": "https://woodyhouse.shop/view/item/000000003994",
       "urlShop": "우디 하우스 (WOODY HOUSE)",
@@ -72714,7 +72944,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7257",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "ORSLOW 03-V5260RIP Army Green 6 Pockets Cargo Pants | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        },
+        {
+          "s": "5",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "cargo--armygreen"
     },
     {
       "brand": "orSlow",
@@ -72729,7 +72986,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 70%, 나일론 30%",
-      "sz": [],
+      "sz": [
+        "3(L)",
+        "4(2L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.silver-and-gold.com/?pid=163696490",
       "urlShop": "실버 앤 골드 (Silver and Gold)",
@@ -72737,7 +72997,22 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16605",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "krTitle": "ORSLOW 03-6065-76 M-65 Fish Tail Coat Army Green | 모드맨",
+      "krFrom": "2027-01-01",
+      "jpFrom": "2027-01-01",
+      "jpStock": [
+        {
+          "s": "3(L)",
+          "ok": false
+        },
+        {
+          "s": "4(2L)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-01",
+      "tone": "parka-nohood--armygreen"
     }
   ],
   "checkedFrom": "2026-11-18"
