@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 110개, 상품 1311개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 115개, 상품 1443개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1311개)·/b/slug/(110개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1443개)·/b/slug/(115개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -538,6 +538,13 @@ save = krb − jpc,   pct = save / krb
   - 넣지 않은 것: 글래드핸드 쿠션 커버(BYGH63G05), 브라운스 비치 장갑(BBJ-028). 맞는 종류와 예시 그림이 없다.
   - 사운드맨 3740-655C 는 일본 페이지(세븐)에 품번이 없어 이름·색·사진으로 확인했다.
   - 약관 때문에 쓰지 않는 곳: 빅 양크 공식몰(big-yank.com), JB VOICE, 아나크로놈 공식몰, 데카 공식몰, 마스터피스 공식몰(shop.mspc.jp), 재팬 블루 공식몰, Vanilla Box.
+- **한국 편집샵 넓히기(1/2, feat/kr-shops-0102)**: 모드맨 말고 다른 국내 편집샵 5곳에서 132개를 추가(새 브랜드 5: FREEWHEELERS, JELADO, STUDIO D'ARTISAN, HOUSTON, NANGA).
+  - 새 `ksrc`: `NS` 네스트스토어(neststore.co.kr), `NC` 노클레임(noclaim.co.kr), `ES` 이티씨 서울(etcseoul.com), `SF` 샌프란시스코마켓(sfmen.co.kr), `YL` 유룩나이스투데이(youlooknicetoday.kr). 모두 카페24라 `check_kr` 로 매일 확인한다.
+  - 약관은 공통 표준 약관이라 매장이 저작권을 가진 글·사진의 영리 이용만 금지한다. 가격·재고·상품 이름만 읽고 **사진과 설명 글은 옮기지 않는다**. `/member/` 아래는 robots.txt 가 막으므로 프로그램으로 읽지 않는다.
+  - 약관을 확인했지만 아직 상품을 넣지 않은 곳: 에크루(ecru.co.kr), 서플라이루트(supplyroute.co.kr), 고아웃스토어(gooutstore.co.kr), 팔러(parlour.kr), 바버샵(barbershop.co.kr). 앞의 두 곳은 목록의 품절 표시를 아직 가려 읽지 못했다.
+  - 쓰지 않는 곳: 103무슈(103monsieur.com, 약관이 서비스에서 얻은 정보의 상업적 이용을 금지), 에잇디비전(8division.com, 프로그램 접속 403).
+  - 이름과 색이 두 나라에서 모두 맞고, 양쪽에 재고가 있는 것만 넣었다. 색이나 무늬가 애매한 것은 뺐다.
+  - 소재는 매장 글에 적힌 것만 넣고, 모르면 비웠다.
 - **일본 세일가(1/2, 운영자 요청):** 일본 매장이 세일 중이면 세일가로 계산하고 「일본 세일가」로 적는다. `data/products.json` 의 `yen` 은 늘 정가, `jpSale` 은 매일 읽는 세일가다. `src/build.py` 의 `use_jp_sale` 이 사이트를 만들 때만 `yen`=세일가, `yenList`=정가로 바꾼다(화면 코드는 `jpOnSale(d)`).
   - 품절, 페이지 없음(`jpGone`·`jp404At`), 3일 넘게 확인하지 못한 세일가는 쓰지 않고 정가로 되돌린다.
   - Shopify 매장은 지금 살 수 있는 옵션이 모두 세일 중일 때만 세일가로 적고, 값이 여럿이면 비싼 쪽을 쓴다(`live_sale`).
