@@ -31,3 +31,4 @@ jobs:
               ms = list(re.finditer(re.escape(k), b)); print("N", k, len(ms))
               for m in ms[:3]: print("V", k, "::", sq(b[max(0,m.start()-200):m.start()+450]))
           PY
+# 2
