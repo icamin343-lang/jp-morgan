@@ -13,56 +13,30 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           cat > /tmp/p.py <<'PY'
-          import json, re, sys, html, time
+          import json, re, sys, time
           from concurrent.futures import ThreadPoolExecutor
           sys.path.insert(0, "scripts")
           import price_check as P
-          H = ["etcseoul.com","noclaim.co.kr","supplyroute.co.kr","ecru.co.kr","neststore.co.kr","youlooknicetoday.kr","gooutstore.co.kr","sfmen.co.kr","parlour.kr","barbershop.co.kr"]
-          tx = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
-          def cats_of(b):
-              o = {}
-              for u, t in re.findall(r'<a[^>]+href="([^"]*(?:/category/|cate_no=)[^"]*)"[^>]*>(.*?)</a>', b, re.S):
-                  if "/product/" in u and "list" not in u: continue
-                  m = re.search(r"/category/[^/]*/(\d+)|cate_no=(\d+)", u)
-                  if m: o.setdefault(m[1] or m[2], tx(t)[:40])
-              return o
-          SK = re.compile(r"journal|magazine|lookbook|저널|매거진|look|store$|매장|editorial|styling|vintage|archive$", re.I)
+          H = sorted(P.JP_HOSTS - {"shinzone.com"})
           def one(h):
-              t0 = time.time(); seen = {}; pages = 0; log = []
-              st, f, b = P.fetch("https://" + h + "/"); cats = cats_of(b); print("KD", h, st, f, len(b), len(cats), repr(b[:80]))
-              for u in re.findall(r'href="(/[^"]*brand[^"]*\.html[^"]*)"', b)[:2]:
-                  try: cats.update({k: v for k, v in cats_of(P.fetch("https://" + h + html.unescape(u))[2]).items() if k not in cats})
-                  except Exception: pass
-              for c, t in cats.items():
-                  if SK.search(t) or time.time() - t0 > 1150: continue
-                  new = 0; last = None
-                  for p in range(1, 61):
-                      if time.time() - t0 > 1150: break
-                      try: st, f, b = P.fetch(f"https://{h}/product/list.html?cate_no={c}&page={p}")
-                      except Exception: break
-                      pages += 1; time.sleep(.6)
-                      parts = re.split(r'(?=id="anchorBoxId_\d+")', b)[1:]
-                      ids = [re.match(r'id="anchorBoxId_(\d+)', x)[1] for x in parts]
-                      if not ids or ids == last: break
-                      last = ids; k = 0
-                      for i, x in zip(ids, parts):
-                          if i in seen: continue
-                          k += 1; x = x[:9000]
-                          x1 = re.sub(r"<!--.*?-->", "", x, flags=re.S)
-                          nm = re.search(r'class="[^"]*\b(?:name|product-name)\b[^"]*"[^>]*>(.*?)</(?:p|strong|div|a)>', x1, re.S)
-                          br = re.search(r'class="[^"]*\b(?:brand|manu|product-brand)\b[^"]*"[^>]*>(.*?)</(?:p|div|a|span)>', x1, re.S)
-                          alt = re.search(r'alt="([^"]+)"', x1)
-                          pr = re.findall(r"([\d,]{5,})\s*원|KRW\s*([\d,]{5,})|₩\s*([\d,]{5,})", tx(x1))
-                          x2 = re.sub(r'<[^>]*displaynone[^>]*>[^<]*(?:<[^>]*>)?', "", x1)
-                          so = bool(re.search(r'soldout_icon|icon_soldout|product_soldout|sold[ _-]?out|품절', x2, re.I)) and not re.search(r'data-soldout=""', x1)
-                          seen[i] = [br and tx(br[1])[:40] or "", (nm and tx(nm[1]) or tx(alt[1]) if alt or nm else "")[:130], [int((a or b or c).replace(",", "")) for a, b, c in pr][:4], so, t]
-                      new += k
-                      if k == 0: break
-                  log.append([c, t, new])
-              return h, pages, len(cats), log, seen
-          with ThreadPoolExecutor(10) as ex:
-              for h, pg, nc, log, seen in ex.map(one, H):
-                  print("KL", json.dumps([h, pg, nc, len(seen), log], ensure_ascii=False))
-                  for i, v in seen.items(): print("KI", json.dumps([h, i] + v, ensure_ascii=False))
+              out = []; n = 0; t0 = time.time(); note = ""
+              for p in range(1, 101):
+                  if time.time() - t0 > 1300: note = "time"; break
+                  try: st, f, b = P.fetch(f"https://{h}/products.json?limit=250&page={p}" + ("&country=JP" if h in P.JP_COUNTRY_HOSTS else ""))
+                  except Exception as e: note = str(e)[:60]; break
+                  if st != 200: note = f"HTTP {st} p{p}"; break
+                  try: L = json.loads(b)["products"]
+                  except Exception: note = "not json"; break
+                  if not L: break
+                  n += len(L)
+                  for x in L:
+                      V = [v for v in x["variants"] if v.get("available")]
+                      if not V: continue
+                      out.append([h, x["handle"], x["title"][:140], x["vendor"][:40], sorted({(v.get("price"), v.get("compare_at_price")) for v in V}, key=str)[:4], " ; ".join(v["title"] for v in V)[:160], (V[0].get("sku") or "")[:30]])
+              return h, n, note, out
+          with ThreadPoolExecutor(12) as ex:
+              for h, n, note, out in ex.map(one, H):
+                  print("JL", h, n, len(out), note)
+                  for o in out: print("JI", json.dumps(o, ensure_ascii=False))
           PY
           python3 /tmp/p.py
