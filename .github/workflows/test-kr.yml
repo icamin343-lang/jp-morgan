@@ -13,49 +13,26 @@ jobs:
       - name: read
         run: |
           cat > /tmp/p.py <<'PY'
-          import json, re, sys, urllib.parse, collections, html
-          from concurrent.futures import ThreadPoolExecutor
+          import json, re, sys
           sys.path.insert(0, "scripts")
           import price_check as P
           I = json.load(open("scripts/_kr_ids.json"))
-          G = collections.defaultdict(list)
-          for n, x in enumerate(I):
-              G["J" + urllib.parse.urlparse(x["url"]).netloc].append(n); G["K" + urllib.parse.urlparse(x["krUrl"]).netloc].append(n)
-          NEW = {"avenuewebstore.com", "www.the-rising.co.jp", "old-stand-up.shop", "soenchitose.base.shop", "www.monkeywrench8170.com", "www.the-klamp.jp", "bonnie-clyde.ocnk.net", "www.takeoff-clothing.com", "dartisan-onlineshop.com", "www.bornfreegroup.jp"}
-          P.JP_COLORME.add("old-stand-up.shop"); P.JP_BASE |= {"soenchitose.base.shop", "www.monkeywrench8170.com"}; P.JP_OCNK |= {"www.the-klamp.jp", "bonnie-clyde.ocnk.net"}; P.JP_HOSTS.add("dartisan-onlineshop.com"); P.JP_COUNTRY_HOSTS.add("dartisan-onlineshop.com")
-          T = lambda b: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)\b.*?</\1>", " ", b, flags=re.S))))
-          def one(g):
-              out = []; h = g[1:]
-              if g[0] == "J" and h in NEW:
-                  try:
-                      st, f, b = P.fetch(f"https://{h}/robots.txt"); out.append(["ROB", h, st, b[:1200]])
-                      st, f, b = P.fetch(f"https://{h}/"); ls = {}
-                      for u, t in re.findall(r'<a[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', b, re.S):
-                          t = T(t).strip(); u = urllib.parse.urljoin(f"https://{h}/", html.unescape(u))
-                          if re.search(r"利用規約|規約|特定商取引|ご利用|ガイド|プライバシー|ABOUT|policy|terms|law|guide|privacy|mode=sk", t + u, re.I) and urllib.parse.urlparse(u).netloc == h: ls.setdefault(u, t)
-                      if h == "dartisan-onlineshop.com": ls = {f"https://{h}/pages/terms": "", f"https://{h}/policies/terms-of-service": "", f"https://{h}/pages/business": "", **ls}
-                      for u, t in list(ls.items())[:9]:
-                          st, f, b = P.fetch(u); x = T(b)
-                          out.append(["TRM", h, u, t[:30], st, len(x), [x[max(0, m.start() - 110):m.end() + 60] for m in re.finditer(r"無断|商業|営利|転載|自動.{0,8}(収集|取得)|スクレイピング|リンク.{0,12}(禁止|許可|承諾)|著作権", x)][:7]])
-                  except Exception as e: out.append(["TRM", h, repr(e)[:200]])
-              for n in G[g]:
-                  x = I[n]
-                  try: r = P.check_jp(dict(x)) if g[0] == "J" else P.check_kr(x)
-                  except Exception as e: r = {"error": repr(e)[:160]}
-                  ex = ""
-                  if g[0] == "J":
-                      try:
-                          st, f, b = P.fetch(x["url"]); t = T(b); c = re.sub(r"\W", "", x["code"]); ttl = re.search(r"<title[^>]*>(.*?)</title>", b, re.S)
-                          ex = [st, html.unescape(ttl.group(1)).strip()[:160] if ttl else "", x["code"] in t or x["code"].replace("-", "") in t, [t[max(0, m.start() - 40):m.end() + 90] for m in re.finditer(r"素材|MATERIAL|Material|\d+%", t)][:2]]
-                      except Exception as e: ex = [repr(e)[:60]]
-                  out.append([("RJ" if g[0] == "J" else "RK"), n, x["code"], r, ex])
-                  if g[0] == "J" and h in ("avenuewebstore.com", "www.the-rising.co.jp", "www.takeoff-clothing.com", "www.bornfreegroup.jp", "soenchitose.base.shop", "www.monkeywrench8170.com") and (n == G[g][0] or ("error" in r and h != "avenuewebstore.com")):
-                      b2 = re.sub(r"<(style|svg)\b.*?</\1>", "", b, flags=re.S); i = [m.start() for m in re.finditer(r"カート|<select|variation|在庫|SOLD|税込", b2)]
-                      out.append(["HTM", h, n, len(b2), re.sub(r"\s+", " ", b2[max(0, i[0] - 500):])[:200] if i else "", [re.sub(r"\s+", " ", b2[max(0, j - 300):j + 900]) for j in i[:60:12]]])
-              return out
-          with ThreadPoolExecutor(24) as ex:
-              for L in ex.map(one, list(G)):
-                  for o in L: print("V", json.dumps(o, ensure_ascii=False, default=str))
+          def show(h, pats, n=0, w=2200, before=200):
+              xs = [x for x in I if h in x["url"]][n:]
+              for x in xs[:1]:
+                  st, f, b = P.fetch(x["url"]); b = re.sub(r"<(style|svg)\b.*?</\1>", "", b, flags=re.S)
+                  for p in pats:
+                      m = re.search(p, b)
+                      print("V", json.dumps([h, n, p, re.sub(r"\s+", " ", b[max(0, m.start() - before):m.start() + w]) if m else None], ensure_ascii=False))
+          for n in range(6): show("avenuewebstore.com", [r'name="newsho"'], n, 1700, 900)
+          show("the-rising.co.jp", [r'usces_cart|class="skuform|skuname|zaiko'], 0, 3500, 1200)
+          show("takeoff-clothing.com", [r"価\s*格", r"税込52"], 0, 4500, 300)
+          show("bornfreegroup.jp", [r'class="[^"]*(?:sysCart|cart)[^"]*"', r"ブルー|BLUE", r"6,050円|4,235円"], 0, 4000, 300)
+          show("bonnie-clyde", [r'id="variation_list_item"', r'cart_addvariant_', r'zaikoArray', r'id="pricech"|tax_included_price', 'model_number_value'], 0, 1500, 200)
+          for n in range(3): show("soenchitose", [r'cot-itemOrder-variationList'], n, 5200, 0)
+          show("monkeywrench", [r'cot-itemOrder-variationList', 'product:price:amount'], 0, 5200, 0)
+          for h in ("soenchitose.base.shop", "www.monkeywrench8170.com"):
+              print("V", json.dumps(["ROB", h, P.fetch(f"https://{h}/robots.txt")[2][:2500]]))
           PY
           python3 /tmp/p.py
-# r1798900507
+# r1798900628
