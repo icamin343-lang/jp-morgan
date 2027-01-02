@@ -76,11 +76,13 @@ JP_MCCOYS = "therealmccoys.jp"
 JP_SE7EN = "se7en.jp"
 JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같은 EC-CUBE (12/30)
 JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com", "www.realdeal-rd.jp", "www.harlem-store.jp", "clever-id.com", "travis.ne.jp", "ragtime.shop-pro.jp", "manufactures-company.com", "ote-shibata.shop-pro.jp",
-              "clothes-tile.com", "store.silver-and-gold.com", "conur.jp", "allkeyedup.shop-pro.jp", "www.karbe.biz", "hartley.jp"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
+              "clothes-tile.com", "store.silver-and-gold.com", "conur.jp", "allkeyedup.shop-pro.jp", "www.karbe.biz", "hartley.jp", "www.t-w-wolf.jp"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
 JP_AMEBON = "www.amebon.com"           # 아메리카본: 품절 옵션은 「…は売り切れました」, 살 수 있는 옵션은 선택 목록에 나온다(12/31)
 JP_MILWAUKEE = "www.mil-mil.net"       # 밀워키(요코하마): 색×사이즈 표에 ○×로 적는다(12/31)
 JP_JETRUG = "permred66.ocnk.net"       # 제트러그: 사이즈마다 남은 수나 ×를 적는다(12/31)
 JP_OCNK = {"delbombers.ocnk.net", "www.the-track-onlineshop.jp", "village.ocnk.net", "jackrabbit.ocnk.net"}  # 델보마즈·트랙(12/31), 빌리지(1/1), 잭래빗(1/2)
+JP_OCNK_SELECT = {"www.spurs-gunma.com", "fuku.ocnk.net"}  # 스퍼스·더 티(1/2): 같은 오차노코넷이지만 재고 표 대신 선택 칸과 재고 숫자(zaikoArray)가 있다
+JP_EASYSHOP = {"second.easy-myshop.jp"}  # 세컨드 2ND(1/2): 옵션마다 이름·가격·재고가 적힌 상품 정보(schema.org)가 페이지 안에 있다
 JP_UNIQUE = {"unique-jean.co.jp", "tight.jp", "geronimo-trd.com"}  # 유니크 진 스토어·타이트: 세븐과 같은 EC-CUBE. 품번까지 같을 때만 믿는다(1/1)
 JP_CONEY = "coneyisland-sapporo.com"  # 코니 아일랜드(삿포로): 「OD GREEN / M」마다 상자가 하나씩 있고, 살 수 있으면 장바구니 칸이 있다(1/2)
 JP_REALMOON = "www.realmoon.co.jp"    # 리얼문: 색·사이즈를 고르면 나오는 재고 주소를 우리 색만 읽는다(1/2)
@@ -663,6 +665,43 @@ def parse_ocnk(body: str, code: str) -> dict:
     return _with_stock(_num(price.group(1)) if price else 0, stock)
 
 
+def parse_ocnk_select(body: str, code: str) -> dict:
+    """스퍼스·더 티: 사이즈 선택 칸의 번호마다 「zaikoArray[1][번호] = 재고 수」가 적혀 있다."""
+    num = re.search(r'class="model_number_value">\s*([^<]+)', body)
+    if not num or norm(num.group(1)) != norm(code):
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    price = re.search(r'id="tax_included_price"[^>]*>\s*([\d,]+)', body)
+    if not price and re.search(r'class="(?:[^"]* )?tax_label"[^>]*>\s*[(（]税込', body):
+        price = re.search(r'id="pricech"[^>]*>\s*([\d,]+)', body)
+    box = re.search(r'<select[^>]*name="cart_addvariant_[^"]*"[^>]*>(.*?)</select>', body, re.S)
+    left = {k: int(v or 0) for k, v in re.findall(r"zaikoArray\[\d+\]\[(\d+)\]\s*=\s*'?(-?\d*)'?\s*;", body)}
+    stock = []
+    for value, label in re.findall(r'<option[^>]*value="(\d+)"[^>]*>([^<]*)', box.group(1) if box else ""):
+        if value not in left:
+            return {"error": "일본 재고 형식 이상"}
+        stock.append({"s": _ko_label(re.sub(r"[(（][^)）]*[ァ-ヶ][^)）]*[)）]$", "", _page_text(label))), "ok": left[value] > 0})
+    return _with_stock(_num(price.group(1)) if price else 0, stock)
+
+
+def parse_easyshop(body: str, item: dict) -> dict:
+    """세컨드(2ND): 옵션마다 「상품명(カラーBK, サイズ40)」, 가격, InStock/SoldOut 이 적혀 있다. 큰 사이즈만 비싼 상품이 있어
+    우리 색에서 가장 많은 옵션에 붙은 가격을 쓴다."""
+    rows = re.findall(r'itemprop="name" content="([^"]*)".*?itemprop="price" content="(\d+)".*?itemprop="availability" content="(\w+)"', body, re.S)
+    if not rows or any(norm(item.get("code") or "") not in norm(n) for n, _, _ in rows):
+        return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+    want, stock, prices = item.get("jpColor") or "", [], []
+    for name, price, state in rows:
+        m = re.search(r"\(((?:[^()]|\([^()]*\))*)\)$", htmlmod.unescape(name).strip())
+        label = re.sub(r"カラー|サイズ", "", m.group(1)).replace("U.S", "US").replace("\u3000", " ") if m and len(rows) > 1 else "One Size"
+        label = _ko_label(" / ".join(x.strip() for x in label.split(",")))
+        stock.append({"s": label, "ok": state == "InStock"})
+        if not want or label == want or label.startswith(want + " / "):
+            prices.append(int(price))
+    if not prices:
+        return {"error": f"일본 매장 옵션에 우리 색({want})이 없음"}
+    return _with_stock(max(sorted(set(prices)), key=prices.count), stock)
+
+
 def parse_jetrug(body: str, code: str) -> dict:
     """제트러그: 상품 페이지 하나가 한 색이다. 「サイズ 在庫 M 1 L 1 XL ×」 표에서 숫자나 ×를 읽는다."""
     num = re.search(r'class="model_number_value"[^>]*>(.*?)</span>', body, re.S)
@@ -831,7 +870,7 @@ def _check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
-    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST, JP_CONEY) or host in JP_UNIQUE | JP_LD | JP_OCNK | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
+    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST, JP_CONEY) or host in JP_UNIQUE | JP_LD | JP_OCNK | JP_OCNK_SELECT | JP_EASYSHOP | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
         st, final, body = fetch(url)
         if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
             st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
@@ -846,6 +885,10 @@ def _check_jp(item: dict) -> dict:
             return parse_unique(body, item)
         if host in JP_OCNK:
             return parse_ocnk(body, code)
+        if host in JP_OCNK_SELECT:
+            return parse_ocnk_select(body, code)
+        if host in JP_EASYSHOP:
+            return parse_easyshop(body, item)
         if host in JP_COLORME:
             return parse_colorme(body)
         if host in JP_BASE:
