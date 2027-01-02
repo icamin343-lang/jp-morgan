@@ -50,12 +50,12 @@ KST = dt.timezone(dt.timedelta(hours=9))
 JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-online.com", "warehouse-shop.jp",
             "southstore-online.com", "onlinestore.nepenthes.co.jp",
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp",
-            "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
-            "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
+            "shinzone.com", "shop.diffusion.jp",
+            "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
             "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com", "navyblue.co.jp", "time-after-time.jp", "speedwaysendai.com"}
 # 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
-JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
-                    "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
+JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp",
+                    "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
             "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com", "navyblue.co.jp", "time-after-time.jp", "speedwaysendai.com"}
 # 같은 상품도 색마다 정가·세일가가 다른 매장(챔피온 공식몰, 마룬). jpColor 에 매장이 적은 일본어 색 이름을 그대로 적고, 그 색의 가격만 읽는다(1/2)
 JP_COLOR_PRICE_HOSTS = {"championstore.jp", "maroonwebstore.com"}
@@ -108,7 +108,9 @@ EXCLUDED = {"hinoya.shop": "약관상 수집 금지", "sculpstore.com": "사람 
             "haku-clothing.com": "약관상 상업적 이용 금지",
             # 12/31 운영자 요청으로 멈춤. 매장이 허락하기 전에는 다시 넣지 않는다
             "store.anatomica.jp": "약관상 상업적 이용 금지", "postoveralls.com": "약관상 상업적 이용 금지", "www.rototo.jp": "약관상 상업적 이용 금지",
-            "pherrows.tokyo": "약관상 상업적 이용 금지"}  # 페로우즈는 1/1
+            "pherrows.tokyo": "약관상 상업적 이용 금지",  # 페로우즈는 1/1
+            # 1/2 운영자 요청으로 멈춤. 어딕트 클로즈는 링크도 하지 않는다
+            "addict-clothes-store.com": "약관상 허락 없는 링크 금지", "shop.glad-hand.com": "약관상 개인적 이용만 허용", "www.jackman.jp": "약관상 개인적 이용만 허용"}
 
 _last_hit: dict[str, float] = {}
 
@@ -969,6 +971,8 @@ def check_jp(item: dict) -> dict:
 def _check_jp(item: dict) -> dict:
     url = item.get("url") or ""
     host = urllib.parse.urlparse(url).netloc
+    if host in EXCLUDED:
+        return {"skip": EXCLUDED[host]}
     if host == JP_NANAMICA:
         st, _final, body = fetch(url)
         if st != 200:
