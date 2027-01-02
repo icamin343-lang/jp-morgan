@@ -62,7 +62,7 @@ def manual_list(items: list[dict], today: dt.date, rate: float, n: int = 30) -> 
         if not by_km and it.get("krUrl"):
             continue
         low = min(shop, km.get("p") or shop)
-        save = low - it["yen"] * rate / 100 / 1.1
+        save = low - min(it["yen"], it.get("jpSale") or it["yen"]) * rate / 100 / 1.1
         day = str((km.get("d") if by_km else it.get("checkedAt")) or DEFAULT_DAY)
         if save <= 0 or (today - dt.date.fromisoformat(day)).days < 20:
             continue

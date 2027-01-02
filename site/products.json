@@ -21753,7 +21753,8 @@
           410200
         ]
       ],
-      "jpSale": 33440
+      "jpSale": 33440,
+      "jp404At": "2027-01-02"
     },
     {
       "brand": "AURALEE",
@@ -21913,7 +21914,7 @@
       "krTitle": "COTTON DOUBLE SERGE TWO TUCK PANTS (BLACK)",
       "jpFrom": "2026-12-24",
       "krFrom": "2026-12-24",
-      "jpSale": 27000
+      "jpSale": 26000
     },
     {
       "brand": "GRAPHPAPER",
@@ -27569,7 +27570,8 @@
         ]
       ],
       "krSoldOut": true,
-      "jpSale": 114400
+      "jpSale": 114400,
+      "jp404At": "2027-01-02"
     },
     {
       "brand": "AURALEE",
@@ -28266,7 +28268,8 @@
           918400
         ]
       ],
-      "jpSale": 65450
+      "jpSale": 65450,
+      "jp404At": "2027-01-02"
     },
     {
       "brand": "AURALEE",
@@ -28454,7 +28457,8 @@
       "krTitle": "WOOL FULLING FLANNEL SHIRT (TOP IVORY)",
       "jpFrom": "2026-12-24",
       "krFrom": "2026-12-24",
-      "jpSale": 47520
+      "jpSale": 47520,
+      "jp404At": "2027-01-02"
     },
     {
       "brand": "BLURHMS",
@@ -35671,7 +35675,8 @@
       "phs": "COVERCHORD",
       "jpFrom": "2026-12-28",
       "krFrom": "2026-12-28",
-      "jpSale": 36960
+      "jpSale": 36960,
+      "jp404At": "2027-01-02"
     },
     {
       "brand": "AURALEE",
@@ -36323,7 +36328,8 @@
       },
       "jpFrom": "2026-12-28",
       "krFrom": "2026-12-28",
-      "jpSale": 18590
+      "jpSale": 18590,
+      "jp404At": "2027-01-02"
     },
     {
       "brand": "GRAPHPAPER",
@@ -43768,7 +43774,8 @@
       "phs": "COVERCHORD",
       "jpFrom": "2026-12-28",
       "krFrom": "2026-12-28",
-      "jpSale": 17600
+      "jpSale": 17600,
+      "jp404At": "2027-01-02"
     },
     {
       "brand": "ASICS",
@@ -44740,7 +44747,8 @@
       "krFrom": "2026-12-30",
       "ph": "https://cdn.shopify.com/s/files/1/0519/2695/8271/files/VKP-S4501_056_01.jpg",
       "phs": "COVERCHORD",
-      "jpSale": 32340
+      "jpSale": 32340,
+      "jp404At": "2027-01-02"
     },
     {
       "brand": "YAECA",
