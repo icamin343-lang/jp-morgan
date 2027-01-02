@@ -79757,7 +79757,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "레이온 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "럭",
       "url": "https://luck-store.jp/1_0_tops/lady-with-panther-s-s-shirts-black",
       "urlShop": "럭 (LUCK)",
@@ -79767,7 +79772,30 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 276000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "GANGSTERVILLE GSV5108 Lady With Panther - S/S Shirts Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "aloha--black"
     },
     {
       "brand": "GANGSTERVILLE",
@@ -79782,7 +79810,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "아크릴 55%, 나일론 30%, 울 15%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.harlem-store.jp/?pid=188992742",
       "urlShop": "할렘 스토어 (HARLEM STORE)",
@@ -79793,7 +79825,26 @@
       "checkedAt": "2027-01-02",
       "krSale": 433000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "NAVY"
+      "jpColor": "NAVY",
+      "krTitle": "GANGSTERVILLE GSV5308 Venice Heart - Cardigan Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "cardigan--navy"
     },
     {
       "brand": "GLADHAND",
@@ -79808,7 +79859,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://genba-web.com/?pid=186186261",
       "urlShop": "겐바 (GENBA)",
@@ -79818,7 +79873,26 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 104000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "BY GLADHAND BYGH5118 LAND OF ALOHA - S/S T-Shirts Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--black"
     },
     {
       "brand": "GLADHAND",
@@ -79833,7 +79907,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://genba-web.com/?pid=192208789",
       "urlShop": "겐바 (GENBA)",
@@ -79841,7 +79918,22 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15791",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "BY GLADHAND BYGH6116 Sweet Like Sugar - S/S T Shirts Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--black"
     },
     {
       "brand": "OLD CROW",
@@ -79856,7 +79948,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "L",
+        "XL",
+        "M"
+      ],
       "spSrc": "모드맨",
       "url": "https://genba-web.com/?pid=194452303",
       "urlShop": "겐바 (GENBA)",
@@ -79864,7 +79960,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16601",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "OLD CROW OC6304 Winged Hourglass - Deck Jacket Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jacket--navy"
     },
     {
       "brand": "BIG YANK",
@@ -79879,7 +79994,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "14H",
+        "15",
+        "15H",
+        "16",
+        "16H",
+        "17"
+      ],
       "spSrc": "문로이드",
       "url": "https://shop.moonloid.jp/view/item/000000003584",
       "urlShop": "문로이드 (MOONLOID)",
@@ -79889,7 +80011,39 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 293000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "jpSale": 32560,
+      "krTitle": "BIG YANK 600-242-01 1912 MFG Shirt 105th Special Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "14H",
+          "ok": true
+        },
+        {
+          "s": "15",
+          "ok": true
+        },
+        {
+          "s": "15H",
+          "ok": false
+        },
+        {
+          "s": "16",
+          "ok": false
+        },
+        {
+          "s": "16H",
+          "ok": false
+        },
+        {
+          "s": "17",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shirt--black"
     },
     {
       "brand": "BIG YANK",
@@ -79904,7 +80058,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "14-1/2/S",
+        "15/M",
+        "15-1/2/L",
+        "16/XL",
+        "16-1/2 XXL",
+        "17/XXXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://speedwaysendai.com/products/y1944-hbt-shirt-navy",
       "urlShop": "스피드웨이 (SPEEDWAY)",
@@ -79914,7 +80075,38 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 279000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "BIG YANK 602-261-03 Y1944 HBT Shirt Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "14-1/2/S",
+          "ok": false
+        },
+        {
+          "s": "15/M",
+          "ok": false
+        },
+        {
+          "s": "15-1/2/L",
+          "ok": false
+        },
+        {
+          "s": "16/XL",
+          "ok": false
+        },
+        {
+          "s": "16-1/2 XXL",
+          "ok": true
+        },
+        {
+          "s": "17/XXXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shirt--navy"
     },
     {
       "brand": "SUGAR & CO",
@@ -79929,7 +80121,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.wolfpack-webshop.com/shopdetail/000000011491/",
       "urlShop": "울프팩 (WOLF PACK)",
@@ -79938,7 +80135,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "ブラウン"
+      "jpColor": "ブラウン",
+      "krTitle": "SUGAR &amp; CO SGR-JK26 Baby's Chino Jacket Brown | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jacket--brown"
     },
     {
       "brand": "SUGAR & CO",
@@ -79953,7 +80173,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "폴리에스터 65%, 면 35%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.wolfpack-webshop.com/shopdetail/000000010810/",
       "urlShop": "울프팩 (WOLF PACK)",
@@ -79963,7 +80188,30 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 216000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "SUGAR &amp; CO SGR-PT06 Workers Slacks Khaki | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--beige"
     },
     {
       "brand": "SUGAR & CO",
@@ -79978,7 +80226,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.wolfpack-webshop.com/shopdetail/000000011493/",
       "urlShop": "울프팩 (WOLF PACK)",
@@ -79987,7 +80240,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "ベージュ"
+      "jpColor": "ベージュ",
+      "krTitle": "SUGAR &amp; CO SGR-PT12 Daddy's Chino Beige | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--beige"
     },
     {
       "brand": "OMNIGOD",
@@ -80002,7 +80278,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "0",
+        "1"
+      ],
       "spSrc": "모드맨",
       "url": "https://store-domingo.jp/item/53388891.html",
       "urlShop": "옴니갓 일본 공식몰 (DOMINGO)",
@@ -80010,7 +80289,22 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16371",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "OMNIGOD 53-190T PW Easy Pants Nep Twill Ivory | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "0",
+          "ok": true
+        },
+        {
+          "s": "1",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--ivory"
     },
     {
       "brand": "OMNIGOD",
@@ -80025,7 +80319,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "0",
+        "1"
+      ],
       "spSrc": "모드맨",
       "url": "https://store-domingo.jp/item/100722735.html",
       "urlShop": "옴니갓 일본 공식몰 (DOMINGO)",
@@ -80033,7 +80330,22 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16372",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "OMNIGOD 53-256D Loose Easy Painter Pants 8oz Denim One Washed | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "0",
+          "ok": true
+        },
+        {
+          "s": "1",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "TUF-NUT",
@@ -80048,7 +80360,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003261/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -80059,7 +80376,30 @@
       "checkedAt": "2027-01-02",
       "krSale": 391000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "CAMEL"
+      "jpColor": "CAMEL",
+      "krTitle": "TUF-NUT TN15781 Cotton Duck Work Jacket Camel | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "coverall--camel"
     },
     {
       "brand": "TUF-NUT",
@@ -80074,7 +80414,16 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "폴리에스터, 면 혼방",
-      "sz": [],
+      "sz": [
+        "W29",
+        "W30",
+        "W31",
+        "W32",
+        "W33",
+        "W34",
+        "W36",
+        "W38"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000001108/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -80083,7 +80432,46 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "GRAY"
+      "jpColor": "GRAY",
+      "krTitle": "TUF-NUT TN42300 Grey T/C Twill Work Trousers | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "W29",
+          "ok": true
+        },
+        {
+          "s": "W30",
+          "ok": false
+        },
+        {
+          "s": "W31",
+          "ok": false
+        },
+        {
+          "s": "W32",
+          "ok": false
+        },
+        {
+          "s": "W33",
+          "ok": false
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--gray"
     },
     {
       "brand": "TUF-NUT",
@@ -80098,7 +80486,16 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "폴리에스터 65%, 면 35%",
-      "sz": [],
+      "sz": [
+        "W29",
+        "W30",
+        "W31",
+        "W32",
+        "W33",
+        "W34",
+        "W36",
+        "W38"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003194/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -80107,7 +80504,46 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "KHAKI"
+      "jpColor": "KHAKI",
+      "krTitle": "TUF-NUT TN42597 T/C Twill Wide Work Trouser Khaki | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "W29",
+          "ok": true
+        },
+        {
+          "s": "W30",
+          "ok": true
+        },
+        {
+          "s": "W31",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": true
+        },
+        {
+          "s": "W33",
+          "ok": true
+        },
+        {
+          "s": "W34",
+          "ok": true
+        },
+        {
+          "s": "W36",
+          "ok": true
+        },
+        {
+          "s": "W38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--khaki"
     },
     {
       "brand": "LONE WOLF",
@@ -80122,7 +80558,16 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "가죽",
-      "sz": [],
+      "sz": [
+        "7 (25.0cm)",
+        "7 1/2 (25.5cm)",
+        "8 (26.0cm)",
+        "8 1/2 (26.5cm)",
+        "9 (27.0cm)",
+        "9 1/2 (27.5cm)",
+        "10 (28.0cm)",
+        "10 1/2 (28.5cm)"
+      ],
       "spSrc": "모드맨",
       "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003809/",
       "urlShop": "토요 엔터프라이즈 공식몰",
@@ -80130,7 +80575,46 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16654",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "LONE WOLF LW02900 Lone Wolf Engineer Boots Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "7 (25.0cm)",
+          "ok": true
+        },
+        {
+          "s": "7 1/2 (25.5cm)",
+          "ok": true
+        },
+        {
+          "s": "8 (26.0cm)",
+          "ok": false
+        },
+        {
+          "s": "8 1/2 (26.5cm)",
+          "ok": true
+        },
+        {
+          "s": "9 (27.0cm)",
+          "ok": true
+        },
+        {
+          "s": "9 1/2 (27.5cm)",
+          "ok": true
+        },
+        {
+          "s": "10 (28.0cm)",
+          "ok": true
+        },
+        {
+          "s": "10 1/2 (28.5cm)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "boots--black"
     },
     {
       "brand": "HEALTH KNIT",
@@ -80145,7 +80629,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://healthknit.shop-pro.jp/?pid=191951000",
       "urlShop": "헬스니트 일본 공식몰",
@@ -80156,7 +80644,26 @@
       "checkedAt": "2027-01-02",
       "krSale": 55000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "인디고"
+      "jpColor": "인디고",
+      "krTitle": "HEALTH KNIT 10070 Henley Short Sleeve Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "henley--indigo"
     },
     {
       "brand": "HEALTH KNIT",
@@ -80171,7 +80678,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://healthknit.shop-pro.jp/?pid=84954883",
       "urlShop": "헬스니트 일본 공식몰",
@@ -80180,7 +80691,26 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "올리브"
+      "jpColor": "올리브",
+      "krTitle": "HEALTH KNIT 906S Olive Henley Nek S/S T-Shirts | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "henley--olive"
     },
     {
       "brand": "HEALTH KNIT",
@@ -80195,7 +80725,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://healthknit.shop-pro.jp/?pid=185128427",
       "urlShop": "헬스니트 일본 공식몰",
@@ -80206,7 +80741,30 @@
       "checkedAt": "2027-01-02",
       "krSale": 69000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "라이트 그레이"
+      "jpColor": "라이트 그레이",
+      "krTitle": "HEALTH KNIT HR25S-M104 Henleyneck S/S Tee Sulfur Dye L.Grey | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "henley--silver"
     },
     {
       "brand": "COMFY OUTDOOR GARMENT",
@@ -80221,7 +80779,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "나일론, 폴리에스터",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000016376",
       "urlShop": "반스토머 (BarnStormer)",
@@ -80232,7 +80794,27 @@
       "checkedAt": "2027-01-02",
       "krSale": 692000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "BLACK"
+      "jpColor": "BLACK",
+      "jpSale": 37400,
+      "krTitle": "COMFY OUTDOOR GARMENT CMF2502-J06WT WT Happy Jacket Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shell--black"
     },
     {
       "brand": "DECKA QUALITY SOCKS",
@@ -80247,7 +80829,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 82%, 폴리에스터 16%, 폴리우레탄 2%",
-      "sz": [],
+      "sz": [
+        "1(21.5～24.5cm)",
+        "2(25～28cm)"
+      ],
       "spSrc": "모드맨",
       "url": "https://clever-id.com/?pid=173023269",
       "urlShop": "클레버 (CLEVER)",
@@ -80256,7 +80841,21 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "레드"
+      "jpColor": "레드",
+      "krTitle": "DECKA QUALITY SOCKS 80s Skater Socks Short Length Red | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "1(21.5～24.5cm)",
+          "ok": true
+        },
+        {
+          "s": "2(25～28cm)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02"
     },
     {
       "brand": "BROWN'S BEACH",
@@ -80271,7 +80870,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 74%, 면 26%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "모드맨",
       "url": "https://village.ocnk.net/product/5531",
       "urlShop": "빌리지 (VILLAGE)",
@@ -80280,7 +80886,38 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "OXFORD GREY"
+      "jpColor": "OXFORD GREY",
+      "krTitle": "BROWN&#039;S BEACH BBJ-003 Oxford Grey Browns Beach Jacket | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jacket--gray"
     },
     {
       "brand": "FINE CREEK LEATHERS",
@@ -80295,7 +80932,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "말가죽",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000003994",
       "urlShop": "반스토머 (BarnStormer)",
@@ -80303,7 +80944,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16319",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "FINE CREEK LEATHER ACJK016 Ekins Heavy Weight Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "leatherjk--black"
     },
     {
       "brand": "FINE CREEK LEATHERS",
@@ -80318,7 +80978,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "말가죽",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000009342",
       "urlShop": "반스토머 (BarnStormer)",
@@ -80326,7 +80990,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16514",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "FINE CREEK LEATHER ACJK028 Jack Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "leatherjk--black"
     },
     {
       "brand": "LENO & CO",
@@ -80341,7 +81024,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "000",
+        "00",
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
       "spSrc": "서클 아오모리",
       "url": "https://bruges.shop/item/leno-%E3%83%91%E3%83%B3%E3%83%84-3/",
       "urlShop": "서클 아오모리 (circle AOMORI)",
@@ -80351,7 +81041,38 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 237000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "LENO &amp; CO J106 Indigo Lucy High Waist Tapered Jeans | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "000",
+          "ok": false
+        },
+        {
+          "s": "00",
+          "ok": true
+        },
+        {
+          "s": "01",
+          "ok": true
+        },
+        {
+          "s": "02",
+          "ok": true
+        },
+        {
+          "s": "03",
+          "ok": false
+        },
+        {
+          "s": "04",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "RAINBOW COUNTRY",
@@ -80366,7 +81087,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "가죽",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000015851",
       "urlShop": "반스토머 (BarnStormer)",
@@ -80375,7 +81098,18 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "SEAL BROWN"
+      "jpColor": "SEAL BROWN",
+      "krTitle": "RAINBOW COUNTRY RCL-60004 Helmet Bag Seal Brown | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "bag--sealbrown"
     },
     {
       "brand": "RESOLUTE",
@@ -80390,7 +81124,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000009663",
       "urlShop": "반스토머 (BarnStormer)",
@@ -80398,7 +81139,38 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16140",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "RESOLUTE 714 Denim Washed Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "MASTER-PIECE",
@@ -80413,7 +81185,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "재생 나일론, 일부 가죽",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "쿨캣",
       "url": "https://www.ace-company.net/shopdetail/000000008487/",
       "urlShop": "쿨캣 (COOL CAT)",
@@ -80423,7 +81197,18 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 244000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "MASTER PIECE 03050 Sash Sling Bag L Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "bag--black"
     },
     {
       "brand": "SOUNDMAN",
@@ -80438,7 +81223,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38",
+        "40"
+      ],
       "spSrc": "세븐",
       "url": "https://se7en.jp/products/detail/4305",
       "urlShop": "세븐 (SE7EN)",
@@ -80446,7 +81234,22 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16102",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "SOUNDMAN 3740-655C Birmingham Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "coverall--indigo"
     },
     {
       "brand": "ORDINARY FITS",
@@ -80461,7 +81264,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "26",
+        "28",
+        "30"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.bluebeat.shop/view/item/000000000555",
       "urlShop": "블루비트 (bluebeat)",
@@ -80471,7 +81278,26 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 208000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "ORDINARY FITS 5pocket Ankle Denim Kodama OM-P020 | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "26",
+          "ok": true
+        },
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "30",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigolight"
     }
   ],
   "checkedFrom": "2026-11-18"
