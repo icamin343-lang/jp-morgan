@@ -29,7 +29,7 @@ jobs:
           SK = re.compile(r"journal|magazine|lookbook|저널|매거진|look|store$|매장|editorial|styling|vintage|archive$", re.I)
           def one(h):
               t0 = time.time(); seen = {}; pages = 0; log = []
-              st, f, b = P.fetch("https://" + h + "/"); cats = cats_of(b)
+              st, f, b = P.fetch("https://" + h + "/"); cats = cats_of(b); print("KD", h, st, f, len(b), len(cats), repr(b[:80]))
               for u in re.findall(r'href="(/[^"]*brand[^"]*\.html[^"]*)"', b)[:2]:
                   try: cats.update({k: v for k, v in cats_of(P.fetch("https://" + h + html.unescape(u))[2]).items() if k not in cats})
                   except Exception: pass
