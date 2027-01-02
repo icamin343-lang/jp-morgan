@@ -74332,7 +74332,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZA0208/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74341,12 +74347,39 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "BEIGE"
+      "jpColor": "BEIGE",
+      "krTitle": "COLIMBO ZA-0208 Parris Island Utility Pants 50S US MARINE CORPS P-58 Trousers S.Beige | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--sand"
     },
     {
       "brand": "COLIMBO",
       "name": "Cut-Off Sweat 7-17 Delta Troop",
-      "name_ko": "컷오프 스웨트 7-17 델타 트룹 (에보니 블랙)",
+      "name_ko": "컷오프 반소매 스웨트 7-17 델타 트룹 (에보니 블랙)",
       "code": "ZA-0409",
       "cat": "스웨트",
       "yen": 14300,
@@ -74356,18 +74389,51 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZA0409/",
       "urlShop": "리얼문 (REAL MOON)",
-      "it": "sweat",
+      "it": "tee",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13333",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 132000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "EBONY BLACK"
+      "jpColor": "EBONY BLACK",
+      "krTitle": "COLIMBO ZA-0409 Cut-Off Sweat D.TROOP Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--black"
     },
     {
       "brand": "COLIMBO",
@@ -74382,7 +74448,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZA0414/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74393,7 +74465,34 @@
       "checkedAt": "2027-01-02",
       "krSale": 83000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "WHITE"
+      "jpColor": "WHITE",
+      "krTitle": "COLIMBO ZA-0414 Print Tee SKY SOLDIER White | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--ivory"
     },
     {
       "brand": "COLIMBO",
@@ -74408,7 +74507,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZA0433/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74417,7 +74522,34 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "H.GRAY"
+      "jpColor": "H.GRAY",
+      "krTitle": "COLIMBO ZA-0433 Keystone Sweat Shirt Gettysburg Heather Gray | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--heather"
     },
     {
       "brand": "COLIMBO",
@@ -74432,7 +74564,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZA0436/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74441,7 +74579,34 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "H.GRAY×OTM"
+      "jpColor": "H.GRAY×OTM",
+      "krTitle": "COLIMBO ZA-0436 Keystone Sweat Shirt Two Tone Majestic H.Gray x Oatmeal | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--heather"
     },
     {
       "brand": "COLIMBO",
@@ -74456,7 +74621,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZA0443/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74465,7 +74636,34 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "H.GRAY"
+      "jpColor": "H.GRAY",
+      "krTitle": "COLIMBO ZA-0443 Buzzards Roost Sweat Parka Bulldog Heather Gray | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "hoodie--heather"
     },
     {
       "brand": "COLIMBO",
@@ -74480,7 +74678,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZB0121/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74489,7 +74693,34 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "KHAKI"
+      "jpColor": "KHAKI",
+      "krTitle": "COLIMBO ZB-0121 Original Sniper's Vest Custom DWC 2406 Khaki | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "vest--khaki"
     },
     {
       "brand": "COLIMBO",
@@ -74504,7 +74735,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "나일론 100% / 리브 울 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZB0141/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74512,7 +74749,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16488",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "COLIMBO ZB-0141 Verona Strato Jacket MA-1 J-8279 W/ Decal Sage Green | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "flight--sage"
     },
     {
       "brand": "COLIMBO",
@@ -74527,7 +74791,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "6oz 샴브레이 (면 100%)",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZB0317/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74535,7 +74805,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15680",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "COLIMBO ZB-0317 Hillhead Chambray Work Shirt Custom Gas For Less Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shirt--indigo"
     },
     {
       "brand": "COLIMBO",
@@ -74550,7 +74847,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZB0415/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74559,7 +74862,34 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "GRAY"
+      "jpColor": "GRAY",
+      "krTitle": "COLIMBO ZB-0415 Norwalk Cotton Tee Big Head Rakkasans Mouse Gray | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--gray"
     },
     {
       "brand": "COLIMBO",
@@ -74574,7 +74904,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.realmoon.co.jp/item/ZB0430/",
       "urlShop": "리얼문 (REAL MOON)",
@@ -74583,7 +74919,34 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "BROWN"
+      "jpColor": "BROWN",
+      "krTitle": "COLIMBO ZB-0430 Keystone Sweat Shirt All Star Cacao Brown | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--brown"
     },
     {
       "brand": "COLIMBO",
@@ -74598,7 +74961,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://coneyisland-sapporo.com/159815",
       "urlShop": "코니 아일랜드 (CONEY ISLAND)",
@@ -74606,7 +74973,26 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13534",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "COLIMBO ZA-0210 Southernmost Bush Trousers OD.Green | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--olive"
     },
     {
       "brand": "COLIMBO",
@@ -74621,7 +75007,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "11oz 데님 (면 100%)",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.burnside-shop.com/?pid=187572135",
       "urlShop": "번사이드 (BURNSIDE)",
@@ -74631,12 +75022,35 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 195000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "COLIMBO ZA-0216 S.D. Harbor Pants Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shorts--indigo"
     },
     {
       "brand": "COLIMBO",
       "name": "Cut-Off Sweat USCG WPG36",
-      "name_ko": "컷오프 스웨트 USCG 36 (에이지드 네이비)",
+      "name_ko": "컷오프 반소매 스웨트 USCG 36 (에이지드 네이비)",
       "code": "ZA-0408",
       "cat": "스웨트",
       "yen": 14300,
@@ -74646,18 +75060,45 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000015528",
       "urlShop": "반스토머 (BarnStormer)",
-      "it": "sweat",
+      "it": "tee",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13332",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 132000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "A.NAVY"
+      "jpColor": "A.NAVY",
+      "krTitle": "COLIMBO ZA-0408 Cut-Off Sweat USCG 36 Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02"
     },
     {
       "brand": "COLIMBO",
@@ -74672,7 +75113,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000014063",
       "urlShop": "반스토머 (BarnStormer)",
@@ -74683,7 +75130,34 @@
       "checkedAt": "2027-01-02",
       "krSale": 216000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "Bottle Green"
+      "jpColor": "Bottle Green",
+      "krTitle": "COLIMBO ZZ-0434 Bottle Green Buzzard’s Roost Sweat Parka Plain | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "hoodie--green"
     },
     {
       "brand": "COLIMBO",
@@ -74698,7 +75172,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://travis.ne.jp/?pid=187364674",
       "urlShop": "트래비스 (TRAVIS)",
@@ -74708,7 +75188,34 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 83000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "COLIMBO ZA-0415 Print Tee BEAT NAVY Grey | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--silver"
     },
     {
       "brand": "COLIMBO",
@@ -74723,7 +75230,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "모드맨",
       "url": "https://jackrabbit.ocnk.net/product/1448",
       "urlShop": "잭래빗 (JACKRABBIT)",
@@ -74731,7 +75244,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15951",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "COLIMBO ZB-0204 Overland Campaign Trousers Cement Gray | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--gray"
     },
     {
       "brand": "COLIMBO",
@@ -74746,7 +75286,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "모드맨",
       "url": "https://jackrabbit.ocnk.net/product/1435",
       "urlShop": "잭래빗 (JACKRABBIT)",
@@ -74754,7 +75299,29 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15872",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "COLIMBO ZB-0413 Norwalk Cotton Tee Fort Dix Bulldog Mahogany | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02"
     },
     {
       "brand": "COLIMBO",
@@ -74769,7 +75336,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "말가죽 / 안감 울 100%",
-      "sz": [],
+      "sz": [
+        "40",
+        "42"
+      ],
       "spSrc": "모드맨",
       "url": "https://geronimo-trd.com/products/detail/491",
       "urlShop": "제로니모 (G・M geronimo)",
@@ -74777,7 +75347,22 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=12041",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "COLIMBO ZZ-0139 Black Henderson Stream Liner Leather Jacket | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "leatherjk--black"
     }
   ],
   "checkedFrom": "2026-11-18"

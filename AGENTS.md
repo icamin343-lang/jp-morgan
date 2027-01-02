@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 87개, 상품 1182개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 87개, 상품 1201개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1182개)·/b/slug/(86개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1201개)·/b/slug/(86개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -506,5 +506,10 @@ save = krb − jpc,   pct = save / krb
   - SC41947A 는 이미 있는 SC41947(원 워시)과 같은 상품이라 뺐다. SC29558·SC39465·SC39525·SH39498 은 같은 색이 품절이거나 일본 매장을 찾지 못했다.
   - 아메리카본은 SC12962(28,600엔)와 SC42955(23,100엔)를 다른 매장보다 싸게 팔지만 세일 표시가 없어 다른 매장의 정가로 넣었다.
   - 약관 때문에 쓰지 않는 매장: UTSURA(utsura.shop), BLUE LINE 스토어즈점(blueline4423.stores.jp).
+- **콜림보 2차(1/2)**: 모드맨 목록 381~399번 19개를 모두 넣었다. 새 매장: 코니 아일랜드(`parse_coney`), 잭래빗(`parse_ocnk`), 제로니모(`parse_unique`).
+  - 리얼문은 이제 재고도 읽는다(`realmoon_stock`). 색·사이즈를 고를 때 화면이 부르는 `/ajax/stockList/detail` 을 우리 색(`jpColor`)만 천천히 읽는다. 색이 여럿인데 `jpColor` 가 없으면 재고는 모르는 것으로 둔다. 리얼문 상품을 새로 넣을 때는 선택 칸에 적힌 색 이름을 `jpColor` 에 그대로 적는다.
+  - 품번 앞 두 글자(ZA, ZB, ZZ)가 다르면 다른 상품이다.
+  - 컷오프 스웨트(ZA-0408, ZA-0409)는 반소매라 티셔츠 그림을 쓴다. 에이지드 네이비는 밝은 보랏빛 파랑이라 색을 칠하지 않는다.
+  - 톱지미(www.topjimmy.jp)는 글과 사진의 무단 복제를 금지한다. 가격·재고만 읽고 글과 사진은 옮기지 않는다. the WILD ONE(www.thewildone.jp)도 같은 문구가 있어 쓰지 않는다.
 - **자동 확인을 멈춘 매장(12/31, 운영자 요청)**: `store.anatomica.jp`(15개)·`postoveralls.com`(13개)·`www.rototo.jp`(5개)는 약관이 상업적 이용을 금지해 EXCLUDED 로 옮겼다. 상품과 마지막 확인 가격·날짜, 상품 페이지 링크는 남기고 `jpFrom`·재고·세일가는 지웠다(오래되면 틀리므로). 한국 쪽 확인은 계속한다. 이 매장의 일본 가격은 사람이 직접 확인한 날에만 바꾸고, 매장이 허락하면 `JP_HOSTS` 로 되돌린다.
 - **페로우즈 공식몰도 멈춤(1/1)**: `pherrows.tokyo`(28개)는 약관 6조가 상업적 이용을 금지해 같은 방식으로 EXCLUDED 로 옮기고, 이 공식몰 사진 28장도 내렸다(예시 그림). 사진 주소는 `data/photos_held.json`. 다른 일본 매장에서 읽는 페로우즈 상품 14개(1123~1136)는 그대로다.
