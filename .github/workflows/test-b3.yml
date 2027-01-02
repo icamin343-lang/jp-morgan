@@ -1,0 +1,40 @@
+name: 매장 살펴보기 (읽기만)
+on:
+  push:
+    branches: [feat/batch3-0102]
+    paths: [.github/workflows/test-b3.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import re, sys, time, json
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          txt = lambda b: P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S))
+          for h in ("www.rooster-mc.com", "www.loopandweft.com", "www.veckveck.com", "sophomore.shop", "credo-style.com", "reggieshop.com", "www.avelia.jp"):
+              st, f, b = P.fetch(f"https://{h}/robots.txt"); print("RB", h, st, " | ".join(x.strip() for x in b.split("\n") if x.strip() and not x.startswith("#"))[:700])
+          for u in ("https://shinzone.com/policies/terms-of-service", "https://addict-clothes-store.com/pages/privacy-policy", "https://addict-clothes-store.com/policies/terms-of-service", "https://www.jackman.jp/shop/pages/terms.aspx", "https://reggieshop.com/policies/terms-of-service", "https://www.rooster-mc.com/policies/terms-of-service"):
+              st, f, b = P.fetch(u); t = txt(b); print("TM", u, st, len(t))
+              for m in re.finditer(r"商業|営利|無断|転載|複製|クロール|スクレイピング|自動|私的|commercial|scrap|crawl|automat", t): print("  TT", t[max(0,m.start()-70):m.start()+110])
+          for u in ("https://www.rooster-mc.com/products/acv-swp02-fleece-lined-padded-hoodie-%E3%82%B3%E3%83%94%E3%83%BC.js", "https://reggieshop.com/products/sassafras-gardener-open-half-5oz-chambray-blue.js", "https://reggieshop.com/products/sassafras-gardener-open-half-5oz-chambray-blue.js?country=JP"):
+              st, f, b = P.fetch(u)
+              try:
+                  p = json.loads(b); print("SH", st, f, p["title"], p["price"], p.get("compare_at_price"), [(v["title"], v["price"], v.get("compare_at_price"), v["available"]) for v in p["variants"]])
+              except Exception as e: print("SH", st, f, b[:300])
+          for u in ("https://www.loopandweft.com/?pid=187192821", "https://www.avelia.jp/?pid=192888696", "https://www.burnside-shop.com/?pid=191858916", "https://clever-id.com/?pid=192166648", "https://clever-id.com/?pid=189176203"):
+              st, f, b = P.fetch(u); print("CM", u, st, json.dumps(P.parse_colorme(b), ensure_ascii=False)); print("  CT", re.findall(r"<title>([^<]*)", b)[:1])
+          for u in ("https://www.veckveck.com/shopdetail/000000001991/", "https://www.wolfpack-webshop.com/shopdetail/000000010218/", "https://www.wolfpack-webshop.com/shopdetail/000000011853/", "https://www.wolfpack-webshop.com/shopdetail/000000011669/", "https://www.wolfpack-webshop.com/shopdetail/000000001310/", "https://www.wolfpack-webshop.com/shopdetail/000000001468/", "https://www.wolfpack-webshop.com/shopdetail/000000012075/"):
+              st, f, b = P.fetch(u); t = txt(b); i = t.find("（税込）"); i = t.find("価格 :") if t.find("価格 :") > 0 else i
+              print("WP", u, st, re.findall(r'og:title"\s+content="([^"]*)', b)[:1], re.findall(r'price:amount"\s+content="([^"]*)', b), json.dumps(P.parse_toyo_stock(b), ensure_ascii=False)); print("  WT", t[max(0,i-500):i+420])
+          for u in ("https://sophomore.shop/items/69463f7bb8b2997b8d8b1ee5", "https://credo-style.com/items/6aa50566562411d47a17ff60"):
+              st, f, b = P.fetch(u); t = txt(b); print("ST", u, st, len(b)); print("  SX", t[:900])
+              for m in list(re.finditer(r"SOLD|quantity|stock|__NEXT|ld\+json|sold_out", b))[:12]: print("  SS", repr(b[max(0,m.start()-150):m.start()+250]))
+          for c in ("19864", "24724"):
+              u = f"https://woodyhouse.shop/view/item/0000000{c}"; st, f, b = P.fetch(u); print("WH", u, st, json.dumps(P.parse_makeshop(b, ""), ensure_ascii=False), re.findall(r'og:title"\s+content="([^"]*)', b))
+          PY
