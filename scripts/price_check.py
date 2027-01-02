@@ -52,11 +52,11 @@ JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp",
             "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
             "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
-            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com"}
+            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com", "navyblue.co.jp", "time-after-time.jp"}
 # 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
 JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
                     "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
-            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com"}
+            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com", "navyblue.co.jp", "time-after-time.jp"}
 # 같은 상품도 색마다 정가·세일가가 다른 매장(챔피온 공식몰, 마룬). jpColor 에 매장이 적은 일본어 색 이름을 그대로 적고, 그 색의 가격만 읽는다(1/2)
 JP_COLOR_PRICE_HOSTS = {"championstore.jp", "maroonwebstore.com"}
 # 화면 가격에 소비세가 빠져 있고, 일본 안에서 사면 결제할 때 10%를 더하는 매장(12/31 매장 안내문으로 확인)
@@ -81,13 +81,14 @@ JP_AMEBON = "www.amebon.com"           # 아메리카본: 품절 옵션은 「�
 JP_MILWAUKEE = "www.mil-mil.net"       # 밀워키(요코하마): 색×사이즈 표에 ○×로 적는다(12/31)
 JP_JETRUG = "permred66.ocnk.net"       # 제트러그: 사이즈마다 남은 수나 ×를 적는다(12/31)
 JP_OCNK = {"delbombers.ocnk.net", "www.the-track-onlineshop.jp", "village.ocnk.net", "jackrabbit.ocnk.net"}  # 델보마즈·트랙(12/31), 빌리지(1/1), 잭래빗(1/2)
-JP_OCNK_SELECT = {"www.spurs-gunma.com", "fuku.ocnk.net"}  # 스퍼스·더 티(1/2): 같은 오차노코넷이지만 재고 표 대신 선택 칸과 재고 숫자(zaikoArray)가 있다
+JP_OCNK_IN = "and-ordinary.ocnk.net"  # 앤드 오디너리(1/2): 이용 안내에 「税金は販売価格に含まれています」. 품번 앞뒤에 매장 기호가 붙는다
+JP_OCNK_SELECT = {"www.spurs-gunma.com", "fuku.ocnk.net", JP_OCNK_IN}  # 스퍼스·더 티(1/2): 같은 오차노코넷이지만 재고 표 대신 선택 칸과 재고 숫자(zaikoArray)가 있다
 JP_EASYSHOP = {"second.easy-myshop.jp"}  # 세컨드 2ND(1/2): 옵션마다 이름·가격·재고가 적힌 상품 정보(schema.org)가 페이지 안에 있다
 JP_UNIQUE = {"unique-jean.co.jp", "tight.jp", "geronimo-trd.com"}  # 유니크 진 스토어·타이트: 세븐과 같은 EC-CUBE. 품번까지 같을 때만 믿는다(1/1)
 JP_CONEY = "coneyisland-sapporo.com"  # 코니 아일랜드(삿포로): 「OD GREEN / M」마다 상자가 하나씩 있고, 살 수 있으면 장바구니 칸이 있다(1/2)
 JP_REALMOON = "www.realmoon.co.jp"    # 리얼문: 색·사이즈를 고르면 나오는 재고 주소를 우리 색만 읽는다(1/2)
 JP_JEANSST = "jeans-station.com"       # 진즈스테이션: JSON-LD(ProductGroup)에 색·사이즈별 재고, 화면에 정가와 세일가(12/31)
-JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
+JP_BASE = {"store.gypsy-sons.jp", "www.navalwatches.com"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
 JP_VECK = "www.veckveck.com"  # 벡(1/2): 메이크숍이지만 화면이 다르다. 사이즈마다 한 줄이고 살 수 있는 줄에만 장바구니 단추가 있다
 JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz", "www.betterdays-shop.com"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
 JP_XAAS = {"www.realmoon.co.jp", "pants-shop-avenue.com", "www.e-cream.jp"}  # 같은 매장 프로그램. 크림만 재고 표가 있고, 나머지는 가격만 읽는다(12/31)
@@ -515,6 +516,11 @@ def parse_base(body: str) -> dict:
         color = re.sub(r"^.*\d+:", "", q.group(1)).strip()
         label = f"{color} / {'One Size' if size == 'FREE' else size}"
         seen[label] = seen.get(label, False) or not gone
+    if not seen:  # 나발 워치(1/2): 시곗줄 색만 고르거나 고를 것이 없다. 색마다 남은 수가 data-stock 에 있다
+        for n, t in re.findall(r'<option[^>]*data-stock="(\d+)"[^>]*>([^<]*)', body):
+            seen[re.sub(r"\s*(?:strap)?\s*[(（].*$", "", _page_text(t))] = int(n) > 0
+    if not seen and ("data-purchase-form" in body or re.search(r"SOLD ?OUT", body)):
+        seen["One Size"] = bool(re.search(r'id="amountSelect"[^>]*>\s*<option', body))
     return _with_stock(_num(m.group(1)) if m else 0, [{"s": k, "ok": v} for k, v in seen.items()])
 
 
@@ -682,12 +688,14 @@ def parse_ocnk(body: str, code: str) -> dict:
     return _with_stock(_num(price.group(1)) if price else 0, stock)
 
 
-def parse_ocnk_select(body: str, code: str) -> dict:
+def parse_ocnk_select(body: str, code: str, taxed: bool = False) -> dict:
     """스퍼스·더 티: 사이즈 선택 칸의 번호마다 「zaikoArray[1][번호] = 재고 수」가 적혀 있다."""
     num = re.search(r'class="model_number_value">\s*([^<]+)', body)
-    if not num or norm(num.group(1)) != norm(code):
+    if not num or (norm(code) not in norm(num.group(1)) if taxed else norm(num.group(1)) != norm(code)):
         return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
     price = re.search(r'id="tax_included_price"[^>]*>\s*([\d,]+)', body)
+    if not price and taxed:
+        price = re.search(r'id="pricech"[^>]*>\s*([\d,]+)', body)
     if not price and re.search(r'class="(?:[^"]* )?tax_label"[^>]*>\s*[(（]税込', body):
         price = re.search(r'id="pricech"[^>]*>\s*([\d,]+)', body)
     box = re.search(r'<select[^>]*name="cart_addvariant_[^"]*"[^>]*>(.*?)</select>', body, re.S)
@@ -906,7 +914,7 @@ def _check_jp(item: dict) -> dict:
         if host in JP_OCNK:
             return parse_ocnk(body, code)
         if host in JP_OCNK_SELECT:
-            return parse_ocnk_select(body, code)
+            return parse_ocnk_select(body, code, host == JP_OCNK_IN)
         if host in JP_EASYSHOP:
             return parse_easyshop(body, item)
         if host in JP_COLORME:

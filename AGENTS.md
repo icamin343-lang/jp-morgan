@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 93개, 상품 1269개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 97개, 상품 1281개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1269개)·/b/slug/(93개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1281개)·/b/slug/(97개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -528,6 +528,10 @@ save = krb − jpc,   pct = save / krb
   - Sophomore(sophomore.shop), credo(credo-style.com)는 프로그램 접속을 403 으로 막으므로 쓰지 않는다(피그벨 3개 보류).
   - 퍼스트 애로우즈 O-062(60cm 만 재고, 길이에 따라 값이 더해짐)와 P-517L(주문 뒤 2~3개월)은 넣지 않았다.
   - 약관 때문에 쓰지 않는 곳: 아웃도어숍 오렌지(shop-orange.info), 엔(en-setagaya.com), i LUMINE(i.lumine.jp), 라이딩 하이 공식몰(online.riding-high.com).
+- **2묶음(1/2): 12개, 새 브랜드 4개**(A.G. 스팔딩 1, J.B. 어타이어 5, 나발 워치 4, 스티븐슨 오버올 2).
+  - 새로 읽는 매장: 네이비블루·타임 애프터 타임(Shopify, `country=JP`), 나발 워치 공식몰(BASE, 시곗줄 색마다 `data-stock`), 앤드 오디너리(`parse_ocnk_select`, 내세 표시).
+  - 네이비블루는 한국에서 열면 **원화**가 나온다. 조사 엑셀의 321,000 등은 원화였고 실제 정가는 38,500엔이다.
+  - 약관 때문에 쓰지 않는 곳: 더블 웍스 공식몰(dubbleworks.com), J.B. 어타이어 공식몰(jbattire.jp), neel(neel.co.jp), 아웃도어숍 오렌지(shop-orange.info).
 - **일본 세일가(1/2, 운영자 요청):** 일본 매장이 세일 중이면 세일가로 계산하고 「일본 세일가」로 적는다. `data/products.json` 의 `yen` 은 늘 정가, `jpSale` 은 매일 읽는 세일가다. `src/build.py` 의 `use_jp_sale` 이 사이트를 만들 때만 `yen`=세일가, `yenList`=정가로 바꾼다(화면 코드는 `jpOnSale(d)`).
   - 품절, 페이지 없음(`jpGone`·`jp404At`), 3일 넘게 확인하지 못한 세일가는 쓰지 않고 정가로 되돌린다.
   - Shopify 매장은 지금 살 수 있는 옵션이 모두 세일 중일 때만 세일가로 적고, 값이 여럿이면 비싼 쪽을 쓴다(`live_sale`).
