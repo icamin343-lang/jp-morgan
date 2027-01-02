@@ -17,21 +17,16 @@ jobs:
           sys.path.insert(0, "scripts")
           import price_check as P
           sq = lambda t: re.sub(r"\s+", " ", t)
-          import urllib.request, urllib.parse, time
-          H = {"User-Agent": "Mozilla/5.0 (compatible; kirakira-price-check)", "X-Requested-With": "XMLHttpRequest", "Accept": "application/json"}
-          for code in ("ZA0436","ZA0414","ZB0121"):
-              u0 = f"https://www.realmoon.co.jp/item/{code}/"; s0, u, b = P.fetch(u0)
-              gid = re.search(r'id="hidGoodsId"[^>]*value="(\d+)"', b).group(1)
-              opt = lambda n: [(v, sq(t).strip()) for v, t in re.findall(r'<option value="(\d+)">(.*?)</option>', (re.search(rf'<select id="selVariation{n}".*?</select>', b, re.S) or [""])[0], re.S)]
-              A, B = opt(1), opt(2); print("OPT", code, gid, A, B)
-              for k, (a, an) in enumerate(A):
-                  for m, (c, cn) in enumerate(B):
-                      q = {"goodsId": gid, "firstOptionId": a, "secondOptionId": c, "variationCount": 2}
-                      for meth in (("GET", "POST") if k == m == 0 else ("GET",)):
-                          try:
-                              d = urllib.parse.urlencode(q); url = "https://www.realmoon.co.jp/ajax/stockList/detail"
-                              r = urllib.request.Request(url + ("?" + d if meth == "GET" else ""), data=d.encode() if meth == "POST" else None, headers={**H, "Referer": u0})
-                              t = urllib.request.urlopen(r, timeout=20).read().decode("utf-8", "replace"); print("ST", code, an, cn, meth, sq(t)[:500])
-                          except Exception as e: print("ST", code, an, cn, meth, "ERR", str(e)[:100])
-                          time.sleep(0.7)
+          I = json.load(open("data/products.json"))["items"]
+          for x in I[1182:]:
+              print("RJ", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)); print("RK", x["code"], x["kr"], json.dumps(P.check_kr(x), ensure_ascii=False)[:400])
+              if "realmoon" in x["url"]:
+                  b = P.fetch(x["url"])[2]; print("OP", x["code"], [sq(t).strip() for t in re.findall(r'<option value="\d+">(.*?)</option>', b, re.S)])
+              if x["it"] in ("trousers","shorts"):
+                  t = sq(P._page_text(P.fetch(x["url"])[2])); print("BT", x["code"], [t[max(0,m.start()-15):m.start()+40] for m in list(re.finditer("股下|ショーツ|ハーフ|ショートパンツ|レングス|INSEAM", t))[:5]])
+          for x in I[:1182]:
+              h = (x.get("url") or "///").split("/")[2]
+              if h in P.JP_COLORME | P.JP_UNIQUE | P.JP_OCNK | {P.JP_REALMOON, "se7en.jp"}:
+                  r = P.check_jp(x); a = [(q["s"], q["ok"]) for q in r.get("stock", [])]; o = [(q["s"], q["ok"]) for q in x.get("jpStock") or []]
+                  print("OLD", x["code"], h, "같음" if a == o and r.get("price") == x["yen"] else f"다름 {x['yen']} {json.dumps(r, ensure_ascii=False)} / {o}")
           PY
