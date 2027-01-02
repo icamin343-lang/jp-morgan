@@ -17,12 +17,21 @@ jobs:
           sys.path.insert(0, "scripts")
           import price_check as P
           sq = lambda t: re.sub(r"\s+", " ", t)
-          s, u, b = P.fetch("https://ssl.xaas3.jp/js/app/goodsItemsView.js?v=20241121"); print("JS", s, len(b))
-          s2, u2, b0 = P.fetch("https://www.realmoon.co.jp/item/ZA0436/")
-          m = re.search(r'src="([^"]*goodsItemsView[^"]*)"', b0)
-          s, u, b = P.fetch(m.group(1)); print("JS2", m.group(1), s, len(b))
-          for k in ("tock","ariation","ajax"):
-              pass
-          for m in re.finditer(r"ajax[A-Za-z]*\(", b): print("AJ", sq(b[max(0,m.start()-500):m.start()+700]))
-          for m in re.finditer(r'<input[^>]*type="hidden"[^>]*>', b0): print("HID", sq(m.group(0))[:160])
+          import urllib.request, urllib.parse, time
+          H = {"User-Agent": "Mozilla/5.0 (compatible; kirakira-price-check)", "X-Requested-With": "XMLHttpRequest", "Accept": "application/json"}
+          for code in ("ZA0436","ZA0414","ZB0121"):
+              u0 = f"https://www.realmoon.co.jp/item/{code}/"; s0, u, b = P.fetch(u0)
+              gid = re.search(r'id="hidGoodsId"[^>]*value="(\d+)"', b).group(1)
+              opt = lambda n: [(v, sq(t).strip()) for v, t in re.findall(r'<option value="(\d+)">(.*?)</option>', (re.search(rf'<select id="selVariation{n}".*?</select>', b, re.S) or [""])[0], re.S)]
+              A, B = opt(1), opt(2); print("OPT", code, gid, A, B)
+              for k, (a, an) in enumerate(A):
+                  for m, (c, cn) in enumerate(B):
+                      q = {"goodsId": gid, "firstOptionId": a, "secondOptionId": c, "variationCount": 2}
+                      for meth in (("GET", "POST") if k == m == 0 else ("GET",)):
+                          try:
+                              d = urllib.parse.urlencode(q); url = "https://www.realmoon.co.jp/ajax/stockList/detail"
+                              r = urllib.request.Request(url + ("?" + d if meth == "GET" else ""), data=d.encode() if meth == "POST" else None, headers={**H, "Referer": u0})
+                              t = urllib.request.urlopen(r, timeout=20).read().decode("utf-8", "replace"); print("ST", code, an, cn, meth, sq(t)[:500])
+                          except Exception as e: print("ST", code, an, cn, meth, "ERR", str(e)[:100])
+                          time.sleep(0.7)
           PY
