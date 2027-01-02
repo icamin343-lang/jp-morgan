@@ -13,26 +13,26 @@ jobs:
       - name: read
         run: |
           cat > /tmp/p.py <<'PY'
-          import json, re, sys
+          import json, re, sys, urllib.parse, collections
+          from concurrent.futures import ThreadPoolExecutor
           sys.path.insert(0, "scripts")
           import price_check as P
           I = json.load(open("scripts/_kr_ids.json"))
-          def show(h, pats, n=0, w=2200, before=200):
-              xs = [x for x in I if h in x["url"]][n:]
-              for x in xs[:1]:
-                  st, f, b = P.fetch(x["url"]); b = re.sub(r"<(style|svg)\b.*?</\1>", "", b, flags=re.S)
-                  for p in pats:
-                      m = re.search(p, b)
-                      print("V", json.dumps([h, n, p, re.sub(r"\s+", " ", b[max(0, m.start() - before):m.start() + w]) if m else None], ensure_ascii=False))
-          for n in range(6): show("avenuewebstore.com", [r'name="newsho"'], n, 1700, 900)
-          show("the-rising.co.jp", [r'usces_cart|class="skuform|skuname|zaiko'], 0, 3500, 1200)
-          show("takeoff-clothing.com", [r"価\s*格", r"税込52"], 0, 4500, 300)
-          show("bornfreegroup.jp", [r'class="[^"]*(?:sysCart|cart)[^"]*"', r"ブルー|BLUE", r"6,050円|4,235円"], 0, 4000, 300)
-          show("bonnie-clyde", [r'id="variation_list_item"', r'cart_addvariant_', r'zaikoArray', r'id="pricech"|tax_included_price', 'model_number_value'], 0, 1500, 200)
-          for n in range(3): show("soenchitose", [r'cot-itemOrder-variationList'], n, 5200, 0)
-          show("monkeywrench", [r'cot-itemOrder-variationList', 'product:price:amount'], 0, 5200, 0)
-          for h in ("soenchitose.base.shop", "www.monkeywrench8170.com"):
-              print("V", json.dumps(["ROB", h, P.fetch(f"https://{h}/robots.txt")[2][:2500]]))
+          G = collections.defaultdict(list)
+          for n, x in enumerate(I):
+              G["J" + urllib.parse.urlparse(x["url"]).netloc].append(n); x.get("old") or G["K" + urllib.parse.urlparse(x["krUrl"]).netloc].append(n)
+          def one(g):
+              out = []
+              for n in G[g]:
+                  x = I[n]
+                  try: r = P.check_jp(dict(x)) if g[0] == "J" else P.check_kr(x)
+                  except Exception as e: r = {"error": repr(e)[:120]}
+                  ex = ""
+                  out.append([("RJ" if g[0] == "J" else "RK"), n, x["code"], r, ex])
+              return out
+          with ThreadPoolExecutor(20) as ex:
+              for L in ex.map(one, list(G)):
+                  for o in L: print("V", json.dumps(o, ensure_ascii=False, default=str))
           PY
           python3 /tmp/p.py
-# r1798900628
+# r1798900759
