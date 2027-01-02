@@ -52,11 +52,11 @@ JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp",
             "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
             "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
-            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com", "navyblue.co.jp", "time-after-time.jp"}
+            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com", "navyblue.co.jp", "time-after-time.jp", "speedwaysendai.com"}
 # 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
 JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
                     "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
-            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com", "navyblue.co.jp", "time-after-time.jp"}
+            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com", "www.rooster-mc.com", "reggieshop.com", "navyblue.co.jp", "time-after-time.jp", "speedwaysendai.com"}
 # 같은 상품도 색마다 정가·세일가가 다른 매장(챔피온 공식몰, 마룬). jpColor 에 매장이 적은 일본어 색 이름을 그대로 적고, 그 색의 가격만 읽는다(1/2)
 JP_COLOR_PRICE_HOSTS = {"championstore.jp", "maroonwebstore.com"}
 # 화면 가격에 소비세가 빠져 있고, 일본 안에서 사면 결제할 때 10%를 더하는 매장(12/31 매장 안내문으로 확인)
@@ -76,7 +76,7 @@ JP_MCCOYS = "therealmccoys.jp"
 JP_SE7EN = "se7en.jp"
 JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같은 EC-CUBE (12/30)
 JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com", "www.realdeal-rd.jp", "www.harlem-store.jp", "clever-id.com", "travis.ne.jp", "ragtime.shop-pro.jp", "manufactures-company.com", "ote-shibata.shop-pro.jp",
-              "clothes-tile.com", "store.silver-and-gold.com", "conur.jp", "allkeyedup.shop-pro.jp", "www.karbe.biz", "hartley.jp", "www.t-w-wolf.jp", "www.loopandweft.com", "www.avelia.jp"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
+              "clothes-tile.com", "store.silver-and-gold.com", "conur.jp", "allkeyedup.shop-pro.jp", "www.karbe.biz", "hartley.jp", "www.t-w-wolf.jp", "www.loopandweft.com", "www.avelia.jp", "genba-web.com", "healthknit.shop-pro.jp"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
 JP_AMEBON = "www.amebon.com"           # 아메리카본: 품절 옵션은 「…は売り切れました」, 살 수 있는 옵션은 선택 목록에 나온다(12/31)
 JP_MILWAUKEE = "www.mil-mil.net"       # 밀워키(요코하마): 색×사이즈 표에 ○×로 적는다(12/31)
 JP_JETRUG = "permred66.ocnk.net"       # 제트러그: 사이즈마다 남은 수나 ×를 적는다(12/31)
@@ -89,6 +89,8 @@ JP_CONEY = "coneyisland-sapporo.com"  # 코니 아일랜드(삿포로): 「OD GR
 JP_REALMOON = "www.realmoon.co.jp"    # 리얼문: 색·사이즈를 고르면 나오는 재고 주소를 우리 색만 읽는다(1/2)
 JP_JEANSST = "jeans-station.com"       # 진즈스테이션: JSON-LD(ProductGroup)에 색·사이즈별 재고, 화면에 정가와 세일가(12/31)
 JP_BASE = {"store.gypsy-sons.jp", "www.navalwatches.com"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
+# 아래 다섯 곳(1/2)은 매장마다 화면이 달라 따로 읽는다: 럭, 도밍고(옴니갓 공식), 문로이드, 서클 아오모리, 쿨캣
+JP_ONE = {"luck-store.jp": "parse_luck", "store-domingo.jp": "parse_domingo", "shop.moonloid.jp": "parse_moonloid", "bruges.shop": "parse_bruges", "www.ace-company.net": "parse_coolcat"}
 JP_VECK = "www.veckveck.com"  # 벡(1/2): 메이크숍이지만 화면이 다르다. 사이즈마다 한 줄이고 살 수 있는 줄에만 장바구니 단추가 있다
 JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz", "www.betterdays-shop.com"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
 JP_XAAS = {"www.realmoon.co.jp", "pants-shop-avenue.com", "www.e-cream.jp"}  # 같은 매장 프로그램. 크림만 재고 표가 있고, 나머지는 가격만 읽는다(12/31)
@@ -486,7 +488,8 @@ def parse_colorme(body: str) -> dict:
         n = v.get("stock_num")
         # 프레즈노는 품절 사이즈 이름 끝에 ×를 붙이고 「Mサイズ」처럼 적는다
         label = re.sub(r"\s*／\s*|(?<=[A-Z]) - (?=\d\()", " / ", label)  # 클로즈 타일 「KHAKI／0」, 실버 앤 골드 「A.GRN - 3(L)」
-        gone = bool(re.search(r"\s*[×✕]$|完売|売り切れ", label))
+        gone = bool(re.search(r"\s*[×✕]$|完売|売り切れ|欠品中", label))
+        label = re.sub(r"\s*-\s*(?:完売|欠品中|ラスト\d*)$", "", label)  # 겐바: 「XL - 欠品中」
         label = re.sub(r"【完売】|売り切れました。?", "", label)
         label = re.sub(r"\s*[×✕]$", "", label).replace("サイズ", "").strip()
         label = re.sub(r"(?<=\b\d\d)in$", "", label)  # 라그타임: 「32in」
@@ -571,7 +574,11 @@ def parse_makeshop2(body: str, code: str) -> dict:
         if size_first:
             names.reverse()
         stock.append({"s": _ko_label(" / ".join(names)), "ok": "item-sku-cart-entry-url" in row})
-    return _with_stock(_num(price.group(1)) if price else 0, stock)
+    out = _with_stock(_num(price.group(1)) if price else 0, stock)
+    old = re.search(r"セール前の値段\s*[￥¥]\s*([\d,]+)", clean(body))  # 반스토머 세일
+    if old and "price" in out and _num(old.group(1)) > out["price"]:
+        out.update(price=_num(old.group(1)), sale=out["price"])
+    return out
 
 
 def parse_veck(body: str, code: str) -> dict:
@@ -587,6 +594,75 @@ def parse_veck(body: str, code: str) -> dict:
         if len(cells) == 4:
             stock.append({"s": _ko_label(re.sub(r"\s*\[[^\]]*\]$", "", cells[1])) or "One Size", "ok": "pd-sku-cart" in row})
     return _with_stock(_num(price.group(1)) if price else 0, stock)
+
+
+NOT_OURS = {"error": "일본 페이지의 품번이 우리 상품과 다름"}
+
+
+def parse_luck(body: str, code: str) -> dict:
+    """럭: 품절 사이즈에만 soldout 표시가 붙는다."""
+    num = re.search(r"商品番号</th>\s*<td>(.*?)</td>", body, re.S)
+    if not num or norm(_page_text(num.group(1))) != norm(code):
+        return NOT_OURS
+    price = re.search(r'class="goods_price">\s*[¥￥]([\d,]+)-?\s*<span class="zeikomi">', body)
+    stock = [{"s": _page_text(t), "ok": "soldout" not in c} for c, t in re.findall(r'<span class="goods_size([^"]*)">([^<]*)', body)]
+    return _with_stock(_num(price.group(1)) if price else 0, stock)
+
+
+def parse_domingo(body: str, code: str) -> dict:
+    """도밍고(옴니갓 공식): 색마다 묶음이 있고 사이즈마다 남은 수(quantity)가 있다. 품번은 「53-0190T」처럼 0 이 하나 더 붙는다."""
+    num = re.search(r'class="brand_code">[^<]*?([0-9A-Z]+)-0*([0-9A-Z]+)', body)
+    if not num or norm(num.group(1) + num.group(2)) != norm(code):
+        return NOT_OURS
+    price = re.search(r'class="price-entity ja">\s*([\d,]+)', body)
+    stock = []
+    for part in body.split('class="variation-row"')[1:]:
+        color = re.search(r'class="color">([^<]*)', part)
+        for item in part.split('class="variation-col-item"')[1:]:
+            size, left = re.search(r'class="size">([^<]*)', item), re.search(r'class="quantity">\s*(\d+)', item)
+            if color and size:
+                stock.append({"s": _ko_label(f"{_page_text(color.group(1))} / {_page_text(size.group(1))}"), "ok": bool(left and int(left.group(1)) > 0 and "add_cart" in item)})
+    return _with_stock(_num(price.group(1)) if price else 0, stock)
+
+
+def parse_moonloid(body: str, code: str) -> dict:
+    """문로이드: 「商品コード：… ￥40,700 20％OFF ￥ 32,560」. 사이즈마다 상자가 있고 살 수 있으면 장바구니 주소가 있다."""
+    m = re.search(r"商品コード\s*[：:]\s*(\S+)\s*[￥¥]\s*([\d,]+)(?:\s*\d+\s*[％%]\s*OFF\s*[￥¥]\s*([\d,]+))?", _page_text(body))
+    if not m or norm(m.group(1)) != norm(code):
+        return NOT_OURS
+    stock, color = [], ""
+    for part in re.split(r'(?=class="m-color-header__name"|class="indexItem")', body)[1:]:
+        if part.startswith('class="m-color'):
+            color = _page_text(part[part.index(">") + 1:].split("</div>")[0])
+            continue
+        size = re.search(r'class="size">([^<]*)', part)
+        if size:
+            stock.append({"s": _ko_label(f"{color} / {_page_text(size.group(1))}".strip(" /")), "ok": "item-sku-cart-entry-url" in part})
+    out = _with_stock(_num(m.group(2)), stock)
+    if "price" in out and m.group(3) and _num(m.group(3)) < out["price"]:
+        out["sale"] = _num(m.group(3))
+    return out
+
+
+def parse_bruges(body: str, code: str) -> dict:
+    """서클 아오모리: 사이즈 선택 칸의 이름 뒤에 SOLD OUT 이 붙는다."""
+    num = re.search(r"商品番号\s*([0-9A-Z-]+)", _page_text(body))
+    if not num or not norm(num.group(1)).endswith(norm(code)):
+        return NOT_OURS
+    price = re.search(r'class="field_price">\s*[¥￥]([\d,]+)\s*<em class="tax">\(税込\)', body)
+    buy = "class=\"skubutton\"" in body
+    sizes = [_page_text(t) for t in re.findall(r"<option value='(?!#NONE#)[^']*'[^>]*>([^<]*)", body)]
+    stock = [{"s": re.sub(r"\s*SOLD ?OUT$", "", t), "ok": buy and not t.endswith(("SOLD OUT", "SOLDOUT"))} for t in sizes]
+    return _with_stock(_num(price.group(1)) if price else 0, stock)
+
+
+def parse_coolcat(body: str, code: str) -> dict:
+    """쿨캣(예전 메이크숍 화면): 고를 것이 없는 상품만 읽는다. 살 수 있으면 장바구니 그림이 있다."""
+    t = re.search(r'property="og:title"\s+content="([^"]*)"', body)
+    price = re.search(r'property="product:price:amount"\s+content="([\d.,]+)"', body)
+    if not t or not re.search(rf"(?<![0-9A-Z]){re.escape(code)}(?![0-9A-Z])", htmlmod.unescape(t.group(1))):
+        return NOT_OURS
+    return _with_stock(_num(price.group(1)) if price else 0, [{"s": "One Size", "ok": "/cart-gobt.gif" in body}])
 
 
 def _tidy_stock(stock: list[dict]) -> list[dict]:
@@ -898,7 +974,7 @@ def _check_jp(item: dict) -> dict:
         if st != 200:
             return {"error": f"일본 페이지 읽기 실패 (HTTP {st})"}
         return parse_nanamica(body, item.get("code") or "")
-    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST, JP_CONEY, JP_VECK) or host in JP_UNIQUE | JP_LD | JP_OCNK | JP_OCNK_SELECT | JP_EASYSHOP | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
+    if host in (JP_MCCOYS, JP_SE7EN, JP_BLACKSIGN, JP_JACKMAN, JP_AMEBON, JP_MILWAUKEE, JP_JETRUG, JP_JEANSST, JP_CONEY, JP_VECK) or host in JP_ONE or host in JP_UNIQUE | JP_LD | JP_OCNK | JP_OCNK_SELECT | JP_EASYSHOP | JP_COLORME | JP_BASE | JP_MAKESHOP | JP_MAKESHOP2 | JP_XAAS:
         st, final, body = fetch(url)
         if st == 200 and urllib.parse.urlparse(final or url).path.rstrip("/").endswith("/notfound"):
             st = 404  # 맥코이는 없는 상품을 안내 화면으로 넘기면서 200 을 준다
@@ -927,6 +1003,8 @@ def _check_jp(item: dict) -> dict:
             return parse_jackman(body, code)
         if host in JP_MAKESHOP2:
             return parse_makeshop2(body, code)
+        if host in JP_ONE:
+            return globals()[JP_ONE[host]](body, code)
         if host == JP_VECK:
             return parse_veck(body, code)
         if host == JP_CONEY:

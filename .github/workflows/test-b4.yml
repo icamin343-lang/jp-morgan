@@ -17,10 +17,10 @@ jobs:
           sys.path.insert(0, "scripts")
           import price_check as P
           txt = lambda b: P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S))
-          for n in ("53388891", "100722735"):
-              st, f, b = P.fetch(f"https://store-domingo.jp/item/{n}.html"); b2 = re.sub(r"\s+", " ", b); i = b2.find("購入アイテムを選択"); print("DM", n, repr(b2[max(0,i-1500):i+3500]))
-          st, f, b = P.fetch("https://shop.moonloid.jp/view/item/000000003584"); b2 = re.sub(r"\s+", " ", b); i = b2.find("商品コード"); print("MQ", repr(b2[max(0,i-700):i+1500])); i = b2.find("在庫なし"); print("MR", repr(b2[i-300:i+700]))
-          for u in ("https://shop.glad-hand.com/policies/terms-of-service", "https://shop.glad-hand.com/pages/terms", "https://shop.mspc.jp/", "https://healthknit.shop-pro.jp/?mode=sk", "https://luck-store.jp/", "https://speedwaysendai.com/policies/terms-of-service"):
-              st, f, b = P.fetch(u); t = txt(b); print("TM", u, st, len(t))
-              for m in re.finditer(r"第12条|商業|営利|無断|転載|複製|スクレイピング|私的|権利者", t): print("  TT", t[max(0,m.start()-90):m.start()+150])
+          I = json.load(open("data/products.json"))["items"]; H = ("barnstormer", "betterdays", "swat.bz", "harlem-store", "travis", "clothes-tile", "burnside", "realdeal")
+          for i, x in enumerate(I):
+              if i >= 1281:
+                  print("RJ", x["code"], i, json.dumps(P.check_jp(x), ensure_ascii=False)); k = P.check_kr(x); print("RK", x["code"], i, json.dumps(k, ensure_ascii=False)); print("SB", x["code"], P.same_brand(x, k.get("brand", "")))
+              elif any(h in (x.get("url") or "") for h in H):
+                  r = P.check_jp(x); print("OLD", i, x["code"].replace(" ", "_"), x["yen"], r.get("price"), r.get("soldOut"), x.get("jpSoldOut"), r.get("error", ""), "재고같음" if r.get("stock") == x.get("jpStock") else "재고다름")
           PY
