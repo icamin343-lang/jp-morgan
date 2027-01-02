@@ -98,6 +98,8 @@ def art_of(x: dict):
         if re.search(r"헨리넥|Henley", n):
             return "henley-ls" if long else "henley"
         return "longtee" if long else None
+    if x.get("cat") == "모자" and re.search(r"비니|니트 캡", n):  # 챙이 없는 니트 모자(1/2)
+        return "beanie"
     if it == "trousers" and re.search(r"카고|BDU|M-51 필드|정글 트라우저|컴뱃 트로피컬", n):
         return "cargo"
     if it == "leatherjk" and re.search(r"A-2(?!\d)", n):  # A-2 는 앞이 곧은 지퍼, 밑단 시보리. 라이더 재킷 그림과 다르다
