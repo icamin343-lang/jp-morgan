@@ -13,13 +13,30 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           cat > /tmp/p.py <<'PY'
-          import json, re, sys
+          import json, re, sys, html, time, collections
+          from concurrent.futures import ThreadPoolExecutor
           sys.path.insert(0, "scripts")
           import price_check as P
-          for u in ["https://noclaim.co.kr/member/agreement.html","https://supplyroute.co.kr/member/agreement.html","https://103monsieur.com/agreement","https://unipair.com/member/agreement.html"]:
-              st, f, b = P.fetch(u)
-              t = P._page_text(re.sub(r"<(script|style)\b.*?</\1>", " ", b, flags=re.S | re.I))
-              w = [t[max(0,m.start()-160):m.end()+160] for m in re.finditer(r"영리|상업|수집 프로그램|자동화|크롤|스크래|복제|링크|무단", t)]
-              print("KS", json.dumps({"u": u, "st": st, "n": len(t), "w": w}, ensure_ascii=False))
+          H = ["etcseoul.com","noclaim.co.kr","supplyroute.co.kr","ecru.co.kr","neststore.co.kr","youlooknicetoday.kr"]
+          tx = lambda s: P._page_text(re.sub(r"<[^>]+>", " ", s)).strip()
+          def one(h):
+              out = []; seen = {}; cats = {}
+              st, f, b = P.fetch("https://" + h + "/")
+              for u, t in re.findall(r'<a[^>]+href="([^"]*(?:/category/|cate_no=)[^"]*)"[^>]*>(.*?)</a>', b, re.S):
+                  m = re.search(r"/category/[^/]*/(\d+)|cate_no=(\d+)", u)
+                  if m: cats.setdefault(m[1] or m[2], tx(t)[:40])
+              n = {}
+              for c in list(cats)[:0]: pass
+              for p in range(1, 4):
+                  c = next(iter(cats), "")
+                  st, f, b2 = P.fetch(f"https://{h}/product/list.html?cate_no={c}&page={p}") if c else (0, "", "")
+                  ids = re.findall(r'id="anchorBoxId_(\d+)"', b2); n[p] = (c, st, len(ids))
+              i = b2.find('id="anchorBoxId_') if 0 else -1
+              st, f, b2 = P.fetch(f"https://{h}/product/list.html?cate_no={next(iter(cats), '')}")
+              i = b2.find('id="anchorBoxId_')
+              sm = P.fetch(f"https://{h}/sitemap.xml"); 
+              return h, len(cats), list(cats.items())[:12], n, b2[i:i+2600] if i >= 0 else b2[:300], sm[0], re.findall(r"<loc>(.*?)</loc>", sm[2])[:4], len(re.findall(r"<loc>[^<]*/product/", sm[2]))
+          with ThreadPoolExecutor(6) as ex:
+              for r in ex.map(one, H): print("KS", json.dumps(r, ensure_ascii=False))
           PY
           python3 /tmp/p.py
