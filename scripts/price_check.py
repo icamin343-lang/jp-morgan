@@ -637,7 +637,7 @@ def parse_moonloid(body: str, code: str) -> dict:
             continue
         size = re.search(r'class="size">([^<]*)', part)
         if size:
-            stock.append({"s": _ko_label(f"{color} / {_page_text(size.group(1))}".strip(" /")), "ok": "item-sku-cart-entry-url" in part})
+            stock.append({"s": _ko_label(f"{color} / {_page_text(size.group(1))}".strip(" /")), "ok": "item-sku-cart-entry-url" in part.split("addFav")[0]})
     out = _with_stock(_num(m.group(2)), stock)
     if "price" in out and m.group(3) and _num(m.group(3)) < out["price"]:
         out["sale"] = _num(m.group(3))
