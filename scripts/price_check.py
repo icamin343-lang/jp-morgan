@@ -74,7 +74,7 @@ JP_MCCOYS = "therealmccoys.jp"
 JP_SE7EN = "se7en.jp"
 JP_BLACKSIGN = "blacksign-lodge.jp"   # 블랙 사인 직영점. 세븐과 같은 EC-CUBE (12/30)
 JP_COLORME = {"store-phigvelers.com", "fresno-store.jp", "www.burnside-shop.com", "www.realdeal-rd.jp", "www.harlem-store.jp", "clever-id.com", "travis.ne.jp", "ragtime.shop-pro.jp", "manufactures-company.com", "ote-shibata.shop-pro.jp",
-              "clothes-tile.com", "store.silver-and-gold.com", "conur.jp", "allkeyedup.shop-pro.jp", "www.karbe.biz"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
+              "clothes-tile.com", "store.silver-and-gold.com", "conur.jp", "allkeyedup.shop-pro.jp", "www.karbe.biz", "hartley.jp"}  # 컬러미 매장: 상품 정보가 페이지 안에 JSON 으로 들어 있다
 JP_AMEBON = "www.amebon.com"           # 아메리카본: 품절 옵션은 「…は売り切れました」, 살 수 있는 옵션은 선택 목록에 나온다(12/31)
 JP_MILWAUKEE = "www.mil-mil.net"       # 밀워키(요코하마): 색×사이즈 표에 ○×로 적는다(12/31)
 JP_JETRUG = "permred66.ocnk.net"       # 제트러그: 사이즈마다 남은 수나 ×를 적는다(12/31)
@@ -82,7 +82,7 @@ JP_OCNK = {"delbombers.ocnk.net", "www.the-track-onlineshop.jp", "village.ocnk.n
 JP_UNIQUE = {"unique-jean.co.jp", "tight.jp"}  # 유니크 진 스토어·타이트: 세븐과 같은 EC-CUBE. 품번까지 같을 때만 믿는다(1/1)
 JP_JEANSST = "jeans-station.com"       # 진즈스테이션: JSON-LD(ProductGroup)에 색·사이즈별 재고, 화면에 정가와 세일가(12/31)
 JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 표시가 붙는다
-JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
+JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz", "www.betterdays-shop.com"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
 JP_XAAS = {"www.realmoon.co.jp", "pants-shop-avenue.com", "www.e-cream.jp"}  # 같은 매장 프로그램. 크림만 재고 표가 있고, 나머지는 가격만 읽는다(12/31)
 JP_MAKESHOP = {"www.montara-wh.com", "woodyhouse.shop", "www.bluebeat.shop"}   # 메이크숍 매장: 색·사이즈별 줄에 장바구니나 재입고 버튼이 있다
 JP_LD = {"www.deluxeware.net", "www.topjimmy.jp", "www.bigamericanshop.com"}  # 디럭스웨어·톱지미(같은 매장 프로그램): 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
@@ -196,9 +196,15 @@ def _variants(s: str) -> set[str]:
     return out
 
 
+# 한국 매장이 다른 브랜드 이름으로 파는 경우. 모드맨은 스타 오브 할리우드 셔츠를 슈가케인으로 적는다(1/2)
+KR_BRAND_AS = {"STAR OF HOLLYWOOD": "SUGAR CANE & CO."}
+
+
 def same_brand(item: dict, brand: str) -> bool:
     """이름이 같은 다른 브랜드 상품을 거른다. 'GRAPHPAPER COLLECTION'처럼 줄 이름이 붙은 것은 같은 브랜드로 본다."""
     a, b = norm(item["brand"]), norm(brand)
+    if norm(KR_BRAND_AS.get(item["brand"], "")) == b and b:
+        return True
     return not a or not b or a in b or b in a or b in norm(item["name"])  # 협업 상품은 상품명에 상대 브랜드가 있다
 
 
@@ -524,21 +530,26 @@ def parse_makeshop(body: str, code: str) -> dict:
 
 
 def parse_makeshop2(body: str, code: str) -> dict:
-    """메이크숍 새 화면(반스토머·스와트): 옵션마다 한 줄이고, 살 수 있는 줄에만 장바구니 주소가 있다."""
+    """메이크숍 새 화면(반스토머·스와트·베터 데이즈): 옵션마다 한 줄이고, 살 수 있는 줄에만 장바구니 주소가 있다."""
     clean = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
     body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
     t = re.search(r'<h[12][^>]*class="item-name[^"]*"[^>]*>(.*?)</h[12]>', body, re.S)
     if not t or norm(code) not in norm(clean(t.group(1))):
         return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
     price = re.search(r"[￥¥]\s*(?:<[^>]+>\s*)*([\d,]+)\s*(?:<[^>]+>\s*)*（税込）", body)
-    size_first, stock = False, []
+    size_first, two, color, stock = False, False, "", []
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
         heads = [clean(h) for h in re.findall(r"<th[^>]*>(.*?)</th>", row, re.S)]
         if "サイズ" in heads and "カラー" in heads:
-            size_first = heads.index("サイズ") < heads.index("カラー")
+            size_first, two = heads.index("サイズ") < heads.index("カラー"), True
         if 'class="sku-cart"' not in row:
             continue
         names = [n for n in (clean(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", row.split('class="sku-cart"')[0] + "></td>", re.S)) if n and n != ">"]
+        if two and not size_first:  # 베터 데이즈는 색 이름을 첫 줄에만 적는다
+            if len(names) == 1 and color:
+                names.insert(0, color)
+            elif len(names) == 2:
+                color = names[0]
         if size_first:
             names.reverse()
         stock.append({"s": _ko_label(" / ".join(names)), "ok": "item-sku-cart-entry-url" in row})
