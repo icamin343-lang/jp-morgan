@@ -1,0 +1,43 @@
+name: 매장 살펴보기 (읽기만)
+on:
+  push:
+    branches: [feat/batch4-0102]
+    paths: [.github/workflows/test-b4.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import re, sys, json
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          txt = lambda b: P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S))
+          for h in ("luck-store.jp", "genba-web.com", "shop.moonloid.jp", "speedwaysendai.com", "healthknit.shop-pro.jp", "store-domingo.jp", "bruges.shop", "www.ace-company.net"):
+              st, f, b = P.fetch(f"https://{h}/robots.txt"); print("RB", h, st, " | ".join(x.strip() for x in b.split("\n") if x.strip() and not x.startswith("#"))[:400])
+          for u in ("https://genba-web.com/?pid=186186261", "https://genba-web.com/?pid=192208789", "https://genba-web.com/?pid=194452303", "https://healthknit.shop-pro.jp/?pid=191951000", "https://healthknit.shop-pro.jp/?pid=84954883", "https://healthknit.shop-pro.jp/?pid=185128427", "https://www.harlem-store.jp/?pid=188992742", "https://clever-id.com/?pid=173023269", "https://ragtime.shop-pro.jp/?pid=194797308"):
+              st, f, b = P.fetch(u); print("CM", u, st, json.dumps(P.parse_colorme(b), ensure_ascii=False)[:900], re.findall(r"<title>([^<]*)", b)[:1])
+          for q in ("", "?country=JP"):
+              st, f, b = P.fetch("https://speedwaysendai.com/products/y1944-hbt-shirt-navy.js" + q)
+              try:
+                  p = json.loads(b); print("SH", q, p["title"], [(v["title"], v["price"], v.get("compare_at_price"), v["available"]) for v in p["variants"]])
+              except Exception: print("SH", q, st, f, b[:200])
+          for n, c in (("000000019236", "BYGH63G05"), ("000000016376", "CMF2502-J06WT"), ("000000003994", "ACJK-016"), ("000000009342", "ACJK028"), ("000000015851", "RCL-60004"), ("000000009663", "714")):
+              st, f, b = P.fetch("https://www.barnstormer.jp/view/item/" + n); t = txt(b); i = t.find("税込"); print("BS", n, st, json.dumps(P.parse_makeshop2(b, c), ensure_ascii=False)[:900]); print("  BT", t[i-200:i+250]); print("  BP", re.findall(r"[￥¥][^<]{0,20}", b)[:6], re.findall(r'class="item-name[^"]*"[^>]*>(.*?)</h', b, re.S)[:1])
+          u = "https://shop.moonloid.jp/view/item/000000003584"; st, f, b = P.fetch(u); t = txt(b); i = t.find("税込"); print("ML", st, json.dumps(P.parse_makeshop2(b, "600-242-01"), ensure_ascii=False)[:600], json.dumps(P.parse_makeshop(b, "600-242-01"), ensure_ascii=False)[:600]); print("  MT", t[max(0,i-600):i+900]); b2 = re.sub(r"\s+", " ", b); i = b2.find("残りわずか"); print("  MH", repr(b2[max(0,i-1500):i+1200]))
+          for u in ("https://luck-store.jp/1_0_tops/lady-with-panther-s-s-shirts-black", "https://store-domingo.jp/item/53388891.html", "https://bruges.shop/item/leno-%E3%83%91%E3%83%B3%E3%83%84-3/", "https://www.ace-company.net/shopdetail/000000008487/"):
+              st, f, b = P.fetch(u); t = txt(b); b2 = re.sub(r"\s+", " ", b); i = t.find("税込"); print("ZZ", u, st, len(b), re.findall(r'(?:og:title|product:price:amount|og:price:amount)"\s+content="([^"]*)', b)[:4]); print("  ZT", t[max(0,i-500):i+900])
+              m = re.search(r"SOLD ?OUT|売り切れ|在庫|cart|カート", b2[4000:]); k = b2.find("税込"); print("  ZH", repr(b2[max(0,k-500):k+3200]))
+              print("  ZL", [x[:600] for x in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', b2)][:3])
+          for n in ("000000003261", "000000001108", "000000003194", "000000003809"):
+              st, f, b = P.fetch(f"https://store.toyo-enterprise.co.jp/shopdetail/{n}/"); print("TY", n, st, re.findall(r'price:amount"\s+content="([^"]*)', b), json.dumps(P.parse_toyo_stock(b), ensure_ascii=False)[:1300])
+          for n in ("000000011491", "000000010810", "000000011493"):
+              st, f, b = P.fetch(f"https://www.wolfpack-webshop.com/shopdetail/{n}/"); print("WP", n, st, re.findall(r'og:title"\s+content="([^"]*)', b), re.findall(r'price:amount"\s+content="([^"]*)', b), json.dumps(P.parse_toyo_stock(b), ensure_ascii=False)[:700])
+          st, f, b = P.fetch("https://village.ocnk.net/product/5531"); print("VL", json.dumps(P.parse_ocnk(b, "BBJ-003"), ensure_ascii=False))
+          st, f, b = P.fetch("https://se7en.jp/products/detail/4305"); print("S7", json.dumps(P.parse_se7en(b, {"brand": "SOUNDMAN"}), ensure_ascii=False), re.findall(r"<title>([^<]*)", b))
+          st, f, b = P.fetch("https://www.bluebeat.shop/view/item/000000000555"); print("BB", json.dumps(P.parse_makeshop(b, "OM-P020"), ensure_ascii=False))
+          PY
