@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 119개, 상품 1464개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 120개, 상품 1535개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1464개)·/b/slug/(119개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1535개)·/b/slug/(120개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -418,7 +418,7 @@ save = krb − jpc,   pct = save / krb
 - 사진(`ph`)이 없는 상품은 이름에 적힌 색을 우리 그림에 입혀 보여 준다. `python3 scripts/color_art.py`(사람이 실행, pillow·numpy·scipy 필요)가 `products.json` 의 `tone` 과 `site/img/cat/<종류>--<색>.webp` 를 만든다. 상품을 더하거나 이름의 색을 고치면 다시 실행한다. 빌드와 자동 확인은 이 도구를 쓰지 않는다.
 - 바탕은 우리 그림뿐이다. 매장 사진을 베끼지 않고, 로고·프린트를 그리지 않는다. 「예시 그림」 표시는 그대로 둔다.
 - 색을 모르면 선 그림 그대로 둔다. 시계·안경·주얼리·운동화는 색을 입히지 않는다.
-- 모양이 다른 상품은 새 그림을 쓴다(`art_of`): `longtee` 긴소매 티셔츠, `henley`·`henley-ls` 헨리넥(반소매·긴소매), `cargo` 옆주머니 바지, `deckjk` N-1 덱 재킷, `parka` 후드 파카, `parka-nohood` 후드 없는 M-65 파카. A-2 가죽 재킷은 라이더 그림 대신 `jacket` 그림을 쓴다. 우리 그림을 고쳐 그린 것이다. 이름에 적힌 것과 널리 알려진 군용 형식만 연결하고, 모르면 종류 그림 그대로 둔다(M-1943 바지 등). 색을 모르는 상품의 `tone` 은 `parka` 처럼 그림 이름만 적는다.
+- 모양이 다른 상품은 새 그림을 쓴다(`art_of`): `longtee` 긴소매 티셔츠, `henley`·`henley-ls` 헨리넥(반소매·긴소매), `cargo` 옆주머니 바지, `deckjk` N-1 덱 재킷, `parka` 후드 파카, `parka-nohood` 후드 없는 M-65 파카, `beanie` 챙 없는 니트 모자(1/2). A-2 가죽 재킷은 라이더 그림 대신 `jacket` 그림을 쓴다. 우리 그림을 고쳐 그린 것이다. 이름에 적힌 것과 널리 알려진 군용 형식만 연결하고, 모르면 종류 그림 그대로 둔다(M-1943 바지 등). 색을 모르는 상품의 `tone` 은 `parka` 처럼 그림 이름만 적는다.
 - 상품 화면의 예시 그림 바로 아래에 「사진을 아직 못 구했습니다. 죄송합니다.」(`.nph`)를 적는다. 라쿠텐 사진이 있는 상품은 「실제 사진은 화면 아래쪽에 있습니다.」로 적는다. 매장 사진·후기 사진이 나오면 숨긴다.
 
 ## 라쿠텐 제휴 사진 (2026-12-30)
@@ -542,6 +542,14 @@ save = krb − jpc,   pct = save / krb
   - 새 `ksrc`: `NS` 네스트스토어(neststore.co.kr), `NC` 노클레임(noclaim.co.kr), `ES` 이티씨 서울(etcseoul.com), `SF` 샌프란시스코마켓(sfmen.co.kr), `YL` 유룩나이스투데이(youlooknicetoday.kr). 모두 카페24라 `check_kr` 로 매일 확인한다.
   - 약관은 공통 표준 약관이라 매장이 저작권을 가진 글·사진의 영리 이용만 금지한다. 가격·재고·상품 이름만 읽고 **사진과 설명 글은 옮기지 않는다**. `/member/` 아래는 robots.txt 가 막으므로 프로그램으로 읽지 않는다.
   - 2차(feat/kr-shops2-0102): `EC` 에크루(ecru.co.kr)에서 21개 추가(새 브랜드 4: A.PRESSE, DESCENDANT, LIBERAIDERS, UNUSED). 에크루의 더블탭스·네이버후드는 읽을 수 있는 일본 매장을 아직 찾지 못했다.
+  - 3차(feat/batch78-0102): 운영자가 크롬으로 조사한 7·8묶음에서 51개 추가(프리휠러스 22, 콜림보 16, 스튜디오 다치산 5, 단톤 3(새 브랜드), 더 플랫 헤드 3, 웨어하우스 2). 새 일본 매장 8곳: 올드 스탠드 업(컬러미), 클램프(오차노코넷), 보니 앤 클라이드(오차노코넷 선택 칸), 진즈하우스 소엔·몽키 렌치(BASE), 아베뉴(`avenuewebstore.com`, `parse_avenue`. 전에 쓰던 `pants-shop-avenue.com` 과 다른 곳), 테이크오프(`parse_takeoff`), 스튜디오 다치산 공식 온라인(쇼피파이).
+  - 어스마켓은 작은 사이즈만 싼 상품이 있어 우리 색에서 살 수 있는 옵션에 가장 많이 붙은 값을 쓴다(`JP_SIZE_PRICE_HOSTS`).
+  - 품번 뒤에 색을 가르려고 붙인 두 글자(「ZB-0148 GR」)는 일본 페이지와 견줄 때 뺀다.
+  - 쓰지 않은 일본 매장: refalt(shop.refalt.com, 약관 때문에 쓰지 않는 BEACLE 과 같은 회사로 보임), 미러볼(the-rising.co.jp)·본프리(bornfreegroup.jp, 재고 표시를 읽지 못함).
+  - 4차(feat/batch56-0103, 3차 위에 쌓음): 5·6묶음에서 20개 추가(캐피탈 3, 페로우즈 17). 새 일본 매장: 에미넌트·바부시카(컬러미). 빌리지의 색×사이즈 표와 고를 것이 없는 상품의 「在庫QTY」를 읽는다(`parse_ocnk`).
+  - 26W-720WS-C 는 빌리지, 26W-PIG2 는 헤드록으로 일본 가격 출처를 바꿨다(공식몰은 읽지 않으므로). 가격은 같다.
+  - 페로우즈 26W-PWCJ1(49,500엔)과 26W-PWCJ1-C(58,300엔)는 다른 상품이다.
+  - 쓰지 않는 일본 매장: stylisticsjapan.com(자동 수집 금지), kapital-webshop.jp(접속 403).
   - 약관은 괜찮지만 상품을 넣지 않은 곳: 서플라이루트(supplyroute.co.kr, 여러 상품을 한 화면에 묶어 팔아 가격 비교가 어렵다), 팔러(parlour.kr, 유럽 브랜드가 대부분), 고아웃스토어(gooutstore.co.kr)·바버샵(barbershop.co.kr)은 전체 목록을 찾지 못했다.
   - 쓰지 않는 곳: 103무슈(103monsieur.com, 약관이 서비스에서 얻은 정보의 상업적 이용을 금지), 에잇디비전(8division.com, 프로그램 접속 403).
   - 이름과 색이 두 나라에서 모두 맞고, 양쪽에 재고가 있는 것만 넣었다. 색이나 무늬가 애매한 것은 뺐다.
