@@ -808,6 +808,15 @@ def parse_ocnk(body: str, code: str) -> dict:
         gone = "完売" in label  # 잭래빗은 「グレイ 30インチ 完売」
         label = re.sub(r"^(\S+)\s+(\S+?)(?:インチ|サイズ)(?:\s*完売)?$", r"\1 / \2", label)
         stock.append({"s": _ko_label(label), "ok": not gone and "soldout" not in cell.group(1) and "在庫なし" not in cell.group(2)})
+    # 빌리지의 색×사이즈 표(1/3): 첫 줄이 사이즈, 첫 칸이 색이고 칸마다 vari_stock_<색>_<사이즈>
+    names = {k: _page_text(t) for k, t in re.findall(r'<td[^>]*stocklist_option[^>]*id="vari_(\d+)"[^>]*>(.*?)</td>', box.group(1) if box else "", re.S)}
+    cells = re.findall(r'<td[^>]*class="([^"]*)"[^>]*id="vari_stock_(\d+)_(\d+)"', box.group(1) if box else "")
+    if cells and all(c in names and z in names for _, c, z in cells):
+        size = {"Small": "S", "Medium": "M", "Large": "L", "X-Large": "XL", "XX-Large": "XXL"}
+        stock = [{"s": f"{_ko_label(names[c])} / {size.get(names[z], names[z])}", "ok": "soldout" not in k} for k, c, z in cells]
+    one = re.search(r'class="stock">\s*<span class="([^"]*)">\s*\[在庫', body)
+    if not stock and one and not box:  # 고를 것이 없는 상품: 「[在庫QTY:1]」
+        stock = [{"s": "One Size", "ok": "soldout" not in one.group(1) and "なし" not in body[one.end():one.end() + 8]}]
     if not stock and re.search(r"SOLD ?OUT|売り切れ|在庫なし|品切れ", _page_text(body), re.I) and price:
         return {"price": _num(price.group(1)), "soldOut": True}
     return _with_stock(_num(price.group(1)) if price else 0, stock)
