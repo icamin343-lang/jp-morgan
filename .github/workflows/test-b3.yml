@@ -17,13 +17,11 @@ jobs:
           sys.path.insert(0, "scripts")
           import price_check as P
           txt = lambda b: P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S))
-          st, f, b = P.fetch("https://reggieshop.com/policies/terms-of-service"); t = txt(b); print("RG", t[:7000])
-          for u in ("https://www.avelia.jp/?mode=sk", "https://www.loopandweft.com/?mode=sk", "https://www.veckveck.com/html/info.html"):
-              st, f, b = P.fetch(u); print("SK", u, st, txt(b)[-2600:])
-          st, f, b = P.fetch("https://www.veckveck.com/shopdetail/000000001991/"); b = re.sub(r"\s+", " ", b); i = b.find("U.W"); print("VK", repr(b[max(0,i-1800):i+2600]))
-          for h, c in (("sophomore.shop", "69463f7bb8b2997b8d8b1ee5"), ("sophomore.shop", "69c67192be9f7e20b28b896e"), ("credo-style.com", "6aa50566562411d47a17ff60")):
-              for u in (f"https://{h}/items/{c}",):
-                  st, f, b = P.fetch(u); b = re.sub(r"\s+", " ", b); print("S1", u, st, len(b))
-                  for k in ("variation", "quantity", "application/ld+json", "price:amount", "SOLD OUT"):
-                      for m in list(re.finditer(k, b))[:3]: print("  S2", k, repr(b[max(0, m.start()-200):m.start()+900]))
+          for u in ("https://reggieshop.com/policies/terms-of-service", "https://www.avelia.jp/?mode=f1", "https://www.avelia.jp/"):
+              st, f, b = P.fetch(u); t = txt(b); print("RG", u, t[-3800:] if "reggie" in u else t[:1500]); print("LK", re.findall(r'href="([^"]*)"[^>]*>\s*TERMS', b)[:3])
+              k = t.find("第1条"); k = k if k > 0 else t.find("利用規約", 9000); print("RK0", t[k:k+5200])
+          I = json.load(open("data/products.json"))["items"]
+          for i, x in enumerate(I):
+              if i >= 1255:
+                  print("RJ", x["code"], i, json.dumps(P.check_jp(x), ensure_ascii=False)); k = P.check_kr(x); print("RK", x["code"], i, json.dumps(k, ensure_ascii=False)); print("SB", x["code"], P.same_brand(x, k.get("brand", "")))
           PY
