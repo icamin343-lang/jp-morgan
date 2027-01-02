@@ -1,0 +1,50 @@
+name: 한국 매장 살펴보기 (읽기만)
+on:
+  push:
+    branches: [feat/kr-shops2-0102]
+    paths: [.github/workflows/test-kr.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat > /tmp/p.py <<'PY'
+          import json, re, sys, time, html, gzip, urllib.request
+          from concurrent.futures import ThreadPoolExecutor
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          O = json.load(open("scripts/_kr_ids.json"))
+          sv = lambda pats, b: next((P._num(m.group(1)) for m in (re.search(x, b) for x in pats) if m), None)
+          def sm(h):
+              st, f, b = P.fetch(f"https://{h}/sitemap.xml"); L = re.findall(r"<loc>(.*?)</loc>", b); out = [u for u in L if "/product/" in u]
+              for u in [u for u in L if "sitemap" in u][:6]:
+                  try:
+                      raw = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": P.UA}), timeout=40).read(); raw = gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw
+                      out += re.findall(r"<loc>([^<]*/product/[^<]*)</loc>", raw.decode("utf-8", "replace"))
+                  except Exception as e: print("SE", u, repr(e)[:80])
+              ids = {int(m[1]) for u in out for m in [re.search(r"/(\d+)/(?:category|$)|/(\d+)/?$", u)] if m and m[1]}
+              return [str(i) for i in sorted(ids, reverse=True)]
+          def one(h):
+              out = []; t0 = time.time()
+              L = O.get(h) or sm(h); print("KN", h, len(L))
+              for i in L:
+                  if time.time() - t0 > 1900: out.append([h, i, "TIME"]); break
+                  try: st, f, b = P.fetch(f"https://{h}/product/detail.html?product_no={i}")
+                  except Exception as e: continue
+                  m = re.search(r"is_soldout_icon\s*=\s*'([TF])'", b)
+                  if not m or m[1] == "T": out.append([h, i, "SOLD"]); continue
+                  t = re.search(r'property="og:title"\s+content="([^"]*)"', b); br = re.search(r'"brand"\s*:\s*\{\s*"@type"\s*:\s*"Brand"\s*,\s*"name"\s*:\s*"([^"]*)"', b)
+                  nm = re.search(r"product_name\s*=\s*'((?:[^'\\]|\\.)*)'", b)
+                  op = [html.unescape(x).strip() for x in re.findall(r'<option value="(?!\*)[^"]+"[^>]*>([^<]+)</option>', b) if "SHIPPING" not in x][:12]
+                  out.append([h, i, sv(P.PRICE_PATTERNS, b), sv(P.SALE_PATTERNS, b), m[1], (br[1] if br else "") + " | " + html.unescape(t[1] if t else "")[:120] + " | " + (nm[1] if nm else "")[:120], op])
+              return out
+          with ThreadPoolExecutor(8) as ex:
+              for L in ex.map(one, ["ecru.co.kr", "gooutstore.co.kr", "parlour.kr", "barbershop.co.kr"]):
+                  for o in L: print("DI", json.dumps(o, ensure_ascii=False))
+          PY
+          python3 /tmp/p.py
+# r1798896483
