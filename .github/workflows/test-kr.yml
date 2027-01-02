@@ -13,19 +13,16 @@ jobs:
       - name: read
         run: |
           cat > /tmp/p.py <<'PY'
-          import json, re, sys, html
+          import json, re, sys
           sys.path.insert(0, "scripts")
           import price_check as P
-          I = json.load(open("scripts/_kr_ids.json"))
-          T = lambda b: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)\b.*?</\1>", " ", b, flags=re.S))))
-          for n, x in enumerate(I):
-              o = []
-              for f in (P.check_jp, P.check_kr):
-                  try: o.append(f(dict(x)))
-                  except Exception as e: o.append({"error": repr(e)[:150]})
-              st, f, b = P.fetch(x["url"]); t = T(b); ti = re.search(r"<title[^>]*>(.*?)</title>", b, re.S)
-              st2, f2, k = P.fetch(x["krUrl"]); kt = re.search(r'og:title" content="([^"]*)', k)
-              print("V", json.dumps([n, x["code"], *o, ti and T(ti.group(1))[:150], [t[max(0, m.start() - 70):m.end() + 110] for m in re.finditer(r"素材|MATERIAL|Material|BODY|\d+%", t)][:2], kt and kt.group(1), [T(k)[max(0, m.start() - 60):m.end() + 60] for m in re.finditer(r"\d+\s?%|소재", T(k))][:2]], ensure_ascii=False))
+          for n in (6281, 6250, 6251, 6247, 6222):
+              b = P.fetch(f"https://village.ocnk.net/product/{n}")[2]
+              m = re.search(r'id="variation_list_item"(.*?)</table>', b, re.S)
+              print("V", n, re.sub(r"\s+", " ", m.group(1))[:3500] if m else None)
+              if not m:
+                  for k in ("zaikoArray", "pricech", "tax_label", "model_number_value", "stock", "在庫", "数量"):
+                      for q in list(re.finditer(k, b))[:2]: print("V  ", k, re.sub(r"\s+", " ", b[max(0, q.start() - 100):q.start() + 250]))
           PY
           python3 /tmp/p.py
-# r1798903811
+# r1798903940
