@@ -72196,7 +72196,7 @@
     {
       "brand": "FULLCOUNT",
       "name": "2060 Skajan Tyger Head",
-      "name_ko": "2060 타이거 헤드 스카잔 (핑크·블랙)",
+      "name_ko": "2060 타이거 헤드 스카잔 (핑크, 블랙)",
       "code": "2060",
       "cat": "재킷",
       "yen": 143000,
@@ -74554,7 +74554,7 @@
     {
       "brand": "COLIMBO",
       "name": "Keystone Sweat Shirt Two Tone Majestic",
-      "name_ko": "키스톤 스웨트셔츠 투톤 머제스틱 (헤더 그레이·오트밀)",
+      "name_ko": "키스톤 스웨트셔츠 투톤 머제스틱 (헤더 그레이, 오트밀)",
       "code": "ZA-0436",
       "cat": "스웨트",
       "yen": 22000,
@@ -75367,7 +75367,7 @@
     {
       "brand": "CHAMPION JAPAN",
       "name": "Reverse Weave Hooded Sweatshirt Detroit Rowing",
-      "name_ko": "리버스 위브 후디 디트로이트 로잉 (실버 그레이·네이비)",
+      "name_ko": "리버스 위브 후디 디트로이트 로잉 (실버 그레이, 네이비)",
       "code": "C3-A121",
       "cat": "스웨트",
       "yen": 15180,
@@ -75377,7 +75377,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 90%, 폴리에스터 10%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-a121",
       "urlShop": "챔피온 일본 공식몰",
@@ -75388,7 +75392,27 @@
       "checkedAt": "2027-01-02",
       "krSale": 139000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "シルバーグレーＸネイビー"
+      "jpColor": "シルバーグレーＸネイビー",
+      "jpSale": 10626,
+      "krTitle": "CHAMPION JAPAN C3-A121 Silver Grey/Navy Reverse Weave Hooded Sweatshirt | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "hoodie--silver"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75403,7 +75427,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-d001",
       "urlShop": "챔피온 일본 공식몰",
@@ -75414,7 +75442,27 @@
       "checkedAt": "2027-01-02",
       "krSale": 76000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "オックスフォードグレー"
+      "jpColor": "オックスフォードグレー",
+      "jpSale": 7546,
+      "krTitle": "CHAMPION JAPAN C3-D001 Reverse Weave Crew Neck Sweatshirt Oxford Grey | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--gray"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75429,7 +75477,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-d303",
       "urlShop": "챔피온 일본 공식몰",
@@ -75440,7 +75492,27 @@
       "checkedAt": "2027-01-02",
       "krSale": 55000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "ネイビー"
+      "jpColor": "ネイビー",
+      "jpSale": 5313,
+      "krTitle": "CHAMPION JAPAN C3-D303 Reverse Weave Short Sleeve T Shirts Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--navy"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75455,7 +75527,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-d315",
       "urlShop": "챔피온 일본 공식몰",
@@ -75466,7 +75542,27 @@
       "checkedAt": "2027-01-02",
       "krSale": 45000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "オフブラック"
+      "jpColor": "オフブラック",
+      "jpSale": 4235,
+      "krTitle": "CHAMPION JAPAN C3-D315 Short Sleeve T Shirts Off Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--black"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75481,7 +75577,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-d317",
       "urlShop": "챔피온 일본 공식몰",
@@ -75492,12 +75592,32 @@
       "checkedAt": "2027-01-02",
       "krSale": 45000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "ミディアムグレー"
+      "jpColor": "ミディアムグレー",
+      "jpSale": 4235,
+      "krTitle": "CHAMPION JAPAN C3-D317 Short Sleeve Pocket T Shirts Medium Grey | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--gray"
     },
     {
       "brand": "CHAMPION JAPAN",
       "name": "Short Sleeve T-Shirt Philadelphia Athletics",
-      "name_ko": "반소매 티셔츠 필라델피아 (화이트·블루)",
+      "name_ko": "반소매 티셔츠 필라델피아 (화이트, 블루)",
       "code": "C3-D346",
       "cat": "티셔츠",
       "yen": 4290,
@@ -75507,7 +75627,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-d346",
       "urlShop": "챔피온 일본 공식몰",
@@ -75518,12 +75643,36 @@
       "checkedAt": "2027-01-02",
       "krSale": 31000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "ホワイトＸブルー"
+      "jpColor": "ホワイトＸブルー",
+      "jpSale": 3003,
+      "krTitle": "CHAMPION JAPAN C3-D346 Short Sleeve T Shirts White | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--white"
     },
     {
       "brand": "CHAMPION JAPAN",
       "name": "Short Sleeve T-Shirt RMS 88",
-      "name_ko": "반소매 티셔츠 RMS 88 (화이트·네이비)",
+      "name_ko": "반소매 티셔츠 RMS 88 (화이트, 네이비)",
       "code": "C3-D347",
       "cat": "티셔츠",
       "yen": 4290,
@@ -75533,7 +75682,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-d347",
       "urlShop": "챔피온 일본 공식몰",
@@ -75544,7 +75698,31 @@
       "checkedAt": "2027-01-02",
       "krSale": 31000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "ホワイトＸネイビー"
+      "jpColor": "ホワイトＸネイビー",
+      "jpSale": 3003,
+      "krTitle": "CHAMPION JAPAN C3-D347 Short Sleeve T Shirts White x Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--white"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75559,7 +75737,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 70%, 폴리에스터 30%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-d349",
       "urlShop": "챔피온 일본 공식몰",
@@ -75570,7 +75753,31 @@
       "checkedAt": "2027-01-02",
       "krSale": 31000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "ブラック"
+      "jpColor": "ブラック",
+      "jpSale": 3003,
+      "krTitle": "CHAMPION JAPAN C3-D349 Short Sleeve T Shirts Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--black"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75585,7 +75792,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-d406",
       "urlShop": "챔피온 일본 공식몰",
@@ -75594,7 +75806,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "ホワイト"
+      "jpColor": "ホワイト",
+      "krTitle": "CHAMPION JAPAN C3-D406 True To Archives 3/4 Sleeve Football T Shirt White | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--white"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75609,7 +75844,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-q041",
       "urlShop": "챔피온 일본 공식몰",
@@ -75618,7 +75858,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "シルバーグレー"
+      "jpColor": "シルバーグレー",
+      "krTitle": "CHAMPION JAPAN C3-Q041 S.Grey True to Archives Reverse Weave 1st Patent Crew Neck Sweatshirt | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--silver"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75633,7 +75896,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-q042",
       "urlShop": "챔피온 일본 공식몰",
@@ -75642,12 +75910,35 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "シルバーグレー"
+      "jpColor": "シルバーグレー",
+      "krTitle": "CHAMPION JAPAN C3-Q042 S.Grey True to Archives Reverse Weave 2nd Patent Crewneck Sweatshirt | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--silver"
     },
     {
       "brand": "CHAMPION JAPAN",
       "name": "True To Archives Reverse Weave 2nd Patent Sweatshirt Brandeis",
-      "name_ko": "트루 투 아카이브 2nd 패턴트 스웨트셔츠 브랜다이스 (실버 그레이·네이비)",
+      "name_ko": "트루 투 아카이브 2nd 패턴트 스웨트셔츠 브랜다이스 (실버 그레이, 네이비)",
       "code": "C3-W033",
       "cat": "스웨트",
       "yen": 31900,
@@ -75657,7 +75948,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-w033",
       "urlShop": "챔피온 일본 공식몰",
@@ -75666,7 +75962,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "シルバーグレーＸネイビー"
+      "jpColor": "シルバーグレーＸネイビー",
+      "krTitle": "CHAMPION JAPAN C3-W033 S.Grey/Navy True to Archives Reverse Weave 2nd Patent Crewneck Sweatshirt | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--silver"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75681,7 +76000,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-y019",
       "urlShop": "챔피온 일본 공식몰",
@@ -75692,7 +76016,30 @@
       "checkedAt": "2027-01-02",
       "krSale": 241000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "シルバーグレー"
+      "jpColor": "シルバーグレー",
+      "krTitle": "CHAMPION JAPAN C3-Y019 True To Archives Sweatshirt Silver Gray | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--silver"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75707,7 +76054,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 90%, 폴리에스터 10%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-y032",
       "urlShop": "챔피온 일본 공식몰",
@@ -75718,7 +76071,34 @@
       "checkedAt": "2027-01-02",
       "krSale": 83000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "オートミール"
+      "jpColor": "オートミール",
+      "krTitle": "CHAMPION JAPAN C3-Y032 Oatmeal Reverse Weave Crewneck Sweatshirt | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--oatmeal"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75733,7 +76113,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 90%, 폴리에스터 10%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
       "spSrc": "챔피온 공식몰",
       "url": "https://championstore.jp/products/c3-y132",
       "urlShop": "챔피온 일본 공식몰",
@@ -75744,7 +76130,34 @@
       "checkedAt": "2027-01-02",
       "krSale": 94000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "シルバーグレー"
+      "jpColor": "シルバーグレー",
+      "krTitle": "CHAMPION JAPAN C3-Y132 Reverse Weave Hood Sweatshirt Silver Gray | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "hoodie--silver"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75759,7 +76172,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.timelessclothing.jp/c/gr954/gr732/gr723/gr1114/ch-indg-crew",
       "urlShop": "코코치야 (cocochiya)",
@@ -75770,7 +76187,26 @@
       "checkedAt": "2027-01-02",
       "krSale": 83000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "インディゴ"
+      "jpColor": "インディゴ",
+      "krTitle": "CHAMPION JAPAN C3-C020 Reverse Weave Sweatshirt Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--indigo"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75785,7 +76221,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 90%, 폴리에스터 10%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://maroonwebstore.com/products/champion-%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B9%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%96r-%E3%83%95%E3%83%BC%E3%83%87%E3%83%83%E3%83%89%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%83%E3%83%88%E3%82%B7%E3%83%A3%E3%83%84-25fw-%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B9%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%96r-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3c3-c117",
       "urlShop": "마룬 웹스토어 (MAROON WEBSTORE)",
@@ -75796,7 +76236,27 @@
       "checkedAt": "2027-01-02",
       "krSale": 108000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "ダークネイビー"
+      "jpColor": "ダークネイビー",
+      "jpSale": 9108,
+      "krTitle": "CHAMPION JAPAN C3-C117 Reverse Weave Hood Sweatshirt Dark Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "hoodie--darknavy"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75811,7 +76271,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000017388",
       "urlShop": "반스토머 (BarnStormer)",
@@ -75820,7 +76284,26 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "DARK GREEN"
+      "jpColor": "DARK GREEN",
+      "krTitle": "CHAMPION JAPAN C3-D330 True To Archives USN Reversible T Shirt Dark Green | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--green"
     },
     {
       "brand": "CHAMPION JAPAN",
@@ -75835,7 +76318,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000017448",
       "urlShop": "반스토머 (BarnStormer)",
@@ -75846,7 +76334,30 @@
       "checkedAt": "2027-01-02",
       "krSale": 66000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "화이트"
+      "jpColor": "화이트",
+      "krTitle": "CHAMPION JAPAN C5-B301 T1011 Heavy Weight T Shirts White | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--white"
     }
   ],
   "checkedFrom": "2026-11-18"
