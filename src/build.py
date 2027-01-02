@@ -457,6 +457,28 @@ def code_of(it: dict) -> str:
     return "" if code.startswith("CC-") else code
 
 
+SALE_FRESH = 3  # 일본 세일가를 마지막으로 확인한 지 이 날수가 지나면 정가로 되돌린다
+
+
+def use_jp_sale(items: list[dict]) -> int:
+    """일본 매장이 세일 중인 상품은 지금 내는 세일가로 계산한다. data/products.json 의 yen 은 늘 정가이고,
+    사이트를 만들 때만 yen 을 세일가로 바꾸고 정가는 yenList 에 남긴다(화면은 yenList 가 있으면 「세일가」로 적는다).
+    품절, 판매 페이지 없음, 오래 확인하지 못한 세일가는 쓰지 않는다."""
+    newest = max((str(it.get("jpCheckedAt") or "") for it in items), default="")
+    n = 0
+    for it in items:
+        sale, full, seen = it.get("jpSale"), it.get("yen"), str(it.get("jpCheckedAt") or "")
+        if not (sale and full and 0 < sale < full and seen) or it.get("jpSoldOut") or it.get("jpGone") or it.get("jp404At"):
+            continue
+        if (date.fromisoformat(newest) - date.fromisoformat(seen)).days > SALE_FRESH:
+            continue
+        it["yenList"], it["yen"] = full, sale
+        if it.get("js"):  # 「공식몰 정가 (세금 포함)」 → 「공식몰 세일가 (세금 포함)」
+            it["js"] = it["js"].replace("정가", "세일가")
+        n += 1
+    return n
+
+
 def compare_vals(it: dict, rate: float, usd: float | None) -> dict:
     """화면(template.html buildAll)과 같은 기준: 한국은 판매가(할인 중이면 할인가)와 공식몰 직배송가(od, 배송비 포함), KREAM 최저가 중 낮은 값,
     일본은 환급가 + (한 상품만으로 $800 초과 시) 자진신고 예상 세금."""
@@ -856,7 +878,7 @@ def generate_seo_pages(
                 ban = f'<div class="ban lose"><b>한국에서 사는 편이 {fmt_won(-save)}원 저렴해요</b><span>한국 저렴</span></div>'
         elif jp:
             title = f"{bko} {title_of(it)} 일본 면세 환급가 {fmt_won(jp)}원 — 키라키라"
-            desc = f"{bko} {title_of(it)}{code_txt} 일본 정가 ¥{yen:,}, 면세 환급 후 {fmt_won(jp)}원. 국내 판매처 및 일본 매장 안내."
+            desc = f"{bko} {title_of(it)}{code_txt} {"일본 세일가" if it.get("yenList") else "일본 정가"} ¥{yen:,}, 면세 환급 후 {fmt_won(jp)}원. 국내 판매처 및 일본 매장 안내."
             ban = f'<div class="ban jp"><b>일본가 {fmt_won(jp)}원</b><span>면세 환급 후</span></div>'
         else:
             title = f"{bko} {title_of(it)} 가격 비교 — 키라키라"
@@ -880,7 +902,7 @@ def generate_seo_pages(
         )
         jp_box = (
             f'<div class="box jp-box"><div class="lb">일본가 · 면세 환급 후</div><div class="vl">{fmt_won(jp)}원</div>'
-            f'<div class="src">세금 포함 ¥{yen:,} ÷ 1.1 · {esc(it.get("js") or "일본 공식 출처")}'
+            f'<div class="src">{"세일가 " if it.get("yenList") else ""}세금 포함 ¥{yen:,} ÷ 1.1{f" · 정가 ¥{it['yenList']:,}" if it.get("yenList") else ""} · {esc(it.get("js") or "일본 공식 출처")}'
             + (f' · $800 초과로 예상 관세 {fmt_won(cv["duty"])}원 별도 (비교에는 포함)' if cv["duty"] else "")
             + '</div></div>'
             if jp
@@ -1164,6 +1186,7 @@ def build(skip_seo: bool = False) -> None:
 
     # JSON 유효성 검증
     pj = json.loads(products_raw)
+    print(f"[build.py] 일본 세일가로 계산하는 상품 {use_jp_sale(pj['items'])}개")
     # 큰 상품 카드에서 위아래 빈칸을 사진 가장자리 색으로 채울 사진 (data/photo_fill.json)
     fill = set(json.loads((DATA_DIR / "photo_fill.json").read_text(encoding="utf-8"))["photos"])
     for it in pj["items"]:
