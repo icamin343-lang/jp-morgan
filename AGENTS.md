@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 97개, 상품 1281개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 110개, 상품 1311개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1281개)·/b/slug/(97개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1311개)·/b/slug/(110개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -532,6 +532,12 @@ save = krb − jpc,   pct = save / krb
   - 새로 읽는 매장: 네이비블루·타임 애프터 타임(Shopify, `country=JP`), 나발 워치 공식몰(BASE, 시곗줄 색마다 `data-stock`), 앤드 오디너리(`parse_ocnk_select`, 내세 표시).
   - 네이비블루는 한국에서 열면 **원화**가 나온다. 조사 엑셀의 321,000 등은 원화였고 실제 정가는 38,500엔이다.
   - 약관 때문에 쓰지 않는 곳: 더블 웍스 공식몰(dubbleworks.com), J.B. 어타이어 공식몰(jbattire.jp), neel(neel.co.jp), 아웃도어숍 오렌지(shop-orange.info).
+- **4묶음(1/2): 30개, 새 브랜드 13개**(슈가 앤 코 3, 옴니갓 2, 터프넛 3, 헬스니트 3, 데카·레노·레인보우 컨트리·론 울프·리졸루트·마스터피스·사운드맨·오디너리 핏츠 1개씩, 파인 크릭 레더스 2).
+  - 새로 읽는 매장: 겐바·헬스니트 공식몰(컬러미), 스피드웨이(Shopify, 상품 정보에 소비세가 빠져 있어 `JP_TAX_ADD`), 럭·도밍고·문로이드·서클 아오모리·쿨캣(`JP_ONE`).
+  - 반스토머 세일은 「セール前の値段」이 정가다(`parse_makeshop2`). 문로이드 세일은 2027-01-04 까지.
+  - 넣지 않은 것: 글래드핸드 쿠션 커버(BYGH63G05), 브라운스 비치 장갑(BBJ-028). 맞는 종류와 예시 그림이 없다.
+  - 사운드맨 3740-655C 는 일본 페이지(세븐)에 품번이 없어 이름·색·사진으로 확인했다.
+  - 약관 때문에 쓰지 않는 곳: 빅 양크 공식몰(big-yank.com), JB VOICE, 아나크로놈 공식몰, 데카 공식몰, 마스터피스 공식몰(shop.mspc.jp), 재팬 블루 공식몰, Vanilla Box.
 - **일본 세일가(1/2, 운영자 요청):** 일본 매장이 세일 중이면 세일가로 계산하고 「일본 세일가」로 적는다. `data/products.json` 의 `yen` 은 늘 정가, `jpSale` 은 매일 읽는 세일가다. `src/build.py` 의 `use_jp_sale` 이 사이트를 만들 때만 `yen`=세일가, `yenList`=정가로 바꾼다(화면 코드는 `jpOnSale(d)`).
   - 품절, 페이지 없음(`jpGone`·`jp404At`), 3일 넘게 확인하지 못한 세일가는 쓰지 않고 정가로 되돌린다.
   - Shopify 매장은 지금 살 수 있는 옵션이 모두 세일 중일 때만 세일가로 적고, 값이 여럿이면 비싼 쪽을 쓴다(`live_sale`).
