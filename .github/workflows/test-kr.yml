@@ -20,7 +20,7 @@ jobs:
           I = json.load(open("scripts/_kr_ids.json"))
           G = collections.defaultdict(list)
           for n, x in enumerate(I):
-              if not x["jpColor"]: x.pop("jpColor")
+              if "jpColor" in x and not x["jpColor"]: x.pop("jpColor")
               G["J" + urllib.parse.urlparse(x["url"]).netloc].append(n); G["K" + urllib.parse.urlparse(x["krUrl"]).netloc].append(n)
           def one(g):
               out = []
@@ -29,12 +29,6 @@ jobs:
                   try: r = P.check_jp(dict(x)) if g[0] == "J" else P.check_kr(x)
                   except Exception as e: r = {"error": repr(e)[:120]}
                   ex = ""
-                  if g[0] == "J":
-                      try:
-                          q = json.loads(P.fetch(x["url"] + ".json")[2])["product"]; t = P._page_text(re.sub(r"<[^>]+>", " ", q.get("body_html") or ""))
-                          m = re.search(r"(素材|MATERIAL|Material|FABRIC|Fabric|組成|COTTON ?\d|コットン ?\d|綿 ?\d|\d+%)", t)
-                          ex = [q["variants"][0].get("sku") or "", t[max(0, (m.start() if m else 0) - 60):(m.start() if m else 0) + 170]]
-                      except Exception as e: ex = [repr(e)[:60]]
                   out.append([("RJ" if g[0] == "J" else "RK"), n, x["code"], r, ex])
               return out
           with ThreadPoolExecutor(20) as ex:
@@ -42,5 +36,4 @@ jobs:
                   for o in L: print("V", json.dumps(o, ensure_ascii=False, default=str))
           PY
           python3 /tmp/p.py
-# r1798895962
-# r1798895962
+# r1798896124
