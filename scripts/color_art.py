@@ -73,7 +73,7 @@ def tone_of(x: dict):
     if not col:  # 괄호 없이 이름 끝에 색을 적은 상품(로고 베이스볼 캡 네이비 등)
         m = re.search(r"(블랙|네이비|화이트|레드|카키|올리브)$", body.strip()) or re.match(r"(블랙) 치노", body)
         col = dict(PAREN)[m.group(1)] if m else "indigo" if re.search(r"인디고 (티셔츠|리넨)", body) else None
-    if not col:
+    if not col or "에이지드 네이비" in first:  # 콜림보의 에이지드 네이비는 밝은 보랏빛 파랑이라 네이비로 칠하면 틀려 보인다
         return None
     if denim and washed:
         col = {"indigo": "indigolight", "black": "washedblack"}.get(col, col)
