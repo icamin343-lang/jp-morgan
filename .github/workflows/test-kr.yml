@@ -1,0 +1,37 @@
+name: 한국 매장 살펴보기 (읽기만)
+on:
+  push:
+    branches: [feat/kr-shops-0102]
+    paths: [.github/workflows/test-kr.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat > /tmp/p.py <<'PY'
+          import json, re, sys, urllib.parse
+          from concurrent.futures import ThreadPoolExecutor
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          H = """8division.com etcseoul.com 1ldkseoul.kr 1ldkseoul.com heights-store.com worksout.co.kr www.worksout.co.kr beaker.co.kr obscura-store.com samplas.co.kr tune.kr barbershop.co.kr barbershopkorea.com sfmarket.co.kr sanfranciscomarket.co.kr sfmstore.co.kr unipair.com pbabstore.com pbab.co.kr msk-shop.net mskshop.net casestudystore.co.kr kasina.co.kr empty.seoul.kr rakkan.co.kr addictedseoul.com parlour.kr steadyeverywear.com ohkoos.com haivan.co.kr nofaults.com eastlogue.com offthespec.com thehyundai.com shopamomento.com amomento.co musinsa.com 29cm.co.kr wconcept.co.kr kolonmall.com ssfshop.com sivillage.com handsome.com thehandsome.com bshop.co.kr beams.co.kr platformshop.co.kr platform-place.com rareraw.com theoldercode.com oldjoe.co.kr joegush.com joegush.co.kr vanves.co.kr vandaletstore.com emptyroom.kr daily-projects.com wannabk.com wannabstore.com coevo.com boontheshop.com mulebook.co.kr mue.co.kr spacemue.com tomgreyhound.com rooee.kr stussy.co.kr humanmade.co.kr humanmade.kr neighborhood.kr freshservice.kr graphpaper.kr graphpaper-seoul.com porterseoul.co.kr porter-seoul.com warehouse.co.kr buzzricksons.co.kr amekaji.co.kr rugged.co.kr ruggedhouse.co.kr ironheart.co.kr jeanshop.co.kr denimbar.co.kr denimio.kr seilershop.com bluedenim.co.kr wildbricks.com brickwood.co.kr fabricbrick.com slowboy.co.kr lessthan.co.kr lezhin.com ordinaryshop.co.kr theloom.co.kr thedomestic.co.kr kinfolk.kr likelihood.co.kr layer.co.kr thelayer.kr overflow.co.kr hypeseoul.com havehad.kr havehad.co.kr eql.com hiver.co.kr fetching.co.kr trenbe.com mustit.co.kr roomservice.kr printbakery.com uncommongoods.co.kr dayuse.co.kr wellstore.co.kr naesun.com nervmag.com outstanding.co.kr outstandingor.co.kr chickenrun.co.kr grds.com thegrds.com unaffected.co.kr blankroom.co.kr blankroom.kr blackblock.co.kr takeastreet.com store-gb.com gbstore.kr balansa.co.kr meclads.com brown-street.com brownstreet.co.kr bastong.co.kr frankly.kr stof.co.kr pasa.co.kr vivastudio.co.kr bylabel.co.kr optical-w.com seoulmercado.com ssense.com superstition.co.kr thirtymall.com""".split()
+          B = ["auralee","needles","kaptain","graphpaper","orslow","engineered garments","south2","south 2 west","nanamica","still by hand","comoli","visvim","kapital","real mccoy","warehouse","fullcount","full count","buzz rickson","sugar cane","porter","beams","hender","yoke","ssstein","markaware","marka","digawel","unused","human made","neighborhood","wtaps","cav empt","undercover","comme des","sacai","daiwa","and wander","goldwin","purple label","remi relief","blurhms","outil","teatora","ciota","fresh service","freshservice","nonnative","mountain research","snow peak","san san gear","stein","a.presse","phigvel","old joe","anatomica","post overalls","tender","beauty & youth","danton","gymphlex","gramicci","moonstar","shoes like pottery","rototo","masterpiece","master-piece","hysteric","number (n)ine","kiko kostadinov","issey","yohji","mihara","tricker","toga","mame kurogouchi","cfcl","kuon","fumito","soph","uniform experiment","f.c.real","needles sportswear","nepenthes","brain dead","sasquatchfabrix","tightbooth","wacko maria","minedenim","hombre nino","tonsure","yaeca","evan kinori","fob factory","stevenson overall","momotaro","pure blue","iron heart","studio d'artisan","samurai","burgus plus","resolute","tcb","tanuki","trophy clothing","freewheelers","toys mccoy","jelado","mister freedom","workers"]
+          txt = lambda b: P._page_text(re.sub(r"<(script|style)\\b.*?</\\1>", " ", b, flags=re.S | re.I))
+          def one(h):
+              try:
+                  st, f, b = P.fetch("https://" + h + "/")
+                  if st != 200 or len(b) < 800: return {"h": h, "st": st, "n": len(b)}
+                  fh = urllib.parse.urlparse(f).netloc; low = htmlish = b.lower()
+                  br = [x for x in B if re.search(r"(?<![a-z])" + re.escape(x) + r"(?![a-z])", low)]
+                  plat = "카페24" if "cafe24" in low or "ec_common" in low else "아임웹" if "imweb" in low else "쇼피파이" if "cdn.shopify" in low else "고도몰" if "godo" in low else "메이크샵" if "makeshop" in low else "식스샵" if "sixshop" in low else "네이버" if "smartstore" in fh else "?"
+                  rs, _, rb = P.fetch(f"https://{fh}/robots.txt"); rob = " | ".join(x.strip() for x in rb.split("\\n") if x.strip() and not x.startswith("#"))[:260] if rs == 200 and "<html" not in rb.lower() else str(rs)
+                  t = re.search(r"<title[^>]*>(.*?)</title>", b, re.S | re.I)
+                  return {"h": h, "fh": fh, "t": P._page_text(t.group(1))[:70] if t else "", "p": plat, "b": br, "r": rob}
+              except Exception as e: return {"h": h, "e": str(e)[:80]}
+          with ThreadPoolExecutor(20) as ex:
+              for r in ex.map(one, H): print("KS", json.dumps(r, ensure_ascii=False))
+          PY
+          sed -i 's/\\\\/\\/g' /tmp/p.py; python3 /tmp/p.py
