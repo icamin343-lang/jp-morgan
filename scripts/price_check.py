@@ -498,6 +498,7 @@ def parse_colorme(body: str) -> dict:
         label = re.sub(r"【完売】|売り切れました。?", "", label)
         label = re.sub(r"\s*[×✕]$", "", label).replace("サイズ", "").strip()
         label = re.sub(r"(?<=\b\d\d)in$", "", label)  # 라그타임: 「32in」
+        label = re.sub(r"(?<=\d)\.$", "", label)  # 에미넌트: 「3.」
         stock.append({"s": _ko_label(label) or "One Size", "ok": not gone and (n is None or n > 0)})
     order = ["XS", "S", "M", "L", "XL", "XXL", "XXXL"]
     if any("売り切れました" in str(v.get("option1_value")) for v in p.get("variants") or []) and all(q["s"].rsplit(" / ", 1)[-1] in order for q in stock):  # 트래비스는 품절 사이즈를 뒤로 보낸다

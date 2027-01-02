@@ -17,7 +17,7 @@
 | 옛 주소 | https://kirakira-3f0c2.web.app — 같은 사이트. 들어오면 대표 주소로 이동 (`MOVE_SCRIPT`) |
 | 기준 주소 코드 | `src/build.py` 의 `SITE_URL`, `src/template.html` 의 canonical·og·`baseUrl`. 운영자 요청 없이 바꾸지 말 것 |
 | 저장소 | `icamin343-lang/jp-morgan`, 기본 브랜치 **`dev`** |
-| 데이터 규모 | 브랜드 120개, 상품 1515개, 일본 매장 82곳(주소 기준) |
+| 데이터 규모 | 브랜드 120개, 상품 1535개, 일본 매장 82곳(주소 기준) |
 | 백엔드 | Supabase 서울 프로젝트 `jp-morgan-seoul` (카카오 로그인, 후기, 사진) |
 | 분석 | Google Analytics 4, Google Search Console, 네이버 서치어드바이저(사이트맵 제출 완료) |
 
@@ -47,7 +47,7 @@
 
 ```
 src/template.html   한 페이지 앱(해시 라우팅) 원본. 화면·계산·로그인 코드가 모두 여기.
-src/build.py        site/ 생성. /p/N/(1515개)·/b/slug/(120개) 검색엔진용 페이지 + sitemap.xml
+src/build.py        site/ 생성. /p/N/(1535개)·/b/slug/(120개) 검색엔진용 페이지 + sitemap.xml
 data/products.json  상품 (brand, name, code, cat, yen, kr, km{p,d}, js, ks, jpSoldOut, url, urlShop, ph, phs, sz, ms, mat, checkedAt, jpCheckedAt, jpStock[{s,ok}], jpStockAt …)
 data/stores.json    매장 (stores[브랜드키] 배열, alias, groups, shops)
 data/image-credits.json  배너 사진 출처
@@ -546,6 +546,10 @@ save = krb − jpc,   pct = save / krb
   - 어스마켓은 작은 사이즈만 싼 상품이 있어 우리 색에서 살 수 있는 옵션에 가장 많이 붙은 값을 쓴다(`JP_SIZE_PRICE_HOSTS`).
   - 품번 뒤에 색을 가르려고 붙인 두 글자(「ZB-0148 GR」)는 일본 페이지와 견줄 때 뺀다.
   - 쓰지 않은 일본 매장: refalt(shop.refalt.com, 약관 때문에 쓰지 않는 BEACLE 과 같은 회사로 보임), 미러볼(the-rising.co.jp)·본프리(bornfreegroup.jp, 재고 표시를 읽지 못함).
+  - 4차(feat/batch56-0103, 3차 위에 쌓음): 5·6묶음에서 20개 추가(캐피탈 3, 페로우즈 17). 새 일본 매장: 에미넌트·바부시카(컬러미). 빌리지의 색×사이즈 표와 고를 것이 없는 상품의 「在庫QTY」를 읽는다(`parse_ocnk`).
+  - 26W-720WS-C 는 빌리지, 26W-PIG2 는 헤드록으로 일본 가격 출처를 바꿨다(공식몰은 읽지 않으므로). 가격은 같다.
+  - 페로우즈 26W-PWCJ1(49,500엔)과 26W-PWCJ1-C(58,300엔)는 다른 상품이다.
+  - 쓰지 않는 일본 매장: stylisticsjapan.com(자동 수집 금지), kapital-webshop.jp(접속 403).
   - 약관은 괜찮지만 상품을 넣지 않은 곳: 서플라이루트(supplyroute.co.kr, 여러 상품을 한 화면에 묶어 팔아 가격 비교가 어렵다), 팔러(parlour.kr, 유럽 브랜드가 대부분), 고아웃스토어(gooutstore.co.kr)·바버샵(barbershop.co.kr)은 전체 목록을 찾지 못했다.
   - 쓰지 않는 곳: 103무슈(103monsieur.com, 약관이 서비스에서 얻은 정보의 상업적 이용을 금지), 에잇디비전(8division.com, 프로그램 접속 403).
   - 이름과 색이 두 나라에서 모두 맞고, 양쪽에 재고가 있는 것만 넣었다. 색이나 무늬가 애매한 것은 뺐다.

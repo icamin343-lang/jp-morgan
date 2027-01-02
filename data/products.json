@@ -61922,7 +61922,7 @@
       "cat": "가방",
       "yen": 17380,
       "kr": 235000,
-      "js": "페로우즈 일본 공식 온라인몰 (세금 포함)",
+      "js": "헤드록 (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
@@ -61930,17 +61930,18 @@
       "sz": [
         "One Size"
       ],
-      "spSrc": "페로우즈 공식 온라인몰",
-      "url": "https://pherrows.tokyo/products/26w-pig2",
-      "urlShop": "페로우즈 공식몰",
+      "spSrc": "헤드록 (HEAD LOCK)",
+      "url": "https://www.head69lock.com/products/pherrows-%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA-%E3%82%B7%E3%83%A7%E3%83%AB%E3%83%80%E3%83%BC%E3%83%90%E3%83%83%E3%82%B0-%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%E3%83%AC%E3%82%B6%E3%83%BC-%E3%83%80%E3%83%AA%E3%83%BC%E7%B9%94%E3%82%8A-%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E6%9F%84-%E5%B0%8F%E7%89%A9%E5%85%A5%E3%82%8C-26w-pig2-%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF",
+      "urlShop": "헤드록 (HEAD LOCK)",
       "it": "bag",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16185",
       "jpSoldOut": false,
-      "jpCheckedAt": "2027-01-01",
+      "jpCheckedAt": "2027-01-03",
       "checkedAt": "2027-01-02",
       "krTitle": "PHERROW&#039;S 26W-PIG2 India Series Bag Black | 모드맨",
       "krFrom": "2026-12-30",
-      "tone": "bag--black"
+      "tone": "bag--black",
+      "jpFrom": "2027-01-03"
     },
     {
       "brand": "PHERROW'S",
@@ -62078,7 +62079,7 @@
       "cat": "셔츠",
       "yen": 26400,
       "kr": 338000,
-      "js": "페로우즈 일본 공식 온라인몰 (세금 포함)",
+      "js": "빌리지 (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
@@ -62089,18 +62090,38 @@
         "XL",
         "XXL"
       ],
-      "spSrc": "페로우즈 공식 온라인몰",
-      "url": "https://pherrows.tokyo/products/26w-720ws-c",
-      "urlShop": "페로우즈 공식몰",
+      "spSrc": "빌리지 (VILLAGE)",
+      "url": "https://village.ocnk.net/product/6250",
+      "urlShop": "빌리지 (VILLAGE)",
       "it": "shirt",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16400",
       "jpSoldOut": false,
-      "jpCheckedAt": "2027-01-01",
+      "jpCheckedAt": "2027-01-03",
       "checkedAt": "2027-01-02",
       "krTitle": "PHERROW&#039;S 26W-720WS-C Heavyweight Flannel Shirt Green Check | 모드맨",
       "krFrom": "2026-12-30",
       "jpColor": "GREEN",
-      "tone": "shirt--green-check"
+      "tone": "shirt--green-check",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03"
     },
     {
       "brand": "PHERROW'S",
@@ -90621,6 +90642,999 @@
       ],
       "jpStockAt": "2027-01-02",
       "tone": "jeans--indigo"
+    },
+    {
+      "brand": "KAPITAL",
+      "name": "Beach Swt Half-Zip Swt Shirt(Sun Shade Pro) Charcoal Gray",
+      "name_ko": "비치 스웨트 하프집 스웨트셔츠 선셰이드 가공 (차콜 그레이)",
+      "code": "K2610LC095",
+      "cat": "스웨트",
+      "yen": 47080,
+      "kr": 895000,
+      "js": "에미넌트 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (샌프란시스코마켓 정가)",
+      "jsrc": null,
+      "ksrc": "SF",
+      "mat": "면 100%",
+      "sz": [
+        "2",
+        "3",
+        "4"
+      ],
+      "spSrc": "에미넌트 (Eminent)",
+      "url": "https://eminent-store.shop-pro.jp/?pid=195318461",
+      "urlShop": "에미넌트 (Eminent)",
+      "it": "sweat",
+      "krUrl": "https://sfmen.co.kr/product/detail.html?product_no=5318",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "krTitle": "BEACH SWT HALF-ZIP SWT SHIRT(SUN SHADE PRO) CHARCOAL GRAY - 샌프란시스코마켓",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": true
+        },
+        {
+          "s": "4",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "sweat--charcoal"
+    },
+    {
+      "brand": "KAPITAL",
+      "name": "8Oz Denim Knapsac(Denim Repairs) Indigo",
+      "name_ko": "8oz 데님 냅색 데님 리페어스 (인디고)",
+      "code": "K2608XB502",
+      "cat": "가방",
+      "yen": 18480,
+      "kr": 352000,
+      "js": "바부시카 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (샌프란시스코마켓 정가)",
+      "jsrc": null,
+      "ksrc": "SF",
+      "mat": "겉감 면 100%, 안감 폴리에스터 100%",
+      "sz": [
+        "F"
+      ],
+      "spSrc": "바부시카 (Babooshka)",
+      "url": "https://bab-web.shop-pro.jp/?pid=193627189",
+      "urlShop": "바부시카 (Babooshka)",
+      "it": "backpack",
+      "krUrl": "https://sfmen.co.kr/product/detail.html?product_no=5234",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "krTitle": "8oz Denim Knapsac(DENIM REPAIRS) INDIGO - 샌프란시스코마켓",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "F",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "backpack--indigo"
+    },
+    {
+      "brand": "KAPITAL",
+      "name": "Top Jersey Ringer T (Tough Peckish Bowy) Gray",
+      "name_ko": "톱 저지 링거 티셔츠 터프 펙키시 보이 (그레이)",
+      "code": "K2504SC191",
+      "cat": "티셔츠",
+      "yen": 14080,
+      "kr": 286000,
+      "js": "바부시카 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (샌프란시스코마켓 정가)",
+      "jsrc": null,
+      "ksrc": "SF",
+      "mat": "면 100%",
+      "sz": [
+        "04"
+      ],
+      "spSrc": "바부시카 (Babooshka)",
+      "url": "https://bab-web.shop-pro.jp/?pid=187526538",
+      "urlShop": "바부시카 (Babooshka)",
+      "it": "tee",
+      "krUrl": "https://sfmen.co.kr/product/detail.html?product_no=3270",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "krTitle": "TOP JERSEY RINGER T (TOUGH PECKISH BOWY) GRAY - 샌프란시스코마켓",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "04",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "tee--gray"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "1960s SPORTS JACKETS (Red)",
+      "name_ko": "1960년대 스포츠 재킷 26W-PWCJ1 (레드 체크)",
+      "code": "26W-PWCJ1",
+      "cat": "재킷",
+      "yen": 49500,
+      "kr": 588000,
+      "js": "빌리지 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "울 40%, 폴리에스터 30%, 알파카 25%, 기타 5%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "빌리지 (VILLAGE)",
+      "url": "https://village.ocnk.net/product/6281",
+      "urlShop": "빌리지 (VILLAGE)",
+      "it": "jacket",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7667",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "RED CHECK",
+      "krTitle": "26W-PWCJ1 1960s SPORTS JACKETS (Red)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "jacket--red-check"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "1960s SPORTS JACKETS (Brown)",
+      "name_ko": "1960년대 스포츠 재킷 26W-PWCJ1 (브라운 체크)",
+      "code": "26W-PWCJ1 BR",
+      "cat": "재킷",
+      "yen": 49500,
+      "kr": 588000,
+      "js": "빌리지 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "울 40%, 폴리에스터 30%, 알파카 25%, 기타 5%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "빌리지 (VILLAGE)",
+      "url": "https://village.ocnk.net/product/6281",
+      "urlShop": "빌리지 (VILLAGE)",
+      "it": "jacket",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7666",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "BROWN CHECK",
+      "krTitle": "26W-PWCJ1 1960s SPORTS JACKETS (Brown)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "jacket--brown-check"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "26W-421P-35TH (Indigo)",
+      "name_ko": "421P 35주년 스트레이트 데님 (인디고)",
+      "code": "26W-421P-35TH",
+      "cat": "데님",
+      "yen": 38500,
+      "kr": 478000,
+      "js": "빌리지 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100% (13.5oz)",
+      "sz": [
+        "W31 - L34",
+        "W32 - L34",
+        "W33 - L34",
+        "W34 - L34",
+        "W36 - L34"
+      ],
+      "spSrc": "빌리지 (VILLAGE)",
+      "url": "https://village.ocnk.net/product/6276",
+      "urlShop": "빌리지 (VILLAGE)",
+      "it": "jeans",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7615",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "krTitle": "26W-421P-35TH (Indigo)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "W31 - L34",
+          "ok": false
+        },
+        {
+          "s": "W32 - L34",
+          "ok": true
+        },
+        {
+          "s": "W33 - L34",
+          "ok": true
+        },
+        {
+          "s": "W34 - L34",
+          "ok": true
+        },
+        {
+          "s": "W36 - L34",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "jeans--indigo"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "CORDUROY JACKET (Green)",
+      "name_ko": "26W-PFCJ1 코듀로이 재킷 (그린)",
+      "code": "26W-PFCJ1 GN",
+      "cat": "재킷",
+      "yen": 27500,
+      "kr": 348000,
+      "js": "헤드록 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "헤드록 (HEAD LOCK)",
+      "url": "https://www.head69lock.com/products/pherrows-%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA-%E3%82%B3%E3%83%BC%E3%83%87%E3%83%A5%E3%83%AD%E3%82%A4%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88-26w-pfcj1-%E3%83%A1%E3%83%B3%E3%82%BA-%E7%A7%8B%E5%86%AC",
+      "urlShop": "헤드록 (HEAD LOCK)",
+      "it": "jacket",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7429",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "그린",
+      "krTitle": "26W-PFCJ1 CORDUROY JACKET (Green)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "jacket--green"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "CORDUROY JACKET (Burgundy)",
+      "name_ko": "26W-PFCJ1 코듀로이 재킷 (버건디)",
+      "code": "26W-PFCJ1 BU",
+      "cat": "재킷",
+      "yen": 27500,
+      "kr": 348000,
+      "js": "헤드록 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "헤드록 (HEAD LOCK)",
+      "url": "https://www.head69lock.com/products/pherrows-%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA-%E3%82%B3%E3%83%BC%E3%83%87%E3%83%A5%E3%83%AD%E3%82%A4%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88-26w-pfcj1-%E3%83%A1%E3%83%B3%E3%82%BA-%E7%A7%8B%E5%86%AC",
+      "urlShop": "헤드록 (HEAD LOCK)",
+      "it": "jacket",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7428",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "バーガンディ",
+      "krTitle": "26W-PFCJ1 CORDUROY JACKET (Burgundy)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "jacket--burgundy"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "TOTE BAG (Black)",
+      "name_ko": "26W-PIG1 인디아 시리즈 토트백 (블랙)",
+      "code": "26W-PIG1",
+      "cat": "가방",
+      "yen": 27280,
+      "kr": 348000,
+      "js": "빌리지 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "울, 버펄로 가죽, 면",
+      "sz": [
+        "One Size"
+      ],
+      "spSrc": "빌리지 (VILLAGE)",
+      "url": "https://village.ocnk.net/product/6222",
+      "urlShop": "빌리지 (VILLAGE)",
+      "it": "bag",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7294",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "krTitle": "26W-PIG1 TOTE BAG (Black)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "bag--black"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "SOUVENIR BAG (Navy)",
+      "name_ko": "26W-PSVB1 벨베틴 수버니어 백 (네이비)",
+      "code": "26W-PSVB1",
+      "cat": "가방",
+      "yen": 9350,
+      "kr": 129000,
+      "js": "헤드록 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "겉감 면 100%, 안감 폴리에스터 100%",
+      "sz": [
+        "One Size"
+      ],
+      "spSrc": "헤드록 (HEAD LOCK)",
+      "url": "https://www.head69lock.com/products/pherrows-%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA-%E5%88%A5%E7%8F%8D%E3%82%AD%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%90%E3%83%83%E3%82%B0-%E5%B7%BE%E7%9D%80-%E6%89%8B%E6%8F%90%E3%81%92-26w-psvb1",
+      "urlShop": "헤드록 (HEAD LOCK)",
+      "it": "bag",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7248",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "네이비",
+      "krTitle": "26W-PSVB1 - SOUVENIR BAG (Navy)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "bag--navy"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "26S-P41M CHINO PANTS (Beige)",
+      "name_ko": "P41M 치노 팬츠 (베이지)",
+      "code": "26S-P41M",
+      "cat": "팬츠",
+      "yen": 18150,
+      "kr": 235000,
+      "js": "헤드록 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%",
+      "sz": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36"
+      ],
+      "spSrc": "헤드록 (HEAD LOCK)",
+      "url": "https://www.head69lock.com/products/pherrows-%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA-%E3%83%81%E3%83%8E%E3%83%91%E3%83%B3-p41m-%E5%A4%A7%E6%88%A6%E3%83%A2%E3%83%87%E3%83%AB-%E3%83%88%E3%83%A9%E3%82%A6%E3%82%B6%E3%83%BC%E3%82%BA-%E5%86%8D%E5%85%A5%E8%8D%B7",
+      "urlShop": "헤드록 (HEAD LOCK)",
+      "it": "trousers",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7047",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "krTitle": "26S-P41M CHINO PANTS (Beige)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "trousers--beige"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "26S-PUP1 FATIGUE PANTS (Olive)",
+      "name_ko": "PUP1 퍼티그 팬츠 (올리브)",
+      "code": "26S-PUP1",
+      "cat": "팬츠",
+      "yen": 20900,
+      "kr": 268000,
+      "js": "헤드록 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%",
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "spSrc": "헤드록 (HEAD LOCK)",
+      "url": "https://www.head69lock.com/products/pherrows-%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA-%E3%83%99%E3%82%A4%E3%82%AB%E3%83%BC%E3%83%91%E3%83%B3%E3%83%84-%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3%E3%83%91%E3%83%B3%E3%83%84-%E3%83%AF%E3%82%A4%E3%83%89%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%A2%E3%83%87%E3%83%AB-pup1-%E6%97%A5%E6%9C%AC%E8%A3%BD",
+      "urlShop": "헤드록 (HEAD LOCK)",
+      "it": "trousers",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=6899",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "올리브",
+      "krTitle": "26S-PUP1 FATIGUE PANTS (Olive)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "trousers--olive"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "400P Stronghold DENIM PANTS (Indigo)",
+      "name_ko": "400P 스트롱홀드 데님 팬츠 (인디고)",
+      "code": "400P",
+      "cat": "데님",
+      "yen": 29700,
+      "kr": 378000,
+      "js": "빌리지 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100% (13.5oz)",
+      "sz": [
+        "W30",
+        "W31",
+        "W32",
+        "W33",
+        "W34",
+        "W36"
+      ],
+      "spSrc": "빌리지 (VILLAGE)",
+      "url": "https://village.ocnk.net/product/6233",
+      "urlShop": "빌리지 (VILLAGE)",
+      "it": "jeans",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=6769",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "krTitle": "400P (Indigo)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "W30",
+          "ok": false
+        },
+        {
+          "s": "W31",
+          "ok": false
+        },
+        {
+          "s": "W32",
+          "ok": true
+        },
+        {
+          "s": "W33",
+          "ok": true
+        },
+        {
+          "s": "W34",
+          "ok": false
+        },
+        {
+          "s": "W36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "jeans--indigo"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "LIGHT FLANNEL WORK SHIRT (Red)",
+      "name_ko": "26W-750WS-C 라이트 플란넬 셔츠 (레드 체크)",
+      "code": "26W-750WS-C RD",
+      "cat": "셔츠",
+      "yen": 24200,
+      "kr": 318000,
+      "js": "빌리지 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "빌리지 (VILLAGE)",
+      "url": "https://village.ocnk.net/product/6251",
+      "urlShop": "빌리지 (VILLAGE)",
+      "it": "shirt",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7424",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "RED",
+      "krTitle": "26W-750WS-C LIGHT FLANNEL WORK SHIRT (Red)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "shirt--red-check"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "SOUVENIR JACKET (Black)",
+      "name_ko": "26W-PVSJ1 수버니어 재킷 (블랙)",
+      "code": "26W-PVSJ1",
+      "cat": "재킷",
+      "yen": 31900,
+      "kr": 398000,
+      "js": "빌리지 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%, 폴리에스터 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "빌리지 (VILLAGE)",
+      "url": "https://village.ocnk.net/product/6247",
+      "urlShop": "빌리지 (VILLAGE)",
+      "it": "souvenir",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7377",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "BLACK",
+      "krTitle": "26W-PVSJ1 SOUVENIR JACKET (Black)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "souvenir--black"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "SOUVENIR JACKET (Sax)",
+      "name_ko": "26W-PVSJ1 수버니어 재킷 (색스)",
+      "code": "26W-PVSJ1 SX",
+      "cat": "재킷",
+      "yen": 31900,
+      "kr": 398000,
+      "js": "빌리지 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%, 폴리에스터 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "빌리지 (VILLAGE)",
+      "url": "https://village.ocnk.net/product/6247",
+      "urlShop": "빌리지 (VILLAGE)",
+      "it": "souvenir",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7376",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "SAX",
+      "krTitle": "26W-PVSJ1 SOUVENIR JACKET (Sax)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "souvenir--lightblue"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "COACH JACKET (Gray)",
+      "name_ko": "26W-PNSJ1 나일론 코치 재킷 (그레이)",
+      "code": "26W-PNSJ1",
+      "cat": "재킷",
+      "yen": 26400,
+      "kr": 338000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "겉감 나일론 100%, 안감 폴리에스터 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "어스마켓 (EARTHMARKET)",
+      "url": "https://earthmarket-online.com/products/26w-pnsj1",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "coach",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=7375",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "그레이",
+      "krTitle": "26W-PNSJ1 COACH JACKET (Gray)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "coach--gray"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "26S-PT13 T-SHIRT (White)",
+      "name_ko": "26S-PT13 프린트 티셔츠 (화이트)",
+      "code": "26S-PT13",
+      "cat": "티셔츠",
+      "yen": 6930,
+      "kr": 105000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "어스마켓 (EARTHMARKET)",
+      "url": "https://earthmarket-online.com/products/26s-pt13",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=6765",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "화이트",
+      "krTitle": "26S-PT13 T-SHIRT (White)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "tee--white"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "26S-PT13 T-SHIRT (Warm Gray)",
+      "name_ko": "26S-PT13 프린트 티셔츠 (웜 그레이)",
+      "code": "26S-PT13 GY",
+      "cat": "티셔츠",
+      "yen": 6930,
+      "kr": 105000,
+      "js": "어스마켓 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "어스마켓 (EARTHMARKET)",
+      "url": "https://earthmarket-online.com/products/26s-pt13",
+      "urlShop": "어스마켓 (EARTHMARKET)",
+      "it": "tee",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=6764",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "W그레이",
+      "krTitle": "26S-PT13 T-SHIRT (Warm Gray)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "tee--gray"
+    },
+    {
+      "brand": "PHERROW'S",
+      "name": "26S-PT12 T-SHIRT (Black)",
+      "name_ko": "26S-PT12 프린트 티셔츠 (블랙)",
+      "code": "26S-PT12",
+      "cat": "티셔츠",
+      "yen": 6600,
+      "kr": 98000,
+      "js": "헤드록 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (네스트스토어 정가)",
+      "jsrc": null,
+      "ksrc": "NS",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "헤드록 (HEAD LOCK)",
+      "url": "https://www.head69lock.com/products/pherrows-フェローズ-tシャツ-フロッキープリント-hercules-ヘラクレス-半袖-26s-pt12",
+      "urlShop": "헤드록 (HEAD LOCK)",
+      "it": "tee",
+      "krUrl": "https://neststore.co.kr/product/detail.html?product_no=6763",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-03",
+      "checkedAt": "2027-01-03",
+      "jpColor": "블랙",
+      "krTitle": "26S-PT12 T-SHIRT (Black)",
+      "krFrom": "2027-01-03",
+      "jpFrom": "2027-01-03",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "XXL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-03",
+      "tone": "tee--black"
     }
   ],
   "checkedFrom": "2026-11-18"
