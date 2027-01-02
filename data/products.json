@@ -79889,8 +79889,7 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 293000,
-      "krSaleAt": "2027-01-02",
-      "jpColor": "BLACK"
+      "krSaleAt": "2027-01-02"
     },
     {
       "brand": "BIG YANK",
@@ -80280,7 +80279,8 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7005",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "jpColor": "OXFORD GREY"
     },
     {
       "brand": "FINE CREEK LEATHERS",

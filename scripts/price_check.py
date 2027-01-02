@@ -60,7 +60,7 @@ JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.c
 # 같은 상품도 색마다 정가·세일가가 다른 매장(챔피온 공식몰, 마룬). jpColor 에 매장이 적은 일본어 색 이름을 그대로 적고, 그 색의 가격만 읽는다(1/2)
 JP_COLOR_PRICE_HOSTS = {"championstore.jp", "maroonwebstore.com"}
 # 화면 가격에 소비세가 빠져 있고, 일본 안에서 사면 결제할 때 10%를 더하는 매장(12/31 매장 안내문으로 확인)
-JP_TAX_ADD = {"klaxon-store.com"}
+JP_TAX_ADD = {"klaxon-store.com", "speedwaysendai.com"}  # 스피드웨이(1/2)는 화면에는 세금 포함 값이 나오지만 상품 정보에는 세금이 빠져 있다
 # 옵션이 「L / 119ブラック」, 「119) BLACK / L(40)」처럼 적힌 매장. 「블랙 / L」 모양으로 맞춘다(12/31)
 JP_TIDY = {"earthmarket-online.com", "klaxon-store.com"}
 # 팔지 않는 색 하나에만 예전 가격이 남아 최저가가 틀리게 나오는 매장. 가장 많은 옵션에 붙은 가격을 쓴다(12/30 확인)

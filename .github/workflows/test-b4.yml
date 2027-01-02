@@ -17,6 +17,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import price_check as P
           txt = lambda b: P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S))
+          st, f, b = P.fetch("https://speedwaysendai.com/products/y1944-hbt-shirt-navy?country=JP"); t = txt(b); print("SPD", st, [t[max(0,m.start()-60):m.start()+60] for m in re.finditer("税", t)][:6], re.findall(r"[¥￥]\s?[\d,]+", t)[:6])
           I = json.load(open("data/products.json"))["items"]; H = ("barnstormer", "betterdays", "swat.bz", "harlem-store", "travis", "clothes-tile", "burnside", "realdeal")
           for i, x in enumerate(I):
               if i >= 1281:
