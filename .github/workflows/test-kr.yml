@@ -1,0 +1,36 @@
+name: 매장 살펴보기 (읽기만)
+on:
+  push:
+    branches: [feat/batch56-0103]
+    paths: ['.github/workflows/test-kr.yml']
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: read
+        run: |
+          cat > /tmp/p.py <<'PY'
+          import json, re, sys, html
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          T = lambda b: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", b)))
+          for h in ("bab-web.shop-pro.jp", "eminent-store.shop-pro.jp"):
+              print("V", json.dumps(["ROB", h, P.fetch(f"https://{h}/robots.txt")[2][:300]], ensure_ascii=False))
+              for m in ("?mode=sk", "?mode=privacy", ""):
+                  st, f, b = P.fetch(f"https://{h}/{m}"); x = T(re.sub(r"<(script|style)\b.*?</\1>", " ", b, flags=re.S))
+                  print("V", json.dumps(["TRM", h, m, st, len(x), [x[max(0, q.start() - 90):q.end() + 50] for q in re.finditer(r"無断|商業|営利|転載|自動.{0,8}収集|スクレイピング|規約|著作権", x)][:6]], ensure_ascii=False))
+          seen = {}
+          for q in ("PHERROW", "フェローズ", "26W-P", "26S-P"):
+              for pg in range(1, 9):
+                  st, f, b = P.fetch(f"https://village.ocnk.net/product-list?keyword={q}&page={pg}"); n = 0
+                  for u, t in re.findall(r'<a[^>]*href="(https?://village\.ocnk\.net/product/\d+)[^"]*"[^>]*>(.*?)</a>', b, re.S):
+                      t = T(t).strip()
+                      if len(t) > len(seen.get(u, "")): n += u not in seen; seen[u] = t
+                  if not n: break
+          for u, t in seen.items(): print("V", json.dumps(["VIL", u, t[:200]], ensure_ascii=False))
+          PY
+          python3 /tmp/p.py
+# r1798903708
