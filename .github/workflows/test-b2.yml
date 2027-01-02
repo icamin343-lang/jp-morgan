@@ -17,13 +17,10 @@ jobs:
           sys.path.insert(0, "scripts")
           import price_check as P
           txt = lambda b: P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S))
-          st, f, b = P.fetch("https://www.navalwatches.com/"); L = re.findall(r'href="(?:https://www.navalwatches.com)?(/items/\d+)"', b); print("HM", st, len(L)); k = 0
-          for n in ["/items/60875839"] + list(dict.fromkeys(L)):
-              st, f, b = P.fetch("https://www.navalwatches.com" + n); t = re.findall(r'og:title"\s+content="([^"]*)', b)
-              if n != "/items/60875839" and not re.search(r"Mil\.-0[34]|BUSHIPS|Royal Army", " ".join(t)): continue
-              b2 = re.sub(r"\s+", " ", b); i = b2.find("data-index"); i = i if i > 0 else b2.find("Add to cart"); print("NV", n, t, len(re.findall("SOLD ?OUT|Sold out", b2)), repr(b2[max(0,i-900):i+2600])); k += 1
-              if k > 3: break
-          u = "https://and-ordinary.ocnk.net/product/5636"; st, f, b = P.fetch(u); b2 = re.sub(r"\s+", " ", b); i = b2.find("pricech"); print("AP", repr(b2[i-500:i+500]))
-          for u in ("https://and-ordinary.ocnk.net/help", "https://and-ordinary.ocnk.net/info"):
-              st, f, b = P.fetch(u); t = P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S)); print("AH", u, st, [t[max(0,m.start()-60):m.start()+60] for m in re.finditer("税", t)][:6])
+          I = json.load(open("data/products.json"))["items"]
+          for i, x in enumerate(I):
+              if i >= 1269:
+                  print("RJ", x["code"].replace(" ", "_"), i, json.dumps(P.check_jp(x), ensure_ascii=False)); k = P.check_kr(x); print("RK", x["code"].replace(" ", "_"), i, json.dumps(k, ensure_ascii=False)); print("SB", x["code"], P.same_brand(x, k.get("brand", "")))
+              elif any(h in (x.get("url") or "") for h in ("gypsy-sons", "spurs-gunma", "fuku.ocnk")):
+                  r = P.check_jp(x); print("OLD", i, x["code"], x["yen"], r.get("price"), r.get("soldOut"), x.get("jpSoldOut"), r.get("error", ""))
           PY
