@@ -40,7 +40,7 @@ PAREN = [  # 괄호 안의 색 이름(긴 것부터 맞춘다)
     ("톱 그레이", "heather"), ("세이지 그린", "sage"), ("드라이 올리브", "olive"), ("올리브 드랩", "olive"), ("모스 그린", "moss"), ("포스 그린", "sage"), ("아미 그린", "armygreen"),
     ("다크 네이비", "darknavy"), ("라이트 블루", "lightblue"), ("잉크 블랙", "ink"), ("셰이드 블랙", "washedblack"), ("씰 브라운", "sealbrown"), ("실 브라운", "sealbrown"),
     ("오프화이트", "ivory"), ("아이보리", "ivory"), ("에크루", "ecru"), ("밀크", "ivory"), ("오트밀", "oatmeal"), ("시탄", "dustypink"), ("에그플랜트", "eggplant"),
-    ("그라파이트", "graphite"), ("체스트넛", "chestnut"), ("체리", "burgundy"), ("브릭", "brick"), ("버건디", "burgundy"), ("머스터드", "mustard"), ("카멜", "camel"),
+    ("그라파이트", "graphite"), ("체스트넛", "chestnut"), ("체리", "burgundy"), ("브릭", "brick"), ("버건디", "burgundy"), ("와인", "burgundy"), ("머스터드", "mustard"), ("카멜", "camel"),
     ("내추럴", "natural"), ("샌드", "sand"), ("스톤", "stone"), ("차콜", "charcoal"), ("세이지", "sage"), ("크림", "ivory"), ("블랙", "black"), ("화이트", "white"),
     ("네이비", "navy"), ("올리브", "olive"), ("카키", "khaki"), ("베이지", "beige"), ("브라운", "brown"), ("그레이", "gray"), ("옐로", "yellow"), ("레드", "red"),
     ("핑크", "pink"), ("그린", "green"), ("블루", "blue"), ("인디고", "indigo"),
