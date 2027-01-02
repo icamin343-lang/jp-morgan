@@ -76380,7 +76380,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.spurs-gunma.com/product/1038",
       "urlShop": "스퍼스 (SPURS)",
@@ -76388,7 +76396,42 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=12417",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "DELUXEWARE 1953XX Vintage Against Selvedge Denim Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "31",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "DELUXEWARE",
@@ -76403,7 +76446,17 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.spurs-gunma.com/product/520",
       "urlShop": "스퍼스 (SPURS)",
@@ -76411,7 +76464,50 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10303",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "DELUXEWARE DX5015 Indigo 15oz Rogue Denim Standard Straight | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": true
+        },
+        {
+          "s": "29",
+          "ok": true
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "33",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "DELUXEWARE",
@@ -76426,7 +76522,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "3L(US M)",
+        "4L(US L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=dw-s101-47",
       "urlShop": "세컨드 (2ND)",
@@ -76435,7 +76539,42 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "BK"
+      "jpColor": "BK",
+      "krTitle": "DELUXEWARE S101-47 Black Sheep 2 20oz Sweatshirts Core Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "3L(US M)",
+          "ok": true
+        },
+        {
+          "s": "4L(US L)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--black"
     },
     {
       "brand": "DELUXEWARE",
@@ -76450,7 +76589,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "3L(US M)",
+        "4L(US L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=dw-hv-00a-grypur",
       "urlShop": "세컨드 (2ND)",
@@ -76458,12 +76605,47 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14411",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "DELUXEWARE HV-00A 50s Buffalo Check Shirts Grey Purple | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "3L(US M)",
+          "ok": true
+        },
+        {
+          "s": "4L(US L)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shirt--gray-check"
     },
     {
       "brand": "DELUXEWARE",
       "name": "Heavy Flannel Long Sleeve Shirt",
-      "name_ko": "헤비 플란넬 셔츠 (레드)",
+      "name_ko": "헤비 플란넬 체크 셔츠 (레드)",
       "code": "HV-49",
       "cat": "셔츠",
       "yen": 27280,
@@ -76473,7 +76655,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "3L(US M)",
+        "4L(US L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=dw-hv-49",
       "urlShop": "세컨드 (2ND)",
@@ -76483,7 +76673,42 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 244000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "DELUXEWARE HV-49 W.Red Heavy Flannel L/S Shirts | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": true
+        },
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "3L(US M)",
+          "ok": false
+        },
+        {
+          "s": "4L(US L)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shirt--red-check"
     },
     {
       "brand": "DELUXEWARE",
@@ -76498,7 +76723,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "3L(US M)",
+        "4L(US L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=dw-s204-05",
       "urlShop": "세컨드 (2ND)",
@@ -76509,7 +76742,42 @@
       "checkedAt": "2027-01-02",
       "krSale": 132000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "GRN"
+      "jpColor": "GRN",
+      "krTitle": "DELUXEWARE S204-05 Green 60's Print Sweatshirt Nevada | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": true
+        },
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "3L(US M)",
+          "ok": false
+        },
+        {
+          "s": "4L(US L)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--green"
     },
     {
       "brand": "DELUXEWARE",
@@ -76524,7 +76792,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "3L(US M)",
+        "4L(US L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=dw-sdt-2401",
       "urlShop": "세컨드 (2ND)",
@@ -76535,7 +76811,42 @@
       "checkedAt": "2027-01-02",
       "krSale": 73000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "NV"
+      "jpColor": "NV",
+      "krTitle": "DELUXEWARE SDT-2401 USAF Navy 3 Quality S/S T-Shirts | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "3L(US M)",
+          "ok": false
+        },
+        {
+          "s": "4L(US L)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--navy"
     },
     {
       "brand": "DELUXEWARE",
@@ -76550,7 +76861,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "3L(US M)",
+        "4L(US L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=dw-sdts-2603",
       "urlShop": "세컨드 (2ND)",
@@ -76559,7 +76878,42 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "NA"
+      "jpColor": "NA",
+      "krTitle": "DELUXEWARE SDTS-2603 Freaker SS T Shirts Natural | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": true
+        },
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "3L(US M)",
+          "ok": false
+        },
+        {
+          "s": "4L(US L)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--ecru"
     },
     {
       "brand": "DELUXEWARE",
@@ -76574,7 +76928,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "3L(US M)",
+        "4L(US L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=dw-sdts-sw5",
       "urlShop": "세컨드 (2ND)",
@@ -76585,7 +76947,42 @@
       "checkedAt": "2027-01-02",
       "krSale": 125000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "BK"
+      "jpColor": "BK",
+      "krTitle": "DELUXEWARE SDTS-SW5 5 Needle Sewing SS T Shirts Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": true
+        },
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "3L(US M)",
+          "ok": false
+        },
+        {
+          "s": "4L(US L)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--black"
     },
     {
       "brand": "DELUXEWARE",
@@ -76600,7 +76997,15 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "3L(US M)",
+        "4L(US L)"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=dw-spr-00",
       "urlShop": "세컨드 (2ND)",
@@ -76611,7 +77016,42 @@
       "checkedAt": "2027-01-02",
       "krSale": 199000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "MGRYBE"
+      "jpColor": "MGRYBE",
+      "krTitle": "DELUXEWARE SPR-00 Hood Sweatshirts Gray Beige | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "3L(US M)",
+          "ok": false
+        },
+        {
+          "s": "4L(US L)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "hoodie--stone"
     },
     {
       "brand": "DELUXEWARE",
@@ -76626,7 +77066,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "USM",
+        "USL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000016429",
       "urlShop": "반스토머 (BarnStormer)",
@@ -76635,7 +77082,38 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "杢GRAY"
+      "jpColor": "杢GRAY",
+      "krTitle": "DELUXEWARE S102-RVF 40s Freedom Sleeve Sweatshirt Grey | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        },
+        {
+          "s": "USM",
+          "ok": false
+        },
+        {
+          "s": "USL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--gray"
     },
     {
       "brand": "BLACK SIGN",
@@ -76650,7 +77128,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 39%, 아크릴 39%, 나일론 20%, 폴리우레탄 2%",
-      "sz": [],
+      "sz": [
+        "FREE(24-28cm)"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.wolfpack-webshop.com/shopdetail/000000007951/",
       "urlShop": "울프팩 (WOLF PACK)",
@@ -76659,7 +77139,18 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "サンドベージュ"
+      "jpColor": "サンドベージュ",
+      "krTitle": "BLACK SIGN Wide Border BS Fit Boots Socks Midnight Black x Sand Beige | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "FREE(24-28cm)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "socks--black"
     },
     {
       "brand": "BLACK SIGN",
@@ -76674,7 +77165,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)",
+        "46(XXXL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.wolfpack-webshop.com/shopdetail/000000010149/",
       "urlShop": "울프팩 (WOLF PACK)",
@@ -76682,7 +77180,38 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14740",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "BLACK SIGN Denim Delta Jacket Dark Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": false
+        },
+        {
+          "s": "44(XXL)",
+          "ok": true
+        },
+        {
+          "s": "46(XXXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "denimjk--indigo"
     },
     {
       "brand": "BLACK SIGN",
@@ -76697,7 +77226,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "W30",
+        "W32",
+        "W34",
+        "W36",
+        "W38"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.wolfpack-webshop.com/shopdetail/000000009821/",
       "urlShop": "울프팩 (WOLF PACK)",
@@ -76705,7 +77240,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14158",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "BLACK SIGN Vocalion Waist-Overalls Dark Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "W30",
+          "ok": true
+        },
+        {
+          "s": "W32",
+          "ok": false
+        },
+        {
+          "s": "W34",
+          "ok": true
+        },
+        {
+          "s": "W36",
+          "ok": false
+        },
+        {
+          "s": "W38",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "BLACK SIGN",
@@ -76720,7 +77282,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
       "spSrc": "블랙 사인 직영점",
       "url": "https://blacksign-lodge.jp/products/detail/197",
       "urlShop": "블랙 사인 직영점",
@@ -76728,7 +77296,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14743",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "BLACK SIGN Khaki Chino Trousers Type-2 Field Khaki | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--beige"
     },
     {
       "brand": "BLACK SIGN",
@@ -76743,7 +77338,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.karbe.biz/?pid=190031468",
       "urlShop": "카브 (KARBE)",
@@ -76751,7 +77349,22 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14834",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "BLACK SIGN BSFP-25510 Ripple Cord Field Trousers Deep Sea Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--navy"
     },
     {
       "brand": "WHITESVILLE",
@@ -76766,7 +77379,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38(M)",
+        "40(L)",
+        "42(XL)"
+      ],
       "spSrc": "모드맨",
       "url": "https://ragtime.shop-pro.jp/?pid=190617805",
       "urlShop": "라그타임 (RAGTIME)",
@@ -76775,7 +77392,26 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "네이비"
+      "jpColor": "네이비",
+      "krTitle": "WHITESVILLE WV15874 Cotton Poplin Sports Jacket Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jacket--navy"
     },
     {
       "brand": "WHITESVILLE",
@@ -76790,7 +77426,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://earthmarket-online.com/products/wv69616",
       "urlShop": "어스마켓 (EARTHMARKET)",
@@ -76801,7 +77442,30 @@
       "checkedAt": "2027-01-02",
       "krSale": 181000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "네이비"
+      "jpColor": "네이비",
+      "krTitle": "WHITESVILLE WV69616 Sweat Hooded Parka W/Print Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "hoodie--navy"
     },
     {
       "brand": "WHITESVILLE",
@@ -76816,7 +77480,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://earthmarket-online.com/products/wv69788",
       "urlShop": "어스마켓 (EARTHMARKET)",
@@ -76825,7 +77494,30 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "네이비"
+      "jpColor": "네이비",
+      "krTitle": "WHITESVILLE WV69788 Sweat Shirt Aged Model W/ Print Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--navy"
     },
     {
       "brand": "WHITESVILLE",
@@ -76840,7 +77532,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.harlem-store.jp/?pid=194238464",
       "urlShop": "할렘 스토어 (HARLEM STORE)",
@@ -76849,7 +77545,26 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "OATMEAL"
+      "jpColor": "OATMEAL",
+      "krTitle": "WHITESVILLE WV69782 Sweat Shirt W/Print Oatmeal | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--oatmeal"
     },
     {
       "brand": "WHITESVILLE",
@@ -76864,16 +77579,39 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.harlem-store.jp/?pid=191251220",
       "urlShop": "할렘 스토어 (HARLEM STORE)",
-      "it": "sweat",
+      "it": "tee",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15616",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "WINE"
+      "jpColor": "WINE",
+      "krTitle": "WHITESVILLE WV79690 S/S Sweat Shirt W/Print Wine | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--burgundy"
     },
     {
       "brand": "WHITESVILLE",
@@ -76888,7 +77626,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://permred66.ocnk.net/product/3315",
       "urlShop": "제트러그 (JET RUG)",
@@ -76896,7 +77639,30 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7402",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "WHITESVILLE WV78932 Navy 14/- SS Pocket T-Shirts | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--navy"
     },
     {
       "brand": "WHITESVILLE",
@@ -76911,7 +77677,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://fuku.ocnk.net/product/8326",
       "urlShop": "더 티 마나나 (The Tee / manana)",
@@ -76921,7 +77691,26 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 90000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "WHITESVILLE WV79532 Pigment Dye S/S T-Shirt With Print Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--black"
     },
     {
       "brand": "WHITESVILLE",
@@ -76936,7 +77725,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "L",
+        "M"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.amebon.com/itemdetail.php?id=AWV0021",
       "urlShop": "아메리카본 (AMERICA BON)",
@@ -76945,7 +77737,22 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "오프화이트"
+      "jpColor": "오프화이트",
+      "krTitle": "WHITESVILLE WV79681 S/S Henley Neck Pack T Shirt Off White | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "L",
+          "ok": true
+        },
+        {
+          "s": "M",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "henley--ivory"
     },
     {
       "brand": "WHITESVILLE",
@@ -76960,15 +77767,33 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "M",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.t-w-wolf.jp/?pid=191382235",
       "urlShop": "더 화이츠 울프 (THE WHITE'S WOLF)",
-      "it": "sweat",
+      "it": "tee",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15615",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "WHITESVILLE WV79689 S/S Sweat Shirt W/Print Navy | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--navy"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -76983,7 +77808,18 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "28",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-d110",
       "urlShop": "세컨드 (2ND)",
@@ -76991,7 +77827,54 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16665",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "THE FLAT HEAD FN-D110 14.5oz Left Hand Twill Zimbabwe Cotton Regular Tapered Denim Pants Blue | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "28",
+          "ok": false
+        },
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": true
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -77006,7 +77889,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-hc007",
       "urlShop": "세컨드 (2ND)",
@@ -77015,7 +77900,18 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "BL"
+      "jpColor": "BL",
+      "krTitle": "THE FLAT HEAD FN-HC007 Denim Trucker Cap Blue | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "cap--blue"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -77030,7 +77926,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-oj-d103",
       "urlShop": "세컨드 (2ND)",
@@ -77038,7 +77940,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=12633",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "THE FLAT HEAD FN-OJ-D103 Denim Jacket Blue | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "denimjk--indigo"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -77053,7 +77982,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "겉감 면 100%, 안감 폴리에스터 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-oj-v003-win",
       "urlShop": "세컨드 (2ND)",
@@ -77063,7 +77998,34 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 615000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "THE FLAT HEAD FN-OJ-V003 Corduroy Varsity Wine | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "souvenir--burgundy"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -77078,7 +78040,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-snr-101l-whxbl",
       "urlShop": "세컨드 (2ND)",
@@ -77086,7 +78055,38 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16179",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "THE FLAT HEAD FN-SNR-101L Block Check Flannel Shirt Blue x White | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": false
+        },
+        {
+          "s": "46",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shirt--white-check"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -77101,7 +78101,14 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-snw-101lsp",
       "urlShop": "세컨드 (2ND)",
@@ -77109,7 +78116,38 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14827",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "THE FLAT HEAD FN-SNW-101LSP Block Check Western Shirts Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shirt--indigo-check"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -77124,7 +78162,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-thb-002-ivxpur",
       "urlShop": "세컨드 (2ND)",
@@ -77134,7 +78178,34 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 146000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "THE FLAT HEAD FN-THB-002 Border S/S T-Shirts Wide Fit Ivory x Purple | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": true
+        },
+        {
+          "s": "40",
+          "ok": false
+        },
+        {
+          "s": "42",
+          "ok": true
+        },
+        {
+          "s": "44",
+          "ok": true
+        },
+        {
+          "s": "46",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--ivory-border"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -77149,7 +78220,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-thc-065",
       "urlShop": "세컨드 (2ND)",
@@ -77160,7 +78237,34 @@
       "checkedAt": "2027-01-02",
       "krSale": 104000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "BK"
+      "jpColor": "BK",
+      "krTitle": "THE FLAT HEAD FN-THC-065 Pinstripe SS T Shirts Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": false
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--black"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -77175,7 +78279,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-tml-103",
       "urlShop": "세컨드 (2ND)",
@@ -77186,7 +78296,34 @@
       "checkedAt": "2027-01-02",
       "krSale": 167000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "BK"
+      "jpColor": "BK",
+      "krTitle": "THE FLAT HEAD FN-TML-103 Bike Week LS T Shirt Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        },
+        {
+          "s": "44",
+          "ok": false
+        },
+        {
+          "s": "46",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "longtee--black"
     },
     {
       "brand": "THE FLAT HEAD",
@@ -77201,7 +78338,9 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "소가죽",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "모드맨",
       "url": "https://second.easy-myshop.jp/c-item-detail?ic=fh-fn-wln1-4sc-bbbr",
       "urlShop": "세컨드 (2ND)",
@@ -77209,7 +78348,18 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16181",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "THE FLAT HEAD FN-WLN1-4SC Harness Leather Long Wallet Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "wallet--black"
     }
   ],
   "checkedFrom": "2026-11-18"
