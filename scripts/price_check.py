@@ -484,6 +484,9 @@ def parse_colorme(body: str) -> dict:
         label = re.sub(r"\s*[×✕]$", "", label).replace("サイズ", "").strip()
         label = re.sub(r"(?<=\b\d\d)in$", "", label)  # 라그타임: 「32in」
         stock.append({"s": _ko_label(label) or "One Size", "ok": not gone and (n is None or n > 0)})
+    order = ["XS", "S", "M", "L", "XL", "XXL", "XXXL"]
+    if "売り切れました" in m.group(1) and all(q["s"].rsplit(" / ", 1)[-1] in order for q in stock):  # 트래비스는 품절 사이즈를 뒤로 보낸다
+        stock.sort(key=lambda q: order.index(q["s"].rsplit(" / ", 1)[-1]))
     if not stock:
         n = p.get("stock_num")
         stock = [{"s": "One Size", "ok": n is None or n > 0}]

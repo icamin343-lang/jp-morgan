@@ -20,13 +20,8 @@ jobs:
           I = json.load(open("data/products.json"))["items"]
           for x in I[1182:]:
               print("RJ", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)); print("RK", x["code"], x["kr"], json.dumps(P.check_kr(x), ensure_ascii=False)[:400])
-              if "realmoon" in x["url"]:
-                  b = P.fetch(x["url"])[2]; print("OP", x["code"], [sq(t).strip() for t in re.findall(r'<option value="\d+">(.*?)</option>', b, re.S)])
-              if x["it"] in ("trousers","shorts"):
-                  t = sq(P._page_text(P.fetch(x["url"])[2])); print("BT", x["code"], [t[max(0,m.start()-15):m.start()+40] for m in list(re.finditer("股下|ショーツ|ハーフ|ショートパンツ|レングス|INSEAM", t))[:5]])
+              if x["code"] in ("ZA-0408","ZA-0409","ZB-0121","ZZ-0139"):
+                  t = sq(P._page_text(P.fetch(x["url"])[2])); print("BT", x["code"], [t[max(0,m.start()-25):m.start()+60] for m in list(re.finditer("袖|ベスト|カットオフ|半袖|ダブル", t))[:7]])
           for x in I[:1182]:
-              h = (x.get("url") or "///").split("/")[2]
-              if h == P.JP_REALMOON:
-                  r = P.check_jp(x); a = [(q["s"], q["ok"]) for q in r.get("stock", [])]; o = [(q["s"], q["ok"]) for q in x.get("jpStock") or []]
-                  print("OLD", x["code"], h, "같음" if a == o and r.get("price") == x["yen"] else f"다름 {x['yen']} {json.dumps(r, ensure_ascii=False)} / {o}")
+              if "travis.ne.jp" in (x.get("url") or ""): print("OLD", x["code"], json.dumps(P.check_jp(x), ensure_ascii=False), x.get("jpStock"))
           PY
