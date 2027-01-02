@@ -1,0 +1,44 @@
+name: 콜림보 살펴보기 (읽기만)
+on:
+  push:
+    branches: [feat/colimbo-0102]
+    paths: [.github/workflows/test-co.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, sys, re
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          sq = lambda t: re.sub(r"\s+", " ", t)
+          for h in ("www.realmoon.co.jp","coneyisland-sapporo.com","jackrabbit.ocnk.net","geronimo-trd.com","store0308.com","www.travis.ne.jp"):
+              s, u, b = P.fetch(f"https://{h}/robots.txt"); print("ROBOT", h, s, u, sq(b[:400]))
+          for h in ("www.realmoon.co.jp/item/ZA0436/",):
+              s, u, b = P.fetch("https://"+h); print("RM", s, len(b), u)
+              for m in re.finditer(r"<select.*?</select>", b, re.S): print("SEL", sq(m.group(0))[:900])
+              for m in re.finditer(r"<script[^>]*src=\"([^\"]+)\"", b): print("SRC", m.group(1))
+              for m in re.finditer(r"<script(?![^>]*src)[^>]*>(.*?)</script>", b, re.S):
+                  if re.search("stock|zaiko|variation|ajax|sku", m.group(1), re.I): print("SCR", sq(m.group(1))[:2500])
+              for k in ("在庫","stock","zaiko","HEATHER","<form"):
+                  ms = list(re.finditer(k, b)); print("N", k, len(ms))
+                  for m in ms[:4]: print("V", k, "::", sq(b[max(0,m.start()-200):m.start()+500]))
+          for h in ("coneyisland-sapporo.com/159815","geronimo-trd.com/products/detail/491"):
+              s, u, b = P.fetch("https://"+h); m = re.search(r"<title>([^<]*)", b); print("PG", h, s, len(b), m and sq(m.group(1)))
+              for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', b, re.S): print("LD", h[:5], sq(m.group(1))[:1200])
+              for m in list(re.finditer(r"<select.*?</select>", b, re.S))[:4]: print("SEL", h[:5], sq(m.group(0))[:900])
+              for k in ("variations","classCategories","価格","税込","在庫","price","品切","SOLD","product-code"):
+                  ms = list(re.finditer(re.escape(k), b)); print("N", h[:5], k, len(ms))
+                  for m in ms[:2]: print("V", h[:5], k, "::", sq(b[max(0,m.start()-150):m.start()+600]))
+          for n, c in (("1448","ZB-0204"),("1435","ZB-0413")):
+              s, u, b = P.fetch(f"https://jackrabbit.ocnk.net/product/{n}"); print("JR", s, json.dumps(P.parse_ocnk(b, c), ensure_ascii=False))
+          for h in ("www.travis.ne.jp/?pid=187364674","www.travis.ne.jp/?pid=194034188","www.burnside-shop.com/?pid=187572135"):
+              s, u, b = P.fetch("https://"+h); print("CM", h, s, json.dumps(P.parse_colorme(b), ensure_ascii=False))
+          for n, c in (("15654","ZA-0208"),("15528","ZA-0408"),("19617","ZB-0430"),("14063","ZZ-0434")):
+              s, u, b = P.fetch(f"https://www.barnstormer.jp/view/item/0000000{n}"); print("BS", c, s, json.dumps(P.parse_makeshop2(b, c), ensure_ascii=False))
+          PY
