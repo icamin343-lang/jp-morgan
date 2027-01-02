@@ -79133,7 +79133,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "36",
+        "38",
+        "40"
+      ],
       "spSrc": "모드맨",
       "url": "https://and-ordinary.ocnk.net/product/5636",
       "urlShop": "앤드 오디너리 (and ordinary.)",
@@ -79143,7 +79147,26 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 216000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "krTitle": "A.G. SPALDING &amp; BROS. AGS-241003 L.Grey 5L Crew Neck Sweat | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": true
+        },
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "tee--silver"
     },
     {
       "brand": "J.B. ATTIRE",
@@ -79158,7 +79181,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "0",
+        "1",
+        "2"
+      ],
       "spSrc": "네이비블루",
       "url": "https://navyblue.co.jp/products/j-b-attire-paris-denim-one-wash",
       "urlShop": "네이비블루 (Navyblue)",
@@ -79166,7 +79193,27 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13932",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "jpSale": 19250,
+      "krTitle": "J.B. ATTIRE JBS-2401 Paris Denim One Washed | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "0",
+          "ok": false
+        },
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "J.B. ATTIRE",
@@ -79181,7 +79228,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "0",
+        "1",
+        "2"
+      ],
       "spSrc": "네이비블루",
       "url": "https://navyblue.co.jp/products/j-b-attire-paris-denim-faded",
       "urlShop": "네이비블루 (Navyblue)",
@@ -79189,7 +79240,27 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13933",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "jpSale": 19800,
+      "krTitle": "J.B. ATTIRE JBS-2402 Paris Denim Faded | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "0",
+          "ok": true
+        },
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigolight"
     },
     {
       "brand": "J.B. ATTIRE",
@@ -79204,7 +79275,10 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "1",
+        "2"
+      ],
       "spSrc": "네이비블루",
       "url": "https://navyblue.co.jp/products/j-b-attire-paris-trouser-beige",
       "urlShop": "네이비블루 (Navyblue)",
@@ -79214,7 +79288,23 @@
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
       "krSale": 328000,
-      "krSaleAt": "2027-01-02"
+      "krSaleAt": "2027-01-02",
+      "jpSale": 17600,
+      "krTitle": "J.B. ATTIRE JBS-2406 Paris Trouser Beige | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "1",
+          "ok": false
+        },
+        {
+          "s": "2",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "trousers--beige"
     },
     {
       "brand": "J.B. ATTIRE",
@@ -79229,7 +79319,11 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "0",
+        "1",
+        "2"
+      ],
       "spSrc": "네이비블루",
       "url": "https://navyblue.co.jp/products/j-b-attire-santa-monica-denim-faded",
       "urlShop": "네이비블루 (Navyblue)",
@@ -79237,7 +79331,27 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13667",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "jpSale": 19800,
+      "krTitle": "J.B. ATTIRE JBS-2501 Santa Monica Denim Faded | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "0",
+          "ok": true
+        },
+        {
+          "s": "1",
+          "ok": true
+        },
+        {
+          "s": "2",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigolight"
     },
     {
       "brand": "J.B. ATTIRE",
@@ -79252,7 +79366,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
       "spSrc": "타임 애프터 타임",
       "url": "https://time-after-time.jp/products/santa-monica-denim-2",
       "urlShop": "타임 애프터 타임 (TIME AFTER TIME)",
@@ -79260,7 +79379,31 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=13666",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "jpSale": 23100,
+      "krTitle": "J.B. ATTIRE JBS-2405 Santa Monica Denim One Washed | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "0",
+          "ok": false
+        },
+        {
+          "s": "1",
+          "ok": false
+        },
+        {
+          "s": "2",
+          "ok": true
+        },
+        {
+          "s": "3",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "NAVAL WATCH",
@@ -79274,8 +79417,9 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.navalwatches.com/items/61066036",
       "urlShop": "나발 워치 일본 공식몰",
@@ -79283,7 +79427,17 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15078",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "NAVAL WATCH FRXB001 Metal Strap Black Dial | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02"
     },
     {
       "brand": "NAVAL WATCH",
@@ -79297,8 +79451,9 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.navalwatches.com/items/60875839",
       "urlShop": "나발 워치 일본 공식몰",
@@ -79307,7 +79462,17 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "Black"
+      "jpColor": "Black",
+      "krTitle": "NAVAL WATCH MIL-01B Black US Force Type | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02"
     },
     {
       "brand": "NAVAL WATCH",
@@ -79321,8 +79486,9 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.navalwatches.com/items/75354347",
       "urlShop": "나발 워치 일본 공식몰",
@@ -79331,7 +79497,17 @@
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
       "checkedAt": "2027-01-02",
-      "jpColor": "Black"
+      "jpColor": "Black",
+      "krTitle": "NAVAL WATCH MIL-02C Black Royal Air Force Type | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02"
     },
     {
       "brand": "NAVAL WATCH",
@@ -79345,8 +79521,9 @@
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
-      "mat": "",
-      "sz": [],
+      "sz": [
+        "One Size"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.navalwatches.com/items/24001821",
       "urlShop": "나발 워치 일본 공식몰",
@@ -79354,7 +79531,17 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=10416",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "NAVAL WATCH MIL-04 SV/BK U.S Military USN Buships Type | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02"
     },
     {
       "brand": "STEVENSON OVERALL CO.",
@@ -79369,7 +79556,13 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
-      "sz": [],
+      "sz": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000007327",
       "urlShop": "반스토머 (BarnStormer)",
@@ -79377,7 +79570,34 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=7856",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "krTitle": "STEVENSON OVERALL CO. Santa Cruz 230 Regular Straight | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": true
+        },
+        {
+          "s": "31",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
     },
     {
       "brand": "STEVENSON OVERALL CO.",
@@ -79392,7 +79612,12 @@
       "jsrc": null,
       "ksrc": "MM",
       "mat": "울 70%, 폴리에스터 15%, 아크릴 10%, 나일론 5%",
-      "sz": [],
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "spSrc": "모드맨",
       "url": "https://www.barnstormer.jp/view/item/000000014293",
       "urlShop": "반스토머 (BarnStormer)",
@@ -79403,7 +79628,30 @@
       "checkedAt": "2027-01-02",
       "krSale": 363000,
       "krSaleAt": "2027-01-02",
-      "jpColor": "Red Plaid"
+      "jpColor": "Red Plaid",
+      "krTitle": "STEVENSON OVERALL CO. Red Plaid Woodlander WL1 | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jacket--red-check"
     }
   ],
   "checkedFrom": "2026-11-18"
