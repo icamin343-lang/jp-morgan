@@ -76421,20 +76421,21 @@
       "cat": "스웨트",
       "yen": 21560,
       "kr": 268000,
-      "js": "스퍼스 (일본 편집샵) 세금 포함가",
+      "js": "세컨드 (일본 편집샵) 세금 포함가",
       "ks": "국내 편집샵 판매가 (모드맨 정가)",
       "jsrc": null,
       "ksrc": "MM",
       "mat": "면 100%",
       "sz": [],
       "spSrc": "모드맨",
-      "url": "https://www.spurs-gunma.com/product/1267",
-      "urlShop": "스퍼스 (SPURS)",
+      "url": "https://second.easy-myshop.jp/c-item-detail?ic=dw-s101-47",
+      "urlShop": "세컨드 (2ND)",
       "it": "sweat",
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16620",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "jpColor": "BK"
     },
     {
       "brand": "DELUXEWARE",
@@ -76633,7 +76634,8 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=14413",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "jpColor": "杢GRAY"
     },
     {
       "brand": "BLACK SIGN",
@@ -76846,7 +76848,8 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=16433",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "jpColor": "OATMEAL"
     },
     {
       "brand": "WHITESVILLE",
@@ -76869,7 +76872,8 @@
       "krUrl": "https://mode-man.com/product/detail.html?product_no=15616",
       "jpSoldOut": false,
       "jpCheckedAt": "2027-01-02",
-      "checkedAt": "2027-01-02"
+      "checkedAt": "2027-01-02",
+      "jpColor": "WINE"
     },
     {
       "brand": "WHITESVILLE",

@@ -231,7 +231,7 @@ JA_LABELS = {
     "ミッドナイトアイビー": "미드나이트 아이비", "ダークサーモン": "다크 살몬", "ボルドーライン": "보르도 라인", "グリーンライン": "그린 라인",
     "ネイビーライン": "네이비 라인", "オートミール": "오트밀", "ブルーグレー": "블루 그레이", "杢グレー": "멜란지 그레이", "スミクロ": "먹색",
     "ネイビー": "네이비", "ブラック": "블랙", "ストロー": "스트로", "ベージュ": "베이지", "グリーン": "그린", "ブラウン": "브라운",
-    "ホワイト": "화이트", "グレー": "그레이", "ワンサイズ": "FREE", "オフ": "오프화이트",
+    "ホワイト": "화이트", "グレー": "그레이", "ワンサイズ": "FREE", "フリーサイズ": "FREE", "オフ": "오프화이트",
     # 타이온 공식몰(12/27)
     "ダークネイビー": "다크 네이비", "ダークチャコール": "다크 차콜", "ダークグレー": "다크 그레이", "ダークチョコ": "다크 초코",
     "ダークオリーブ": "다크 올리브", "ダークセージグリーン": "다크 세이지 그린", "D.セージグリーン": "다크 세이지 그린",
@@ -693,7 +693,10 @@ def parse_easyshop(body: str, item: dict) -> dict:
     for name, price, state in rows:
         m = re.search(r"\(((?:[^()]|\([^()]*\))*)\)$", htmlmod.unescape(name).strip())
         label = re.sub(r"カラー|サイズ", "", m.group(1)).replace("U.S", "US").replace("\u3000", " ") if m and len(rows) > 1 else "One Size"
-        label = _ko_label(" / ".join(x.strip() for x in label.split(",")))
+        if "予約" in label:  # 「御予約」는 나중에 만드는 주문이라 재고가 아니다
+            continue
+        label = re.sub(r"[(（]\+?[\d,]+円[)）].*$", "", label.replace("在庫あり", "").strip(" ,"))  # 「40(+3300円)：…」
+        label = _ko_label(" / ".join(x.strip() for x in label.split(",")) or "One Size")
         stock.append({"s": label, "ok": state == "InStock"})
         if not want or label == want or label.startswith(want + " / "):
             prices.append(int(price))

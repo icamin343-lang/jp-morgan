@@ -25,3 +25,4 @@ jobs:
               elif any(h in (x.get("url") or "") for h in ("blacksign-lodge", "ocnk.net", "wolfpack")):
                   r = P.check_jp(x); print("OLD", i, x["code"], x["yen"], r.get("price"), r.get("soldOut"), x.get("jpSoldOut"), r.get("error", ""))
           PY
+# 2
