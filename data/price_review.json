@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "items": [
   {
    "i": 204,
@@ -252,12 +252,6 @@
    "item": "AURALEE PURE SILK COMFORT FLEECE ZIP BLOUSON",
    "side": "kr",
    "reason": "한국 페이지 읽기 실패 (HTTP 404)"
-  },
-  {
-   "i": 331,
-   "item": "GRAPHPAPER Cotton Double Serge Two Tuck Pants",
-   "side": "jp",
-   "reason": "일본 페이지 읽기 실패 (내일 다시 확인)"
   },
   {
    "i": 385,
