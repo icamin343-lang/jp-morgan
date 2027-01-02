@@ -930,6 +930,48 @@
       "alias": "star of hollywood 스타 오브 할리우드 스타오브할리우드 スターオブハリウッド 토요 엔터프라이즈",
       "official": "no",
       "genre": "아메카지·데님"
+    },
+    {
+      "key": "LOOP & WEFT",
+      "ko": "루프 앤 웨프트",
+      "alias": "loop & weft loop and weft loopweft 루프앤웨프트 루프 앤드 웨프트 ループアンドウェフト",
+      "official": "",
+      "genre": "아메카지·데님"
+    },
+    {
+      "key": "JOHN GLUCKOW",
+      "ko": "존 글럭코",
+      "alias": "john gluckow 존글럭코 존 글루코 ジョングラッコー 웨어하우스",
+      "official": "",
+      "genre": "아메카지·데님"
+    },
+    {
+      "key": "RIDING HIGH",
+      "ko": "라이딩 하이",
+      "alias": "riding high 라이딩하이 ライディングハイ",
+      "official": "",
+      "genre": "아메카지·데님"
+    },
+    {
+      "key": "MISTER FREEDOM",
+      "ko": "미스터 프리덤",
+      "alias": "mister freedom mr freedom 미스터프리덤 ミスターフリーダム 토요 엔터프라이즈",
+      "official": "",
+      "genre": "아메카지·데님"
+    },
+    {
+      "key": "SASSAFRAS",
+      "ko": "사사프라스",
+      "alias": "sassafras 사사프라스 ササフラス",
+      "official": "",
+      "genre": "아웃도어·기능성"
+    },
+    {
+      "key": "FIRST ARROW'S",
+      "ko": "퍼스트 애로우즈",
+      "alias": "first arrow's first arrows 퍼스트애로우즈 퍼스트 애로우스 ファーストアローズ",
+      "official": "",
+      "genre": "가방·시계·소품"
     }
   ],
   "items": [
@@ -78360,6 +78402,695 @@
       ],
       "jpStockAt": "2027-01-02",
       "tone": "wallet--black"
+    },
+    {
+      "brand": "ADDICT CLOTHES",
+      "name": "Fleece Lined Padded Hoodie",
+      "name_ko": "헤비웨이트 패디드 후디 (라이트 그레이)",
+      "code": "ACV-SWP02",
+      "cat": "스웨트",
+      "yen": 26400,
+      "kr": 328000,
+      "js": "루스터 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.rooster-mc.com/products/acv-swp02-fleece-lined-padded-hoodie-%E3%82%B3%E3%83%94%E3%83%BC",
+      "urlShop": "루스터 (ROOSTER)",
+      "it": "hoodie",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=8536",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krSale": 164000,
+      "krSaleAt": "2027-01-02",
+      "jpColor": "Light Gray",
+      "krTitle": "ADDICT CLOTHES ACV-SWP02 L.Grey Heavyweight Padded Hoodie | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": false
+        },
+        {
+          "s": "40",
+          "ok": true
+        },
+        {
+          "s": "42",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "hoodie--silver"
+    },
+    {
+      "brand": "LOOP & WEFT",
+      "name": "Supima Cotton Edge Piping Classic Henley",
+      "name_ko": "수피마 코튼 파이핑 헨리넥 티셔츠 (로열 블랙)",
+      "code": "LRH1040",
+      "cat": "티셔츠",
+      "yen": 14850,
+      "kr": 198000,
+      "js": "루프 앤 웨프트 일본 공식몰 정가 (세금 포함)",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.loopandweft.com/?pid=187192821",
+      "urlShop": "루프 앤 웨프트 일본 공식몰",
+      "it": "tee",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=13200",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krSale": 139000,
+      "krSaleAt": "2027-01-02",
+      "jpColor": "【 R.BLACK 】",
+      "krTitle": "LOOP &amp; WEFT LRH1040 Supima Cotton Edge Piping Classic Henley Royal Black | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": false
+        },
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "henley--black"
+    },
+    {
+      "brand": "SHINZONE",
+      "name": "Long Rib Cardigan",
+      "name_ko": "롱 립 카디건 (에크루)",
+      "code": "23AMSNI05",
+      "cat": "니트",
+      "yen": 26400,
+      "kr": 348000,
+      "js": "우디 하우스 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "폴리에스터 57%, 울 43%",
+      "sz": [
+        "F0"
+      ],
+      "spSrc": "우디 하우스",
+      "url": "https://woodyhouse.shop/view/item/000000019864",
+      "urlShop": "우디 하우스 (WOODY HOUSE)",
+      "it": "cardigan",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=16083",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "jpColor": "02 ECRU",
+      "krTitle": "SHINZONE Long Rib Cardigan Ecru | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "F0",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "cardigan--ecru"
+    },
+    {
+      "brand": "SHINZONE",
+      "name": "Cotton Long Rib Cardigan",
+      "name_ko": "코튼 롱 립 카디건 (베이지)",
+      "code": "25SMSNI01",
+      "cat": "니트",
+      "yen": 25300,
+      "kr": 338000,
+      "js": "우디 하우스 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "F0"
+      ],
+      "spSrc": "우디 하우스",
+      "url": "https://woodyhouse.shop/view/item/000000024724",
+      "urlShop": "우디 하우스 (WOODY HOUSE)",
+      "it": "cardigan",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14759",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krSale": 237000,
+      "krSaleAt": "2027-01-02",
+      "jpColor": "41 BEIGE",
+      "krTitle": "SHINZONE Cotton Long Rib Cardigan Beige | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "F0",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "cardigan--beige"
+    },
+    {
+      "brand": "JOHN GLUCKOW",
+      "name": "1910s Netmaker's Trousers Used Wash",
+      "name_ko": "1910년대 넷메이커 데님 트라우저 (라이트 인디고)",
+      "code": "JG-01",
+      "cat": "데님",
+      "yen": 50600,
+      "kr": 729000,
+      "js": "벡 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "32",
+        "34",
+        "36"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.veckveck.com/shopdetail/000000001991/",
+      "urlShop": "벡 (VECK)",
+      "it": "jeans",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=10084",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krTitle": "JOHN GLUCKOW Lot JG-01 Light Indigo 1910s Netmaker's Trousers | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "32",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": true
+        },
+        {
+          "s": "36",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
+    },
+    {
+      "brand": "JOHN GLUCKOW",
+      "name": "1930s Neverlost Jacket",
+      "name_ko": "1930년대 네버로스트 데님 재킷 (인디고)",
+      "code": "JG-03",
+      "cat": "재킷",
+      "yen": 42900,
+      "kr": 569000,
+      "js": "번사이드 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.burnside-shop.com/?pid=191858916",
+      "urlShop": "번사이드 (BURNSIDE)",
+      "it": "coverall",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12932",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krTitle": "JOHN GLUCKOW Lot JG-03 1930s Neverlost Jacket Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "coverall--indigo"
+    },
+    {
+      "brand": "JOHN GLUCKOW",
+      "name": "Late 30s To Early 40s Ironworkers Trousers",
+      "name_ko": "30년대 아이언워커 데님 트라우저 (인디고)",
+      "code": "JG-12",
+      "cat": "데님",
+      "yen": 36300,
+      "kr": 519000,
+      "js": "클레버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "38"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://clever-id.com/?pid=192166648",
+      "urlShop": "클레버 (CLEVER)",
+      "it": "jeans",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=12839",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krTitle": "JOHN GLUCKOW Lot JG-12 Late 30s To Early 40s Ironworkers Trousers Indigo | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "30",
+          "ok": false
+        },
+        {
+          "s": "31",
+          "ok": false
+        },
+        {
+          "s": "32",
+          "ok": true
+        },
+        {
+          "s": "33",
+          "ok": false
+        },
+        {
+          "s": "34",
+          "ok": false
+        },
+        {
+          "s": "36",
+          "ok": false
+        },
+        {
+          "s": "38",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jeans--indigo"
+    },
+    {
+      "brand": "RIDING HIGH",
+      "name": "Azuma Tube Fleece Crew Sweat",
+      "name_ko": "아즈마 튜브 플리스 크루 스웨트셔츠 (믹스 그레이)",
+      "code": "R235-0301",
+      "cat": "스웨트",
+      "yen": 18700,
+      "kr": 238000,
+      "js": "클레버 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://clever-id.com/?pid=189176203",
+      "urlShop": "클레버 (CLEVER)",
+      "it": "sweat",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14641",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "jpColor": "ミックス그레이",
+      "krTitle": "RIDING HIGH R235-0301 Azuma Tube Fleece Crew Sweat Mix Gray | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "sweat--gray"
+    },
+    {
+      "brand": "MISTER FREEDOM",
+      "name": "Sportsman Mattock Campus Blouse Corduroy",
+      "name_ko": "코듀로이 매톡 캠퍼스 블라우스 (브라운)",
+      "code": "SC15815",
+      "cat": "재킷",
+      "yen": 79200,
+      "kr": 918000,
+      "js": "울프팩 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.wolfpack-webshop.com/shopdetail/000000010218/",
+      "urlShop": "울프팩 (WOLF PACK)",
+      "it": "jacket",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=14804",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krTitle": "MISTER FREEDOM Sportsman Mattock Campus Blouse Corduroy A.Brown | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": false
+        },
+        {
+          "s": "40(L)",
+          "ok": false
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jacket--brown"
+    },
+    {
+      "brand": "MISTER FREEDOM",
+      "name": "Jungle Cloth Barnstormer 2",
+      "name_ko": "정글 클로스 반스토머 2 재킷 (브라운)",
+      "code": "SC16022",
+      "cat": "재킷",
+      "yen": 79200,
+      "kr": 1158000,
+      "js": "울프팩 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "36(S)",
+        "38(M)",
+        "40(L)",
+        "42(XL)",
+        "44(XXL)"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.wolfpack-webshop.com/shopdetail/000000011853/",
+      "urlShop": "울프팩 (WOLF PACK)",
+      "it": "jacket",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=16574",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krTitle": "MISTER FREEDOM Barnstormer Type II Umber Brown | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "36(S)",
+          "ok": false
+        },
+        {
+          "s": "38(M)",
+          "ok": true
+        },
+        {
+          "s": "40(L)",
+          "ok": true
+        },
+        {
+          "s": "42(XL)",
+          "ok": true
+        },
+        {
+          "s": "44(XXL)",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "jacket--brown"
+    },
+    {
+      "brand": "MISTER FREEDOM",
+      "name": "5oz Chambray Deckplate CPO Shirt",
+      "name_ko": "5온스 샴브레이 데크플레이트 CPO 셔츠 (블루)",
+      "code": "SC29762",
+      "cat": "셔츠",
+      "yen": 35200,
+      "kr": 578000,
+      "js": "울프팩 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.wolfpack-webshop.com/shopdetail/000000011669/",
+      "urlShop": "울프팩 (WOLF PACK)",
+      "it": "shirt",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=16575",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krTitle": "MISTER FREEDOM CPO Shirt Deckplate Blue | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": false
+        },
+        {
+          "s": "L",
+          "ok": false
+        },
+        {
+          "s": "XL",
+          "ok": false
+        },
+        {
+          "s": "XXL",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shirt--chambray"
+    },
+    {
+      "brand": "SASSAFRAS",
+      "name": "Gardener Open Half 5oz Chambray",
+      "name_ko": "가드너 오픈 하프 샴브레이 셔츠 (블루)",
+      "code": "SF-262330",
+      "cat": "셔츠",
+      "yen": 31900,
+      "kr": 428000,
+      "js": "레지숍 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://reggieshop.com/products/sassafras-gardener-open-half-5oz-chambray-blue",
+      "urlShop": "레지숍 (Reggieshop)",
+      "it": "shirt",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=15635",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krTitle": "SASSAFRAS SF-262330 Gardener Open Half Blue | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "XS",
+          "ok": true
+        },
+        {
+          "s": "S",
+          "ok": false
+        },
+        {
+          "s": "M",
+          "ok": true
+        },
+        {
+          "s": "L",
+          "ok": false
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "shirt--chambray"
+    },
+    {
+      "brand": "ULTERIOR",
+      "name": "Faded Light Denim Short Coverall",
+      "name_ko": "페이디드 라이트 데님 쇼트 커버올 (페이디드 블루)",
+      "code": "UBJ65-LC254",
+      "cat": "재킷",
+      "yen": 59400,
+      "kr": 750000,
+      "js": "아벨리아 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "면 100%",
+      "sz": [
+        "4",
+        "5"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.avelia.jp/?pid=192888696",
+      "urlShop": "아벨리아 (Avelia)",
+      "it": "coverall",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=16312",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krTitle": "ULTERIOR UBJ65-LC254 Faded Light Denim Short Coverall Blue | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "4",
+          "ok": true
+        },
+        {
+          "s": "5",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02",
+      "tone": "coverall--blue"
+    },
+    {
+      "brand": "FIRST ARROW'S",
+      "name": "Large Feather With K18 Eagle Grab Left",
+      "name_ko": "K18 이글 그랩 라지 페더 펜던트 왼쪽 (실버, 골드)",
+      "code": "P-569L",
+      "cat": "주얼리",
+      "yen": 159500,
+      "kr": 2048000,
+      "js": "울프팩 (일본 편집샵) 세금 포함가",
+      "ks": "국내 편집샵 판매가 (모드맨 정가)",
+      "jsrc": null,
+      "ksrc": "MM",
+      "mat": "실버 950, 18K 골드",
+      "sz": [
+        "One Size"
+      ],
+      "spSrc": "모드맨",
+      "url": "https://www.wolfpack-webshop.com/shopdetail/000000012075/",
+      "urlShop": "울프팩 (WOLF PACK)",
+      "it": "jewelry",
+      "krUrl": "https://mode-man.com/product/detail.html?product_no=10651",
+      "jpSoldOut": false,
+      "jpCheckedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "krTitle": "FIRST ARROW&#039;S P-569L Feather with K18 Eagle Grab Left Side | 모드맨",
+      "krFrom": "2027-01-02",
+      "jpFrom": "2027-01-02",
+      "jpStock": [
+        {
+          "s": "One Size",
+          "ok": true
+        }
+      ],
+      "jpStockAt": "2027-01-02"
     }
   ],
   "checkedFrom": "2026-11-18"

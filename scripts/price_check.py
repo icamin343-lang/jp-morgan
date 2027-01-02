@@ -311,7 +311,7 @@ def parse_toyo_stock(body: str) -> list[dict]:
     clean = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
     rows = re.findall(r"<tr[^>]*>(.*?)</tr>", m.group(1), re.S)
     heads = [re.sub(r"^[小中大特々]+\((\w+)\)$", r"\1", clean(h)) for h in re.findall(r"<th[^>]*>(.*?)</th>", rows[0], re.S)][1:] if rows else []
-    heads = [h.replace("フリーサイズ", "FREE") for h in heads]  # 울프팩 양말: 「フリーサイズ(24-28cm)」
+    heads = [re.sub(r"^縦[\d.]+cm×横[\d.]+cm$", "One Size", h.replace("フリーサイズ", "FREE")) for h in heads]  # 울프팩 양말: 「フリーサイズ(24-28cm)」
     pick = heads == ["選択"]  # 웨스턴 리버: 가로 칸 이름이 「選択」 하나뿐이고 세로가 사이즈
     table = []
     for row in rows[1:]:
