@@ -670,7 +670,7 @@ def parse_bruges(body: str, code: str) -> dict:
 
 def parse_avenue(body: str, code: str) -> dict:
     """아베뉴: 색마다 「COLOR:BEIGE … 46,200円 No:#2632008」과 사이즈 선택 칸이 있다. 선택 칸에는 살 수 있는 사이즈만 나온다."""
-    price, stock = 0, []
+    price, stock, gone = 0, [], []
     for box in re.split(r"COLOR:", body)[1:]:
         color = re.sub(r"[(（].*$", "", _page_text(box.split("<br")[0])).strip()
         m = re.search(r"([\d,]+)円\s*No:#\s*([\w-]+)", _page_text(box[:1500]))
@@ -679,7 +679,11 @@ def parse_avenue(body: str, code: str) -> dict:
         price = price or _num(m.group(1))
         sel = re.search(r'<select name="size">(.*?)</select>', box, re.S)
         sizes = re.findall(r'<option value="([^"]+)"', sel.group(1)) if sel and "税込" in box else []
-        stock += [{"s": f"{color} / {z}", "ok": True} for z in sizes] or [{"s": f"{color} / One Size", "ok": False}]
+        stock += [{"s": f"{color} / {z}", "ok": True} for z in sizes]
+        if not sizes and "/" not in color:  # 위쪽 설명 글에도 같은 「COLOR:」가 있어, 선택 칸이 있는 색은 아래에서 뺀다
+            gone.append(color)
+    sized = {q["s"].rsplit(" / ", 1)[0] for q in stock}
+    stock += [{"s": f"{c} / One Size", "ok": False} for c in dict.fromkeys(gone) if c not in sized]
     return _with_stock(price, stock) if price else {"error": "일본 페이지의 품번이 우리 상품과 다름"}
 
 
