@@ -26,7 +26,7 @@ jobs:
                   t = sq(P._page_text(P.fetch(x["url"])[2])); print("BT", x["code"], [t[max(0,m.start()-15):m.start()+40] for m in list(re.finditer("股下|ショーツ|ハーフ|ショートパンツ|レングス|INSEAM", t))[:5]])
           for x in I[:1182]:
               h = (x.get("url") or "///").split("/")[2]
-              if h in P.JP_COLORME | P.JP_UNIQUE | P.JP_OCNK | {P.JP_REALMOON, "se7en.jp"}:
+              if h == P.JP_REALMOON:
                   r = P.check_jp(x); a = [(q["s"], q["ok"]) for q in r.get("stock", [])]; o = [(q["s"], q["ok"]) for q in x.get("jpStock") or []]
                   print("OLD", x["code"], h, "같음" if a == o and r.get("price") == x["yen"] else f"다름 {x['yen']} {json.dumps(r, ensure_ascii=False)} / {o}")
           PY

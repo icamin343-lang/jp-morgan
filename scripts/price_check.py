@@ -122,7 +122,7 @@ def _tls(host: str) -> ssl.SSLContext | None:
     return ctx
 
 
-def fetch(url: str) -> tuple[int, str, str]:
+def fetch(url: str, extra: dict | None = None) -> tuple[int, str, str]:
     """(상태코드, 최종주소, 본문). 같은 호스트는 DELAY 간격, 실패 시 재요청하지 않음."""
     # 주소에 ®나 일본어가 있으면 그대로는 요청할 수 없다
     url = urllib.parse.quote(url, safe="%/:=&?~#+!$,;'@()*[]")
@@ -156,7 +156,7 @@ def fetch(url: str) -> tuple[int, str, str]:
         except Exception as e:
             _last_hit[host] = time.time()
             return 0, url, f"ERROR {type(e).__name__}: {e}"
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko,ja;q=0.8,en;q=0.5"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko,ja;q=0.8,en;q=0.5", **(extra or {})})
     try:
         with urllib.request.urlopen(req, timeout=25, context=_tls(host)) as r:
             _last_hit[host] = time.time()
@@ -719,7 +719,7 @@ def realmoon_stock(r: dict, body: str, item: dict) -> dict:
     stock = []
     for a, b, label in pairs:
         q = {"goodsId": gid.group(1), "firstOptionId": a, **({"secondOptionId": b} if b else {}), "variationCount": 2 if b else 1}
-        st, _final, text = fetch(f"https://{JP_REALMOON}/ajax/stockList/detail?" + urllib.parse.urlencode(q))
+        st, _final, text = fetch(f"https://{JP_REALMOON}/ajax/stockList/detail?" + urllib.parse.urlencode(q), {"X-Requested-With": "XMLHttpRequest"})
         try:
             row = json.loads(text)["data"][0] if st == 200 else None
             stock.append({"s": label, "ok": row["ALWAYS_STOCK_FG"] == "1" or int(float(row["STOCK_NUM"])) > 0})
