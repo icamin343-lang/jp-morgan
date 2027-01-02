@@ -13,27 +13,13 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           cat > /tmp/p.py <<'PY'
-          import json, re, sys, urllib.parse, urllib.robotparser, html, time
-          from concurrent.futures import ThreadPoolExecutor
+          import json, re, sys
           sys.path.insert(0, "scripts")
           import price_check as P
-          H = "etcseoul.com noclaim.co.kr ecru.co.kr neststore.co.kr youlooknicetoday.kr supplyroute.co.kr sfmen.co.kr 103monsieur.com gooutstore.co.kr samplas.co.kr platformshop.co.kr shopamomento.com obscura-store.com mskshop.net heights-store.com empty.seoul.kr parlour.kr barbershop.co.kr steadyeverywear.com theloom.co.kr takeastreet.com blankroom.co.kr unipair.com www.worksout.co.kr www.addictedseoul.com www.kasina.co.kr tune.kr relabel.co.kr coevo.com".split()
-          def one(h):
-              try:
-                  st, f, b = P.fetch("https://" + h + "/")
-                  fh = urllib.parse.urlparse(f).netloc
-                  rs, _, rb = P.fetch(f"https://{fh}/robots.txt")
-                  rp = urllib.robotparser.RobotFileParser(); rp.parse(rb.split("\n") if rs == 200 and "<html" not in rb.lower() else [])
-                  ok = {p: rp.can_fetch("*", f"https://{fh}{p}") for p in ["/category/a/1/", "/product/a/1/", "/product/list.html?cate_no=1", "/member/agreement.html", "/sitemap.xml"]}
-                  cats = {}
-                  for u, t in re.findall(r'<a[^>]+href="([^"]*(?:/category/|list[^"]*cate_no=|/brand|/collections/)[^"]*)"[^>]*>(.*?)</a>', b, re.S):
-                      t = P._page_text(re.sub(r"<[^>]+>", " ", t)).strip()
-                      if t and len(t) < 50: cats.setdefault(t, html.unescape(u))
-                  ag = [html.unescape(u) for u in re.findall(r'href="([^"]*(?:agreement|terms|provision|이용약관|policy)[^"]*)"', b)][:3]
-                  ft = P._page_text(re.sub(r"<(script|style)\b.*?</\1>", " ", b, flags=re.S | re.I)); fw = [ft[max(0,m.start()-70):m.end()+70] for m in re.finditer(r"무단|도용|크롤|전재|복제", ft)][:3]
-                  return {"h": h, "fh": fh, "st": st, "ok": ok, "rob": rb[:1500] if rs == 200 and "<html" not in rb.lower() else str(rs), "cats": cats, "ag": ag, "fw": fw}
-              except Exception as e: return {"h": h, "e": str(e)[:80]}
-          with ThreadPoolExecutor(12) as ex:
-              for r in ex.map(one, H): print("KS", json.dumps(r, ensure_ascii=False))
+          for u in ["https://noclaim.co.kr/member/agreement.html","https://supplyroute.co.kr/member/agreement.html","https://103monsieur.com/agreement","https://unipair.com/member/agreement.html"]:
+              st, f, b = P.fetch(u)
+              t = P._page_text(re.sub(r"<(script|style)\b.*?</\1>", " ", b, flags=re.S | re.I))
+              w = [t[max(0,m.start()-160):m.end()+160] for m in re.finditer(r"영리|상업|수집 프로그램|자동화|크롤|스크래|복제|링크|무단", t)]
+              print("KS", json.dumps({"u": u, "st": st, "n": len(t), "w": w}, ensure_ascii=False))
           PY
           python3 /tmp/p.py
