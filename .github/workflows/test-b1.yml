@@ -16,22 +16,11 @@ jobs:
           import re, sys, time
           sys.path.insert(0, "scripts")
           import price_check as P
-          for h in ("second.easy-myshop.jp", "www.spurs-gunma.com", "fuku.ocnk.net", "www.t-w-wolf.jp", "earthmarket-online.com"):
-              st, f, b = P.fetch(f"https://{h}/robots.txt"); print("RB", h, st, " | ".join(b.split("\n"))[:900])
-          for c in ("dw-hv-49", "fh-fn-d110", "fh-fn-hc007", "dw-s101-47", "fh-fn-wln1-4sc-bbbr", "dw-dlb-016"):
-              st, f, b = P.fetch("https://second.easy-myshop.jp/c-item-detail?ic=" + c); print("EM", c, st, len(b), f)
-              t = re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S)
-              print("TX", c, P._page_text(t)[:1500])
-              for m in list(re.finditer(r"残りわずか|×|data-stock|税込|<option", b))[:3]:
-                  print("SN", repr(b[max(0, m.start()-500):m.start()+400]))
-              time.sleep(2)
-          st, f, b = P.fetch("https://second.easy-myshop.jp/c-item-detail?ic=dw-dlb-016")
-          i = b.find("KKxRD"); print("FULL", repr(re.sub(r"\s+", " ", b[max(0,i-3500):i+3500])))
-          for u in ("https://www.spurs-gunma.com/product/1038", "https://www.spurs-gunma.com/product/520", "https://fuku.ocnk.net/product/8326"):
-              st, f, b = P.fetch(u); t = P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S)); i=max(0,t.find("税込")-700); print("SP", u, st, t[i:i+1700])
-              j = b.find('variation_list_item'); print("SV", repr(re.sub(r"\s+", " ", b[j:j+1800])))
-          for u in ("000000012106", "000000010149", "000000012031", "000000009821", "000000007951"):
-              st, f, b = P.fetch(f"https://www.wolfpack-webshop.com/shopdetail/{u}/"); t = P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S)); i=t.find("税込"); print("WP", u, st, t[max(0,i-500):i+1300])
-          for n in (12417, 14740, 14158, 10303, 14743, 12633):
-              st, f, b = P.fetch(f"https://mode-man.com/product/detail.html?product_no={n}"); t = P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S)); i=t.find("판매가"); print("MM", n, st, t[i:i+1800])
+          for u in ("https://www.spurs-gunma.com/product/1038", "https://fuku.ocnk.net/product/8326"):
+              st, f, b = P.fetch(u); b = re.sub(r"\s+", " ", b); i = b.find("在庫確認"); print("SV", repr(b[i-2500:i+4200]))
+              for m in re.finditer(r"stock", b): print("ST", b[max(0,m.start()-90):m.start()+110])
+          for c in ("dw-hv-49","dw-s101-47","dw-hv-00a-grypur","fh-fn-hc007","fh-fn-thc-065","fh-fn-oj-v003-win","fh-fn-d110","fh-fn-wln1-4sc-bbbr","fh-fn-tml-103","dw-sdt-2401"):
+              st, f, b = P.fetch("https://second.easy-myshop.jp/c-item-detail?ic=" + c)
+              for n, pr, a in re.findall(r'itemprop="name" content="([^"]*)".*?itemprop="price" content="(\d+)".*?itemprop="availability" content="(\w+)"', b, re.S): print("EM", c, n[-45:], pr, a)
+              time.sleep(1)
           PY
