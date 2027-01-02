@@ -196,9 +196,15 @@ def _variants(s: str) -> set[str]:
     return out
 
 
+# 한국 매장이 다른 브랜드 이름으로 파는 경우. 모드맨은 스타 오브 할리우드 셔츠를 슈가케인으로 적는다(1/2)
+KR_BRAND_AS = {"STAR OF HOLLYWOOD": "SUGAR CANE & CO."}
+
+
 def same_brand(item: dict, brand: str) -> bool:
     """이름이 같은 다른 브랜드 상품을 거른다. 'GRAPHPAPER COLLECTION'처럼 줄 이름이 붙은 것은 같은 브랜드로 본다."""
     a, b = norm(item["brand"]), norm(brand)
+    if norm(KR_BRAND_AS.get(item["brand"], "")) == b and b:
+        return True
     return not a or not b or a in b or b in a or b in norm(item["name"])  # 협업 상품은 상품명에 상대 브랜드가 있다
 
 
