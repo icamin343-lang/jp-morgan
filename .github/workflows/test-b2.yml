@@ -1,0 +1,39 @@
+name: 매장 살펴보기 (읽기만)
+on:
+  push:
+    branches: [feat/batch2-0102]
+    paths: [.github/workflows/test-b2.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import re, sys, json
+          sys.path.insert(0, "scripts")
+          import price_check as P
+          txt = lambda b: P._page_text(re.sub(r"<(script|style)\b.*?</\1>", "", b, flags=re.S))
+          for h in ("navyblue.co.jp", "time-after-time.jp", "and-ordinary.ocnk.net", "www.navalwatches.com"):
+              st, f, b = P.fetch(f"https://{h}/robots.txt"); print("RB", h, st, " | ".join(x.strip() for x in b.split("\n") if x.strip() and not x.startswith("#"))[:500])
+          for u in ("https://navyblue.co.jp/pages/terms", "https://navyblue.co.jp/policies/terms-of-service", "https://time-after-time.jp/policies/terms-of-service", "https://time-after-time.jp/pages/guide"):
+              st, f, b = P.fetch(u); t = txt(b); print("TM", u, st, len(t))
+              for m in re.finditer(r"商業|営利|無断|転載|複製|スクレイピング|自動|私的|commercial|scrap|crawl", t): print("  TT", t[max(0,m.start()-70):m.start()+110])
+          for h, s in (("navyblue.co.jp", "j-b-attire-paris-denim-one-wash"), ("navyblue.co.jp", "j-b-attire-paris-denim-faded"), ("navyblue.co.jp", "j-b-attire-paris-trouser-beige"), ("navyblue.co.jp", "j-b-attire-santa-monica-denim-faded"), ("time-after-time.jp", "santa-monica-denim-2")):
+              for q in ("", "?country=JP"):
+                  st, f, b = P.fetch(f"https://{h}/products/{s}.js{q}")
+                  try:
+                      p = json.loads(b); print("SH", q, st, f, p["title"], p["vendor"], [(v["title"], v.get("sku"), v["price"], v.get("compare_at_price"), v["available"]) for v in p["variants"]]); d = P._page_text(p.get("description") or "")
+                      if q: print("  SD", d[:900])
+                  except Exception as e: print("SH", q, st, f, b[:200])
+          u = "https://and-ordinary.ocnk.net/product/5636"; st, f, b = P.fetch(u); print("AO", st, json.dumps(P.parse_ocnk_select(b, "AGS-241003"), ensure_ascii=False), re.findall(r'model_number_value">([^<]*)', b), re.findall(r"zaikoArray[^;]{0,60};", b)[:8]); t = txt(b); i = t.find("販売価格"); print("  AX", t[max(0,i-300):i+1600]); print(json.dumps(P.parse_ocnk(b, "SPLAGS241003LGRY"), ensure_ascii=False))
+          for n in ("61066036", "60875839", "75354347", "24001821"):
+              u = f"https://www.navalwatches.com/items/{n}"; st, f, b = P.fetch(u); print("NW", n, st, f, json.dumps(P.parse_base(b), ensure_ascii=False), re.findall(r'og:title"\s+content="([^"]*)', b), re.findall(r'price:(?:amount|currency)"\s+content="([^"]*)', b)); print("  NX", re.findall(r"<option[^>]*>[^<]*", b)[:10]); t = txt(b); print("  NT", t[:1300])
+          for n, c in (("000000007327", "230"), ("000000014293", "WL1")):
+              st, f, b = P.fetch("https://www.barnstormer.jp/view/item/" + n); print("BS", n, st, json.dumps(P.parse_makeshop2(b, c), ensure_ascii=False)); t = txt(b); i = t.find("税込"); print("  BT", t[max(0,i-1500):i+700])
+          for n in (7856, 12140, 15078, 10416, 13932, 13666):
+              st, f, b = P.fetch(f"https://mode-man.com/product/detail.html?product_no={n}"); t = txt(b); i = t.find("Detail Note"); print("MM", n, st, t[i:i+900])
+          PY
