@@ -17,21 +17,12 @@ jobs:
           sys.path.insert(0, "scripts")
           import price_check as P
           sq = lambda t: re.sub(r"\s+", " ", t)
-          for h in ("championstore.jp","maroonwebstore.com","www.timelessclothing.jp"):
-              s, u, b = P.fetch(f"https://{h}/robots.txt"); print("ROBOT", h, s, u, sq(b[:500]))
-          for h in ("c3-a121","c3-d001","c3-d303","c3-d315","c3-d317","c3-d346","c3-d347","c3-d349","c3-d406","c3-q041","c3-q042","c3-w033","c3-y019","c3-y032","c3-y132"):
-              s, u, b = P.fetch(f"https://championstore.jp/products/{h}.js")
-              try:
-                  p = json.loads(b); print("CH", h, p["title"], [o["name"] for o in p["options"]], [(v["title"], v["price"]//100, (v.get("compare_at_price") or 0)//100, v["available"]) for v in p["variants"]])
-              except Exception as e: print("CH", h, s, u[:80], b[:150])
-          import urllib.parse
-          mu = "https://maroonwebstore.com/products/champion-%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B9%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%96r-%E3%83%95%E3%83%BC%E3%83%87%E3%83%83%E3%83%89%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%83%E3%83%88%E3%82%B7%E3%83%A3%E3%83%84-25fw-%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B9%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%96r-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3c3-c117"
-          s, u, b = P.fetch(mu + ".js")
-          try:
-              p = json.loads(b); print("MA", p["title"], p.get("handle"), [o["name"] for o in p["options"]], [(v["title"], v["price"]//100, (v.get("compare_at_price") or 0)//100, v["available"]) for v in p["variants"]])
-          except Exception as e: print("MA", s, u[:200], b[:200])
-          s, u, b = P.fetch("https://www.timelessclothing.jp/c/gr954/gr732/gr723/gr1114/ch-indg-crew"); m = re.search(r"<title>([^<]*)", b); print("CO", s, len(b), m and sq(m.group(1)))
-          for c in ("CH-INDG-CREW","C3-C020"): print("COP", c, json.dumps(P.parse_ld_group(b, c), ensure_ascii=False))
-          for n, c in (("17388","C3-D330"),("17448","C5-B301")):
-              s, u, b = P.fetch(f"https://www.barnstormer.jp/view/item/0000000{n}"); print("BS", c, s, json.dumps(P.parse_makeshop2(b, c), ensure_ascii=False))
+          I = json.load(open("data/products.json"))["items"]
+          for x in I[1201:]:
+              print("RJ", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)); print("RK", x["code"], x["kr"], json.dumps(P.check_kr(x), ensure_ascii=False)[:400])
+          for x in I[:1201]:
+              h = (x.get("url") or "///").split("/")[2]
+              if h in P.JP_LD:
+                  r = P.check_jp(x); a = [(q["s"], q["ok"]) for q in r.get("stock", [])]; o = [(q["s"], q["ok"]) for q in x.get("jpStock") or []]
+                  print("OLD", x["code"], h, "같음" if a == o and r.get("price") == x["yen"] else f"다름 {x['yen']} {json.dumps(r, ensure_ascii=False)} / {o}")
           PY

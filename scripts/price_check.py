@@ -52,11 +52,13 @@ JP_HOSTS = {"www.diverse-web.com", "coverchord.com", "crouka.store", "fullcount-
             "graphpaper-tokyo.com", "freshservice.jp", "taion-wear.jp",
             "shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
             "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
-            "store.rodeobros.tokyo"}
+            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com"}
 # 다른 나라에서 접속하면 원화·달러 값을 보여 주는 매장. 주소 끝에 country=JP 를 붙여 일본 엔 가격으로 읽는다(12/30 확인)
 JP_COUNTRY_HOSTS = {"shinzone.com", "shop.diffusion.jp", "addict-clothes-store.com",
                     "shop.glad-hand.com", "www.mcfly-store.com", "earthmarket-online.com", "klaxon-store.com", "www.head69lock.com",
-            "store.rodeobros.tokyo"}
+            "store.rodeobros.tokyo", "championstore.jp", "maroonwebstore.com"}
+# 같은 상품도 색마다 정가·세일가가 다른 매장(챔피온 공식몰, 마룬). jpColor 에 매장이 적은 일본어 색 이름을 그대로 적고, 그 색의 가격만 읽는다(1/2)
+JP_COLOR_PRICE_HOSTS = {"championstore.jp", "maroonwebstore.com"}
 # 화면 가격에 소비세가 빠져 있고, 일본 안에서 사면 결제할 때 10%를 더하는 매장(12/31 매장 안내문으로 확인)
 JP_TAX_ADD = {"klaxon-store.com"}
 # 옵션이 「L / 119ブラック」, 「119) BLACK / L(40)」처럼 적힌 매장. 「블랙 / L」 모양으로 맞춘다(12/31)
@@ -87,7 +89,7 @@ JP_BASE = {"store.gypsy-sons.jp"}      # BASE 매장: 옵션 목록에 품절 �
 JP_MAKESHOP2 = {"www.barnstormer.jp", "www.swat.bz", "www.betterdays-shop.com"}  # 메이크숍 새 화면: 사이즈·색마다 한 줄, 품절이면 장바구니 주소가 없다(12/31)
 JP_XAAS = {"www.realmoon.co.jp", "pants-shop-avenue.com", "www.e-cream.jp"}  # 같은 매장 프로그램. 크림만 재고 표가 있고, 나머지는 가격만 읽는다(12/31)
 JP_MAKESHOP = {"www.montara-wh.com", "woodyhouse.shop", "www.bluebeat.shop"}   # 메이크숍 매장: 색·사이즈별 줄에 장바구니나 재입고 버튼이 있다
-JP_LD = {"www.deluxeware.net", "www.topjimmy.jp", "www.bigamericanshop.com"}  # 디럭스웨어·톱지미(같은 매장 프로그램): 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
+JP_LD = {"www.deluxeware.net", "www.topjimmy.jp", "www.bigamericanshop.com", "www.timelessclothing.jp"}  # 디럭스웨어·톱지미(같은 매장 프로그램): 페이지 안의 JSON-LD(ProductGroup)에 색·사이즈별 재고가 있다
 JP_JACKMAN = "www.jackman.jp"          # 잭맨: 상품 페이지에 색 목록과 색마다의 사이즈 표(○△×)가 있다
 # 맥코이 서버는 보안 인증서의 중간 단계 파일을 빠뜨리고 보낸다(12/30). 확인을 끄지 않고, 발급 기관(Let's Encrypt)이 공개한 중간 인증서를 더해 끝까지 검증한다.
 # 2028-09-02 에 끝나므로 그전에 https://letsencrypt.org/certificates/ 에서 새로 받는다.
@@ -760,6 +762,25 @@ def _json_ld(body: str) -> list[dict]:
     return [j for j in out if isinstance(j, dict)]
 
 
+def parse_color_price(p: dict, item: dict) -> dict:
+    """챔피온 공식몰·마룬: 우리 색의 옵션만 본다. 살 수 있는 옵션에 가장 많이 붙은 값을 쓴다(품절 사이즈만 싸게 적힌 일이 있다)."""
+    want, mine = item.get("jpColor") or "", []
+    for v in p.get("variants") or []:
+        color, size = str(v.get("option1") or "").strip(), str(v.get("option2") or "").strip()
+        if not size:
+            color, _, size = color.rpartition("/")  # 마룬: 「ダークネイビー/M」
+        if color.strip() == want:
+            mine.append((size.strip() or "One Size", int(v["price"]) // 100, int(v.get("compare_at_price") or 0) // 100, bool(v.get("available"))))
+    if not want or not mine:
+        return {"error": f"일본 매장 옵션에 우리 색({want})이 없음"}
+    pairs = [(y, c) for _, y, c, ok in mine if ok] or [(y, c) for _, y, c, _ in mine]
+    price, compare = max(sorted(set(pairs)), key=pairs.count)
+    out: dict = {"price": price, "soldOut": not any(m[3] for m in mine), "stock": [{"s": f"{want} / {size}", "ok": ok} for size, _, _, ok in mine]}
+    if compare > price:  # 세일 중: 사이트 기준은 정가, 세일가는 따로 기록
+        out["price"], out["sale"] = compare, price
+    return out
+
+
 def parse_ld_group(body: str, code: str) -> dict:
     """디럭스웨어·톱지미: 옵션마다 색·사이즈·재고가 적힌 JSON-LD. 사이즈 칸이 비면 옵션 이름에서 상품명과 색을 뺀 나머지가 사이즈다."""
     g = next((j for j in _json_ld(body) if j.get("@type") == "ProductGroup"), None)
@@ -773,6 +794,8 @@ def parse_ld_group(body: str, code: str) -> dict:
             size = str(v.get("name") or "").replace(str(g["name"]), "", 1).strip()
             size = size.removesuffix(color).strip() if color else size
         size = re.sub(r"^.*?(\S+)\([A-Z]+\)-size$", r"\1", size)  # 빅 아메리칸 숍: 「GREEN 0(XS)-size」
+        if not color:  # 코코치야: 「インディゴ M」
+            color, size = (re.match(r"^(\S+) (X{0,3}[SL]|M)$", size) or re.match(r"^()(.*)$", size)).groups()
         prices.append(_num(str(o.get("price") or "")))
         stock.append({"s": " / ".join(x for x in (color, "One Size" if size in ("", "-") else size) if x), "ok": "InStock" in str(o.get("availability") or "")})
     return _with_stock(max(prices, default=0), stock)
@@ -852,6 +875,8 @@ def _check_jp(item: dict) -> dict:
         return {"error": "일본 매장이 아닌 해외용 매장으로 넘어감"}
     try:
         p = json.loads(body)
+        if host in JP_COLOR_PRICE_HOSTS:
+            return parse_color_price(p, item)
         price = round(int(p["price"]) / 100)
         if host in JP_COMMON_PRICE_HOSTS:
             ps = [int(v["price"]) for v in p["variants"]]
