@@ -524,21 +524,26 @@ def parse_makeshop(body: str, code: str) -> dict:
 
 
 def parse_makeshop2(body: str, code: str) -> dict:
-    """메이크숍 새 화면(반스토머·스와트): 옵션마다 한 줄이고, 살 수 있는 줄에만 장바구니 주소가 있다."""
+    """메이크숍 새 화면(반스토머·스와트·베터 데이즈): 옵션마다 한 줄이고, 살 수 있는 줄에만 장바구니 주소가 있다."""
     clean = lambda t: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
     body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
     t = re.search(r'<h[12][^>]*class="item-name[^"]*"[^>]*>(.*?)</h[12]>', body, re.S)
     if not t or norm(code) not in norm(clean(t.group(1))):
         return {"error": "일본 페이지의 품번이 우리 상품과 다름"}
     price = re.search(r"[￥¥]\s*(?:<[^>]+>\s*)*([\d,]+)\s*(?:<[^>]+>\s*)*（税込）", body)
-    size_first, stock = False, []
+    size_first, two, color, stock = False, False, "", []
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
         heads = [clean(h) for h in re.findall(r"<th[^>]*>(.*?)</th>", row, re.S)]
         if "サイズ" in heads and "カラー" in heads:
-            size_first = heads.index("サイズ") < heads.index("カラー")
+            size_first, two = heads.index("サイズ") < heads.index("カラー"), True
         if 'class="sku-cart"' not in row:
             continue
         names = [n for n in (clean(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", row.split('class="sku-cart"')[0] + "></td>", re.S)) if n and n != ">"]
+        if two and not size_first:  # 베터 데이즈는 색 이름을 첫 줄에만 적는다
+            if len(names) == 1 and color:
+                names.insert(0, color)
+            elif len(names) == 2:
+                color = names[0]
         if size_first:
             names.reverse()
         stock.append({"s": _ko_label(" / ".join(names)), "ok": "item-sku-cart-entry-url" in row})

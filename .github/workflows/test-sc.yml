@@ -20,15 +20,9 @@ jobs:
           I = json.load(open("data/products.json"))["items"]
           for x in I[1169:]:
               print("RJ", x["code"], x["yen"], json.dumps(P.check_jp(x), ensure_ascii=False)); print("RK", x["code"], x["kr"], json.dumps(P.check_kr(x), ensure_ascii=False)[:400])
-              s, u, b = P.fetch(x["url"]); m = re.search(r"<title>([^<]*)", b); print("TT", x["code"], s, sq(m.group(1))[:160] if m else "")
-              t = sq(P._page_text(re.sub(r"<(script|style).*?</\1>", " ", b, flags=re.S)))
-              for m in list(re.finditer(r"素材|COTTON ?\d|綿 ?\d|コットン ?\d|WOOL ?\d", t, re.I))[:3]: print("MT", x["code"], t[max(0,m.start()-30):m.start()+110])
-          for h in ("hartley.jp","www.betterdays-shop.com"):
-              s, u, b = P.fetch(f"https://{h}/robots.txt"); print("ROBOT", h, s, sq(b[:300]))
-          s, u, b = P.fetch("https://www.betterdays-shop.com/view/item/000000004499"); b = re.sub(r"<!--.*?-->", "", b, flags=re.S)
-          print("BD", s, json.dumps(P.parse_makeshop(b, "SC42549"), ensure_ascii=False), json.dumps(P.parse_makeshop2(b, "SC42549"), ensure_ascii=False))
-          for k in ("og:title","税込","sku","restock","cart-entry","在庫","売り切れ","SOLD","HARD WASH"):
-              ms = list(re.finditer(re.escape(k), b)); print("N", k, len(ms))
-              for m in ms[:3]: print("V", k, "::", sq(b[max(0,m.start()-200):m.start()+450]))
+          for x in I[:1169]:
+              if (x.get("url") or "///").split("/")[2] in P.JP_MAKESHOP2:
+                  r = P.check_jp(x); a = [(q["s"], q["ok"]) for q in r.get("stock", [])]; o = [(q["s"], q["ok"]) for q in x.get("jpStock") or []]
+                  print("OLD", x["code"], "같음" if a == o and r.get("price") == x["yen"] else f"다름 {x['yen']} {r} / {o}")
           PY
 # 2
