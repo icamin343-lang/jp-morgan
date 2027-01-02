@@ -893,10 +893,23 @@ def _check_jp(item: dict) -> dict:
     out: dict = {"price": price, "soldOut": not avail}
     if stock:
         out["stock"] = stock
-    if compare > price:  # 세일 중: 사이트 기준은 정가, 세일가는 따로 기록
+    if compare > price:  # 세일 중: 정가와 세일가를 따로 기록한다. 화면은 세일가로 계산한다(build.py use_jp_sale)
         out["price"] = compare
-        out["sale"] = price
+        sale = live_sale(p, item.get("jpColor") or "")
+        if sale and host in JP_TAX_ADD:
+            sale = sale * 110 // 100
+        if sale and sale < compare:
+            out["sale"] = sale
     return out
+
+
+def live_sale(p: dict, color: str) -> int:
+    """지금 살 수 있는 (우리 색의) 옵션이 모두 세일 중일 때만 그 세일가. 값이 여럿이면 가장 비싼 것.
+    품절된 색이나 사이즈 하나만 싸게 적힌 값을 세일가로 보여 주지 않는다."""
+    live = [v for v in p.get("variants") or [] if v.get("available") and (not color or color in _ko_label(str(v.get("title") or "")).replace("_", " "))]
+    if not live or any(int(v.get("compare_at_price") or 0) <= int(v["price"]) for v in live):
+        return 0
+    return round(max(int(v["price"]) for v in live) / 100)
 
 
 # ---------- 일본 공식몰의 한국 배송가 ----------
